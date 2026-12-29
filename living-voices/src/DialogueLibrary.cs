@@ -538,6 +538,8 @@ public static class DialogueLibrary
         if (dto.ReplaceVoices) VoiceRegistry.RemoveAll();
         if (dto.ReplaceSilentRaces || dto.SilentRaces is not null || dto.UnmuteRaces is not null)
             VoiceRegistry.ApplySilentRaces(dto.SilentRaces, dto.UnmuteRaces, dto.ReplaceSilentRaces);
+        if (dto.ReplaceSilentFactions || dto.SilentFactions is not null || dto.UnmuteFactions is not null)
+            VoiceRegistry.ApplySilentFactions(dto.SilentFactions, dto.UnmuteFactions, dto.ReplaceSilentFactions);
         if (dto.ReplaceSpeciesGroups || dto.ReplaceAll)
             SpeciesRegistry.ClearGroups();
         if (dto.SpeciesGroups is { Count: > 0 })
@@ -1090,6 +1092,9 @@ public static class DialogueLibrary
         public bool ReplaceSilentRaces { get; set; }
         public List<string>? SilentRaces { get; set; }
         public List<string>? UnmuteRaces { get; set; }
+        public bool ReplaceSilentFactions { get; set; }
+        public List<string>? SilentFactions { get; set; }
+        public List<string>? UnmuteFactions { get; set; }
         public bool ReplaceSpeciesGroups { get; set; }
         public List<SpeciesGroupDto>? SpeciesGroups { get; set; }
         public List<CharacterSetDto>? CharacterSets { get; set; }

@@ -59,6 +59,27 @@
     "Skeleton No-Head*",
     "95870-Newwworld.mod"
   ],
+  "silentFactions": [
+    "Cannibals",
+    "518-gamedata.base",
+    "Shrieking Bandits",
+    "42235-rebirth.mod",
+    "Shrieking*",
+    "Fogmen",
+    "18893-rebirth.mod",
+    "Fishmen",
+    "96359-rebirth.mod",
+    "Broken Ones",
+    "64918-rebirth.mod",
+    "Skin Bandits",
+    "63028-Dialogue.mod",
+    "Old Machines",
+    "42085-rebirth.mod",
+    "Skeleton MkII*",
+    "65268-Newwworld.mod",
+    "66532-Newwworld.mod",
+    "1533505-Newwworld.mod"
+  ],
   "voices": [
     {
       "id": "Stoic",

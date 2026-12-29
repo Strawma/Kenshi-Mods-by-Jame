@@ -244,7 +244,7 @@ internal sealed class SpeechBridge
     {
         var table = world.Characters;
         if (speaker.IsNone || !table.TryResolveNext(speaker, out int slot) || !table.Next[slot].Alive) return false;
-        if (table.Cold(slot) is not { Medical: { Dead: false, Incapacitated: false } } cold) return false;
+        if (table.Cold(slot) is not { Medical: { Dead: false, Incapacitated: false, PlayingDead: false } } cold) return false;
         if (cold.InSomething == Meitou.Simulation.Locks.HeldState.Bed || cold.IsImprisoned || !cold.CarriedBy.IsNone) return false;
         if (dialogue is not null && (dialogue.IsSpeaking(speaker) || dialogue.IsInConversation(speaker))) return false;
         return true;

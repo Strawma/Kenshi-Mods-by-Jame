@@ -404,6 +404,14 @@ internal static class CharacterEditorHooks
     }
 
     /// <summary>
+    /// True when the character's editor look record explicitly picks a non-silent Living Voices voice (e.g. a player
+    /// customizing a playable silent-race character in the Character Editor or Plastic Surgeon).
+    /// </summary>
+    public static bool HasExplicitNonSilentVoiceOverride(CharacterCold cold) =>
+        cold.Appearance?.Loadout?.Appearance.Record is { } look
+        && PickedVoice(look) is { Silent: false };
+
+    /// <summary>
     /// Applies any explicit editor choices stored on <paramref name="cold"/>'s look record to <paramref name="profile"/>
     /// (and to <paramref name="cold"/>'s base Kenshi personality when picked at creation).
     /// Returns true if any field changed.

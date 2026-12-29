@@ -617,7 +617,9 @@ public sealed partial class LivingVoicesSystem :
             if (cid.IsNone || !table.TryResolveNext(cid, out int slot) || table.Cold(slot) is not { } cold || SquadRegistry.IsAnimal(cold)) continue;
 
             string? raceBaseName = cold.Race is { } r0 ? _data.Db.Find(r0.StringId)?.BaseName : null;
-            if (VoiceRegistry.IsSilentRace(cold.Race, raceBaseName) && !VoiceRegistry.Get(prof.Voice).Silent)
+            if (VoiceRegistry.IsSilentRace(cold.Race, raceBaseName)
+                && !HasExplicitNonSilentUniquePreset(cold)
+                && !VoiceRegistry.Get(prof.Voice).Silent)
             {
                 silentCount++;
                 continue;
@@ -678,7 +680,9 @@ public sealed partial class LivingVoicesSystem :
                 if (cid.IsNone || !table.TryResolveNext(cid, out int slot) || table.Cold(slot) is not { } cold || SquadRegistry.IsAnimal(cold)) continue;
 
                 string? raceBaseName = cold.Race is { } r1 ? _data.Db.Find(r1.StringId)?.BaseName : null;
-                if (VoiceRegistry.IsSilentRace(cold.Race, raceBaseName) && !VoiceRegistry.Get(prof.Voice).Silent)
+                if (VoiceRegistry.IsSilentRace(cold.Race, raceBaseName)
+                    && !HasExplicitNonSilentUniquePreset(cold)
+                    && !VoiceRegistry.Get(prof.Voice).Silent)
                 {
                     prof.Voice = VoiceRegistry.SilentVoiceIndex();
                     if (VoiceRegistry.IsDeadhiveRace(cold.Race, raceBaseName))
@@ -1115,7 +1119,18 @@ public sealed partial class LivingVoicesSystem :
                 int nFac = EffectiveFactionOf(world, cold);
                 if (nFac >= 0) _knownFaction[nLid] = nFac;
             }
-            if (!cold.IsPlayer && !IsPlayed(world, cold.Faction)) continue;
+            if (!cold.IsPlayer && !IsPlayed(world, cold.Faction))
+            {
+                if (!cold.LastingId.IsNone
+                    && _profiles.TryGetValue(cold.LastingId.Value, out var npcProf)
+                    && !VoiceRegistry.Get(npcProf.Voice).Silent
+                    && IsSilentSpeaker(world, cold))
+                {
+                    npcProf.Voice = VoiceRegistry.SilentVoiceIndex();
+                    _dirty = true;
+                }
+                continue;
+            }
 
             var cid = table.IdOf(i);
             ulong lid = world.LastingIds.GetOrGive(cid).Value;
@@ -1445,6 +1460,113 @@ public sealed partial class LivingVoicesSystem :
         && town.Site < _data.Sites.Count
         && _data.Sites[town.Site].Town.Type is Meitou.Data.Gameplay.TownType.Town or Meitou.Data.Gameplay.TownType.Village;
 
+    bool IsInSettledTown(World world, int slot, CharacterCold cold)
+    {
+        if (IsSettledTown(cold.StatusTown)) return true;
+        int site = _data.TownAt(world.Characters.Next[slot].Position);
+        return site >= 0
+            && site < _data.Sites.Count
+            && _data.Sites[site].Town.Type is Meitou.Data.Gameplay.TownType.Town or Meitou.Data.Gameplay.TownType.Village;
+    }
+
+    bool HasExplicitNonSilentUniquePreset(CharacterCold cold)
+    {
+        if (string.IsNullOrEmpty(cold.RecordId)) return false;
+        var rec = _data.Db.Find(cold.RecordId);
+        if (rec?.GetBool("unique") != true) return false;
+        if (CharacterPresets.Find(rec.StringId, rec.BaseName ?? rec.Name ?? cold.Name, true) is not { } preset)
+            return false;
+        return VoiceRegistry.TryFind(preset.Voice, out var v) && !v.Silent;
+    }
+
+    bool IsSilentFactionOf(World world, CharacterCold cold)
+    {
+        if (cold.IsPlayer || IsPlayed(world, cold.Faction)) return false;
+        if (cold.Faction < 0 || cold.Faction >= _data.Factions.Count) return false;
+        if (HasExplicitNonSilentUniquePreset(cold)) return false;
+        var fac = _data.Factions[cold.Faction];
+        string? facBase = !string.IsNullOrEmpty(fac.Id) ? _data.Db.Find(fac.Id)?.BaseName : null;
+        return VoiceRegistry.IsSilentFaction(fac.Name, fac.Id, facBase);
+    }
+
+    internal bool IsSilentSpeaker(World world, CharacterCold cold)
+    {
+        string? raceBaseName = cold.Race is { } race ? _data.Db.Find(race.StringId)?.BaseName : null;
+        if (cold.IsPlayer || IsPlayed(world, cold.Faction))
+        {
+            if (!VoiceRegistry.IsSilentRace(cold.Race, raceBaseName) || HasExplicitNonSilentUniquePreset(cold))
+                return false;
+            if (CharacterEditorHooks.HasExplicitNonSilentVoiceOverride(cold)) return false;
+            if (!cold.LastingId.IsNone && _profiles.TryGetValue(cold.LastingId.Value, out var existingProf))
+                return VoiceRegistry.Get(existingProf.Voice).Silent;
+            return true;
+        }
+        if (HasExplicitNonSilentUniquePreset(cold)) return false;
+        return VoiceRegistry.IsSilentRace(cold.Race, raceBaseName) || IsSilentFactionOf(world, cold);
+    }
+
+    internal static bool IsBanditNpcCore(
+        bool isPlayed,
+        Meitou.Data.Gameplay.FundamentalType npcClass,
+        Meitou.Data.Gameplay.FundamentalType factionType) =>
+        !isPlayed && (npcClass == Meitou.Data.Gameplay.FundamentalType.Bandit
+            || factionType == Meitou.Data.Gameplay.FundamentalType.Bandit);
+
+    bool IsBanditNpc(World world, CharacterCold cold)
+    {
+        bool isPlayed = cold.IsPlayer || IsPlayed(world, cold.Faction);
+        var facType = cold.Faction >= 0 && cold.Faction < _data.Factions.Count
+            ? _data.Factions[cold.Faction].FundamentalType
+            : Meitou.Data.Gameplay.FundamentalType.None;
+        return IsBanditNpcCore(isPlayed, cold.NpcClass, facType);
+    }
+
+    // Combat/captivity-only squad grudge masks (excludes crime-witness tags Criminal, StoleFromMe, and Intruder so
+    // witnessing a theft or trespassing in town does not immediately classify the culprit as a combat enemy).
+    internal const uint CombatEnemyShortMask = (1u << MemoryTag.Aggressor) | (1u << MemoryTag.TempEnemy);
+    internal const uint CombatEnemyLongMask = (1u << MemoryTag.Captor)
+        | (1u << MemoryTag.DefeatedMySquad)
+        | (1u << MemoryTag.SquadLostToMe)
+        | (1u << MemoryTag.KilledMyFriend)
+        | (1u << MemoryTag.ScrewedThisGuy);
+
+    internal static bool HasEngineGrudgeCore(uint shortTags, uint longTags, bool includeCrimeTags)
+    {
+        uint shortMask = includeCrimeTags ? MemoryTag.GrudgeShortMask : CombatEnemyShortMask;
+        uint longMask = includeCrimeTags ? MemoryTag.GrudgeLongMask : CombatEnemyLongMask;
+        return (shortTags & shortMask) != 0 || (longTags & longMask) != 0;
+    }
+
+    bool HasEngineGrudgeEitherWay(World world, CharacterId aCid, CharacterCold aCold, CharacterId bCid, CharacterCold bCold, bool includeCrimeTags)
+    {
+        if (aCold.Faction == bCold.Faction || _dialogue?.Memory is not { } sqMem) return false;
+        if (aCold.SquadId >= 0)
+        {
+            var (st, found) = sqMem.Read(world, aCold.SquadId, bCid);
+            if (HasEngineGrudgeCore(st, found?.Long ?? 0u, includeCrimeTags))
+                return true;
+        }
+        if (bCold.SquadId >= 0)
+        {
+            var (st, found) = sqMem.Read(world, bCold.SquadId, aCid);
+            if (HasEngineGrudgeCore(st, found?.Long ?? 0u, includeCrimeTags))
+                return true;
+        }
+        return false;
+    }
+
+    bool AreEnemiesOrHostile(World world, CharacterId aCid, CharacterCold aCold, ulong aLid, CharacterId bCid, CharacterCold bCold, ulong bLid)
+    {
+        if (aCold.Faction == bCold.Faction) return false;
+        if (_data.Relations.IsHostile(aCold.Faction, bCold.Faction) || _data.Relations.IsHostile(bCold.Faction, aCold.Faction))
+            return true;
+        if (aLid != 0 && HasRecentHarm(aLid, bLid, bCold.Faction, world.GameHours))
+            return true;
+        if (bLid != 0 && HasRecentHarm(bLid, aLid, aCold.Faction, world.GameHours))
+            return true;
+        return HasEngineGrudgeEitherWay(world, aCid, aCold, bCid, bCold, includeCrimeTags: false);
+    }
+
     static bool IsSlaveInExchange(CharacterCold? slaveCold, int slaveRank, CharacterCold? otherCold, int otherRank)
     {
         if (slaveRank != 0 || otherRank == 0 || slaveCold is null || otherCold is null) return false;
@@ -1521,6 +1643,7 @@ public sealed partial class LivingVoicesSystem :
         long tick = world.Tick;
         if (tick - LastOf(_lastCombatBarkGlobal, speakerCold.Faction) < EffectiveCombatBarkGlobalTicks) return false;
         if (!SpeechBridge.CanSpeakNow(world, speaker, _dialogue) || _speech.HasPendingFor(speaker)) return false;
+        if (IsSilentSpeaker(world, speakerCold)) return false;
 
         ulong speakerLid = world.LastingIds.GetOrGive(speaker).Value;
         if (_lastCombatBarkTick.TryGetValue(speakerLid, out long prev) && tick - prev < CombatBarkSpeakerCooldownTicks)
@@ -1771,6 +1894,10 @@ public sealed partial class LivingVoicesSystem :
     {
         var table = world.Characters;
         long tick = world.Tick;
+        if (IsSilentSpeaker(world, starterCold)) return false;
+        if (!force && starterCold.Medical is not { Dead: false, Incapacitated: false, PlayingDead: false }) return false;
+        if (!force && topic != DialogueTopic.Grief && starterCold.InCombat) return false;
+
         ulong starterLid = world.LastingIds.GetOrGive(starter).Value;
         // The faction the starter last fought, named in fight-aftermath lines ({enemy}).
         string enemyName = topic == DialogueTopic.AfterBattle && _lastPersonEnemy.TryGetValue(starterLid, out int enemyFaction)
@@ -1789,19 +1916,43 @@ public sealed partial class LivingVoicesSystem :
         bool starterIsRobot = starterCold.Race?.IsRobot ?? false;
         int hour = world.Hour;
 
+        CharacterCold? primaryCold = null;
+        ulong primaryLid = 0;
+        if (!primaryListener.IsNone && table.TryResolveNext(primaryListener, out int pListenSlot))
+        {
+            primaryCold = table.Cold(pListenSlot);
+            if (primaryCold is { LastingId.IsNone: false }) primaryLid = primaryCold.LastingId.Value;
+        }
+
         // Gather up to 3 nearby awake, free, non-hostile humanoids (arbitrary squads allowed: player squad, residents, townsfolk).
         _nearbyScratch.Clear();
         for (int i = 0; i < table.Next.Length; i++)
         {
             if (i == starterSlot || !table.Next[i].Alive) continue;
-            if (table.Cold(i) is not { Medical: { Dead: false, Incapacitated: false }, InCombat: false } other || SquadRegistry.IsAnimal(other))
+            if (table.Cold(i) is not { Medical: { Dead: false, Incapacitated: false, PlayingDead: false }, InCombat: false } other || SquadRegistry.IsAnimal(other))
                 continue;
             if (other.InSomething == HeldState.Bed || other.IsImprisoned || !other.CarriedBy.IsNone) continue;
             if (Vector3.DistanceSquared(origin, table.Next[i].Position) > 160f * 160f) continue;
 
             var ocid = table.IdOf(i);
             bool isPrimary = !primaryListener.IsNone && ocid == primaryListener;
-            if (!isPrimary && _data.Relations.IsHostile(starterCold.Faction, other.Faction)) continue;
+            if (IsSilentSpeaker(world, other)) continue;
+            ulong existingLid = other.LastingId.IsNone ? 0UL : other.LastingId.Value;
+            if (!isPrimary)
+            {
+                if (AreEnemiesOrHostile(world, starter, starterCold, starterLid, ocid, other, existingLid)) continue;
+                if (other.Faction != starterCold.Faction && IsBanditNpc(world, other)) continue;
+                if (topic == DialogueTopic.CrimeReaction && primaryCold is not null && other.Faction != primaryCold.Faction) continue;
+                if (topic == DialogueTopic.PatchingUp)
+                {
+                    bool alliedOrSame = other.Faction == starterCold.Faction
+                        || (primaryCold is not null && other.Faction == primaryCold.Faction)
+                        || _data.Relations.IsAlly(starterCold.Faction, other.Faction);
+                    if (!alliedOrSame) continue;
+                    if (primaryCold is not null && AreEnemiesOrHostile(world, primaryListener, primaryCold, primaryLid, ocid, other, existingLid))
+                        continue;
+                }
+            }
             if (!isPrimary && starterIndoors && world.Sight.PlaceOf(i) != starterPlace) continue;
             if (!force && !SpeechBridge.CanSpeakNow(world, ocid, _dialogue)) continue;
             if (_speech.HasPendingFor(ocid)) continue;
@@ -1838,6 +1989,12 @@ public sealed partial class LivingVoicesSystem :
             int cmp = ha.CompareTo(hb);
             return cmp != 0 ? cmp : a.LastingId.CompareTo(b.LastingId);
         });
+
+        // PatchingUp and CrimeReaction require their explicit medic or culprit; never fall back to a random bystander.
+        if (!force && !primaryListener.IsNone
+            && topic is DialogueTopic.PatchingUp or DialogueTopic.CrimeReaction
+            && (_nearbyScratch.Count == 0 || _nearbyScratch[0].Id != primaryListener))
+            return false;
 
         // Social avoidance cooldown: skip rivals on active avoidance during idle tavern chatter.
         if (!force && topic == DialogueTopic.TavernChatter)
@@ -2487,6 +2644,11 @@ public sealed partial class LivingVoicesSystem :
         bool isRobot = cold.Race?.IsRobot ?? false;
         if (_profiles.TryGetValue(lid, out var existing))
         {
+            if (!cold.IsPlayer && !IsPlayed(world, cold.Faction) && IsSilentSpeaker(world, cold) && !VoiceRegistry.Get(existing.Voice).Silent)
+            {
+                existing.Voice = VoiceRegistry.SilentVoiceIndex();
+                _dirty = true;
+            }
             if (existing.Traits.Count == 0)
             {
                 existing.Traits.AddRange(TraitCatalog.RollTraits(world.Seed, lid, RollPurpose, existing.BasePersonality, isRobot));
@@ -2527,8 +2689,8 @@ public sealed partial class LivingVoicesSystem :
         var culture = PersonalityProfile.DetectCulture(cold.Race, factionName, raceBaseName, factionId, factionBaseName);
         var rec = !string.IsNullOrEmpty(cold.RecordId) ? _data.Db.Find(cold.RecordId) : null;
         bool isUnique = rec?.GetBool("unique") == true;
-        bool isSilentRace = VoiceRegistry.IsSilentRace(cold.Race, raceBaseName);
-        var rolled = PersonalityProfile.RollForCharacter(world.Seed, lid, RollPurpose, basePers, culture, isRobot, rec?.StringId, rec?.BaseName ?? rec?.Name ?? cold.Name, isUnique, isSilentRace);
+        bool isSilentSpeaker = IsSilentSpeaker(world, cold);
+        var rolled = PersonalityProfile.RollForCharacter(world.Seed, lid, RollPurpose, basePers, culture, isRobot, rec?.StringId, rec?.BaseName ?? rec?.Name ?? cold.Name, isUnique, isSilentSpeaker);
         CharacterEditorHooks.ApplyOverrides(rolled, cold);
         _profiles[lid] = rolled;
         _lastLookHash[lid] = CharacterEditorHooks.ComputeLookHash(cold);
@@ -2897,11 +3059,33 @@ public sealed partial class LivingVoicesSystem :
             }
         }
         SeedActiveCarriers(world);
+        SilenceLoadedFeralNpcProfiles(world);
         _loadedVersion11KnownFaction = false;
         foreach (var (lid, p) in _profiles)
             p.EnsureIndividuality(world.Seed, lid);
         _dirty = true;
         View = BuildView(world);
+    }
+
+    /// <summary>
+    /// Re-silences any loaded non-played NPC whose saved profile predates <c>silentFactions</c>/<c>silentRaces</c>
+    /// so <see cref="View"/> and <see cref="SpeechBridge"/> never treat feral/malfunctioning NPCs as speaking.
+    /// </summary>
+    void SilenceLoadedFeralNpcProfiles(World world)
+    {
+        if (_profiles.Count == 0) return;
+        var table = world.Characters;
+        for (int i = 0; i < table.Next.Length; i++)
+        {
+            if (table.Cold(i) is not { LastingId.IsNone: false } rc || SquadRegistry.IsAnimal(rc)) continue;
+            if (rc.IsPlayer || IsPlayed(world, rc.Faction)) continue;
+            if (_profiles.TryGetValue(rc.LastingId.Value, out var prof)
+                && !VoiceRegistry.Get(prof.Voice).Silent
+                && IsSilentSpeaker(world, rc))
+            {
+                prof.Voice = VoiceRegistry.SilentVoiceIndex();
+            }
+        }
     }
 
     public void Write(Stream stream)

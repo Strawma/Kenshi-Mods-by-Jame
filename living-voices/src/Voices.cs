@@ -90,6 +90,7 @@ public static class VoiceRegistry
     static readonly List<VoiceDef> s_all = [];
     static readonly Dictionary<string, VoiceDef> s_byId = new(StringComparer.OrdinalIgnoreCase);
     static readonly List<string> s_silentRaces = [];
+    static readonly List<string> s_silentFactions = [];
     static VoiceDef[]? s_active;
 
     /// <summary>Stands in when no pack has declared a voice, so the engine never fails for want of one.</summary>
@@ -109,6 +110,7 @@ public static class VoiceRegistry
         s_all.Clear();
         s_byId.Clear();
         s_silentRaces.Clear();
+        s_silentFactions.Clear();
         SpeciesRegistry.Reset();
         Changed();
     }
@@ -163,13 +165,58 @@ public static class VoiceRegistry
         for (int i = 0; i < s_silentRaces.Count; i++)
         {
             string pat = s_silentRaces[i];
-            if (MatchesRacePattern(pat, raceName) || MatchesRacePattern(pat, raceId))
+            if (MatchesPattern(pat, raceName) || MatchesPattern(pat, raceId))
                 return true;
         }
         return false;
     }
 
-    static bool MatchesRacePattern(string pattern, string? candidate)
+    /// <summary>
+    /// Updates the pack-declared faction exclusion list (<c>silentFactions</c> / <c>unmuteFactions</c> /
+    /// <c>replaceSilentFactions</c>) for feral, gibberish, or malfunctioning NPC factions that should keep their own
+    /// game dialogue instead of speaking civilized Living Voices lines (exact name/id or trailing <c>*</c> wildcard).
+    /// </summary>
+    internal static void ApplySilentFactions(List<string>? silent, List<string>? unmute, bool replace)
+    {
+        if (replace) s_silentFactions.Clear();
+        if (unmute is { Count: > 0 })
+        {
+            for (int i = 0; i < unmute.Count; i++)
+            {
+                string pat = unmute[i]?.Trim() ?? "";
+                if (pat.Length == 0) continue;
+                s_silentFactions.RemoveAll(s => string.Equals(s, pat, StringComparison.OrdinalIgnoreCase));
+            }
+        }
+        if (silent is { Count: > 0 })
+        {
+            for (int i = 0; i < silent.Count; i++)
+            {
+                string pat = silent[i]?.Trim() ?? "";
+                if (pat.Length == 0) continue;
+                if (!s_silentFactions.Exists(s => string.Equals(s, pat, StringComparison.OrdinalIgnoreCase)))
+                    s_silentFactions.Add(pat);
+            }
+        }
+    }
+
+    public static bool IsSilentFaction(string? factionName, string? factionId = null, string? factionBaseName = null)
+    {
+        if (s_silentFactions.Count == 0) return false;
+        for (int i = 0; i < s_silentFactions.Count; i++)
+        {
+            string pat = s_silentFactions[i];
+            if (MatchesPattern(pat, factionName)
+                || MatchesPattern(pat, factionId)
+                || (!string.IsNullOrEmpty(factionBaseName)
+                    && !string.Equals(factionBaseName, factionName, StringComparison.Ordinal)
+                    && MatchesPattern(pat, factionBaseName)))
+                return true;
+        }
+        return false;
+    }
+
+    static bool MatchesPattern(string pattern, string? candidate)
     {
         if (string.IsNullOrWhiteSpace(candidate)) return false;
         ReadOnlySpan<char> text = candidate.AsSpan().Trim();

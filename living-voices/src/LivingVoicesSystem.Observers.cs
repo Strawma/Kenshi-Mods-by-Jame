@@ -173,7 +173,7 @@ public sealed partial class LivingVoicesSystem
         if (!table.TryResolveNext(change.Character, out int pSlot) || table.Cold(pSlot) is not { } patient) return;
         if (SquadRegistry.IsAnimal(patient) || !IsNamedIndividual(patient)) return;
 
-        // Find the nearest living non-animal named character currently treating this patient nearby.
+        // Find the nearest living non-animal named character explicitly treating this patient nearby.
         bool patientPlayed = IsPlayed(world, patient.Faction);
         var pPos = table.Next[pSlot].Position;
         int medicSlot = -1;
@@ -185,7 +185,7 @@ public sealed partial class LivingVoicesSystem
             if (table.Next[i].Task != (byte)CharacterTask.Treat) continue;
             if (table.Cold(i) is not { } cand || SquadRegistry.IsAnimal(cand)) continue;
             if (!patientPlayed && !IsPlayed(world, cand.Faction)) continue;
-            if (!cand.TreatTarget.IsNone && cand.TreatTarget != change.Character) continue;
+            if (cand.TreatTarget != change.Character) continue;
             if (!IsNamedIndividual(cand)) continue;
             float d2 = Vector3.DistanceSquared(pPos, table.Next[i].Position);
             if (d2 < bestD2)
@@ -200,7 +200,7 @@ public sealed partial class LivingVoicesSystem
         var medicCid = table.IdOf(medicSlot);
         ulong mLid = world.LastingIds.GetOrGive(medicCid).Value;
 
-        if (ShouldBlockHealGratitude(world, pLid, patient, mLid, medicCid, medic)) return;
+        if (ShouldBlockHealGratitude(world, pLid, change.Character, patient, mLid, medicCid, medic)) return;
 
         if (_recentHealCredit.TryGetValue(pLid, out long last) && world.Tick - last < HealCreditCooldown) return;
         _recentHealCredit[pLid] = world.Tick;
@@ -237,28 +237,28 @@ public sealed partial class LivingVoicesSystem
         if (pProf.HasTrait(TraitCatalog.Deferential)) NoteTraitActed(pLid, TraitCatalog.Deferential, steps: 1);
         _dirty = true;
 
-        // If the patient is awake, trigger a live PatchingUp exchange directed at the treating medic!
-        if (patient.Medical is { Incapacitated: false } && (patient.IsPlayer || medic.IsPlayer))
-            StartGroupExchange(world, change.Character, pSlot, patient, DialogueTopic.PatchingUp, force: false, primaryListener: table.IdOf(medicSlot));
+        // If both patient and medic are awake, out of combat, not playing dead, and speaking, trigger a PatchingUp exchange.
+        if (!patient.InCombat && !medic.InCombat
+            && patient.Medical is { Dead: false, Incapacitated: false, PlayingDead: false }
+            && medic.Medical is { Dead: false, Incapacitated: false, PlayingDead: false }
+            && !IsSilentSpeaker(world, patient) && !IsSilentSpeaker(world, medic)
+            && (patient.IsPlayer || medic.IsPlayer))
+            StartGroupExchange(world, change.Character, pSlot, patient, DialogueTopic.PatchingUp, force: false, primaryListener: medicCid);
     }
 
-    bool ShouldBlockHealGratitude(World world, ulong pLid, CharacterCold patient, ulong mLid, CharacterId medicCid, CharacterCold medic)
+    bool ShouldBlockHealGratitude(World world, ulong pLid, CharacterId patientCid, CharacterCold patient, ulong mLid, CharacterId medicCid, CharacterCold medic)
     {
         bool sameFaction = patient.Faction == medic.Faction;
         bool hostile = !sameFaction && (_data.Relations.IsHostile(patient.Faction, medic.Faction) || _data.Relations.IsHostile(medic.Faction, patient.Faction));
         if (hostile) return true;
 
-        bool recentHarm = !sameFaction && HasRecentHarm(pLid, mLid, medic.Faction, world.GameHours);
+        bool recentHarm = !sameFaction
+            && (HasRecentHarm(pLid, mLid, medic.Faction, world.GameHours)
+                || HasRecentHarm(mLid, pLid, patient.Faction, world.GameHours));
         if (recentHarm) return true;
 
         // Persisted base-game squad grudge memory (Aggressor, TempEnemy, Captor, DefeatedMySquad, KilledMyFriend) survives save/load.
-        bool engineGrudge = false;
-        if (!sameFaction && patient.SquadId >= 0 && _dialogue?.Memory is { } sqMem)
-        {
-            var (shortTags, found) = sqMem.Read(world, patient.SquadId, medicCid);
-            if ((shortTags & MemoryTag.GrudgeShortMask) != 0 || ((found?.Long ?? 0u) & MemoryTag.GrudgeLongMask) != 0)
-                engineGrudge = true;
-        }
+        bool engineGrudge = !sameFaction && HasEngineGrudgeEitherWay(world, patientCid, patient, medicCid, medic, includeCrimeTags: true);
         if (engineGrudge) return true;
 
         bool allied = !sameFaction && _data.Relations.IsAlly(patient.Faction, medic.Faction);
@@ -1084,6 +1084,35 @@ public sealed partial class LivingVoicesSystem
     }
 
     /// <summary>
+    /// Pure testable decision gate for whether a witnessed crime should trigger a civilized <see cref="DialogueTopic.CrimeReaction"/>
+    /// spoken exchange (never mid-combat, never with downed/playing-dead or silent/feral characters, never with enemies,
+    /// bandits, or lawless NPCs, and never for wilderness violence outside settled towns).
+    /// </summary>
+    internal static bool ShouldAllowCrimeReactionCore(
+        bool eitherPlayed,
+        bool witnessInCombat,
+        bool culpritInCombat,
+        bool witnessDownOrPlayingDead,
+        bool culpritDownOrPlayingDead,
+        bool witnessSilent,
+        bool culpritSilent,
+        bool hostileOrEnemy,
+        bool witnessIsBanditOrLawlessNpc,
+        bool culpritIsBanditOrLawlessNpc,
+        bool isViolentCrime,
+        bool inSettledTown)
+    {
+        if (!eitherPlayed) return false;
+        if (witnessInCombat || culpritInCombat) return false;
+        if (witnessDownOrPlayingDead || culpritDownOrPlayingDead) return false;
+        if (witnessSilent || culpritSilent) return false;
+        if (hostileOrEnemy) return false;
+        if (witnessIsBanditOrLawlessNpc || culpritIsBanditOrLawlessNpc) return false;
+        if (isViolentCrime && !inSettledTown) return false;
+        return true;
+    }
+
+    /// <summary>
     /// Tracks witnessed crimes: witnesses lose Trust and Respect toward the culprit and may voice a CrimeReaction.
     /// </summary>
     public void CrimeNoted(World world, in CrimeEvent crime)
@@ -1094,6 +1123,42 @@ public sealed partial class LivingVoicesSystem
         if (!table.TryResolveNext(crime.Witness, out int wSlot) || !table.TryResolveNext(crime.Culprit, out int cSlot)) return;
         if (table.Cold(wSlot) is not { } witness || table.Cold(cSlot) is not { } culprit) return;
         if (SquadRegistry.IsAnimal(witness) || SquadRegistry.IsAnimal(culprit)) return;
+
+        bool eitherPlayed = IsPlayed(world, witness.Faction) || IsPlayed(world, culprit.Faction);
+        if (!eitherPlayed) return;
+
+        ulong existingWLid = witness.LastingId.IsNone ? 0UL : witness.LastingId.Value;
+        ulong existingCLid = culprit.LastingId.IsNone ? 0UL : culprit.LastingId.Value;
+        bool witnessSilent = IsSilentSpeaker(world, witness);
+        bool culpritSilent = IsSilentSpeaker(world, culprit);
+        bool witnessBandit = IsBanditNpc(world, witness);
+        bool culpritBandit = IsBanditNpc(world, culprit);
+        bool hostileOrEnemy = AreEnemiesOrHostile(world, crime.Witness, witness, existingWLid, crime.Culprit, culprit, existingCLid);
+
+        if (hostileOrEnemy || witnessBandit || culpritBandit || witnessSilent || culpritSilent)
+            return;
+
+        bool witnessDown = witness.Medical is not { Dead: false, Incapacitated: false, PlayingDead: false };
+        bool culpritDown = culprit.Medical is not { Dead: false, Incapacitated: false, PlayingDead: false };
+        var spokenCrime = DialogueTokens.KindOf(crime.Code);
+        bool isViolent = spokenCrime is SpokenCrime.Assault or SpokenCrime.Murder or SpokenCrime.AttackingNoble;
+        bool inSettledTown = IsInSettledTown(world, wSlot, witness) || IsInSettledTown(world, cSlot, culprit);
+        bool allowSpeech = ShouldAllowCrimeReactionCore(
+            eitherPlayed,
+            witness.InCombat,
+            culprit.InCombat,
+            witnessDown,
+            culpritDown,
+            witnessSilent,
+            culpritSilent,
+            hostileOrEnemy,
+            witnessBandit,
+            culpritBandit,
+            isViolent,
+            inSettledTown);
+
+        bool bothNamed = IsNamedIndividual(witness) && IsNamedIndividual(culprit);
+        if (!bothNamed && !allowSpeech) return;
 
         ulong wLid = world.LastingIds.GetOrGive(crime.Witness).Value;
         ulong cLid = world.LastingIds.GetOrGive(crime.Culprit).Value;
@@ -1117,7 +1182,7 @@ public sealed partial class LivingVoicesSystem
             bond.ApplySignal(SignalClass.Costly, dWarmth: dw, dTrust: dt, dRespect: dr, world.GameHours, signalTag: 15, mods: ModsFor(world, wLid, cLid));
             bond.AddMemory(MemoryKind.WitnessedCrime, world.GameHours, crime.Code.ToString(), strength: 6);
         }
-        if (ChronicleBridge.IsActive)
+        if (ChronicleBridge.IsActive && bothNamed)
             ChronicleBridge.RecordNotableEvent(
                 world, _data, "lv_witnessed_crime", table.Next[wSlot].Position, witness.StatusTown,
                 witness.Faction, culprit.Faction, importance: 1,
@@ -1125,7 +1190,7 @@ public sealed partial class LivingVoicesSystem
                 $"crime:{world.Tick}:{wLid}:{cLid}");
 
         // Gossip witnesses spread a mild distrust ripple to nearby allies in earshot.
-        if (wProf.HasTrait(TraitCatalog.Gossip))
+        if (wProf.HasTrait(TraitCatalog.Gossip) && IsNamedIndividual(culprit))
         {
             NoteTraitActed(wLid, TraitCatalog.Gossip, steps: 1);
             var wPos = table.Next[wSlot].Position;
@@ -1142,8 +1207,11 @@ public sealed partial class LivingVoicesSystem
         }
         _dirty = true;
 
-        StartGroupExchange(world, crime.Witness, wSlot, witness, DialogueTopic.CrimeReaction, force: false, primaryListener: crime.Culprit,
-            crime: DialogueTokens.KindOf(crime.Code));
+        if (allowSpeech)
+        {
+            StartGroupExchange(world, crime.Witness, wSlot, witness, DialogueTopic.CrimeReaction, force: false, primaryListener: crime.Culprit,
+                crime: spokenCrime);
+        }
     }
 
     /// <summary>
