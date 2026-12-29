@@ -1745,6 +1745,200 @@
           "reply": false
         }
       }
+    ],
+    "memory.caged_me": [
+      {
+        "id": "mem_caged_01",
+        "text": "You locked me in a cage. I don't forget that.",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Stoic,Guarded,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_caged_02",
+        "text": "Still remember the bars you threw me behind.",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Blunt,Brash,Prickly"
+        }
+      },
+      {
+        "id": "mem_caged_03",
+        "text": "Bit rich walking next to the person who caged me...",
+        "stance": "Wary",
+        "when": {
+          "voice": "DryWit,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "mem_caged_04",
+        "text": "Hard to relax around someone who locked me up once...",
+        "stance": "Wary",
+        "when": {
+          "voice": "Rattled,Fatalist,Guarded"
+        }
+      },
+      {
+        "id": "mem_caged_05",
+        "text": "You put me in a cage, {listener}. That doesn't just wash off.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "mem_caged_06",
+        "text": "My back still remembers sleeping on cage iron. Thanks for that.",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Prickly,Brash,Blunt",
+          "robot": false
+        }
+      },
+      {
+        "id": "mem_caged_07",
+        "text": "Locking a Skeleton in a cage buys you nothing but a long memory.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Stoic,Blunt,Fatalist",
+          "robot": true
+        }
+      },
+      {
+        "id": "mem_caged_08",
+        "text": "Yeah, you caged me once. Weird how things turn out...",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "mem_caged_09",
+        "text": "Tell me you at least felt a bit bad locking that cage?",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "DryWit,Eccentric,Warmhearted"
+        }
+      },
+      {
+        "id": "mem_caged_10",
+        "text": "... Just keep your hands off the cage keys this time.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded,Prickly,Stoic"
+        }
+      },
+      {
+        "id": "mem_caged_11",
+        "text": "Throw me in a cage again and see what happens.",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Brash,Blunt,Earnest"
+        }
+      },
+      {
+        "id": "mem_caged_12",
+        "text": "I still remember that cage you shoved me into.",
+        "stance": "Wary"
+      }
+    ],
+    "memory.turned_in_bounty": [
+      {
+        "id": "mem_bounty_01",
+        "text": "You sold me to the guards for a pouch of cats. I remember.",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Stoic,Guarded,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_bounty_02",
+        "text": "Sold me for bounty money. Hope you spent it quick.",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Blunt,Brash,Prickly"
+        }
+      },
+      {
+        "id": "mem_bounty_03",
+        "text": "Was the bounty payout at least worth it?",
+        "stance": "Wary",
+        "when": {
+          "voice": "DryWit,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "mem_bounty_04",
+        "text": "Hard to trust someone who hauled me straight to the police...",
+        "stance": "Wary",
+        "when": {
+          "voice": "Rattled,Fatalist,Guarded"
+        }
+      },
+      {
+        "id": "mem_bounty_05",
+        "text": "You turned me in for cats, {listener}. I haven't forgotten.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "mem_bounty_06",
+        "text": "Hauling me to the lockup for a payday... real classy.",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Prickly,Brash,Blunt",
+          "robot": false
+        }
+      },
+      {
+        "id": "mem_bounty_07",
+        "text": "You cashed my head in for cats. I do not misplace records like that.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Stoic,Blunt,Fatalist",
+          "robot": true
+        }
+      },
+      {
+        "id": "mem_bounty_08",
+        "text": "You turned me in for a bounty once, and somehow here we are...",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "mem_bounty_09",
+        "text": "So, what'd you buy with my bounty? Better not say dustwiches.",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "DryWit,Eccentric,Smooth"
+        }
+      },
+      {
+        "id": "mem_bounty_10",
+        "text": "... Still wondering if you'd turn me in again for the right price.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded,Prickly,Fatalist"
+        }
+      },
+      {
+        "id": "mem_bounty_11",
+        "text": "Try turning me in again and see how far you get.",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Brash,Blunt,Earnest"
+        }
+      },
+      {
+        "id": "mem_bounty_12",
+        "text": "I haven't forgotten you turning me in for a bounty.",
+        "stance": "Wary"
+      }
     ]
   }
 }

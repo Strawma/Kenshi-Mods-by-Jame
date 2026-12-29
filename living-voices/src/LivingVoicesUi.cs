@@ -41,12 +41,13 @@ public sealed class LivingVoicesUi : IUiExtension
         string Small, string SmallChosen, string Danger, string Input, string Backdrop,
         string Do, string TextAction, Func<string, string> Node);
 
-    sealed record DropdownOption(string Key, string Label, string SubLabel = "", string Group = "", bool Selected = false);
+    internal sealed record DropdownOption(string Key, string Label, string SubLabel = "", string Group = "", bool Selected = false);
 
     sealed class DropdownState
     {
         public required string Id;
         public required string Title;
+        public Func<LivingVoicesView, string>? DynamicTitle;
         public required float Width;
         public required bool ShowSearch;
         public required Func<LivingVoicesView, IReadOnlyList<DropdownOption>> BuildOptions;
@@ -154,7 +155,8 @@ public sealed class LivingVoicesUi : IUiExtension
         float width,
         Func<LivingVoicesView, IReadOnlyList<DropdownOption>> buildOptions,
         Action<LivingVoicesView, string> onPick,
-        bool showSearch = false)
+        bool showSearch = false,
+        Func<LivingVoicesView, string>? dynamicTitle = null)
     {
         if (s_dropdown is { Id: var cur } && cur == id)
         {
@@ -165,6 +167,7 @@ public sealed class LivingVoicesUi : IUiExtension
         {
             Id = id,
             Title = title,
+            DynamicTitle = dynamicTitle,
             Width = Math.Clamp(width, 260f, 520f),
             ShowSearch = showSearch,
             BuildOptions = buildOptions,
@@ -439,6 +442,13 @@ public sealed class LivingVoicesUi : IUiExtension
                 if (ulong.TryParse(value, out ulong actorLid))
                     OpenAddKinTargetDropdown(actorLid);
                 break;
+            case "dd-changekin":
+            {
+                int sep = value.IndexOf(':');
+                if (sep > 0 && ulong.TryParse(value[..sep], out ulong a) && ulong.TryParse(value[(sep + 1)..], out ulong b))
+                    OpenAddKinActionDropdown(a, b);
+                break;
+            }
             case "dd-rommode":
                 OpenRomanceModeDropdown();
                 break;
@@ -535,21 +545,38 @@ public sealed class LivingVoicesUi : IUiExtension
         new(nameof(RankTier.Slave), LvText.T("Slave"), LvText.T("Slaves by default"), Selected: current == RankTier.Slave),
     ];
 
+    internal static bool CanPickInAddKinDropdown(CharacterProfileView actor, ulong targetId, out KinRelationView? extendedTie)
+    {
+        extendedTie = null;
+        for (int i = 0; i < actor.KinList.Count; i++)
+        {
+            var k = actor.KinList[i];
+            if (k.TargetId != targetId) continue;
+            if (k.Group == KinUiGroup.ExtendedAndInLaws && !k.Deceased)
+            {
+                extendedTie = k;
+                return true;
+            }
+            return false;
+        }
+        return true;
+    }
+
     static void OpenAddKinTargetDropdown(ulong actorLid)
     {
         OpenDropdown($"addkin-tgt:{actorLid}", LvText.T("Pick Character to Link"), 420f,
             v =>
             {
                 if (!v.ByLastingId.TryGetValue(actorLid, out var actor) || !CanEditCharacter(v, actor)) return [];
-                var alreadyLinked = actor.KinList.Select(static k => k.TargetId).ToHashSet();
                 var list = new List<DropdownOption>();
                 foreach (var p in SortedRoster(v, v.ByLastingId.Values))
                 {
                     if (p.LastingId == actorLid || p.SpeciesModel == SpeciesKinModel.None) continue;
                     if (!CanLinkTarget(v, p)) continue;
-                    // Relatives and mentors already linked to this character sit on the Family & Kin tab behind this popup.
-                    if (alreadyLinked.Contains(p.LastingId)) continue;
-                    string sub = $"{LvText.T(p.SpeciesLabel)} · {LvText.T(PersonalityProfile.VoiceLabel(p.Voice))}";
+                    // Skip immediate family, found family, and fallen kin already linked; keep extended/in-law ties pickable so players can promote them without removing marriages.
+                    if (!CanPickInAddKinDropdown(actor, p.LastingId, out var extendedTie)) continue;
+                    string baseSub = $"{LvText.T(p.SpeciesLabel)} · {LvText.T(PersonalityProfile.VoiceLabel(p.Voice))}";
+                    string sub = extendedTie is not null ? $"{LvText.KinLabel(extendedTie.Label)} · {baseSub}" : baseSub;
                     string grp = IsOwnRosterFaction(v, p) && !p.IsTownResident ? LvText.T("Your Squads")
                         : IsOwnRosterFaction(v, p) && p.IsTownResident ? LvText.T("Townspeople")
                         : LvText.T("Other Named Characters");
@@ -565,83 +592,107 @@ public sealed class LivingVoicesUi : IUiExtension
             showSearch: true);
     }
 
+    internal static List<DropdownOption> BuildKinActionOptions(LivingVoicesView v, ulong actorLid, ulong targetLid, out bool isExtendedUpgrade)
+    {
+        isExtendedUpgrade = false;
+        if (!v.ByLastingId.TryGetValue(actorLid, out var a) || !v.ByLastingId.TryGetValue(targetLid, out var b))
+            return [];
+        if (actorLid == targetLid || a.SpeciesModel == SpeciesKinModel.None || b.SpeciesModel == SpeciesKinModel.None)
+            return [];
+        if (!CanEditCharacter(v, a) || !CanLinkTarget(v, b))
+            return [];
+        if (!CanPickInAddKinDropdown(a, targetLid, out var extendedTie))
+            return [];
+        isExtendedUpgrade = extendedTie is not null;
+
+        var spA = new SpeciesInfo(a.SpeciesGroupId, a.SpeciesLabel, a.SpeciesModel, a.SpeciesModel == SpeciesKinModel.Lineage, a.NatalTerm);
+        var spB = new SpeciesInfo(b.SpeciesGroupId, b.SpeciesLabel, b.SpeciesModel, b.SpeciesModel == SpeciesKinModel.Lineage, b.NatalTerm);
+
+        var opts = new List<DropdownOption>();
+        if (SpeciesInfo.CanShareBloodLineage(in spA, in spB))
+        {
+            string bloodGrp = LvText.T("Blood Family ({1})", LvText.T(a.SpeciesLabel));
+            opts.Add(new(nameof(KinLinkAction.BloodSibling),
+                LvText.T("Siblings (brother / sister)"),
+                LvText.T("{1} and {2} share parents (creates unseen parents if needed)", a.Name, b.Name), bloodGrp));
+            opts.Add(new(nameof(KinLinkAction.BloodParentOfTarget),
+                LvText.T("{1} is parent of {2}", a.Name, b.Name),
+                LvText.T("Biological parent and child"), bloodGrp));
+            opts.Add(new(nameof(KinLinkAction.BloodChildOfTarget),
+                LvText.T("{1} is child of {2}", a.Name, b.Name),
+                LvText.T("Biological child and parent"), bloodGrp));
+            if (!isExtendedUpgrade)
+            {
+                opts.Add(new(nameof(KinLinkAction.BloodCousin),
+                    LvText.T("First cousins"),
+                    LvText.T("Links their parent branches as siblings in the family tree"), bloodGrp));
+            }
+        }
+
+        if (SpeciesInfo.CanShareClutch(in spA, in spB))
+        {
+            string term = string.IsNullOrWhiteSpace(a.NatalTerm) ? "Clutchmate" : a.NatalTerm;
+            opts.Add(new(nameof(KinLinkAction.Clutchmate),
+                LvText.T(term),
+                LvText.T("{1} and {2} were born of the same hive clutch", a.Name, b.Name),
+                LvText.T("Clutch Kin")));
+        }
+
+        string adoptGrp = isExtendedUpgrade ? LvText.T("Adoption") : LvText.T("Adoption & Marriage");
+        if (SpeciesInfo.CanAdopt(in spA, in spB))
+        {
+            opts.Add(new(nameof(KinLinkAction.AdoptiveParentOfTarget),
+                LvText.T("{1} adopted {2} (parent)", a.Name, b.Name),
+                LvText.T("Adoptive parent and child (works across all species, including robots)"), adoptGrp));
+            opts.Add(new(nameof(KinLinkAction.AdoptiveChildOfTarget),
+                LvText.T("{1} was adopted by {2} (child)", a.Name, b.Name),
+                LvText.T("Adoptive child and parent"), adoptGrp));
+            opts.Add(new(nameof(KinLinkAction.AdoptiveSibling),
+                LvText.T("Adoptive siblings"),
+                LvText.T("Raised together as siblings by adoption"), adoptGrp));
+        }
+
+        if (!isExtendedUpgrade)
+        {
+            if (SpeciesInfo.CanRomance(in spA, in spB, organic: false)
+                && !a.RomanceLocked && !b.RomanceLocked
+                && a.RomancePref != RomancePreference.NotInterested
+                && b.RomancePref != RomancePreference.NotInterested)
+            {
+                opts.Add(new(nameof(KinLinkAction.Spouse),
+                    LvText.T("Married spouses"),
+                    LvText.T("Marries {1} and {2} and links their relatives as in-laws", a.Name, b.Name), adoptGrp));
+            }
+
+            string foundGrp = LvText.T("Found Family & Mentorship");
+            opts.Add(new(nameof(KinLinkAction.SwornSibling),
+                LvText.T("Sworn siblings (oath-bound)"),
+                LvText.T("Lifelong found-family sibling oath across any species"), foundGrp));
+            opts.Add(new(nameof(KinLinkAction.MentorOfTarget),
+                LvText.T("{1} mentors {2}", a.Name, b.Name),
+                LvText.T("{1} is mentor; {2} is apprentice", a.Name, b.Name), foundGrp));
+            opts.Add(new(nameof(KinLinkAction.ApprenticeOfTarget),
+                LvText.T("{1} is apprentice of {2}", a.Name, b.Name),
+                LvText.T("{2} is mentor; {1} is apprentice", a.Name, b.Name), foundGrp));
+        }
+        return opts;
+    }
+
     static void OpenAddKinActionDropdown(ulong actorLid, ulong targetLid)
     {
-        OpenDropdown($"addkin-act:{actorLid}:{targetLid}", LvText.T("Choose Family or Mentor Tie"), 450f,
-            v =>
-            {
-                if (!v.ByLastingId.TryGetValue(actorLid, out var a) || !v.ByLastingId.TryGetValue(targetLid, out var b))
-                    return [];
-                var spA = new SpeciesInfo(a.SpeciesGroupId, a.SpeciesLabel, a.SpeciesModel, a.SpeciesModel == SpeciesKinModel.Lineage, a.NatalTerm);
-                var spB = new SpeciesInfo(b.SpeciesGroupId, b.SpeciesLabel, b.SpeciesModel, b.SpeciesModel == SpeciesKinModel.Lineage, b.NatalTerm);
-
-                var opts = new List<DropdownOption>();
-                if (SpeciesInfo.CanShareBloodLineage(in spA, in spB))
-                {
-                    string bloodGrp = LvText.T("Blood Family ({1})", LvText.T(a.SpeciesLabel));
-                    opts.Add(new(nameof(KinLinkAction.BloodSibling),
-                        LvText.T("Siblings (brother / sister)"),
-                        LvText.T("{1} and {2} share parents (creates unseen parents if needed)", a.Name, b.Name), bloodGrp));
-                    opts.Add(new(nameof(KinLinkAction.BloodParentOfTarget),
-                        LvText.T("{1} is parent of {2}", a.Name, b.Name),
-                        LvText.T("Biological parent and child"), bloodGrp));
-                    opts.Add(new(nameof(KinLinkAction.BloodChildOfTarget),
-                        LvText.T("{1} is child of {2}", a.Name, b.Name),
-                        LvText.T("Biological child and parent"), bloodGrp));
-                    opts.Add(new(nameof(KinLinkAction.BloodCousin),
-                        LvText.T("First cousins"),
-                        LvText.T("Links their parent branches as siblings in the family tree"), bloodGrp));
-                }
-
-                if (SpeciesInfo.CanShareClutch(in spA, in spB))
-                {
-                    string term = string.IsNullOrWhiteSpace(a.NatalTerm) ? "Clutchmate" : a.NatalTerm;
-                    opts.Add(new(nameof(KinLinkAction.Clutchmate),
-                        LvText.T(term),
-                        LvText.T("{1} and {2} were born of the same hive clutch", a.Name, b.Name),
-                        LvText.T("Clutch Kin")));
-                }
-
-                string adoptGrp = LvText.T("Adoption & Marriage");
-                if (SpeciesInfo.CanAdopt(in spA, in spB))
-                {
-                    opts.Add(new(nameof(KinLinkAction.AdoptiveParentOfTarget),
-                        LvText.T("{1} adopted {2} (parent)", a.Name, b.Name),
-                        LvText.T("Adoptive parent and child (works across all species, including robots)"), adoptGrp));
-                    opts.Add(new(nameof(KinLinkAction.AdoptiveChildOfTarget),
-                        LvText.T("{1} was adopted by {2} (child)", a.Name, b.Name),
-                        LvText.T("Adoptive child and parent"), adoptGrp));
-                    opts.Add(new(nameof(KinLinkAction.AdoptiveSibling),
-                        LvText.T("Adoptive siblings"),
-                        LvText.T("Raised together as siblings by adoption"), adoptGrp));
-                }
-                if (SpeciesInfo.CanRomance(in spA, in spB, organic: false)
-                    && !a.RomanceLocked && !b.RomanceLocked
-                    && a.RomancePref != RomancePreference.NotInterested
-                    && b.RomancePref != RomancePreference.NotInterested)
-                {
-                    opts.Add(new(nameof(KinLinkAction.Spouse),
-                        LvText.T("Married spouses"),
-                        LvText.T("Marries {1} and {2} and links their relatives as in-laws", a.Name, b.Name), adoptGrp));
-                }
-
-                string foundGrp = LvText.T("Found Family & Mentorship");
-                opts.Add(new(nameof(KinLinkAction.SwornSibling),
-                    LvText.T("Sworn siblings (oath-bound)"),
-                    LvText.T("Lifelong found-family sibling oath across any species"), foundGrp));
-                opts.Add(new(nameof(KinLinkAction.MentorOfTarget),
-                    LvText.T("{1} mentors {2}", a.Name, b.Name),
-                    LvText.T("{1} is mentor; {2} is apprentice", a.Name, b.Name), foundGrp));
-                opts.Add(new(nameof(KinLinkAction.ApprenticeOfTarget),
-                    LvText.T("{1} is apprentice of {2}", a.Name, b.Name),
-                    LvText.T("{2} is mentor; {1} is apprentice", a.Name, b.Name), foundGrp));
-                return opts;
-            },
+        string ResolveTitle(LivingVoicesView v) =>
+            v.ByLastingId.TryGetValue(actorLid, out var curActor)
+            && CanPickInAddKinDropdown(curActor, targetLid, out var ext) && ext is not null
+                ? LvText.T("Change Extended Tie to Immediate Family")
+                : LvText.T("Choose Family or Mentor Tie");
+        OpenDropdown($"addkin-act:{actorLid}:{targetLid}", ResolveTitle(LivingVoicesSystem.View), 450f,
+            v => BuildKinActionOptions(v, actorLid, targetLid, out _),
             (_, picked) =>
             {
                 if (Enum.TryParse<KinLinkAction>(picked, out var act))
                     Send(new SetKinLinkCommand(actorLid, targetLid, act) { Tick = 0 });
-            });
+            },
+            dynamicTitle: ResolveTitle);
     }
 
     static void OpenRomanceModeDropdown()
@@ -846,9 +897,10 @@ public sealed class LivingVoicesUi : IUiExtension
 
         var box = new UiNode(keys.Node("dd-box")) { Placement = P(w, h, x, y), Style = keys.Panel };
         var hdr = new UiNode(keys.Node("dd-hdr")) { Placement = P(w - 12f, 30f, 6f, 6f), Style = keys.HeaderBar };
+        string ddTitle = dd.DynamicTitle?.Invoke(view) ?? dd.Title;
         hdr.Children.Add(new UiNode(keys.Node("dd-title"), UiNodeKind.Label)
         {
-            Placement = P(w - 48f, 26f, 8f, 2f), Style = keys.SubTitle, Text = HexGold + Esc(dd.Title), Pickable = false,
+            Placement = P(w - 48f, 26f, 8f, 2f), Style = keys.SubTitle, Text = HexGold + Esc(ddTitle), Pickable = false,
         });
         hdr.Children.Add(new UiNode(keys.Node("dd-x"), UiNodeKind.Button)
         {
@@ -1752,11 +1804,36 @@ public sealed class LivingVoicesUi : IUiExtension
             for (int i = 0; i < items.Count; i++)
             {
                 var k = items[i];
+                view.ByLastingId.TryGetValue(k.TargetId, out var kTargetPv);
+
+                bool canEditPair = canEditFocus;
+                bool canSetStanding = canEditFocus && !k.Deceased && (kTargetPv is null || CanLinkTarget(view, kTargetPv));
+                bool showChangeBtn = canEditPair && !k.Deceased && k.Group == KinUiGroup.ExtendedAndInLaws
+                    && kTargetPv is not null && CanLinkTarget(view, kTargetPv)
+                    && focus.SpeciesModel != SpeciesKinModel.None && kTargetPv.SpeciesModel != SpeciesKinModel.None;
+
+                string remText = LvText.T("Remove tie");
+                float remW = ButtonW(remText, 86f);
+                string setMore = LvText.T("Set... v");
+                float setW = ButtonW(setMore, 64f);
+                string changeText = LvText.T("Change tie...");
+                float changeW = ButtonW(changeText, 86f);
+                bool showSetBtn = canSetStanding;
+                float rightReserve = !canEditPair ? 12f
+                    : (remW + 12f + (showSetBtn ? setW + 4f : 0f) + (showChangeBtn ? changeW + 4f : 0f));
+                // Keep a two-line row on narrower viewports or longer locales so the relation label never collides with the action buttons.
+                bool twoLine = canEditPair && showChangeBtn && (innerW - 186f - rightReserve < 110f);
+                float rowH = twoLine ? 52f : 28f;
+                float btnTop = twoLine ? 26f : 3f;
+                float availRelW = twoLine
+                    ? Math.Max(110f, innerW - 186f)
+                    : Math.Max(60f, innerW - 186f - rightReserve);
+                int maxRelCols = ColsForPx(availRelW);
+
                 var row = new UiNode(keys.Node($"kin-row-{s}-{i}"))
                 {
-                    Placement = P(UiLength.Fill, 28f), Style = i % 2 == 0 ? keys.RowEven : keys.RowOdd,
+                    Placement = P(UiLength.Fill, rowH), Style = i % 2 == 0 ? keys.RowEven : keys.RowOdd,
                 };
-                view.ByLastingId.TryGetValue(k.TargetId, out var kTargetPv);
                 if (kTargetPv is not null)
                 {
                     row.Children.Add(new UiNode(keys.Node($"kin-who-{s}-{i}"), UiNodeKind.Button)
@@ -1774,18 +1851,6 @@ public sealed class LivingVoicesUi : IUiExtension
                         Text = HexDim + Esc(FitChars(k.TargetName, 20)),
                     });
                 }
-
-                bool canEditPair = canEditFocus;
-                bool canSetStanding = canEditFocus && !k.Deceased && (kTargetPv is null || CanLinkTarget(view, kTargetPv));
-
-                string remText = LvText.T("Remove tie");
-                float remW = ButtonW(remText, 86f);
-                string setMore = LvText.T("Set... v");
-                float setW = ButtonW(setMore, 64f);
-                bool showSetBtn = canSetStanding;
-                float rightReserve = !canEditPair ? 12f : (remW + 12f + (showSetBtn ? setW + 4f : 0f));
-                float availRelW = Math.Max(110f, innerW - 178f - rightReserve);
-                int maxRelCols = ColsForPx(availRelW);
 
                 string badgeHex = k.Deceased ? HexBad : HexGold;
                 string kinLabelPlain = LvText.KinLabel(k.Label);
@@ -1820,17 +1885,28 @@ public sealed class LivingVoicesUi : IUiExtension
                 {
                     row.Children.Add(new UiNode(keys.Node($"kin-rem-{s}-{i}"), UiNodeKind.Button)
                     {
-                        Placement = P(remW, 22f, Right: 6f, Top: 3f), Style = keys.Danger,
+                        Placement = P(remW, 22f, Right: 6f, Top: btnTop), Style = keys.Danger,
                         Text = remText, Action = keys.Do, Argument = $"unkin:{focus.LastingId}:{k.TargetId}",
                     });
                     if (showSetBtn)
                     {
                         row.Children.Add(new UiNode(keys.Node($"kin-set-{s}-{i}"), UiNodeKind.Button)
                         {
-                            Placement = P(setW, 22f, Right: 10f + remW, Top: 3f), Style = keys.Small,
+                            Placement = P(setW, 22f, Right: 10f + remW, Top: btnTop), Style = keys.Small,
                             Text = setMore,
                             Tooltip = LvText.T("Configure friendship, rivalry, enmity, or romance standing."),
                             Action = keys.Do, Argument = $"dd-bondcfg:{focus.LastingId}:{k.TargetId}",
+                        });
+                    }
+                    if (showChangeBtn)
+                    {
+                        float changeRight = 10f + remW + (showSetBtn ? setW + 4f : 0f);
+                        row.Children.Add(new UiNode(keys.Node($"kin-chg-{s}-{i}"), UiNodeKind.Button)
+                        {
+                            Placement = P(changeW, 22f, Right: changeRight, Top: btnTop), Style = keys.SmallChosen,
+                            Text = changeText,
+                            Tooltip = LvText.T("Change this extended tie into an immediate family tie without removing marriages."),
+                            Action = keys.Do, Argument = $"dd-changekin:{focus.LastingId}:{k.TargetId}",
                         });
                     }
                 }

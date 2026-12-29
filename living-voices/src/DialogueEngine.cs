@@ -1057,7 +1057,7 @@ public static class DialogueEngine
         // Skip negative/accusing memory openers (FriendlyFire / WitnessedCrime) when a subordinate addresses their Leader.
         if (memory is not null && !isReply
             && topic is DialogueTopic.TavernChatter or DialogueTopic.RoadArrival or DialogueTopic.AfterBattle
-            && !(subToLeader && memory.Kind is MemoryKind.FriendlyFire or MemoryKind.WitnessedCrime or MemoryKind.UnresolvedExchange))
+            && !(subToLeader && memory.Kind is MemoryKind.FriendlyFire or MemoryKind.WitnessedCrime or MemoryKind.UnresolvedExchange or MemoryKind.CagedMe or MemoryKind.TurnedInBounty))
         {
             bool consumableMem = memory.Kind is MemoryKind.UnresolvedExchange or MemoryKind.SnappedAtAlly;
             if (consumableMem || GateRoll(0x4D454D4F525947UL) < 22UL)
@@ -1897,6 +1897,8 @@ public static class DialogueEngine
         MemoryKind.SnappedAtAlly => "snapped_at_ally",
         MemoryKind.FallenKin => "fallen_kin",
         MemoryKind.PartedWays => "parted_ways",
+        MemoryKind.CagedMe => "caged_me",
+        MemoryKind.TurnedInBounty => "turned_in_bounty",
         _ => "none",
     };
 

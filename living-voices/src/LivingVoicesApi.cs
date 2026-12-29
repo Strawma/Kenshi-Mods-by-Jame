@@ -42,6 +42,8 @@ public static class LivingVoicesApi
         nameof(MemoryKind.SnappedAtAlly),
         nameof(MemoryKind.FallenKin),
         nameof(MemoryKind.PartedWays),
+        nameof(MemoryKind.CagedMe),
+        nameof(MemoryKind.TurnedInBounty),
     ];
     static readonly string[] s_coveredTopics =
     [

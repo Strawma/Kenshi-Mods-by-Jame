@@ -196,6 +196,8 @@ Grew harder ¦ Стал(а) жёстче ¦ S'est endurci ¦ Se volvió más dur
 Warmed up ¦ Оттаял(а) ¦ S'est adouci ¦ Se ablandó ¦ 变得更热络
 Was humbled ¦ Был(а) поставлен(а) на место ¦ A été remis à sa place ¦ Fue puesto en su sitio ¦ 被挫了锐气
 Snapped at them in anger ¦ Сорвался(ась) на них в гневе ¦ S'est emporté contre eux ¦ Les gritó con rabia ¦ 气头上冲他们发火
+Locked me in a cage ¦ Запер(ла) меня в клетке ¦ M'a enfermé dans une cage ¦ Me encerró en una jaula ¦ 把我关进了笼子
+Turned me in for a bounty ¦ Сдал(а) меня за награду ¦ M'a livré pour une prime ¦ Me entregó por una recompensa ¦ 把我交出去领赏金
 Cold ¦ Холодно ¦ Froid ¦ Frío ¦ 冷淡
 Warm ¦ Тепло ¦ Chaleureux ¦ Cálido ¦ 亲近
 Neutral ¦ Ровно ¦ Neutre ¦ Neutral ¦ 中立
@@ -638,3 +640,11 @@ Hide the fallen ¦ Скрыть павших ¦ Masquer les tombés ¦ Ocultar c
 Leave out bonds with people who have died. ¦ Не показывать связи с погибшими. ¦ Ne pas afficher les liens avec les personnes mortes. ¦ No mostrar los vínculos con personas fallecidas. ¦ 不显示与已故之人的关系。
 Showing {1} of {2} ¦ Показано {1} из {2} ¦ {1} sur {2} affichés ¦ Mostrando {1} de {2} ¦ 显示 {1}/{2}
 No bonds match these filters. ¦ Нет связей, подходящих под фильтры. ¦ Aucun lien ne correspond à ces filtres. ¦ Ningún vínculo coincide con estos filtros. ¦ 没有符合筛选条件的关系。
+Change tie... ¦ Изменить... ¦ Changer... ¦ Cambiar... ¦ 改为直系...
+Change this extended tie into an immediate family tie without removing marriages. ¦ Перевести эту дальнюю или свойственную связь в близкое родство, не разрывая существующих браков. ¦ Changer ce lien élargi en lien de famille proche sans rompre les mariages existants. ¦ Cambia este lazo extendido a familia directa sin romper los matrimonios existentes. ¦ 在不解除现有婚姻的情况下，将此旁系或姻亲关系转为直系亲属。
+Change Extended Tie to Immediate Family ¦ Перевести в близкое родство ¦ Passer en famille proche ¦ Cambiar a familia directa ¦ 将旁系关系转为直系亲属
+Adoption ¦ Усыновление ¦ Adoption ¦ Adopción ¦ 收养
+Spouses or romantic partners cannot be linked as parent and child. ¦ Супруги и партнёры не могут быть связаны как родитель и ребёнок. ¦ Les conjoints ou partenaires ne peuvent pas être liés comme parent et enfant. ¦ Los cónyuges o parejas no pueden vincularse como progenitor e hijo. ¦ 配偶或恋爱伴侣不能设为父母与子女。
+Cannot link parent and child in a way that makes spouses or romantic partners ancestor and descendant. ¦ Нельзя создать родительскую связь, из-за которой супруги или партнёры станут предком и потомком. ¦ Impossible de créer un lien parent-enfant qui rendrait des conjoints ou partenaires ancêtre et descendant. ¦ No se puede crear un vínculo parental que vuelva ancestro y descendiente a cónyuges o parejas. ¦ 无法建立会使配偶或伴侣成为直系长幼辈分的父母子女关系。
+Spouses or romantic partners cannot be made biological siblings. ¦ Супруги и партнёры не могут стать кровными братьями или сёстрами. ¦ Les conjoints ou partenaires ne peuvent pas devenir frères et sœurs biologiques. ¦ Los cónyuges o parejas no pueden convertirse en hermanos biológicos. ¦ 配偶或恋爱伴侣不能设为亲生手足。
+Spouses or romantic partners cannot share a clutch. ¦ Супруги и партнёры не могут принадлежать к одной кладке. ¦ Les conjoints ou partenaires ne peuvent pas appartenir à la même couvée. ¦ Los cónyuges o parejas no pueden compartir camada. ¦ 配偶或恋爱伴侣不能设为同巢手足。

@@ -595,6 +595,12 @@ msgstr "Был(а) поставлен(а) на место"
 msgid "Snapped at them in anger"
 msgstr "Сорвался(ась) на них в гневе"
 
+msgid "Locked me in a cage"
+msgstr "Запер(ла) меня в клетке"
+
+msgid "Turned me in for a bounty"
+msgstr "Сдал(а) меня за награду"
+
 msgid "Cold"
 msgstr "Холодно"
 
@@ -1935,3 +1941,27 @@ msgstr "Показано {1} из {2}"
 
 msgid "No bonds match these filters."
 msgstr "Нет связей, подходящих под фильтры."
+
+msgid "Change tie..."
+msgstr "Изменить..."
+
+msgid "Change this extended tie into an immediate family tie without removing marriages."
+msgstr "Перевести эту дальнюю или свойственную связь в близкое родство, не разрывая существующих браков."
+
+msgid "Change Extended Tie to Immediate Family"
+msgstr "Перевести в близкое родство"
+
+msgid "Adoption"
+msgstr "Усыновление"
+
+msgid "Spouses or romantic partners cannot be linked as parent and child."
+msgstr "Супруги и партнёры не могут быть связаны как родитель и ребёнок."
+
+msgid "Cannot link parent and child in a way that makes spouses or romantic partners ancestor and descendant."
+msgstr "Нельзя создать родительскую связь, из-за которой супруги или партнёры станут предком и потомком."
+
+msgid "Spouses or romantic partners cannot be made biological siblings."
+msgstr "Супруги и партнёры не могут стать кровными братьями или сёстрами."
+
+msgid "Spouses or romantic partners cannot share a clutch."
+msgstr "Супруги и партнёры не могут принадлежать к одной кладке."

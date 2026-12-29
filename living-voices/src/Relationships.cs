@@ -82,6 +82,9 @@ public enum MemoryKind : byte
     // Bereavement & absence memories: fallen family/partners and old comrades who left or moved on.
     FallenKin = 19,
     PartedWays = 20,
+    // Captivity & bounty betrayal memories: being locked in a cage or handed in for a bounty payout.
+    CagedMe = 21,
+    TurnedInBounty = 22,
 }
 
 /// <summary>
@@ -126,6 +129,8 @@ public sealed record SharedMemory(MemoryKind Kind, double GameHours, string Deta
         MemoryKind.SnappedAtAlly => "Snapped at them in anger",
         MemoryKind.FallenKin => "Mourned fallen kin",
         MemoryKind.PartedWays => "Parted ways with an old comrade",
+        MemoryKind.CagedMe => "Locked me in a cage",
+        MemoryKind.TurnedInBounty => "Turned me in for a bounty",
         _ => "None",
     };
 
@@ -136,9 +141,9 @@ public sealed record SharedMemory(MemoryKind Kind, double GameHours, string Deta
     public static bool FitsTopic(MemoryKind kind, DialogueTopic topic) => topic switch
     {
         DialogueTopic.PatchingUp => false,
-        DialogueTopic.AfterBattle => kind is MemoryKind.FoughtTogether or MemoryKind.SavedMyLife or MemoryKind.CarriedMeOut or MemoryKind.PutMeToBed or MemoryKind.FriendlyFire or MemoryKind.SawMeFall or MemoryKind.UnresolvedExchange or MemoryKind.GrewBolder or MemoryKind.Hardened or MemoryKind.WarmedUp or MemoryKind.Humbled or MemoryKind.SnappedAtAlly or MemoryKind.LostMutualFriend or MemoryKind.FallenKin,
-        DialogueTopic.RoadArrival => kind is MemoryKind.SharedRoads or MemoryKind.RecruitedTogether or MemoryKind.FoughtTogether or MemoryKind.TradedTogether or MemoryKind.PutMeToBed or MemoryKind.WitnessedCrime or MemoryKind.GrewBolder or MemoryKind.Hardened or MemoryKind.WarmedUp or MemoryKind.Humbled or MemoryKind.SnappedAtAlly or MemoryKind.LostMutualFriend or MemoryKind.FallenKin or MemoryKind.PartedWays,
-        DialogueTopic.TavernChatter => kind is MemoryKind.UnresolvedExchange or MemoryKind.SharedRoads or MemoryKind.FoughtTogether or MemoryKind.TradedTogether or MemoryKind.RecruitedTogether or MemoryKind.FreedFromCage or MemoryKind.SavedMyLife or MemoryKind.CarriedMeOut or MemoryKind.PutMeToBed or MemoryKind.FriendlyFire or MemoryKind.WitnessedCrime or MemoryKind.GrewBolder or MemoryKind.Hardened or MemoryKind.WarmedUp or MemoryKind.Humbled or MemoryKind.SnappedAtAlly or MemoryKind.LostMutualFriend or MemoryKind.FallenKin or MemoryKind.PartedWays,
+        DialogueTopic.AfterBattle => kind is MemoryKind.FoughtTogether or MemoryKind.SavedMyLife or MemoryKind.CarriedMeOut or MemoryKind.PutMeToBed or MemoryKind.FriendlyFire or MemoryKind.SawMeFall or MemoryKind.UnresolvedExchange or MemoryKind.GrewBolder or MemoryKind.Hardened or MemoryKind.WarmedUp or MemoryKind.Humbled or MemoryKind.SnappedAtAlly or MemoryKind.LostMutualFriend or MemoryKind.FallenKin or MemoryKind.CagedMe or MemoryKind.TurnedInBounty,
+        DialogueTopic.RoadArrival => kind is MemoryKind.SharedRoads or MemoryKind.RecruitedTogether or MemoryKind.FoughtTogether or MemoryKind.TradedTogether or MemoryKind.PutMeToBed or MemoryKind.WitnessedCrime or MemoryKind.GrewBolder or MemoryKind.Hardened or MemoryKind.WarmedUp or MemoryKind.Humbled or MemoryKind.SnappedAtAlly or MemoryKind.LostMutualFriend or MemoryKind.FallenKin or MemoryKind.PartedWays or MemoryKind.CagedMe or MemoryKind.TurnedInBounty,
+        DialogueTopic.TavernChatter => kind is MemoryKind.UnresolvedExchange or MemoryKind.SharedRoads or MemoryKind.FoughtTogether or MemoryKind.TradedTogether or MemoryKind.RecruitedTogether or MemoryKind.FreedFromCage or MemoryKind.SavedMyLife or MemoryKind.CarriedMeOut or MemoryKind.PutMeToBed or MemoryKind.FriendlyFire or MemoryKind.WitnessedCrime or MemoryKind.GrewBolder or MemoryKind.Hardened or MemoryKind.WarmedUp or MemoryKind.Humbled or MemoryKind.SnappedAtAlly or MemoryKind.LostMutualFriend or MemoryKind.FallenKin or MemoryKind.PartedWays or MemoryKind.CagedMe or MemoryKind.TurnedInBounty,
         DialogueTopic.Grief => kind is MemoryKind.LostMutualFriend or MemoryKind.FallenKin,
         DialogueTopic.CrimeReaction => false,
         DialogueTopic.CombatTaunt => false,
@@ -707,6 +712,16 @@ public sealed class BondRecord
     }
 
     /// <summary>
+    /// Returns true if this bond currently carries a memory of <paramref name="kind"/>.
+    /// </summary>
+    public bool HasMemory(MemoryKind kind)
+    {
+        for (int i = 0; i < Memories.Count; i++)
+            if (Memories[i].Kind == kind) return true;
+        return false;
+    }
+
+    /// <summary>
     /// Removes a specific memory kind once it has been resolved in conversation (such as UnresolvedExchange).
     /// </summary>
     public bool RemoveMemory(MemoryKind kind)
@@ -720,6 +735,23 @@ public sealed class BondRecord
             }
         }
         return false;
+    }
+
+    /// <summary>
+    /// Revokes prior first-aid gratitude (<see cref="MemoryKind.SavedMyLife"/>) when the healer or their faction
+    /// subsequently locks this character in a cage or turns them in for a bounty. Strips the memory, clears positive
+    /// grace buffers, and reverses the baseline heal bump. Returns true when gratitude was present and revoked.
+    /// </summary>
+    public bool RevokeHealGratitude()
+    {
+        if (!RemoveMemory(MemoryKind.SavedMyLife)) return false;
+        if (GraceWarmth > 0) GraceWarmth = 0;
+        if (GraceTrust > 0) GraceTrust = 0;
+        if (GraceRespect > 0) GraceRespect = 0;
+        Warmth = Math.Clamp(Warmth - 6, -100, 100);
+        Trust = Math.Clamp(Trust - 8, -100, 100);
+        Respect = Math.Clamp(Respect - 4, -100, 100);
+        return true;
     }
 
     /// <summary>

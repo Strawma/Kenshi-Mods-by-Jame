@@ -595,6 +595,12 @@ msgstr "Fue puesto en su sitio"
 msgid "Snapped at them in anger"
 msgstr "Les gritó con rabia"
 
+msgid "Locked me in a cage"
+msgstr "Me encerró en una jaula"
+
+msgid "Turned me in for a bounty"
+msgstr "Me entregó por una recompensa"
+
 msgid "Cold"
 msgstr "Frío"
 
@@ -1930,3 +1936,27 @@ msgstr "Mostrando {1} de {2}"
 
 msgid "No bonds match these filters."
 msgstr "Ningún vínculo coincide con estos filtros."
+
+msgid "Change tie..."
+msgstr "Cambiar..."
+
+msgid "Change this extended tie into an immediate family tie without removing marriages."
+msgstr "Cambia este lazo extendido a familia directa sin romper los matrimonios existentes."
+
+msgid "Change Extended Tie to Immediate Family"
+msgstr "Cambiar a familia directa"
+
+msgid "Adoption"
+msgstr "Adopción"
+
+msgid "Spouses or romantic partners cannot be linked as parent and child."
+msgstr "Los cónyuges o parejas no pueden vincularse como progenitor e hijo."
+
+msgid "Cannot link parent and child in a way that makes spouses or romantic partners ancestor and descendant."
+msgstr "No se puede crear un vínculo parental que vuelva ancestro y descendiente a cónyuges o parejas."
+
+msgid "Spouses or romantic partners cannot be made biological siblings."
+msgstr "Los cónyuges o parejas no pueden convertirse en hermanos biológicos."
+
+msgid "Spouses or romantic partners cannot share a clutch."
+msgstr "Los cónyuges o parejas no pueden compartir camada."

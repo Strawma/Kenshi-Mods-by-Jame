@@ -1485,8 +1485,7 @@ public sealed class KinshipGraph
                     error = "Clutchmates require two characters of the same clutch-born species.";
                     return false;
                 }
-                LinkClutchmates(actorId, targetId);
-                return true;
+                return TryLinkClutchmates(actorId, targetId, out error);
 
             case KinLinkAction.Spouse:
                 if (!SpeciesInfo.CanRomance(in actorSpecies, in targetSpecies, organic: false))
@@ -1533,7 +1532,66 @@ public sealed class KinshipGraph
         }
     }
 
-    bool TryAddParentEdge(ulong parentId, ulong childId, bool isAdoptive, out string error)
+    HashSet<ulong> CollectAncestorsInclusive(ulong start)
+    {
+        var seen = new HashSet<ulong> { start };
+        var queue = new Queue<ulong>();
+        queue.Enqueue(start);
+        while (queue.Count > 0)
+        {
+            ulong cur = queue.Dequeue();
+            if (!_parents.TryGetValue(cur, out var ps)) continue;
+            for (int i = 0; i < ps.Count; i++)
+                if (seen.Add(ps[i].ParentId)) queue.Enqueue(ps[i].ParentId);
+        }
+        return seen;
+    }
+
+    HashSet<ulong> CollectDescendantsInclusive(ulong start)
+    {
+        var seen = new HashSet<ulong> { start };
+        var queue = new Queue<ulong>();
+        queue.Enqueue(start);
+        while (queue.Count > 0)
+        {
+            ulong cur = queue.Dequeue();
+            if (!_children.TryGetValue(cur, out var cs)) continue;
+            for (int i = 0; i < cs.Count; i++)
+                if (seen.Add(cs[i])) queue.Enqueue(cs[i]);
+        }
+        return seen;
+    }
+
+    bool WouldLinkRomanticAncestorDescendant(ulong parentId, ulong childId)
+    {
+        var ancestors = CollectAncestorsInclusive(parentId);
+        var descendants = CollectDescendantsInclusive(childId);
+        foreach (ulong anc in ancestors)
+        {
+            if (IsVirtualNode(anc)) continue;
+            foreach (ulong desc in descendants)
+            {
+                if (IsVirtualNode(desc)) continue;
+                if (HasActiveRomanticHistory(anc, desc)) return true;
+            }
+        }
+        return false;
+    }
+
+    bool WouldMakeRomanticBloodSiblings(ulong parentId, ulong childId)
+    {
+        if (IsVirtualNode(childId) || !_children.TryGetValue(parentId, out var kids)) return false;
+        for (int i = 0; i < kids.Count; i++)
+        {
+            ulong other = kids[i];
+            if (other == childId || IsVirtualNode(other)) continue;
+            if (!TryDirectParent(parentId, other, out bool otherAdoptive) || otherAdoptive) continue;
+            if (HasActiveRomanticHistory(childId, other)) return true;
+        }
+        return false;
+    }
+
+    bool ValidateParentEdge(ulong parentId, ulong childId, bool isAdoptive, out string error)
     {
         error = "";
         if (parentId == childId || IsAncestorOf(childId, parentId) || IsAncestorOf(parentId, childId, maxDepth: 1))
@@ -1546,40 +1604,57 @@ public sealed class KinshipGraph
             error = "Cannot create a family loop (a descendant cannot be their own ancestor).";
             return false;
         }
+        if (HasActiveRomanticHistory(parentId, childId))
+        {
+            error = "Spouses or romantic partners cannot be linked as parent and child.";
+            return false;
+        }
+        if (WouldLinkRomanticAncestorDescendant(parentId, childId))
+        {
+            error = "Cannot link parent and child in a way that makes spouses or romantic partners ancestor and descendant.";
+            return false;
+        }
+        if (!isAdoptive && WouldMakeRomanticBloodSiblings(parentId, childId))
+        {
+            error = "Spouses or romantic partners cannot be made biological siblings.";
+            return false;
+        }
+
+        if (_parents.TryGetValue(childId, out var existing))
+        {
+            int realCount = 0;
+            for (int i = 0; i < existing.Count; i++)
+            {
+                if (existing[i].ParentId == parentId) { error = "Already linked as parent."; return false; }
+                if (!IsVirtualNode(existing[i].ParentId)) realCount++;
+            }
+            if (realCount >= MaxParentsPerNode)
+            {
+                error = "This character already has two parents recorded.";
+                return false;
+            }
+        }
+        return true;
+    }
+
+    bool TryAddParentEdge(ulong parentId, ulong childId, bool isAdoptive, out string error)
+    {
+        if (!ValidateParentEdge(parentId, childId, isAdoptive, out error))
+            return false;
 
         if (!_parents.TryGetValue(childId, out var list))
             _parents[childId] = list = [];
 
-        // If child currently has a virtual placeholder parent and fewer than 2 real parents, keep virtual parent if shared with siblings
-        // OR if child already has 2 real parents, refuse.
-        int realCount = 0;
-        int virtualIdx = -1;
-        for (int i = 0; i < list.Count; i++)
+        // If child has virtual parent(s) (from an earlier sibling/cousin link) and adding this real parent would exceed 2 slots,
+        // or child has a single virtual parent on a blood link, try promoting each virtual parent slot to this real parent when safe.
+        if (list.Count >= MaxParentsPerNode || (list.Count == 1 && IsVirtualNode(list[0].ParentId) && !isAdoptive))
         {
-            if (list[i].ParentId == parentId) { error = "Already linked as parent."; return false; }
-            if (IsVirtualNode(list[i].ParentId)) virtualIdx = i;
-            else realCount++;
-        }
-        if (realCount >= MaxParentsPerNode)
-        {
-            error = "This character already has two parents recorded.";
-            return false;
-        }
-
-        // If child has a virtual parent (from an earlier sibling/cousin link) and adding this real parent would exceed 2 slots,
-        // promote the virtual parent to this real parent across all its children when cycle-safe!
-        if (list.Count >= MaxParentsPerNode && virtualIdx >= 0)
-        {
-            ulong vNode = list[virtualIdx].ParentId;
-            if (PromoteVirtualNode(vNode, parentId, isAdoptive))
-                return true;
-        }
-        else if (list.Count == 1 && virtualIdx == 0 && !isAdoptive)
-        {
-            // Even with 1 virtual parent, promoting it to the newly assigned real parent means existing siblings automatically share this real parent!
-            ulong vNode = list[0].ParentId;
-            if (PromoteVirtualNode(vNode, parentId, isAdoptive))
-                return true;
+            for (int i = 0; i < list.Count; i++)
+            {
+                ulong vNode = list[i].ParentId;
+                if (IsVirtualNode(vNode) && PromoteVirtualNode(vNode, parentId, isAdoptive))
+                    return true;
+            }
         }
 
         if (list.Count >= MaxParentsPerNode)
@@ -1599,7 +1674,11 @@ public sealed class KinshipGraph
         if (!_children.TryGetValue(virtualNode, out var kids) || kids.Count == 0) return false;
         for (int i = 0; i < kids.Count; i++)
         {
-            if (kids[i] == realParentId || IsAncestorOf(kids[i], realParentId))
+            ulong kid = kids[i];
+            if (kid == realParentId || IsAncestorOf(kid, realParentId)
+                || HasActiveRomanticHistory(realParentId, kid)
+                || WouldLinkRomanticAncestorDescendant(realParentId, kid)
+                || (!isAdoptive && WouldMakeRomanticBloodSiblings(realParentId, kid)))
                 return false;
         }
         // Transfer virtualNode's own parents (such as a virtual grandparent from a cousin link!) onto realParentId if realParentId has room.
@@ -1648,20 +1727,40 @@ public sealed class KinshipGraph
         var pa = ParentsOf(a);
         var pb = ParentsOf(b);
 
-        // Case 1: A has parent(s) and B has none -> B shares A's parent(s).
+        // Case 1: A has parent(s) and B has none -> B shares A's parent(s). Pre-validate all edges so a failure never leaves a partial link.
         if (pa.Count > 0 && pb.Count == 0)
         {
             for (int i = 0; i < pa.Count; i++)
-                if (!TryAddParentEdge(pa[i].ParentId, b, isAdoptive || pa[i].IsAdoptive, out error))
+                if (!ValidateParentEdge(pa[i].ParentId, b, isAdoptive || pa[i].IsAdoptive, out error))
                     return false;
+            var added = new List<ulong>(pa.Count);
+            for (int i = 0; i < pa.Count; i++)
+            {
+                if (!TryAddParentEdge(pa[i].ParentId, b, isAdoptive || pa[i].IsAdoptive, out error))
+                {
+                    for (int r = added.Count - 1; r >= 0; r--) RemoveParentEdge(added[r], b);
+                    return false;
+                }
+                added.Add(pa[i].ParentId);
+            }
             return true;
         }
-        // Case 2: B has parent(s) and A has none -> A shares B's parent(s).
+        // Case 2: B has parent(s) and A has none -> A shares B's parent(s). Pre-validate all edges so a failure never leaves a partial link.
         if (pb.Count > 0 && pa.Count == 0)
         {
             for (int i = 0; i < pb.Count; i++)
-                if (!TryAddParentEdge(pb[i].ParentId, a, isAdoptive || pb[i].IsAdoptive, out error))
+                if (!ValidateParentEdge(pb[i].ParentId, a, isAdoptive || pb[i].IsAdoptive, out error))
                     return false;
+            var added = new List<ulong>(pb.Count);
+            for (int i = 0; i < pb.Count; i++)
+            {
+                if (!TryAddParentEdge(pb[i].ParentId, a, isAdoptive || pb[i].IsAdoptive, out error))
+                {
+                    for (int r = added.Count - 1; r >= 0; r--) RemoveParentEdge(added[r], a);
+                    return false;
+                }
+                added.Add(pb[i].ParentId);
+            }
             return true;
         }
         // Case 3: Neither has parents -> create one unseen shared parent node.
@@ -1734,13 +1833,31 @@ public sealed class KinshipGraph
         return v;
     }
 
-    void LinkClutchmates(ulong a, ulong b)
+    bool TryLinkClutchmates(ulong a, ulong b, out string error)
     {
+        error = "";
         bool hasA = _clutches.TryGetValue(a, out uint ca) && ca != 0;
         bool hasB = _clutches.TryGetValue(b, out uint cb) && cb != 0;
+        if (hasA && hasB && ca == cb) return true;
+
+        var groupA = new List<ulong> { a };
+        if (hasA)
+            foreach (var (k, v) in _clutches)
+                if (v == ca && k != a) groupA.Add(k);
+        var groupB = new List<ulong> { b };
+        if (hasB)
+            foreach (var (k, v) in _clutches)
+                if (v == cb && k != b) groupB.Add(k);
+        for (int i = 0; i < groupA.Count; i++)
+            for (int j = 0; j < groupB.Count; j++)
+                if (HasActiveRomanticHistory(groupA[i], groupB[j]))
+                {
+                    error = "Spouses or romantic partners cannot share a clutch.";
+                    return false;
+                }
+
         if (hasA && hasB)
         {
-            if (ca == cb) return;
             uint keep = Math.Min(ca, cb);
             uint drop = Math.Max(ca, cb);
             var move = new List<ulong>();
@@ -1762,6 +1879,7 @@ public sealed class KinshipGraph
             _clutches[a] = cid;
             _clutches[b] = cid;
         }
+        return true;
     }
 
     bool TryAddMentorship(ulong mentorId, ulong apprenticeId, out string error)

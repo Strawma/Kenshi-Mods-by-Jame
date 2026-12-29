@@ -17,7 +17,7 @@ int version = lvApi?.GetField("ApiVersion")?.GetValue(null) is int v ? v : 0;
 - `const int ApiVersion = 2`
 - `bool IsReady(World world)`: true when Living Voices is active for `world`.
 - `IReadOnlyList<string> CoveredMemoryKinds()`: exact list of `MemoryKind` names Living Voices actively records and talks about in dialogue:
-  `SavedMyLife`, `CarriedMeOut`, `PutMeToBed`, `FreedFromCage`, `FoughtTogether`, `FriendlyFire`, `SawMeFall`, `WitnessedCrime`, `TradedTogether`, `RecruitedTogether`, `SharedRoads`, `LostMutualFriend`, `UnresolvedExchange`, `GrewBolder`, `Hardened`, `WarmedUp`, `Humbled`, `SnappedAtAlly`, `FallenKin`, `PartedWays`.
+  `SavedMyLife`, `CarriedMeOut`, `PutMeToBed`, `FreedFromCage`, `FoughtTogether`, `FriendlyFire`, `SawMeFall`, `WitnessedCrime`, `TradedTogether`, `RecruitedTogether`, `SharedRoads`, `LostMutualFriend`, `UnresolvedExchange`, `GrewBolder`, `Hardened`, `WarmedUp`, `Humbled`, `SnappedAtAlly`, `FallenKin`, `PartedWays`, `CagedMe`, `TurnedInBounty`.
 - `bool IsMemoryKindCovered(string memoryKind)`: case-insensitive check against `CoveredMemoryKinds()`.
 - `IReadOnlyList<string> CoveredTopics()`: live dialogue topics Living Voices speaks about:
   `PatchingUp`, `AfterBattle`, `RoadArrival`, `TavernChatter`, `Grief`, `CrimeReaction`, `CombatTaunt`, `AllyDown`.

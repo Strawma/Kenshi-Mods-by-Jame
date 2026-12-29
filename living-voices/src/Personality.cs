@@ -189,6 +189,19 @@ public sealed class PersonalityProfile
         return false;
     }
 
+    public bool RemoveScar(FormativeScarKind kind, string originDetail = "")
+    {
+        for (int i = 0; i < Scars.Count; i++)
+        {
+            if (Scars[i].Kind != kind) continue;
+            if (originDetail.Length > 0 && !string.Equals(Scars[i].OriginDetail, originDetail, StringComparison.OrdinalIgnoreCase))
+                continue;
+            Scars.RemoveAt(i);
+            return true;
+        }
+        return false;
+    }
+
     public void EnsureIndividuality(ulong worldSeed, ulong stableKey)
     {
         if (VoiceSeed != 0) return;

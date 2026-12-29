@@ -189,6 +189,7 @@ public sealed partial class LivingVoicesSystem :
     ICarryObserver,
     IHeldStateObserver,
     ICrimeObserver,
+    IBountyPaymentObserver,
     ITradeObserver,
     IRecruitObserver
 {
@@ -251,6 +252,15 @@ public sealed partial class LivingVoicesSystem :
     readonly Dictionary<ulong, int> _lastPersonEnemy = [];
     readonly Dictionary<ulong, long> _recentHealCredit = [];
     readonly Dictionary<ulong, (ulong CarrierLid, long Tick)> _recentCarrier = [];
+    // Recent cross-faction combat harm (by attacker character and by attacker faction) used to block hostile/captor heal gratitude.
+    readonly Dictionary<(ulong Victim, ulong Attacker), double> _recentHarmByCharacter = [];
+    readonly Dictionary<(ulong Victim, int AttackerFaction), double> _recentHarmByFaction = [];
+    // Currently active carrier per carried humanoid (never time-pruned while carried, seeded on Ready for mid-carry saves).
+    readonly Dictionary<ulong, (ulong CarrierLid, int CarrierFaction)> _activeCarrier = [];
+    // Most recent carrier for any tracked humanoid (updated on pick-up and drop) for same-tick cage attribution and captor-heal blocking.
+    readonly Dictionary<ulong, (ulong CarrierLid, int CarrierFaction, long Tick, double GameHours)> _recentAnyCarrier = [];
+    // Recent bounty turn-in per captive so direct-cage turn-ins and police-desk hand-overs never double-fire as CagedMe.
+    readonly Dictionary<ulong, (ulong ClaimantLid, int ClaimantFaction, int PayingFaction, long Tick)> _recentBountyTurnIn = [];
     readonly HashSet<ulong> _wasInCombat = [];
     readonly Dictionary<ulong, long> _combatEndedTick = [];
     readonly Dictionary<(ulong Id, string TraitId), int> _lastTraitActDay = [];
@@ -1015,6 +1025,7 @@ public sealed partial class LivingVoicesSystem :
             if (world.Tick % DecayEvery == 0)
             {
                 DecayBonds(world);
+                PruneTransientTrackers(world);
                 clock = Perf.Add(Perf.Part.Bonds, clock);
                 StepKinshipAndSocialArcs(world);
                 clock = Perf.Add(Perf.Part.Family, clock);
@@ -2791,6 +2802,11 @@ public sealed partial class LivingVoicesSystem :
         _lastPersonEnemy.Clear();
         _recentHealCredit.Clear();
         _recentCarrier.Clear();
+        _recentHarmByCharacter.Clear();
+        _recentHarmByFaction.Clear();
+        _activeCarrier.Clear();
+        _recentAnyCarrier.Clear();
+        _recentBountyTurnIn.Clear();
         _wasInCombat.Clear();
         _lastCombatBarkTick.Clear();
         _lastCombatBarkGlobal.Clear();
@@ -2880,6 +2896,7 @@ public sealed partial class LivingVoicesSystem :
                 if (rFac >= 0) _knownFaction[rc.LastingId.Value] = rFac;
             }
         }
+        SeedActiveCarriers(world);
         _loadedVersion11KnownFaction = false;
         foreach (var (lid, p) in _profiles)
             p.EnsureIndividuality(world.Seed, lid);
@@ -2999,6 +3016,11 @@ public sealed partial class LivingVoicesSystem :
         _lastTraitActDay.Clear();
         _lastSlaveState.Clear();
         _fightOddsTenths.Clear();
+        _recentHarmByCharacter.Clear();
+        _recentHarmByFaction.Clear();
+        _activeCarrier.Clear();
+        _recentAnyCarrier.Clear();
+        _recentBountyTurnIn.Clear();
         _speech.Clear();
 
         using var r = new BinaryReader(stream, System.Text.Encoding.UTF8, leaveOpen: true);

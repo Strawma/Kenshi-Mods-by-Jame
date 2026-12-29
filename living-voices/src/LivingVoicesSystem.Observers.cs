@@ -4,6 +4,7 @@ using Meitou.Simulation.Bodies;
 using Meitou.Simulation.Carrying;
 using Meitou.Simulation.Combat;
 using Meitou.Simulation.Crime;
+using Meitou.Simulation.Dialogue;
 using Meitou.Simulation.Factions;
 using Meitou.Simulation.Locks;
 using Meitou.Simulation.Movement;
@@ -18,6 +19,10 @@ public sealed partial class LivingVoicesSystem
     const long HealCreditCooldown = 300; // avoid crediting every individual bandage tick
     const long SparWindowTicks = 300; // 10 game seconds
     const long SparCreditCooldownTicks = 3600; // 2 real minutes per sparring pair
+    const double HarmGratitudeBlockHours = 12.0; // recent enemy/attacker hits block first-aid gratitude
+    const double CarryGratitudeBlockHours = 6.0; // carrying a non-ally captive blocks first-aid gratitude
+    const long BountyHandoverMaxTicks = 3600; // max walk window for police-desk hand-over to cage
+    const double BountyHandoverFallbackHours = 0.5; // save/load fallback dedup window for bounty hand-over cages
 
     /// <summary>
     /// Tracks sparring (intentional same-faction melee hits), friendly fire (stray bolts or accidental sweeps),
@@ -29,7 +34,23 @@ public sealed partial class LivingVoicesSystem
         if (hit.Attacker.IsNone || hit.Victim.IsNone || hit.Attacker == hit.Victim) return;
         if (!table.TryResolveNext(hit.Attacker, out int aSlot) || !table.TryResolveNext(hit.Victim, out int vSlot)) return;
         if (table.Cold(aSlot) is not { } attacker || table.Cold(vSlot) is not { } victim) return;
-        if (SquadRegistry.IsAnimal(attacker) || SquadRegistry.IsAnimal(victim)) return;
+        if (SquadRegistry.IsAnimal(victim)) return;
+
+        // Cross-faction combat hit (including player-owned animals downing a named NPC): record recent harm so defeating
+        // someone and patching them up as a captive or bounty never earns gratitude.
+        if (attacker.Faction != victim.Faction
+            && (IsPlayed(world, attacker.Faction) || IsPlayed(world, victim.Faction))
+            && (IsPlayed(world, victim.Faction) || IsNamedIndividual(victim)))
+        {
+            ulong vLidHarm = world.LastingIds.GetOrGive(hit.Victim).Value;
+            _recentHarmByFaction[(vLidHarm, attacker.Faction)] = world.GameHours;
+            if (!SquadRegistry.IsAnimal(attacker) && (IsPlayed(world, attacker.Faction) || IsNamedIndividual(attacker)))
+            {
+                ulong aLidHarm = world.LastingIds.GetOrGive(hit.Attacker).Value;
+                _recentHarmByCharacter[(vLidHarm, aLidHarm)] = world.GameHours;
+            }
+        }
+        if (SquadRegistry.IsAnimal(attacker)) return;
 
         if (attacker.Faction == victim.Faction && IsPlayed(world, attacker.Faction))
         {
@@ -141,27 +162,31 @@ public sealed partial class LivingVoicesSystem
     }
 
     /// <summary>
-    /// Tracks first-aid healing: finds the nearby treating medic and credits Warmth, Trust, Respect, and a SavedMyLife memory.
+    /// Tracks first-aid healing for named characters (player faction, allies, and neutral named individuals):
+    /// finds the nearby treating medic, blocks gratitude when the medic is hostile, recently attacked the patient,
+    /// or holds them captive, and otherwise credits Warmth, Trust, Respect, and a SavedMyLife memory.
     /// </summary>
     public void HealthChanged(World world, in HealthChange change)
     {
         if (change.Kind != HealthChangeKind.FirstAid || change.Delta <= 0f) return;
         var table = world.Characters;
-        if (!table.TryResolveNext(change.Character, out int pSlot) || table.Cold(pSlot) is not { IsPlayer: true } patient) return;
-        if (SquadRegistry.IsAnimal(patient)) return;
+        if (!table.TryResolveNext(change.Character, out int pSlot) || table.Cold(pSlot) is not { } patient) return;
+        if (SquadRegistry.IsAnimal(patient) || !IsNamedIndividual(patient)) return;
 
-        ulong pLid = world.LastingIds.GetOrGive(change.Character).Value;
-        if (_recentHealCredit.TryGetValue(pLid, out long last) && world.Tick - last < HealCreditCooldown) return;
-
-        // Find the nearest living non-animal character currently treating nearby.
+        // Find the nearest living non-animal named character currently treating this patient nearby.
+        bool patientPlayed = IsPlayed(world, patient.Faction);
         var pPos = table.Next[pSlot].Position;
         int medicSlot = -1;
         float bestD2 = 60f * 60f;
-        for (int i = 0; i < table.Next.Length; i++)
+        int highWater = table.HighWater;
+        for (int i = 0; i < highWater; i++)
         {
             if (i == pSlot || !table.Next[i].Alive) continue;
             if (table.Next[i].Task != (byte)CharacterTask.Treat) continue;
             if (table.Cold(i) is not { } cand || SquadRegistry.IsAnimal(cand)) continue;
+            if (!patientPlayed && !IsPlayed(world, cand.Faction)) continue;
+            if (!cand.TreatTarget.IsNone && cand.TreatTarget != change.Character) continue;
+            if (!IsNamedIndividual(cand)) continue;
             float d2 = Vector3.DistanceSquared(pPos, table.Next[i].Position);
             if (d2 < bestD2)
             {
@@ -171,8 +196,17 @@ public sealed partial class LivingVoicesSystem
         }
         if (medicSlot < 0 || table.Cold(medicSlot) is not { } medic) return;
 
+        ulong pLid = world.LastingIds.GetOrGive(change.Character).Value;
+        var medicCid = table.IdOf(medicSlot);
+        ulong mLid = world.LastingIds.GetOrGive(medicCid).Value;
+
+        if (ShouldBlockHealGratitude(world, pLid, patient, mLid, medicCid, medic)) return;
+
+        if (_recentHealCredit.TryGetValue(pLid, out long last) && world.Tick - last < HealCreditCooldown) return;
         _recentHealCredit[pLid] = world.Tick;
-        ulong mLid = world.LastingIds.GetOrGive(table.IdOf(medicSlot)).Value;
+
+        RememberCharacterIdentity(world, pLid, patient);
+        RememberCharacterIdentity(world, mLid, medic);
         var pProf = EnsureProfile(world, pLid, patient);
         var mProf = EnsureProfile(world, mLid, medic);
 
@@ -197,32 +231,269 @@ public sealed partial class LivingVoicesSystem
                     $"heal:{world.Tick}:{mLid}:{pLid}");
         }
         // Kindness from a warm squadmate thaws the patient a little.
-        if (medic.IsPlayer && mProf.Warmth >= 25) Grow(world, pLid, pSlot, PersonalityGrowth.Axis.Warmth, 25);
+        if (patient.IsPlayer && medic.IsPlayer && mProf.Warmth >= 25) Grow(world, pLid, pSlot, PersonalityGrowth.Axis.Warmth, 25);
         if (mProf.HasTrait(TraitCatalog.SoftHearted)) NoteTraitActed(mLid, TraitCatalog.SoftHearted, steps: 1);
         if (pProf.HasTrait(TraitCatalog.SoftHearted)) NoteTraitActed(pLid, TraitCatalog.SoftHearted, steps: 1);
         if (pProf.HasTrait(TraitCatalog.Deferential)) NoteTraitActed(pLid, TraitCatalog.Deferential, steps: 1);
         _dirty = true;
 
         // If the patient is awake, trigger a live PatchingUp exchange directed at the treating medic!
-        if (patient.Medical is { Incapacitated: false })
+        if (patient.Medical is { Incapacitated: false } && (patient.IsPlayer || medic.IsPlayer))
             StartGroupExchange(world, change.Character, pSlot, patient, DialogueTopic.PatchingUp, force: false, primaryListener: table.IdOf(medicSlot));
     }
 
+    bool ShouldBlockHealGratitude(World world, ulong pLid, CharacterCold patient, ulong mLid, CharacterId medicCid, CharacterCold medic)
+    {
+        bool sameFaction = patient.Faction == medic.Faction;
+        bool hostile = !sameFaction && (_data.Relations.IsHostile(patient.Faction, medic.Faction) || _data.Relations.IsHostile(medic.Faction, patient.Faction));
+        if (hostile) return true;
+
+        bool recentHarm = !sameFaction && HasRecentHarm(pLid, mLid, medic.Faction, world.GameHours);
+        if (recentHarm) return true;
+
+        // Persisted base-game squad grudge memory (Aggressor, TempEnemy, Captor, DefeatedMySquad, KilledMyFriend) survives save/load.
+        bool engineGrudge = false;
+        if (!sameFaction && patient.SquadId >= 0 && _dialogue?.Memory is { } sqMem)
+        {
+            var (shortTags, found) = sqMem.Read(world, patient.SquadId, medicCid);
+            if ((shortTags & MemoryTag.GrudgeShortMask) != 0 || ((found?.Long ?? 0u) & MemoryTag.GrudgeLongMask) != 0)
+                engineGrudge = true;
+        }
+        if (engineGrudge) return true;
+
+        bool allied = !sameFaction && _data.Relations.IsAlly(patient.Faction, medic.Faction);
+
+        bool imprisoned = patient.InSomething == HeldState.Imprisoned || patient.IsImprisoned;
+        int cageOwner = imprisoned && !string.IsNullOrEmpty(patient.InWhat)
+            ? (world.Fixtures.Find(patient.InWhat)?.Owner ?? -1)
+            : -1;
+        bool imprisonedByNonAlly = imprisoned && !sameFaction
+            && (cageOwner == medic.Faction || patient.SlaveOwner == medic.Faction || !allied);
+        if (imprisonedByNonAlly) return true;
+
+        bool enslavedToMedicFaction = !sameFaction
+            && ((patient.SlaveState is 1 or 2 && patient.SlaveOwner == medic.Faction)
+                || (patient.SlaveState == 1 && patient.SlaveOwner < 0));
+        if (enslavedToMedicFaction) return true;
+
+        bool carriedByNonAlly = false;
+        if (!sameFaction && !allied)
+        {
+            if (!patient.CarriedBy.IsNone
+                && world.Characters.TryResolveNext(patient.CarriedBy, out int carSlot)
+                && world.Characters.Cold(carSlot) is { } curCarrier
+                && curCarrier.Faction == medic.Faction)
+            {
+                carriedByNonAlly = true;
+            }
+            else if (_activeCarrier.TryGetValue(pLid, out var ac)
+                && ((ac.CarrierLid != 0 && ac.CarrierLid == mLid) || ac.CarrierFaction == medic.Faction))
+            {
+                carriedByNonAlly = true;
+            }
+            else if (_recentAnyCarrier.TryGetValue(pLid, out var rc)
+                && ((rc.CarrierLid != 0 && rc.CarrierLid == mLid) || rc.CarrierFaction == medic.Faction)
+                && world.GameHours - rc.GameHours <= CarryGratitudeBlockHours)
+            {
+                carriedByNonAlly = true;
+            }
+        }
+        if (carriedByNonAlly) return true;
+
+        bool hasCaptivityGrudge = HasCaptivityGrudgeToward(world, pLid, mLid, medic.Faction, sameFaction);
+
+        return ShouldBlockHealGratitudeCore(
+            hostile, recentHarm, engineGrudge, imprisonedByNonAlly, enslavedToMedicFaction, carriedByNonAlly, hasCaptivityGrudge);
+    }
+
     /// <summary>
-    /// Tracks carrying an incapacitated or wounded ally out of danger.
+    /// Pure testable decision core for blocking first-aid gratitude when the medic is hostile, recently attacked the
+    /// patient, has a persisted engine squad grudge, holds/carries them as a non-ally captive, owns them as a slave
+    /// (current or escaped), or has previously caged/turned them in.
+    /// </summary>
+    internal static bool ShouldBlockHealGratitudeCore(
+        bool hostile,
+        bool recentHarm,
+        bool engineGrudge,
+        bool imprisonedByNonAlly,
+        bool enslavedToMedicFaction,
+        bool carriedByNonAlly,
+        bool hasCaptivityGrudge)
+        => hostile || recentHarm || engineGrudge || imprisonedByNonAlly || enslavedToMedicFaction || carriedByNonAlly || hasCaptivityGrudge;
+
+    bool HasRecentHarm(ulong victimLid, ulong attackerLid, int attackerFaction, double nowHours)
+    {
+        if (_recentHarmByCharacter.TryGetValue((victimLid, attackerLid), out double charHour)
+            && nowHours - charHour <= HarmGratitudeBlockHours)
+            return true;
+        if (attackerFaction >= 0
+            && _recentHarmByFaction.TryGetValue((victimLid, attackerFaction), out double facHour)
+            && nowHours - facHour <= HarmGratitudeBlockHours)
+            return true;
+        return false;
+    }
+
+    bool HasCaptivityGrudgeToward(World world, ulong victimLid, ulong medicLid, int medicFaction, bool sameFaction)
+    {
+        if (_bonds.TryGetValue((victimLid, medicLid), out var direct)
+            && (direct.HasMemory(MemoryKind.CagedMe) || direct.HasMemory(MemoryKind.TurnedInBounty)))
+            return true;
+        if (sameFaction || medicFaction < 0) return false;
+        foreach (var ((obs, tgt), bond) in _bonds)
+        {
+            if (obs != victimLid) continue;
+            if (!bond.HasMemory(MemoryKind.CagedMe) && !bond.HasMemory(MemoryKind.TurnedInBounty)) continue;
+            if (CurrentOrKnownFactionOf(world, tgt) == medicFaction) return true;
+        }
+        return false;
+    }
+
+    int CurrentOrKnownFactionOf(World world, ulong lastingId)
+    {
+        var cid = world.LastingIds.Find(new LastingId(lastingId));
+        if (!cid.IsNone && world.Characters.TryResolveNext(cid, out int slot) && world.Characters.Cold(slot) is { } cold)
+            return EffectiveFactionOf(world, cold);
+        return _knownFaction.TryGetValue(lastingId, out int kf) ? kf : -1;
+    }
+
+    void RememberCharacterIdentity(World world, ulong lid, CharacterCold cold)
+    {
+        if (!string.IsNullOrWhiteSpace(cold.Name))
+            _knownNames[lid] = cold.Name;
+        int fac = EffectiveFactionOf(world, cold);
+        if (fac >= 0) _knownFaction[lid] = fac;
+        _knownSex[lid] = ResolveKinSexOf(cold);
+        _speciesCache[lid] = ResolveSpeciesOf(cold);
+    }
+
+    /// <summary>
+    /// Revokes any prior SavedMyLife gratitude <paramref name="victimLid"/> held toward <paramref name="captorLid"/>
+    /// (and toward any other member of <paramref name="captorFaction"/> when cross-faction).
+    /// </summary>
+    internal int RevokeHealGratitudeFromFaction(World world, ulong victimLid, int captorFaction, int victimFaction, ulong captorLid)
+    {
+        if (victimLid == 0) return 0;
+        bool crossFaction = captorFaction >= 0 && captorFaction != victimFaction;
+        int revoked = 0;
+        _profiles.TryGetValue(victimLid, out var victimProf);
+
+        foreach (var ((obs, tgt), bond) in _bonds)
+        {
+            if (obs != victimLid) continue;
+            bool match = (captorLid != 0 && tgt == captorLid)
+                || (crossFaction && CurrentOrKnownFactionOf(world, tgt) == captorFaction);
+            if (!match) continue;
+            if (!bond.RevokeHealGratitude()) continue;
+
+            revoked++;
+            if (victimProf is not null && _knownNames.TryGetValue(tgt, out var tgtName) && !string.IsNullOrWhiteSpace(tgtName))
+                victimProf.RemoveScar(FormativeScarKind.MercyTouched, tgtName);
+        }
+
+        if (revoked > 0) _dirty = true;
+        return revoked;
+    }
+
+    void PruneTransientTrackers(World world)
+    {
+        double nowHours = world.GameHours;
+        long nowTick = world.Tick;
+
+        if (_recentHarmByCharacter.Count > 0)
+        {
+            var drop = new List<(ulong, ulong)>();
+            foreach (var (k, h) in _recentHarmByCharacter)
+                if (nowHours - h > HarmGratitudeBlockHours) drop.Add(k);
+            for (int i = 0; i < drop.Count; i++) _recentHarmByCharacter.Remove(drop[i]);
+        }
+        if (_recentHarmByFaction.Count > 0)
+        {
+            var drop = new List<(ulong, int)>();
+            foreach (var (k, h) in _recentHarmByFaction)
+                if (nowHours - h > HarmGratitudeBlockHours) drop.Add(k);
+            for (int i = 0; i < drop.Count; i++) _recentHarmByFaction.Remove(drop[i]);
+        }
+        if (_recentAnyCarrier.Count > 0)
+        {
+            var drop = new List<ulong>();
+            foreach (var (k, v) in _recentAnyCarrier)
+                if (nowHours - v.GameHours > CarryGratitudeBlockHours) drop.Add(k);
+            for (int i = 0; i < drop.Count; i++) _recentAnyCarrier.Remove(drop[i]);
+        }
+        if (_recentBountyTurnIn.Count > 0)
+        {
+            var drop = new List<ulong>();
+            foreach (var (k, v) in _recentBountyTurnIn)
+                if (nowTick - v.Tick > BountyHandoverMaxTicks) drop.Add(k);
+            for (int i = 0; i < drop.Count; i++) _recentBountyTurnIn.Remove(drop[i]);
+        }
+    }
+
+    void SeedActiveCarriers(World world)
+    {
+        var table = world.Characters;
+        int highWater = table.HighWater;
+        for (int i = 0; i < highWater; i++)
+        {
+            if (!table.Next[i].Alive || table.Cold(i) is not { Carrying.IsNone: false } carrier || SquadRegistry.IsAnimal(carrier))
+                continue;
+            if (!table.TryResolveNext(carrier.Carrying, out int vSlot) || table.Cold(vSlot) is not { } carried || SquadRegistry.IsAnimal(carried))
+                continue;
+            bool relevant = IsPlayed(world, carrier.Faction) || IsPlayed(world, carried.Faction);
+            if (!relevant || (!IsPlayed(world, carried.Faction) && !IsNamedIndividual(carried))) continue;
+
+            ulong vLid = carried.LastingId.IsNone ? world.LastingIds.GetOrGive(carrier.Carrying).Value : carried.LastingId.Value;
+            ulong cLid = (IsPlayed(world, carrier.Faction) || IsNamedIndividual(carrier))
+                ? (carrier.LastingId.IsNone ? world.LastingIds.GetOrGive(table.IdOf(i)).Value : carrier.LastingId.Value)
+                : (carrier.LastingId.IsNone ? 0UL : carrier.LastingId.Value);
+            _activeCarrier[vLid] = (cLid, carrier.Faction);
+        }
+    }
+
+    /// <summary>
+    /// Tracks carrying: maintains _activeCarrier and _recentAnyCarrier on pick-up and drop without minting LastingIds for
+    /// irrelevant unnamed NPCs, and credits CarriedMeOut when carrying a living same-faction ally out of danger.
     /// </summary>
     public void CarryChanged(World world, in CarryChange change)
     {
-        if (!change.PickedUp || change.Carrier.IsNone || change.Carried.IsNone) return;
+        if (change.Carrier.IsNone || change.Carried.IsNone) return;
         var table = world.Characters;
         if (!table.TryResolveNext(change.Carrier, out int cSlot) || !table.TryResolveNext(change.Carried, out int vSlot)) return;
         if (table.Cold(cSlot) is not { } carrier || table.Cold(vSlot) is not { } carried) return;
         if (SquadRegistry.IsAnimal(carrier) || SquadRegistry.IsAnimal(carried)) return;
+
+        bool playedInvolved = IsPlayed(world, carrier.Faction) || IsPlayed(world, carried.Faction);
+        ulong existingCarriedLid = carried.LastingId.IsNone ? 0UL : carried.LastingId.Value;
+        bool trackedCarried = existingCarriedLid != 0
+            && (_activeCarrier.ContainsKey(existingCarriedLid)
+                || _recentAnyCarrier.ContainsKey(existingCarriedLid)
+                || _recentBountyTurnIn.ContainsKey(existingCarriedLid));
+        if (!playedInvolved && !trackedCarried) return;
+
+        bool carriedTrackable = IsPlayed(world, carried.Faction) || IsNamedIndividual(carried);
+        if (!carriedTrackable && !trackedCarried) return;
+
+        ulong vLid = existingCarriedLid != 0 ? existingCarriedLid : world.LastingIds.GetOrGive(change.Carried).Value;
+        ulong cLid = (IsPlayed(world, carrier.Faction) || IsNamedIndividual(carrier))
+            ? (carrier.LastingId.IsNone ? world.LastingIds.GetOrGive(change.Carrier).Value : carrier.LastingId.Value)
+            : (carrier.LastingId.IsNone ? 0UL : carrier.LastingId.Value);
+
+        if (change.PickedUp)
+        {
+            _activeCarrier[vLid] = (cLid, carrier.Faction);
+            _recentAnyCarrier[vLid] = (cLid, carrier.Faction, world.Tick, world.GameHours);
+        }
+        else
+        {
+            if (_activeCarrier.TryGetValue(vLid, out var cur) && cur.CarrierFaction == carrier.Faction && (cur.CarrierLid == cLid || cLid == 0))
+                _activeCarrier.Remove(vLid);
+            _recentAnyCarrier[vLid] = (cLid, carrier.Faction, world.Tick, world.GameHours);
+        }
+
+        if (!change.PickedUp) return;
         if (carrier.Faction != carried.Faction || !IsPlayed(world, carrier.Faction)) return;
         if (carried.Medical is not { Dead: false }) return;
 
-        ulong cLid = world.LastingIds.GetOrGive(change.Carrier).Value;
-        ulong vLid = world.LastingIds.GetOrGive(change.Carried).Value;
         var cProf = EnsureProfile(world, cLid, carrier);
         EnsureProfile(world, vLid, carried);
         _recentCarrier[vLid] = (cLid, world.Tick);
@@ -501,25 +772,163 @@ public sealed partial class LivingVoicesSystem
     }
 
     /// <summary>
-    /// Tracks entering a bed or leaving a cage (for PutMeToBed and FreedFromCage memories).
+    /// Tracks native bounty payments (both direct cage turn-ins and police-desk hand-overs): revokes prior heal gratitude
+    /// toward the claimant's faction, records a TurnedInBounty grudge toward the claimant, and marks the captive so the
+    /// immediate or follow-up cage entry is never double-counted as CagedMe.
+    /// </summary>
+    public void BountyPaid(World world, in BountyPayment payment)
+    {
+        if (payment.Claimant.IsNone || payment.Target.IsNone || payment.Claimant == payment.Target) return;
+        var table = world.Characters;
+        if (!table.TryResolveNext(payment.Claimant, out int cSlot) || !table.TryResolveNext(payment.Target, out int tSlot)) return;
+        if (table.Cold(cSlot) is not { } claimant || table.Cold(tSlot) is not { } target) return;
+        if (SquadRegistry.IsAnimal(claimant) || SquadRegistry.IsAnimal(target)) return;
+        if (target.Medical is { Dead: true }) return;
+        if (!IsNamedIndividual(target)) return;
+
+        ulong tLid = world.LastingIds.GetOrGive(payment.Target).Value;
+        ulong cLid = (IsPlayed(world, claimant.Faction) || IsNamedIndividual(claimant))
+            ? world.LastingIds.GetOrGive(payment.Claimant).Value
+            : 0UL;
+        _recentBountyTurnIn[tLid] = (cLid, claimant.Faction, payment.PayingFaction, world.Tick);
+
+        RememberCharacterIdentity(world, tLid, target);
+        RevokeHealGratitudeFromFaction(world, tLid, claimant.Faction, target.Faction, cLid);
+
+        if (cLid == 0 || !IsNamedIndividual(claimant)) return;
+        RememberCharacterIdentity(world, cLid, claimant);
+        EnsureProfile(world, cLid, claimant);
+        var tProf = EnsureProfile(world, tLid, target);
+        string payingName = payment.PayingFaction >= 0 ? FactionName(payment.PayingFaction) : "";
+
+        if (TryGetOrCreateBond(world, tLid, cLid) is { } bond)
+        {
+            bond.Acquainted = true;
+            if (TryGetOrCreateBond(world, cLid, tLid) is { } claimBond)
+                claimBond.Acquainted = true;
+            bond.ApplySignal(SignalClass.Costly, dWarmth: -20, dTrust: -25, dRespect: -8, world.GameHours,
+                signalTag: 24, mods: ModsFor(world, tLid, cLid));
+            bond.AddMemory(MemoryKind.TurnedInBounty, world.GameHours, payingName, strength: 9);
+            if (bond.Trust <= -30)
+                tProf.AcquireScar(FormativeScarKind.BetrayalHardened, CanonicalName(claimant, cLid), world.GameHours);
+        }
+        TriggerProtectiveBacklash(world, tLid, cLid, "turned in for a bounty");
+        if (ChronicleBridge.IsActive)
+            ChronicleBridge.RecordNotableEvent(
+                world, _data, "lv_bounty_turned_in", table.Next[tSlot].Position, target.StatusTown,
+                claimant.Faction, target.Faction, importance: 2,
+                $"{DialogueName(claimant, cLid)} turned {DialogueName(target, tLid)} in for a bounty.",
+                $"bounty:{world.Tick}:{cLid}:{tLid}");
+        _dirty = true;
+    }
+
+    /// <summary>
+    /// Pure testable decision helper determining whether a cage entry is the direct or police-desk follow-up to a
+    /// bounty turn-in (so direct cage turn-ins and police-chief hand-overs are recorded strictly as TurnedInBounty).
+    /// </summary>
+    internal static bool IsBountyTurnInFollowUpCageCore(
+        bool hasRecentBounty,
+        long currentTick,
+        long bountyTick,
+        int bountyPayingFaction,
+        int cageOwner,
+        bool hasCarrier,
+        int carrierFaction,
+        bool hasSavedFallbackMatch)
+    {
+        if (hasRecentBounty)
+        {
+            if (currentTick == bountyTick) return true;
+            if (currentTick - bountyTick <= BountyHandoverMaxTicks
+                && ((cageOwner >= 0 && cageOwner == bountyPayingFaction)
+                    || (hasCarrier && carrierFaction == bountyPayingFaction)))
+                return true;
+        }
+        return hasSavedFallbackMatch;
+    }
+
+    bool HasRecentTurnedInMemoryForFaction(ulong victimLid, string factionName, double nowHours)
+    {
+        if (string.IsNullOrEmpty(factionName)) return false;
+        foreach (var ((obs, _), bond) in _bonds)
+        {
+            if (obs != victimLid) continue;
+            for (int i = 0; i < bond.Memories.Count; i++)
+            {
+                var m = bond.Memories[i];
+                if (m.Kind == MemoryKind.TurnedInBounty
+                    && nowHours - m.GameHours <= BountyHandoverFallbackHours
+                    && string.Equals(m.Detail, factionName, StringComparison.OrdinalIgnoreCase))
+                    return true;
+            }
+        }
+        return false;
+    }
+
+    /// <summary>
+    /// Pure testable carrier-resolution order for cage entries:
+    /// 1. Engine Imprisonment record (CagingsOf) when present (exact carrier for ArrestSystem / TownDutySystem).
+    /// 2. Active carrier (_activeCarrier) when captive.Slot &lt; carrier.Slot fires HeldStateChanged before CarryChanged(drop).
+    /// 3. Same-tick dropped carrier (_recentAnyCarrier with Tick == currentTick) when carrier.Slot &lt; captive.Slot;
+    ///    never matches earlier drops so self-climbs (FixtureRegistry.GetIn) are never misattributed.
+    /// </summary>
+    internal static (bool HasCarrier, ulong CarrierLid, int CarrierFaction) ResolveCageCarrierCore(
+        ulong captiveLid,
+        bool hasEngineImprisonment,
+        ulong engineCarrierLid,
+        int engineCarrierFaction,
+        bool hasActiveCarrier,
+        ulong activeCarrierLid,
+        int activeCarrierFaction,
+        bool hasRecentCarrier,
+        ulong recentCarrierLid,
+        int recentCarrierFaction,
+        long recentCarrierTick,
+        long currentTick)
+    {
+        if (hasEngineImprisonment && engineCarrierLid != captiveLid)
+            return (true, engineCarrierLid, engineCarrierFaction);
+        if (hasActiveCarrier && activeCarrierLid != captiveLid)
+            return (true, activeCarrierLid, activeCarrierFaction);
+        if (hasRecentCarrier && recentCarrierLid != captiveLid && recentCarrierTick == currentTick)
+            return (true, recentCarrierLid, recentCarrierFaction);
+        return (false, 0UL, -1);
+    }
+
+    /// <summary>
+    /// Tracks entering a bed (PutMeToBed), leaving a cage (FreedFromCage), and entering a cage (CagedMe, with
+    /// heal-gratitude revocation and bounty turn-in deduplication).
     /// </summary>
     public void HeldStateChanged(World world, in HeldStateChange change)
     {
         var table = world.Characters;
-        if (!table.TryResolveNext(change.Character, out int slot) || table.Cold(slot) is not { IsPlayer: true } target) return;
+        if (!table.TryResolveNext(change.Character, out int slot) || table.Cold(slot) is not { } target) return;
         if (SquadRegistry.IsAnimal(target)) return;
 
         if (change.After == HeldState.Bed && change.Before != HeldState.Bed)
         {
+            if (!target.IsPlayer) return;
             ulong tLid = world.LastingIds.GetOrGive(change.Character).Value;
-            if (_recentCarrier.TryGetValue(tLid, out var rc) && rc.CarrierLid != tLid && world.Tick - rc.Tick <= 360)
+            ulong helperLid = 0;
+            if (change.Cause == HeldCause.LaidIn && !change.By.IsNone && change.By != change.Character
+                && table.TryResolveNext(change.By, out int bySlot) && table.Cold(bySlot) is { } byCold
+                && byCold.Faction == target.Faction && !SquadRegistry.IsAnimal(byCold))
             {
+                helperLid = world.LastingIds.GetOrGive(change.By).Value;
                 _recentCarrier.Remove(tLid);
+            }
+            else if (_recentCarrier.TryGetValue(tLid, out var rc) && rc.CarrierLid != tLid && world.Tick - rc.Tick <= 360)
+            {
+                helperLid = rc.CarrierLid;
+                _recentCarrier.Remove(tLid);
+            }
+            if (helperLid != 0)
+            {
                 EnsureProfile(world, tLid, target);
-                if (TryGetOrCreateBond(world, tLid, rc.CarrierLid) is { } bond)
+                if (TryGetOrCreateBond(world, tLid, helperLid) is { } bond)
                 {
                     bond.ApplySignal(SignalClass.Costly, dWarmth: 5, dTrust: 6, dRespect: 3, world.GameHours,
-                        graceWarmth: 8, graceTrust: 10, graceRespect: 4, signalTag: 19, mods: ModsFor(world, tLid, rc.CarrierLid));
+                        graceWarmth: 8, graceTrust: 10, graceRespect: 4, signalTag: 19, mods: ModsFor(world, tLid, helperLid));
                     bond.AddMemory(MemoryKind.PutMeToBed, world.GameHours, "", strength: 5);
                 }
                 _dirty = true;
@@ -529,14 +938,35 @@ public sealed partial class LivingVoicesSystem
 
         if (change.Before == HeldState.Imprisoned && change.After == HeldState.None)
         {
+            if (!target.LastingId.IsNone) _recentBountyTurnIn.Remove(target.LastingId.Value);
+            if (!target.IsPlayer) return;
             ulong tLid = world.LastingIds.GetOrGive(change.Character).Value;
             var pos = table.Next[slot].Position;
-            for (int i = 0; i < table.Next.Length; i++)
+
+            int helperSlot = -1;
+            if (change.Cause is HeldCause.Released or HeldCause.Lifted or HeldCause.Bought && !change.By.IsNone && change.By != change.Character
+                && table.TryResolveNext(change.By, out int bySlot) && table.Next[bySlot].Alive
+                && table.Cold(bySlot) is { IsPlayer: true } byHelper && !SquadRegistry.IsAnimal(byHelper)
+                && byHelper.Faction == target.Faction)
             {
-                if (i == slot || !table.Next[i].Alive || table.Cold(i) is not { IsPlayer: true } helper || SquadRegistry.IsAnimal(helper)) continue;
-                if (helper.Faction != target.Faction) continue;
-                if (Vector3.DistanceSquared(pos, table.Next[i].Position) > 70f * 70f) continue;
-                ulong hLid = world.LastingIds.GetOrGive(table.IdOf(i)).Value;
+                helperSlot = bySlot;
+            }
+            else if (change.Cause == HeldCause.Other && change.By.IsNone)
+            {
+                int highWater = table.HighWater;
+                for (int i = 0; i < highWater; i++)
+                {
+                    if (i == slot || !table.Next[i].Alive || table.Cold(i) is not { IsPlayer: true } cand || SquadRegistry.IsAnimal(cand)) continue;
+                    if (cand.Faction != target.Faction) continue;
+                    if (Vector3.DistanceSquared(pos, table.Next[i].Position) > 70f * 70f) continue;
+                    helperSlot = i;
+                    break;
+                }
+            }
+
+            if (helperSlot >= 0 && table.Cold(helperSlot) is { } helper)
+            {
+                ulong hLid = world.LastingIds.GetOrGive(table.IdOf(helperSlot)).Value;
                 EnsureProfile(world, tLid, target);
                 EnsureProfile(world, hLid, helper);
                 if (TryGetOrCreateBond(world, tLid, hLid) is { } bond)
@@ -552,8 +982,104 @@ public sealed partial class LivingVoicesSystem
                         $"{DialogueName(helper, hLid)} freed {DialogueName(target, tLid)} from a cage.",
                         $"cage:{world.Tick}:{hLid}:{tLid}");
                 _dirty = true;
+            }
+            return;
+        }
+
+        if (change.After == HeldState.Imprisoned && change.Before != HeldState.Imprisoned)
+        {
+            if (target.Medical is { Dead: true }) return;
+            if (!IsNamedIndividual(target)) return;
+
+            ulong tLid = target.LastingId.IsNone ? 0UL : target.LastingId.Value;
+            int cageOwner = !string.IsNullOrEmpty(change.Fixture)
+                ? (world.Fixtures.Find(change.Fixture)?.Owner ?? -1)
+                : -1;
+
+            bool hasEngineImp = false;
+            ulong engineCarrierLid = 0;
+            int engineCarrierFaction = -1;
+            CharacterId engineCarrierCid = CharacterId.None;
+            var cagings = world.Fixtures.CagingsOf(world.Tick);
+            for (int i = 0; i < cagings.Count; i++)
+            {
+                var imp = cagings[i];
+                if (imp.Captive != change.Character || imp.Carrier.IsNone) continue;
+                if (table.TryResolveNext(imp.Carrier, out int ecSlot) && table.Cold(ecSlot) is { } ecCold && !SquadRegistry.IsAnimal(ecCold))
+                {
+                    hasEngineImp = true;
+                    engineCarrierCid = imp.Carrier;
+                    engineCarrierFaction = ecCold.Faction;
+                    engineCarrierLid = (IsPlayed(world, ecCold.Faction) || IsNamedIndividual(ecCold))
+                        ? (ecCold.LastingId.IsNone ? world.LastingIds.GetOrGive(imp.Carrier).Value : ecCold.LastingId.Value)
+                        : (ecCold.LastingId.IsNone ? 0UL : ecCold.LastingId.Value);
+                }
                 break;
             }
+
+            (ulong CarrierLid, int CarrierFaction) activeInfo = default;
+            bool hasActive = tLid != 0 && _activeCarrier.TryGetValue(tLid, out activeInfo);
+            (ulong CarrierLid, int CarrierFaction, long Tick, double GameHours) recentInfo = default;
+            bool hasRecent = tLid != 0 && _recentAnyCarrier.TryGetValue(tLid, out recentInfo);
+            var (hasCarrier, carrierLid, carrierFaction) = ResolveCageCarrierCore(
+                tLid,
+                hasEngineImp, engineCarrierLid, engineCarrierFaction,
+                hasActive, activeInfo.CarrierLid, activeInfo.CarrierFaction,
+                hasRecent, recentInfo.CarrierLid, recentInfo.CarrierFaction, recentInfo.Tick,
+                world.Tick);
+
+            if (hasActive && target.CarriedBy.IsNone)
+                _activeCarrier.Remove(tLid);
+
+            (ulong ClaimantLid, int ClaimantFaction, int PayingFaction, long Tick) rb = default;
+            bool hasRecentBounty = tLid != 0 && _recentBountyTurnIn.TryGetValue(tLid, out rb);
+            bool savedFallback = tLid != 0 && cageOwner >= 0 && !IsPlayed(world, cageOwner)
+                && HasRecentTurnedInMemoryForFaction(tLid, FactionName(cageOwner), world.GameHours);
+            if (IsBountyTurnInFollowUpCageCore(
+                hasRecentBounty, world.Tick, rb.Tick, rb.PayingFaction,
+                cageOwner, hasCarrier, carrierFaction, savedFallback))
+            {
+                if (tLid != 0) _recentBountyTurnIn.Remove(tLid);
+                return;
+            }
+
+            if (!hasCarrier) return;
+            if (!IsPlayed(world, target.Faction) && !IsPlayed(world, carrierFaction)) return;
+
+            if (tLid == 0) tLid = world.LastingIds.GetOrGive(change.Character).Value;
+            RememberCharacterIdentity(world, tLid, target);
+            RevokeHealGratitudeFromFaction(world, tLid, carrierFaction, target.Faction, carrierLid);
+
+            CharacterId captorCid = !engineCarrierCid.IsNone
+                ? engineCarrierCid
+                : (carrierLid != 0 ? world.LastingIds.Find(new LastingId(carrierLid)) : CharacterId.None);
+            if (captorCid.IsNone || !table.TryResolveNext(captorCid, out int capSlot) || table.Cold(capSlot) is not { } captor)
+                return;
+            if (SquadRegistry.IsAnimal(captor) || !IsNamedIndividual(captor)) return;
+
+            if (carrierLid == 0) carrierLid = world.LastingIds.GetOrGive(captorCid).Value;
+            RememberCharacterIdentity(world, carrierLid, captor);
+            EnsureProfile(world, carrierLid, captor);
+            var tProf = EnsureProfile(world, tLid, target);
+            if (TryGetOrCreateBond(world, tLid, carrierLid) is { } bond)
+            {
+                bond.Acquainted = true;
+                if (TryGetOrCreateBond(world, carrierLid, tLid) is { } capBond)
+                    capBond.Acquainted = true;
+                bond.ApplySignal(SignalClass.Costly, dWarmth: -18, dTrust: -22, dRespect: -6, world.GameHours,
+                    signalTag: 25, mods: ModsFor(world, tLid, carrierLid));
+                bond.AddMemory(MemoryKind.CagedMe, world.GameHours, "", strength: 8);
+                if (bond.Trust <= -30)
+                    tProf.AcquireScar(FormativeScarKind.BetrayalHardened, CanonicalName(captor, carrierLid), world.GameHours);
+            }
+            TriggerProtectiveBacklash(world, tLid, carrierLid, "locked in a cage");
+            if (ChronicleBridge.IsActive)
+                ChronicleBridge.RecordNotableEvent(
+                    world, _data, "lv_caged", table.Next[slot].Position, target.StatusTown,
+                    captor.Faction, target.Faction, importance: 2,
+                    $"{DialogueName(captor, carrierLid)} locked {DialogueName(target, tLid)} in a cage.",
+                    $"caged:{world.Tick}:{carrierLid}:{tLid}");
+            _dirty = true;
         }
     }
 
