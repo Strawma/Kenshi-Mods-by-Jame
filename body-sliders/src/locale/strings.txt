@@ -20,21 +20,25 @@ Heavier lower midsection, hips, rear, and thighs. ¦ Тяжелее низ то�
 Burly ¦ Крепкая ¦ Costaude ¦ Fornida ¦ 魁梧
 Broad shoulders, thick arms, heavy chest and midsection. ¦ Широкие плечи, толстые руки, массивные грудь и середина торса. ¦ Épaules larges, bras épais, poitrine et milieu du torse lourds. ¦ Hombros anchos, brazos gruesos, pecho y torso medio pesados. ¦ 宽肩、粗臂，胸部和躯干中部厚重。
 Midsection ¦ Середина торса ¦ Milieu du torse ¦ Torso medio ¦ 躯干中部
+Midsection Width ¦ Ширина середины торса ¦ Largeur du milieu du torse ¦ Anchura del torso medio ¦ 躯干中部宽度
 Lower Midsection ¦ Низ торса ¦ Bas du torse ¦ Torso bajo ¦ 躯干下部
 Upper Midsection ¦ Верх торса ¦ Haut du torse ¦ Torso alto ¦ 躯干上部
+Upper Torso Width ¦ Ширина верха торса ¦ Largeur du haut du torse ¦ Anchura del torso alto ¦ 躯干上部宽度
 Chest / Bust ¦ Грудь ¦ Poitrine ¦ Pecho / busto ¦ 胸部
 Shoulders ¦ Плечи ¦ Épaules ¦ Hombros ¦ 肩部
 Rear / Seat ¦ Ягодицы ¦ Fessier ¦ Glúteos ¦ 臀部
+Rear / Seat Width ¦ Ширина ягодиц ¦ Largeur du fessier ¦ Anchura de glúteos ¦ 臀部宽度
 Waist / Hips ¦ Талия / бока ¦ Taille / hanches ¦ Cintura / caderas ¦ 腰部 / 髋部
 Thighs ¦ Бёдра ¦ Cuisses ¦ Muslos ¦ 大腿
 Calves ¦ Икры ¦ Mollets ¦ Pantorrillas ¦ 小腿
 Upper Arms ¦ Верх рук ¦ Haut des bras ¦ Brazos ¦ 上臂
 Forearms ¦ Предплечья ¦ Avant-bras ¦ Antebrazos ¦ 前臂
 Neck ¦ Шея ¦ Cou ¦ Cuello ¦ 颈部
+Double Chin ¦ Второй подбородок ¦ Double menton ¦ Papada ¦ 双下巴
 Jaw / Cheeks ¦ Челюсть / щёки ¦ Mâchoire / joues ¦ Mandíbula / mejillas ¦ 下颌 / 脸颊
 Hands & Feet ¦ Кисти и ступни ¦ Mains et pieds ¦ Manos y pies ¦ 手脚
-Muscle Overrides ¦ Переопределение мышц ¦ Remplacement musculaire ¦ Anulación muscular ¦ 肌肉覆盖
-Override how skills and strength change muscle lines and bulk. ¦ Переопределяет влияние навыков и силы на рельеф и массу мышц. ¦ Remplace l'effet des compétences et de la force sur la définition et le volume musculaires. ¦ Anula cómo las habilidades y la fuerza cambian la definición y el volumen muscular. ¦ 覆盖技能和力量对肌肉线条与肌肉体格的影响。
+Muscle & Starvation ¦ Мышцы и голод ¦ Muscles et famine ¦ Músculos y hambre ¦ 肌肉与饥饿
+Override how skills, strength, and hunger change body build. ¦ Переопределяет влияние навыков, силы и голода на телосложение. ¦ Remplace l'effet des compétences, de la force et de la faim sur la carrure. ¦ Anula cómo las habilidades, la fuerza y el hambre cambian la complexión. ¦ 覆盖技能、力量和饥饿对体格的影响。
 Muscle Definition ¦ Рельеф мышц ¦ Définition musculaire ¦ Definición muscular ¦ 肌肉线条
 Definition Level ¦ Уровень рельефа ¦ Niveau de définition ¦ Nivel de definición ¦ 线条程度
 Muscle Bulk ¦ Масса мышц ¦ Volume musculaire ¦ Volumen muscular ¦ 肌肉体格
@@ -48,3 +52,9 @@ Locks muscle definition at the slider value below, regardless of skills. ¦ Фи
 Normal Kenshi behavior: widens the body with Strength, Weapon Smithing, and Armour Smithing. ¦ Обычное поведение Kenshi: расширяет тело с ростом силы, оружейного и бронного дела. ¦ Comportement normal de Kenshi : élargit le corps avec la force, la forge d'armes et la forge d'armures. ¦ Comportamiento normal de Kenshi: ensancha el cuerpo con la fuerza, la forja de armas y la forja de armaduras. ¦ 遵循剑士原版机制：随力量、武器锻造和护甲锻造提升而变壮。
 Turns off skill-driven muscle bulk completely (neutral build). ¦ Полностью отключает рост мышечной массы от навыков (нейтральное телосложение). ¦ Désactive complètement le volume musculaire lié aux compétences (corpulence neutre). ¦ Desactiva por completo el volumen muscular basado en habilidades (complexión neutra). ¦ 完全关闭由技能带来的肌肉体格增长（中性体格）。
 Locks muscle bulk at the slider value below, regardless of skills. ¦ Фиксирует мышечную массу на значении ползунка ниже, независимо от навыков. ¦ Fixe le volume musculaire à la valeur du curseur ci-dessous, quelles que soient les compétences. ¦ Fija el volumen muscular al valor del control de abajo, sin importar las habilidades. ¦ 将肌肉体格锁定为下方滑块的数值，不受技能影响。
+Starvation ¦ Истощение ¦ Famine ¦ Inanición ¦ 饥饿消瘦
+Starvation Level ¦ Уровень истощения ¦ Niveau de famine ¦ Nivel de inanición ¦ 消瘦程度
+From Hunger ¦ От голода ¦ Selon la faim ¦ Según el hambre ¦ 跟随饥饿
+Normal Kenshi behavior: makes the body thinner and more gaunt when starving. ¦ Обычное поведение Kenshi: делает тело худее и более измождённым при голоде. ¦ Comportement normal de Kenshi : rend le corps plus mince et plus émacié en cas de famine. ¦ Comportamiento normal de Kenshi: vuelve el cuerpo más delgado y demacrado al pasar hambre. ¦ 遵循剑士原版机制：饥饿时使身体变得更瘦削枯槁。
+Ignores starvation completely so hunger never makes the character look thin or gaunt. ¦ Полностью игнорирует голод, чтобы истощение никогда не меняло внешний вид персонажа. ¦ Ignore totalement la famine afin que la faim n'amaigrisse jamais l'apparence du personnage. ¦ Ignora el hambre por completo para que la inanición nunca adelgace el aspecto del personaje. ¦ 完全忽略饥饿状态，使饥饿永远不会让角色显得瘦削枯槁。
+Locks the starvation look at the slider value below, regardless of hunger. ¦ Фиксирует внешний вид истощения на значении ползунка ниже, независимо от голода. ¦ Fixe l'apparence de famine à la valeur du curseur ci-dessous, quelle que soit la faim. ¦ Fija el aspecto de inanición al valor del control de abajo, sin importar el hambre. ¦ 将饥饿消瘦外观锁定为下方滑块的数值，不受饥饿影响。

@@ -72,7 +72,7 @@ static class ShaperState
     }
 
     /// <summary>
-    /// Diagnostic summary of a character's muscle definition and bulk overrides and effective build values; empty for animals or robots.
+    /// Diagnostic summary of a character's muscle definition, muscle bulk, and starvation overrides and effective build values; empty for animals or robots.
     /// </summary>
     public static string MuscleSummary(CharacterId id)
     {

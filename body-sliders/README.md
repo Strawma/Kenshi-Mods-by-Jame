@@ -1,16 +1,16 @@
 # Body Sliders
 
-A code mod for [MeitouClient](https://meitou.kenshi.wiki) that adds body shape sliders to the character editor's Body tab, at character creation and at plastic surgeons. Nothing else is added to the interface. Shapes range from slimmer to much heavier on any humanoid character, and worn clothing and armor follow the shape.
+A code mod for [MeitouClient](https://meitou.kenshi.wiki) that adds body shape sliders and muscle and starvation overrides to the character editor's Body tab, at character creation and at plastic surgeons. Nothing else is added to the interface. Shapes range from slimmer to much heavier on any humanoid character, and worn clothing and armor follow the shape.
 
 Requires MeitouClient 0.36.0 or newer. The original Kenshi ignores this mod. It is still a prototype.
 
 ## Features
-- **Fourteen body zones:** midsection (three zones), chest, shoulders, seat, waist and hips, thighs, calves, upper arms, forearms, neck, jaw and cheeks, hands and feet, each from -10 (slimmer) to +25 (heavier). The chest zone uses the breast bones on women and chest fullness on men.
+- **Eighteen body zones:** midsection (front, width, lower, upper, upper torso width), chest, shoulders, rear/seat (depth and width), waist and hips, thighs, calves, upper arms, forearms, neck, double chin, jaw and cheeks, and hands and feet, each from -10 (slimmer) to +25 (heavier). Limb thickness and torso/rear widths scale by bone so hanging hands and arms stay completely untouched, and worn clothing follows cleanly.
 - **Seven presets:** Vanilla, Slim, Stout, Portly, Corpulent, Pear and Burly.
-- **Muscle overrides:** separate per-character controls for Muscle Definition (skill-driven skin muscle lines) and Muscle Bulk (Strength and smithing body widening). Choose From Skills (normal Kenshi behavior), Off, or Custom with a 0 to 100 slider to lock a fixed level regardless of skills, while leaving starvation untouched.
+- **Muscle and starvation overrides:** separate per-character controls for Muscle Definition (skill-driven skin muscle lines), Muscle Bulk (Strength and smithing body widening), and Starvation (hunger-driven body thinning and gauntness). Choose From Skills / From Hunger (normal Kenshi behavior), Off, or Custom with a 0 to 100 slider to lock a fixed level regardless of skills or hunger.
 - **Live preview:** on MeitouClient versions with live editor body shapes, the preview reshapes as a slider moves. On older versions the shape appears once the character is in the world.
-- **Multiplayer:** the shape travels with the character's look, so every player sees it.
-- **Saves:** shapes save with the character. Animals and unedited characters are left alone.
+- **Multiplayer:** the shape and overrides travel with the character's look, so every player sees them.
+- **Saves:** shapes and overrides save with the character. Animals and unedited characters are left alone.
 - **Languages:** English, Russian, French, Spanish and Simplified Chinese, following the language the game is set to.
 
 ## Install

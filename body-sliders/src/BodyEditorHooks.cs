@@ -14,6 +14,11 @@ internal static class BodyEditorHooks
 {
     public const string KeyPreset = "preset";
 
+    static readonly string s_presetKey = ModLooks.KeyOf(BodySlidersMod.ModId, KeyPreset);
+    static readonly string s_legacyPresetKey = ModLooks.KeyOf(BodySlidersMod.LegacyModId, KeyPreset);
+    static readonly string[] s_zoneKeys = [.. BodyProfile.Zones.Select(z => ModLooks.KeyOf(BodySlidersMod.ModId, z.Key))];
+    static readonly string[] s_legacyZoneKeys = [.. BodyProfile.Zones.Select(z => ModLooks.KeyOf(BodySlidersMod.LegacyModId, z.Key))];
+
     static readonly LookChoice[] PresetChoices =
     [
         new("none", "Custom / Sliders") { Description = "Use the individual sliders below." },
@@ -39,16 +44,25 @@ internal static class BodyEditorHooks
         new(MuscleOverride.ModeCustom, "Custom") { Description = "Locks muscle bulk at the slider value below, regardless of skills." },
     ];
 
+    static readonly LookChoice[] StarvationModeChoices =
+    [
+        new(MuscleOverride.ModeHunger, "From Hunger") { Description = "Normal Kenshi behavior: makes the body thinner and more gaunt when starving." },
+        new(MuscleOverride.ModeOff, "Off") { Description = "Ignores starvation completely so hunger never makes the character look thin or gaunt." },
+        new(MuscleOverride.ModeCustom, "Custom") { Description = "Locks the starvation look at the slider value below, regardless of hunger." },
+    ];
+
     /// <summary>
-    /// The presets with their names and descriptions in the player's language (fixed for the process, so built once).
+    /// The presets and override choices with their names and descriptions in the player's language (fixed for the process, so built once).
     /// </summary>
     static LookChoice[] ShownPresets => s_shownPresets ??= TranslateChoices(PresetChoices);
     static LookChoice[] ShownDefinitionModes => s_shownDefinitionModes ??= TranslateChoices(DefinitionModeChoices);
     static LookChoice[] ShownBulkModes => s_shownBulkModes ??= TranslateChoices(BulkModeChoices);
+    static LookChoice[] ShownStarvationModes => s_shownStarvationModes ??= TranslateChoices(StarvationModeChoices);
 
     static LookChoice[]? s_shownPresets;
     static LookChoice[]? s_shownDefinitionModes;
     static LookChoice[]? s_shownBulkModes;
+    static LookChoice[]? s_shownStarvationModes;
 
     static LookChoice[] TranslateChoices(LookChoice[] choices) =>
         [.. choices.Select(c => c with { Caption = BodySlidersMod.Tr(c.Caption), Description = c.Description is { } d ? BodySlidersMod.Tr(d) : null })];
@@ -87,8 +101,8 @@ internal static class BodyEditorHooks
         if (ctx.Race.GetBool("is robot"))
             yield break;
 
-        yield return LookRow.Header(EditorTab.Body, BodySlidersMod.Tr("Muscle Overrides"));
-        yield return LookRow.Text(EditorTab.Body, BodySlidersMod.Tr("Override how skills and strength change muscle lines and bulk."));
+        yield return LookRow.Header(EditorTab.Body, BodySlidersMod.Tr("Muscle & Starvation"));
+        yield return LookRow.Text(EditorTab.Body, BodySlidersMod.Tr("Override how skills, strength, and hunger change body build."));
 
         yield return LookRow.Pick(
             EditorTab.Body,
@@ -126,6 +140,39 @@ internal static class BodyEditorHooks
                 MuscleOverride.MaxPct,
                 MuscleOverride.DefaultCustomPct);
         }
+
+        yield return LookRow.Pick(
+            EditorTab.Body,
+            MuscleOverride.KeyStarvationMode,
+            BodySlidersMod.Tr("Starvation"),
+            ShownStarvationModes,
+            MuscleOverride.ModeHunger);
+
+        if (muscle.StarvationMode == MuscleMode.Custom)
+        {
+            yield return LookRow.Slider(
+                EditorTab.Body,
+                MuscleOverride.KeyStarvationPct,
+                BodySlidersMod.Tr("Starvation Level"),
+                MuscleOverride.MinPct,
+                MuscleOverride.MaxPct,
+                MuscleOverride.DefaultCustomPct);
+        }
+    }
+
+    /// <summary>
+    /// Fast, allocation-free check whether <paramref name="look"/> carries any Body Sliders preset or zone keys.
+    /// </summary>
+    public static bool HasAnyProfileKeys(FcsRecord? look)
+    {
+        if (look is null) return false;
+        if (look.Strings.Count > 0 && (look.Strings.ContainsKey(s_presetKey) || look.Strings.ContainsKey(s_legacyPresetKey)))
+            return true;
+        if (look.Ints.Count == 0) return false;
+        for (int i = 0; i < s_zoneKeys.Length; i++)
+            if (look.Ints.ContainsKey(s_zoneKeys[i]) || look.Ints.ContainsKey(s_legacyZoneKeys[i]))
+                return true;
+        return false;
     }
 
     public static BodyProfile? ReadFromLook(FcsRecord? look)
@@ -141,13 +188,13 @@ internal static class BodyEditorHooks
         }
 
         BodyProfile? p = null;
-        foreach (var z in BodyProfile.Zones)
+        for (int i = 0; i < BodyProfile.Zones.Length; i++)
         {
-            int val = ReadZone(look, z.Key);
+            int val = ReadZoneAt(look, i);
             if (val != 0)
             {
                 p ??= new BodyProfile();
-                p.Set(z.Zone, val);
+                p.Set(BodyProfile.Zones[i].Zone, val);
             }
         }
         return p;
@@ -163,22 +210,20 @@ internal static class BodyEditorHooks
 
         bool migrated = false;
 
-        string legacyPresetKey = ModLooks.KeyOf(BodySlidersMod.LegacyModId, KeyPreset);
-        if (look.Strings.TryGetValue(legacyPresetKey, out var legacyPreset))
+        if (look.Strings.TryGetValue(s_legacyPresetKey, out var legacyPreset))
         {
-            string currentPresetKey = ModLooks.KeyOf(BodySlidersMod.ModId, KeyPreset);
-            if (!look.Strings.ContainsKey(currentPresetKey))
-                look.Strings[currentPresetKey] = legacyPreset;
-            look.Strings.Remove(legacyPresetKey);
+            if (!look.Strings.ContainsKey(s_presetKey))
+                look.Strings[s_presetKey] = legacyPreset;
+            look.Strings.Remove(s_legacyPresetKey);
             migrated = true;
         }
 
-        foreach (var z in BodyProfile.Zones)
+        for (int i = 0; i < BodyProfile.Zones.Length; i++)
         {
-            string legacyZoneKey = ModLooks.KeyOf(BodySlidersMod.LegacyModId, z.Key);
+            string legacyZoneKey = s_legacyZoneKeys[i];
             if (!look.Ints.TryGetValue(legacyZoneKey, out int legacyVal)) continue;
 
-            string currentZoneKey = ModLooks.KeyOf(BodySlidersMod.ModId, z.Key);
+            string currentZoneKey = s_zoneKeys[i];
             if (!look.Ints.ContainsKey(currentZoneKey))
                 look.Ints[currentZoneKey] = legacyVal;
             look.Ints.Remove(legacyZoneKey);
@@ -190,19 +235,19 @@ internal static class BodyEditorHooks
 
     static bool TryReadPresetId(FcsRecord look, out string? presetId)
     {
-        if (look.Strings.TryGetValue(ModLooks.KeyOf(BodySlidersMod.ModId, KeyPreset), out presetId))
+        if (look.Strings.TryGetValue(s_presetKey, out presetId))
             return true;
-        if (look.Strings.TryGetValue(ModLooks.KeyOf(BodySlidersMod.LegacyModId, KeyPreset), out presetId))
+        if (look.Strings.TryGetValue(s_legacyPresetKey, out presetId))
             return true;
         presetId = null;
         return false;
     }
 
-    static int ReadZone(FcsRecord look, string zoneKey)
+    static int ReadZoneAt(FcsRecord look, int zoneIndex)
     {
-        if (look.Ints.TryGetValue(ModLooks.KeyOf(BodySlidersMod.ModId, zoneKey), out int current))
+        if (look.Ints.TryGetValue(s_zoneKeys[zoneIndex], out int current))
             return current;
-        if (look.Ints.TryGetValue(ModLooks.KeyOf(BodySlidersMod.LegacyModId, zoneKey), out int legacy))
+        if (look.Ints.TryGetValue(s_legacyZoneKeys[zoneIndex], out int legacy))
             return legacy;
         return 0;
     }
@@ -218,9 +263,9 @@ internal static class BodyEditorHooks
 
     static string? ReadValidLegacyPresetId(FcsRecord look)
     {
-        if (look.Strings.ContainsKey(ModLooks.KeyOf(BodySlidersMod.ModId, KeyPreset)))
+        if (look.Strings.ContainsKey(s_presetKey))
             return null;
-        if (!look.Strings.TryGetValue(ModLooks.KeyOf(BodySlidersMod.LegacyModId, KeyPreset), out var legacy))
+        if (!look.Strings.TryGetValue(s_legacyPresetKey, out var legacy))
             return null;
         return FindCanonicalPresetId(legacy);
     }

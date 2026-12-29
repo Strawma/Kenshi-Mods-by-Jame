@@ -64,11 +64,17 @@ msgstr "Épaules larges, bras épais, poitrine et milieu du torse lourds."
 msgid "Midsection"
 msgstr "Milieu du torse"
 
+msgid "Midsection Width"
+msgstr "Largeur du milieu du torse"
+
 msgid "Lower Midsection"
 msgstr "Bas du torse"
 
 msgid "Upper Midsection"
 msgstr "Haut du torse"
+
+msgid "Upper Torso Width"
+msgstr "Largeur du haut du torse"
 
 msgid "Chest / Bust"
 msgstr "Poitrine"
@@ -78,6 +84,9 @@ msgstr "Épaules"
 
 msgid "Rear / Seat"
 msgstr "Fessier"
+
+msgid "Rear / Seat Width"
+msgstr "Largeur du fessier"
 
 msgid "Waist / Hips"
 msgstr "Taille / hanches"
@@ -97,17 +106,20 @@ msgstr "Avant-bras"
 msgid "Neck"
 msgstr "Cou"
 
+msgid "Double Chin"
+msgstr "Double menton"
+
 msgid "Jaw / Cheeks"
 msgstr "Mâchoire / joues"
 
 msgid "Hands & Feet"
 msgstr "Mains et pieds"
 
-msgid "Muscle Overrides"
-msgstr "Remplacement musculaire"
+msgid "Muscle & Starvation"
+msgstr "Muscles et famine"
 
-msgid "Override how skills and strength change muscle lines and bulk."
-msgstr "Remplace l'effet des compétences et de la force sur la définition et le volume musculaires."
+msgid "Override how skills, strength, and hunger change body build."
+msgstr "Remplace l'effet des compétences, de la force et de la faim sur la carrure."
 
 msgid "Muscle Definition"
 msgstr "Définition musculaire"
@@ -147,3 +159,21 @@ msgstr "Désactive complètement le volume musculaire lié aux compétences (cor
 
 msgid "Locks muscle bulk at the slider value below, regardless of skills."
 msgstr "Fixe le volume musculaire à la valeur du curseur ci-dessous, quelles que soient les compétences."
+
+msgid "Starvation"
+msgstr "Famine"
+
+msgid "Starvation Level"
+msgstr "Niveau de famine"
+
+msgid "From Hunger"
+msgstr "Selon la faim"
+
+msgid "Normal Kenshi behavior: makes the body thinner and more gaunt when starving."
+msgstr "Comportement normal de Kenshi : rend le corps plus mince et plus émacié en cas de famine."
+
+msgid "Ignores starvation completely so hunger never makes the character look thin or gaunt."
+msgstr "Ignore totalement la famine afin que la faim n'amaigrisse jamais l'apparence du personnage."
+
+msgid "Locks the starvation look at the slider value below, regardless of hunger."
+msgstr "Fixe l'apparence de famine à la valeur du curseur ci-dessous, quelle que soit la faim."

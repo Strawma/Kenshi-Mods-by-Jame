@@ -64,11 +64,17 @@ msgstr "Широкие плечи, толстые руки, массивные �
 msgid "Midsection"
 msgstr "Середина торса"
 
+msgid "Midsection Width"
+msgstr "Ширина середины торса"
+
 msgid "Lower Midsection"
 msgstr "Низ торса"
 
 msgid "Upper Midsection"
 msgstr "Верх торса"
+
+msgid "Upper Torso Width"
+msgstr "Ширина верха торса"
 
 msgid "Chest / Bust"
 msgstr "Грудь"
@@ -78,6 +84,9 @@ msgstr "Плечи"
 
 msgid "Rear / Seat"
 msgstr "Ягодицы"
+
+msgid "Rear / Seat Width"
+msgstr "Ширина ягодиц"
 
 msgid "Waist / Hips"
 msgstr "Талия / бока"
@@ -97,17 +106,20 @@ msgstr "Предплечья"
 msgid "Neck"
 msgstr "Шея"
 
+msgid "Double Chin"
+msgstr "Второй подбородок"
+
 msgid "Jaw / Cheeks"
 msgstr "Челюсть / щёки"
 
 msgid "Hands & Feet"
 msgstr "Кисти и ступни"
 
-msgid "Muscle Overrides"
-msgstr "Переопределение мышц"
+msgid "Muscle & Starvation"
+msgstr "Мышцы и голод"
 
-msgid "Override how skills and strength change muscle lines and bulk."
-msgstr "Переопределяет влияние навыков и силы на рельеф и массу мышц."
+msgid "Override how skills, strength, and hunger change body build."
+msgstr "Переопределяет влияние навыков, силы и голода на телосложение."
 
 msgid "Muscle Definition"
 msgstr "Рельеф мышц"
@@ -147,3 +159,21 @@ msgstr "Полностью отключает рост мышечной масс
 
 msgid "Locks muscle bulk at the slider value below, regardless of skills."
 msgstr "Фиксирует мышечную массу на значении ползунка ниже, независимо от навыков."
+
+msgid "Starvation"
+msgstr "Истощение"
+
+msgid "Starvation Level"
+msgstr "Уровень истощения"
+
+msgid "From Hunger"
+msgstr "От голода"
+
+msgid "Normal Kenshi behavior: makes the body thinner and more gaunt when starving."
+msgstr "Обычное поведение Kenshi: делает тело худее и более измождённым при голоде."
+
+msgid "Ignores starvation completely so hunger never makes the character look thin or gaunt."
+msgstr "Полностью игнорирует голод, чтобы истощение никогда не меняло внешний вид персонажа."
+
+msgid "Locks the starvation look at the slider value below, regardless of hunger."
+msgstr "Фиксирует внешний вид истощения на значении ползунка ниже, независимо от голода."

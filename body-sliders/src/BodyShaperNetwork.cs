@@ -52,7 +52,7 @@ static class BodyShaperNetwork
     }
 
     static SetProfileCommand ReadSet(BinaryReader r, long tick) =>
-        new(r.ReadUInt64(), BodyProfile.Read(r, BodyProfile.WireVersion)) { Tick = tick };
+        new(r.ReadUInt64(), BodyProfile.Read(r, BodyProfile.ZoneCount)) { Tick = tick };
 
     static void WriteClear(BinaryWriter w, ClearProfileCommand c) => w.Write(c.LastingId);
 
@@ -188,7 +188,7 @@ static class BodyShaperNetwork
             if (count < 0 || count > MaxProfiles) throw new InvalidDataException($"{count} profiles");
             var profiles = new Dictionary<ulong, BodyProfile>(count);
             for (int i = 0; i < count; i++)
-                profiles[reader.ReadUInt64()] = BodyProfile.Read(reader, BodyProfile.WireVersion);
+                profiles[reader.ReadUInt64()] = BodyProfile.Read(reader, BodyProfile.ZoneCount);
             return new ShaperProfiles(profiles, revision);
         }
     }

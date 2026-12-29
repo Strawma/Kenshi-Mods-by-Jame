@@ -4,46 +4,52 @@ using Meitou.Data.Fcs;
 namespace BodySliders;
 
 /// <summary>
-/// How a stat-driven muscle channel (definition normal blend or strength bone bulk) is resolved for a character.
+/// How a stat- or hunger-driven body-build channel (muscle definition, muscle bulk, or starvation) is resolved for a character.
 /// </summary>
 public enum MuscleMode : byte
 {
     /// <summary>
-    /// Normal Kenshi behavior: driven by the character's skills and attributes.
+    /// Normal Kenshi behavior: driven by the character's skills, attributes, or hunger.
     /// </summary>
     FromSkills = 0,
 
     /// <summary>
-    /// Skill-driven gains turned off completely (0% definition or neutral 0.0 muscle bulk).
+    /// Turned off completely (0% definition, neutral 0.0 muscle bulk, or 0% starvation).
     /// </summary>
     Off = 1,
 
     /// <summary>
-    /// Locked at a fixed 0..100% value regardless of skills and attributes.
+    /// Locked at a fixed 0..100% value regardless of skills, attributes, or hunger.
     /// </summary>
     Custom = 2,
 }
 
 /// <summary>
-/// Per-character muscle definition and muscle bulk overrides read from a look record.
+/// Per-character muscle definition, muscle bulk, and starvation overrides read from a look record.
 /// </summary>
 public readonly record struct MuscleSettings(
     MuscleMode DefinitionMode,
     int DefinitionPct,
     MuscleMode BulkMode,
-    int BulkPct)
+    int BulkPct,
+    MuscleMode StarvationMode = MuscleMode.FromSkills,
+    int StarvationPct = MuscleOverride.DefaultCustomPct)
 {
     public static readonly MuscleSettings Default = new(
+        MuscleMode.FromSkills,
+        MuscleOverride.DefaultCustomPct,
         MuscleMode.FromSkills,
         MuscleOverride.DefaultCustomPct,
         MuscleMode.FromSkills,
         MuscleOverride.DefaultCustomPct);
 
     public bool HasAnyOverride =>
-        DefinitionMode != MuscleMode.FromSkills || BulkMode != MuscleMode.FromSkills;
+        DefinitionMode != MuscleMode.FromSkills ||
+        BulkMode != MuscleMode.FromSkills ||
+        StarvationMode != MuscleMode.FromSkills;
 
     /// <summary>
-    /// Applies these overrides to a character's stat-driven <see cref="BodyBuild"/>, leaving starvation intact.
+    /// Applies these overrides to a character's stat- and hunger-driven <see cref="BodyBuild"/>.
     /// </summary>
     public BodyBuild Apply(in BodyBuild live)
     {
@@ -73,14 +79,33 @@ public readonly record struct MuscleSettings(
                 break;
         }
 
-        return new BodyBuild(muscle, definition, live.Starvation, shapeMuscle, live.ShapeStarvation);
+        float starvation;
+        float shapeStarvation;
+        switch (StarvationMode)
+        {
+            case MuscleMode.Off:
+                starvation = 0f;
+                shapeStarvation = 0f;
+                break;
+            case MuscleMode.Custom:
+                float locked = Math.Clamp(StarvationPct, MuscleOverride.MinPct, MuscleOverride.MaxPct) * 0.01f;
+                starvation = locked;
+                shapeStarvation = locked;
+                break;
+            default:
+                starvation = live.Starvation;
+                shapeStarvation = live.ShapeStarvation;
+                break;
+        }
+
+        return new BodyBuild(muscle, definition, starvation, shapeMuscle, shapeStarvation);
     }
 
-    public static string FormatMode(MuscleMode mode, int pct) => mode switch
+    public static string FormatMode(MuscleMode mode, int pct, string defaultLabel = "skills") => mode switch
     {
         MuscleMode.Off => "off",
         MuscleMode.Custom => $"custom:{Math.Clamp(pct, MuscleOverride.MinPct, MuscleOverride.MaxPct)}",
-        _ => "skills",
+        _ => defaultLabel,
     };
 
     public string FormatSummary(in BodyBuild? live)
@@ -94,15 +119,18 @@ public readonly record struct MuscleSettings(
             string bulkPart = BulkMode == MuscleMode.FromSkills
                 ? $"bulk=skills({eff.ShapeMuscle:0.00})"
                 : $"bulk={FormatMode(BulkMode, BulkPct)}({eff.ShapeMuscle:0.00},raw={b.ShapeMuscle:0.00})";
-            return $"{defPart} {bulkPart}";
+            string starvPart = StarvationMode == MuscleMode.FromSkills
+                ? $"starv=hunger({eff.ShapeStarvation:0.00})"
+                : $"starv={FormatMode(StarvationMode, StarvationPct, "hunger")}({eff.ShapeStarvation:0.00},raw={b.ShapeStarvation:0.00})";
+            return $"{defPart} {bulkPart} {starvPart}";
         }
 
-        return $"def={FormatMode(DefinitionMode, DefinitionPct)} bulk={FormatMode(BulkMode, BulkPct)}";
+        return $"def={FormatMode(DefinitionMode, DefinitionPct)} bulk={FormatMode(BulkMode, BulkPct)} starv={FormatMode(StarvationMode, StarvationPct, "hunger")}";
     }
 }
 
 /// <summary>
-/// Reads and applies per-character muscle definition and muscle bulk overrides stored on a character's look record.
+/// Reads and applies per-character muscle definition, muscle bulk, and starvation overrides stored on a character's look record.
 /// Hot-path methods are allocation-free and thread-safe for concurrent reads during character rendering.
 /// </summary>
 public static class MuscleOverride
@@ -111,8 +139,11 @@ public static class MuscleOverride
     public const string KeyDefinitionPct = "muscle_def";
     public const string KeyBulkMode = "muscle_bulk_mode";
     public const string KeyBulkPct = "muscle_bulk";
+    public const string KeyStarvationMode = "starvation_mode";
+    public const string KeyStarvationPct = "starvation";
 
     public const string ModeSkills = "skills";
+    public const string ModeHunger = "hunger";
     public const string ModeOff = "off";
     public const string ModeCustom = "custom";
 
@@ -124,6 +155,8 @@ public static class MuscleOverride
     static readonly string s_defPctKey = ModLooks.KeyOf(BodySlidersMod.ModId, KeyDefinitionPct);
     static readonly string s_bulkModeKey = ModLooks.KeyOf(BodySlidersMod.ModId, KeyBulkMode);
     static readonly string s_bulkPctKey = ModLooks.KeyOf(BodySlidersMod.ModId, KeyBulkPct);
+    static readonly string s_starvModeKey = ModLooks.KeyOf(BodySlidersMod.ModId, KeyStarvationMode);
+    static readonly string s_starvPctKey = ModLooks.KeyOf(BodySlidersMod.ModId, KeyStarvationPct);
 
     public static FcsRecord? LookRecordOf(CharacterAppearance? look) =>
         look?.Loadout?.Appearance.Record ?? look?.Body?.Record;
@@ -146,9 +179,11 @@ public static class MuscleOverride
 
         record.Strings.TryGetValue(s_defModeKey, out var rawDefMode);
         record.Strings.TryGetValue(s_bulkModeKey, out var rawBulkMode);
+        record.Strings.TryGetValue(s_starvModeKey, out var rawStarvMode);
 
         var defMode = ParseMode(rawDefMode);
         var bulkMode = ParseMode(rawBulkMode);
+        var starvMode = ParseMode(rawStarvMode);
 
         int defPct = record.Ints.TryGetValue(s_defPctKey, out int d)
             ? Math.Clamp(d, MinPct, MaxPct)
@@ -156,8 +191,11 @@ public static class MuscleOverride
         int bulkPct = record.Ints.TryGetValue(s_bulkPctKey, out int b)
             ? Math.Clamp(b, MinPct, MaxPct)
             : DefaultCustomPct;
+        int starvPct = record.Ints.TryGetValue(s_starvPctKey, out int s)
+            ? Math.Clamp(s, MinPct, MaxPct)
+            : DefaultCustomPct;
 
-        return new MuscleSettings(defMode, defPct, bulkMode, bulkPct);
+        return new MuscleSettings(defMode, defPct, bulkMode, bulkPct, starvMode, starvPct);
     }
 
     public static MuscleSettings ReadFromLook(CharacterAppearance? look) =>
@@ -165,7 +203,7 @@ public static class MuscleOverride
 
     /// <summary>
     /// Fast, allocation-free override check for a character's <see cref="BodyBuild"/>.
-    /// Returns true and writes <paramref name="overridden"/> when at least one muscle override is active on <paramref name="look"/>.
+    /// Returns true and writes <paramref name="overridden"/> when at least one muscle or starvation override is active on <paramref name="look"/>.
     /// </summary>
     public static bool TryApply(CharacterAppearance? look, in BodyBuild live, out BodyBuild overridden)
     {
@@ -184,10 +222,12 @@ public static class MuscleOverride
 
         record.Strings.TryGetValue(s_defModeKey, out var rawDefMode);
         record.Strings.TryGetValue(s_bulkModeKey, out var rawBulkMode);
+        record.Strings.TryGetValue(s_starvModeKey, out var rawStarvMode);
 
         var defMode = ParseMode(rawDefMode);
         var bulkMode = ParseMode(rawBulkMode);
-        if (defMode == MuscleMode.FromSkills && bulkMode == MuscleMode.FromSkills)
+        var starvMode = ParseMode(rawStarvMode);
+        if (defMode == MuscleMode.FromSkills && bulkMode == MuscleMode.FromSkills && starvMode == MuscleMode.FromSkills)
         {
             overridden = live;
             return false;
@@ -199,8 +239,11 @@ public static class MuscleOverride
         int bulkPct = bulkMode == MuscleMode.Custom && record.Ints.TryGetValue(s_bulkPctKey, out int b)
             ? Math.Clamp(b, MinPct, MaxPct)
             : DefaultCustomPct;
+        int starvPct = starvMode == MuscleMode.Custom && record.Ints.TryGetValue(s_starvPctKey, out int s)
+            ? Math.Clamp(s, MinPct, MaxPct)
+            : DefaultCustomPct;
 
-        overridden = new MuscleSettings(defMode, defPct, bulkMode, bulkPct).Apply(in live);
+        overridden = new MuscleSettings(defMode, defPct, bulkMode, bulkPct, starvMode, starvPct).Apply(in live);
         return true;
     }
 

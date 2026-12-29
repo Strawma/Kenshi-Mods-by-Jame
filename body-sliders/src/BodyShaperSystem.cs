@@ -23,15 +23,17 @@ public sealed record ShaperProfiles(IReadOnlyDictionary<ulong, BodyProfile> Prof
 sealed class BodyShaperSystem : ITickSystem, IModSaveData, IWorldReady, IStateHashed, ISnapshotSource
 {
     /// <summary>
-    /// Version 1: profiles that may hold a copy of the editor's values (games without live editor shapes). Version 2: profiles that are only
-    /// the in-world panel's layer, drawn on top of the editor's base shape. Same layout.
+    /// Version 1/2: 14-zone profiles (1 = copied editor values, 2 = layer-only).
+    /// Version 3/4: 18-zone profiles adding midsection/upper/rear width and double chin (3 = copied editor values, 4 = layer-only).
     /// </summary>
-    const int CopiedEditorVersion = 1;
-    const int LayerOnlyVersion = 2;
+    const int CopiedEditorVersionV1 = 1;
+    const int LayerOnlyVersionV2 = 2;
+    const int CopiedEditorVersion = 3;
+    const int LayerOnlyVersion = 4;
 
     /// <summary>
-    /// The version of the save last read (the current one in a new game): a version 1 save read on a game with live editor shapes drops
-    /// profiles that only copy the editor's values, which the look now draws itself.
+    /// The version of the save last read (the current one in a new game): a copied-editor save (version 1 or 3) read on a game with live editor
+    /// shapes drops profiles that only copy the editor's values, which the look now draws itself.
     /// </summary>
     int _loadedVersion = LayerOnlyVersion;
 
@@ -209,8 +211,10 @@ sealed class BodyShaperSystem : ITickSystem, IModSaveData, IWorldReady, IStateHa
 
         if (!LiveEditorShapes.Supported) return _saved.TryAdd(lid, fromEditor);
 
-        return _loadedVersion == CopiedEditorVersion && _saved.TryGetValue(lid, out var saved) && saved.Matches(fromEditor)
-            && _saved.Remove(lid);
+        if (_loadedVersion is not (CopiedEditorVersionV1 or CopiedEditorVersion)) return false;
+        if (!_saved.TryGetValue(lid, out var saved)) return false;
+        int cmpCount = _loadedVersion == CopiedEditorVersionV1 ? BodyProfile.LegacyZoneCount : BodyProfile.ZoneCount;
+        return saved.MatchesFirst(fromEditor, cmpCount) && _saved.Remove(lid);
     }
 
     void ApplyToLastingId(World world, ulong lid)
@@ -314,13 +318,14 @@ sealed class BodyShaperSystem : ITickSystem, IModSaveData, IWorldReady, IStateHa
         if (stream.Length < 8) return;
         using var r = new BinaryReader(stream, System.Text.Encoding.UTF8, leaveOpen: true);
         int version = r.ReadInt32();
-        if (version < CopiedEditorVersion || version > LayerOnlyVersion) return;
+        if (version < CopiedEditorVersionV1 || version > LayerOnlyVersion) return;
         _loadedVersion = version;
+        int zoneCount = version <= LayerOnlyVersionV2 ? BodyProfile.LegacyZoneCount : BodyProfile.ZoneCount;
         int count = r.ReadInt32();
         for (int i = 0; i < count; i++)
         {
             ulong lid = r.ReadUInt64();
-            var profile = BodyProfile.Read(r, version);
+            var profile = BodyProfile.Read(r, zoneCount);
             if (!profile.IsNeutral) _saved[lid] = profile;
         }
     }

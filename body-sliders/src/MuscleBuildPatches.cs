@@ -8,9 +8,9 @@ using Meitou.Modding;
 namespace BodySliders;
 
 /// <summary>
-/// Harmony render-path patches that apply per-character muscle definition and muscle bulk overrides from look records.
-/// Keeping the override at draw time leaves the simulation's <c>BodyBuild</c> untouched so switching back to "From Skills" in the
-/// character editor previews the character's true stat-driven muscles immediately, with zero simulation or state-hash impact and
+/// Harmony render-path patches that apply per-character muscle definition, muscle bulk, and starvation overrides from look records.
+/// Keeping the override at draw time leaves the simulation's <c>BodyBuild</c> untouched so switching back to "From Skills" or "From Hunger" in the
+/// character editor previews the character's true stat- and hunger-driven build immediately, with zero simulation or state-hash impact and
 /// automatic multiplayer sync through the replicated look record.
 /// </summary>
 internal static class MuscleBuildPatches

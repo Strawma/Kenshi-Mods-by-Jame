@@ -33,6 +33,7 @@ public sealed class BodySlidersMod : IMod
         BodyShaperSystem.Context = context;
         BodyLayer = context.AddLookBulges();
         LiveEditorShapes.Register(context);
+        BoneShapePatches.Register(context);
         MuscleBuildPatches.Register(context);
 
         context.AddSystem(ModId, _ => new BodyShaperSystem(), SystemAnchor.End);
@@ -52,7 +53,7 @@ public sealed class BodySlidersMod : IMod
             "Alias for 'body' (legacy prototype command name).",
             HandleCommand);
 
-        context.Log("Body Sliders 0.6.0 loaded.");
+        context.Log("Body Sliders 0.7.0 loaded.");
     }
 
     static string HandleCommand(ConsoleCommandContext cmd)
@@ -132,7 +133,11 @@ public sealed class BodySlidersMod : IMod
                     cmd.Enqueue(new SetProfileCommand(s.LastingId, next) { Tick = cmd.Tick + 1 });
                     queued++;
                 }
-                return $"Queued {info.Label}={val} on {queued} character(s).";
+                string note = info.Zone is BodyZone.MidWidth or BodyZone.UpperWidth or BodyZone.Hips
+                    or BodyZone.Thighs or BodyZone.Calves or BodyZone.UpperArms or BodyZone.Forearms or BodyZone.HandsFeet
+                    ? " (note: bone-scaled zone; use the character editor to apply it visually)"
+                    : "";
+                return $"Queued {info.Label}={val} on {queued} character(s).{note}";
             }
 
             case "add":

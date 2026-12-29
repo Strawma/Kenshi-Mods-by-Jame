@@ -64,11 +64,17 @@ msgstr "宽肩、粗臂，胸部和躯干中部厚重。"
 msgid "Midsection"
 msgstr "躯干中部"
 
+msgid "Midsection Width"
+msgstr "躯干中部宽度"
+
 msgid "Lower Midsection"
 msgstr "躯干下部"
 
 msgid "Upper Midsection"
 msgstr "躯干上部"
+
+msgid "Upper Torso Width"
+msgstr "躯干上部宽度"
 
 msgid "Chest / Bust"
 msgstr "胸部"
@@ -78,6 +84,9 @@ msgstr "肩部"
 
 msgid "Rear / Seat"
 msgstr "臀部"
+
+msgid "Rear / Seat Width"
+msgstr "臀部宽度"
 
 msgid "Waist / Hips"
 msgstr "腰部 / 髋部"
@@ -97,17 +106,20 @@ msgstr "前臂"
 msgid "Neck"
 msgstr "颈部"
 
+msgid "Double Chin"
+msgstr "双下巴"
+
 msgid "Jaw / Cheeks"
 msgstr "下颌 / 脸颊"
 
 msgid "Hands & Feet"
 msgstr "手脚"
 
-msgid "Muscle Overrides"
-msgstr "肌肉覆盖"
+msgid "Muscle & Starvation"
+msgstr "肌肉与饥饿"
 
-msgid "Override how skills and strength change muscle lines and bulk."
-msgstr "覆盖技能和力量对肌肉线条与肌肉体格的影响。"
+msgid "Override how skills, strength, and hunger change body build."
+msgstr "覆盖技能、力量和饥饿对体格的影响。"
 
 msgid "Muscle Definition"
 msgstr "肌肉线条"
@@ -147,3 +159,21 @@ msgstr "完全关闭由技能带来的肌肉体格增长（中性体格）。"
 
 msgid "Locks muscle bulk at the slider value below, regardless of skills."
 msgstr "将肌肉体格锁定为下方滑块的数值，不受技能影响。"
+
+msgid "Starvation"
+msgstr "饥饿消瘦"
+
+msgid "Starvation Level"
+msgstr "消瘦程度"
+
+msgid "From Hunger"
+msgstr "跟随饥饿"
+
+msgid "Normal Kenshi behavior: makes the body thinner and more gaunt when starving."
+msgstr "遵循剑士原版机制：饥饿时使身体变得更瘦削枯槁。"
+
+msgid "Ignores starvation completely so hunger never makes the character look thin or gaunt."
+msgstr "完全忽略饥饿状态，使饥饿永远不会让角色显得瘦削枯槁。"
+
+msgid "Locks the starvation look at the slider value below, regardless of hunger."
+msgstr "将饥饿消瘦外观锁定为下方滑块的数值，不受饥饿影响。"

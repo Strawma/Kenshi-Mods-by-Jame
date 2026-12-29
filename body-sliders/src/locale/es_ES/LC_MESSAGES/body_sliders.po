@@ -64,11 +64,17 @@ msgstr "Hombros anchos, brazos gruesos, pecho y torso medio pesados."
 msgid "Midsection"
 msgstr "Torso medio"
 
+msgid "Midsection Width"
+msgstr "Anchura del torso medio"
+
 msgid "Lower Midsection"
 msgstr "Torso bajo"
 
 msgid "Upper Midsection"
 msgstr "Torso alto"
+
+msgid "Upper Torso Width"
+msgstr "Anchura del torso alto"
 
 msgid "Chest / Bust"
 msgstr "Pecho / busto"
@@ -78,6 +84,9 @@ msgstr "Hombros"
 
 msgid "Rear / Seat"
 msgstr "Glúteos"
+
+msgid "Rear / Seat Width"
+msgstr "Anchura de glúteos"
 
 msgid "Waist / Hips"
 msgstr "Cintura / caderas"
@@ -97,17 +106,20 @@ msgstr "Antebrazos"
 msgid "Neck"
 msgstr "Cuello"
 
+msgid "Double Chin"
+msgstr "Papada"
+
 msgid "Jaw / Cheeks"
 msgstr "Mandíbula / mejillas"
 
 msgid "Hands & Feet"
 msgstr "Manos y pies"
 
-msgid "Muscle Overrides"
-msgstr "Anulación muscular"
+msgid "Muscle & Starvation"
+msgstr "Músculos y hambre"
 
-msgid "Override how skills and strength change muscle lines and bulk."
-msgstr "Anula cómo las habilidades y la fuerza cambian la definición y el volumen muscular."
+msgid "Override how skills, strength, and hunger change body build."
+msgstr "Anula cómo las habilidades, la fuerza y el hambre cambian la complexión."
 
 msgid "Muscle Definition"
 msgstr "Definición muscular"
@@ -147,3 +159,21 @@ msgstr "Desactiva por completo el volumen muscular basado en habilidades (comple
 
 msgid "Locks muscle bulk at the slider value below, regardless of skills."
 msgstr "Fija el volumen muscular al valor del control de abajo, sin importar las habilidades."
+
+msgid "Starvation"
+msgstr "Inanición"
+
+msgid "Starvation Level"
+msgstr "Nivel de inanición"
+
+msgid "From Hunger"
+msgstr "Según el hambre"
+
+msgid "Normal Kenshi behavior: makes the body thinner and more gaunt when starving."
+msgstr "Comportamiento normal de Kenshi: vuelve el cuerpo más delgado y demacrado al pasar hambre."
+
+msgid "Ignores starvation completely so hunger never makes the character look thin or gaunt."
+msgstr "Ignora el hambre por completo para que la inanición nunca adelgace el aspecto del personaje."
+
+msgid "Locks the starvation look at the slider value below, regardless of hunger."
+msgstr "Fija el aspecto de inanición al valor del control de abajo, sin importar el hambre."
