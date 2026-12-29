@@ -2484,7 +2484,8 @@ public sealed partial class FiefdomSystem
                     break;
                 }
             }
-            long butcherExpiryTicks = (long)(5.0 * World.SecondsPerGameHour / (world.TickSeconds > 0 ? world.TickSeconds : (1.0 / 30.0)));
+            var (clockNow, clockStepSeconds) = EngineHooks.EngineClock(world);
+            long butcherExpiryTicks = (long)(5.0 * World.SecondsPerGameHour / clockStepSeconds);
 
             // Priority 2: dead non-member bodies lying on the ground inside town.
             for (int s = 0; s < table.HighWater; s++)
@@ -2500,7 +2501,7 @@ public sealed partial class FiefdomSystem
                 {
                     if (_butcherRounds.Values.Any(r => r.Target == cid)) continue;
                     if (hasActiveButcher && body.Inventory is { Items.Count: > 0 } ainv
-                        && (body.DiedTick < 0 || world.Tick - body.DiedTick <= butcherExpiryTicks)
+                        && (body.DiedTick < 0 || clockNow - body.DiedTick <= butcherExpiryTicks)
                         && (!_butcherSkip.TryGetValue(cid, out long bsUntil) || bsUntil <= world.Tick))
                     {
                         var rels = _aggro?.Relations;

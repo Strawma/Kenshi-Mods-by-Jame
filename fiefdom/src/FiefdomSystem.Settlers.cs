@@ -293,7 +293,7 @@ public sealed partial class FiefdomSystem
                 Apply(world, surplus);
                 break;
             default:
-                if (ApplyGuard(world, command) || ApplyRunners(world, command) || ApplyJailors(world, command) || ApplySteward(world, command) || ApplyPolicies(world, command) || ApplyTraders(world, command) || ApplyCaravans(world, command) || ApplyPatrols(world, command) || HandleAnimalCommand(world, command) || ApplyPost(world, command) || ApplyLine(world, command) || ApplyOtherCommand(world, command)) break;
+                if (ApplyGuard(world, command) || ApplyRunners(world, command) || ApplyFarmers(world, command) || ApplyJailors(world, command) || ApplySteward(world, command) || ApplyPolicies(world, command) || ApplyTraders(world, command) || ApplyCaravans(world, command) || ApplyPatrols(world, command) || HandleAnimalCommand(world, command) || ApplyPost(world, command) || ApplyLine(world, command) || ApplyOtherCommand(world, command)) break;
                 if (TownCommandTarget(world, command) is not { } target) return;
                 ApplyToTown(world, target.Town, target.State, command, now);
                 break;
@@ -850,6 +850,7 @@ public sealed partial class FiefdomSystem
         EnsureBodyguardTargetLastingIds(world);
         PayOutsideIncome(world);
         StepPosts(world);
+        StepFarmers(world);
         StepMerchants(world);
         StepIncinerators(world);
         StepRunners(world);

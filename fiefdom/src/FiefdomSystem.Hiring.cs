@@ -108,6 +108,7 @@ public sealed partial class FiefdomSystem
         TownRole.Guard => "town guard",
         TownRole.GateGuard => "gate guard",
         TownRole.Porter => "town porter",
+        TownRole.Farmer => "town farmer",
         TownRole.Jailor => "town jailor",
         TownRole.Trader => "caravan trader",
         TownRole.CaravanGuard => "caravan guard",

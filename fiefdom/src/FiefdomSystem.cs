@@ -68,7 +68,7 @@ public sealed partial class FiefdomSystem : ITickSystem, IPausedCommandHandler, 
     /// The save data's format number. Each format adds to the one before and older ones still load; FEATURES.md "How it is built" lists what
     /// each adds.
     /// </summary>
-    internal const int SaveVersion = 48;
+    internal const int SaveVersion = 49;
 
     /// <summary>
     /// How often, in ticks, simulation pruning runs and the view is rebuilt while the Town window is open (or in multiplayer).
@@ -794,6 +794,7 @@ public sealed partial class FiefdomSystem : ITickSystem, IPausedCommandHandler, 
         if (fromSave)
         {
             MigrateLocalizedLineKeys(world);
+            MigrateLegacyFarmPostHolders(world);
             CleanNonGateGuards(world);
             PruneDemolishedGateGuards(world);
             ClearMusterRowsOnLoad(world);
@@ -1062,6 +1063,7 @@ public sealed partial class FiefdomSystem : ITickSystem, IPausedCommandHandler, 
         w.Write(_neverSellBoxes.Count);
         foreach (string ns in _neverSellBoxes) w.Write(ns);
         WriteReleaseAmnesty(w);
+        WriteFarmers(w);
     }
 
     /// <summary>
@@ -1092,6 +1094,7 @@ public sealed partial class FiefdomSystem : ITickSystem, IPausedCommandHandler, 
         _lineSexRules.Clear();
         _pay.Clear();
         _runners.Clear();
+        _farmers.Clear();
         _given.Clear();
         _shareOwed.Clear();
         _sharesToday.Clear();
@@ -1327,6 +1330,8 @@ public sealed partial class FiefdomSystem : ITickSystem, IPausedCommandHandler, 
         }
         if (version >= 48)
             ReadReleaseAmnesty(r);
+        if (version >= 49)
+            ReadFarmers(r);
         _dirty = true;
     }
 
@@ -1559,6 +1564,7 @@ public sealed partial class FiefdomSystem : ITickSystem, IPausedCommandHandler, 
         hasher.Add(_neverSellBoxes.Count + 1429);
         foreach (string ns in _neverSellBoxes) hasher.Add(Rng.StableHash(ns) + 1433);
         HashReleaseAmnesty(ref hasher);
+        HashFarmers(ref hasher);
     }
 
     #endregion

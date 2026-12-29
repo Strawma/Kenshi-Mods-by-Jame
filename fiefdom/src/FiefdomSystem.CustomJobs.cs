@@ -283,6 +283,23 @@ public sealed partial class FiefdomSystem
     }
 
     /// <summary>
+    /// Action verb label for a <see cref="CustomDutyKind.HaulStorage"/> target based on its <see cref="MachineData"/>:
+    /// automatic producers with inputs fill and empty; automatic producers without inputs empty; fuel generators and manual workstations fill;
+    /// storage containers and furnaces haul.
+    /// </summary>
+    internal static string AutomaticDutyVerb(MachineData data)
+    {
+        if (data.IsAutomatic && data.IsProducer)
+            return data.Inputs.Count > 0 ? "Fill & empty" : "Empty";
+        if (data.IsFuelGenerator)
+            return "Fill";
+        if (data.IsProductionBuilding && !data.IsAutomatic && !((data.IsStorageBuilding || data.IsFurnace) && data.HasInventory)
+            && (data.Inputs.Count > 0 || data.IsCrafting))
+            return "Fill";
+        return "Haul";
+    }
+
+    /// <summary>
     /// Human-readable label for a custom duty in <paramref name="world"/>. When <paramref name="ownerFaction"/> is non-negative,
     /// <see cref="CustomDutyKind.Bodyguard"/> targets are strictly scoped to that faction to prevent cross-clan leakage in Free Clans.
     /// </summary>
@@ -312,9 +329,8 @@ public sealed partial class FiefdomSystem
             : ProductionSystem.IsNatural(d.Site) && ProductionSystem.NaturalRecord(d.Site) is { } rec
                 ? (_data.Db.Find(rec)?.Name ?? "Resource")
                 : "missing building";
-        if (d.Kind == CustomDutyKind.HaulStorage
-            && world.Machines.Find(d.Site) is { } m && (IsFillableWorkstation(m) || (m.Data.IsAutomatic && m.Data.IsProducer)))
-            return $"Fill: {siteName}";
+        if (d.Kind == CustomDutyKind.HaulStorage && world.Machines.Find(d.Site) is { } m)
+            return $"{AutomaticDutyVerb(m.Data)}: {siteName}";
         return d.Kind switch
         {
             CustomDutyKind.OperateMachine when world.Machines.Find(d.Site) is { Data.Function: MachineData.MineFunction or MachineData.NaturalMineFunction, Yield: > 0f } mm
@@ -432,6 +448,12 @@ public sealed partial class FiefdomSystem
                 else if (p.Kind == PostKind.Furnace) def.Duties.Add(new CustomDuty(CustomDutyKind.Incinerate));
                 else if (p.Kind == PostKind.Cosmetic) def.Duties.Add(new CustomDuty(CustomDutyKind.StandPost, postSite));
                 else if (p.Kind == PostKind.Offer) def.Duties.Add(new CustomDuty(CustomDutyKind.ModOffer, postSite, p.Offer));
+                return;
+            }
+            foreach (var (farmSite, _) in TownFarmSites(world, town.Number))
+            {
+                if (farmSite.Id != postSite) continue;
+                def.Duties.Add(new CustomDuty(CustomDutyKind.OperateMachine, postSite));
                 return;
             }
             return;
@@ -960,12 +982,18 @@ public sealed partial class FiefdomSystem
                                 : d.Site;
                             if (!string.Equals(opSite, d.Site, StringComparison.Ordinal))
                                 def.Duties[di] = d = d with { Site = opSite };
-                            if (PostAt(world, town.Number, opSite) is not null
+                            if ((PostAt(world, town.Number, opSite) is not null || IsTownFarmSite(world, town.Number, opSite))
                                 && world.Machines.Find(opSite) is { } om
-                                && IsAssignableWorkMachine(om.Data))
+                                && IsOperableMachine(om.Data))
                             {
                                 AddWantedUnique(new GivenJob(TaskType.OperateMachinery, opSite), TaskType.OperateMachinery);
-                                if (om.Data.Function is MachineData.MineFunction or MachineData.NaturalMineFunction
+                                if (om.Data.Farm is not null)
+                                {
+                                    AddWantedUnique(new GivenJob(TaskType.OperateStorage, opSite), TaskType.OperateStorage);
+                                    if (om.Data.Output is { Item.Length: > 0 } farmOut)
+                                        AppendTownStockStorageForOutput(world, town, farmOut.Item);
+                                }
+                                else if (om.Data.Function is MachineData.MineFunction or MachineData.NaturalMineFunction
                                     && om.Data.Output is { Item.Length: > 0 } omOut)
                                 {
                                     AppendTownStockStorageForOutput(world, town, omOut.Item);
@@ -981,10 +1009,12 @@ public sealed partial class FiefdomSystem
                             if (world.Buildings.Find(d.Site) is { Complete: true, Destroyed: false })
                             {
                                 var hm = world.Machines.Find(d.Site);
-                                if (hm is null || !hm.Data.IsAutomatic || IsFillableWorkstation(hm))
-                                    AddWantedUnique(new GivenJob(TaskType.OperateStorage, d.Site), TaskType.OperateStorage);
-                                if (hm is { Data: { IsAutomatic: true, IsProducer: true } })
+                                var (addAutoOut, addStorageOrFill) = ClassifyHaulStorageDuty(hm?.Data, hm?.Storage is not null, hm?.Inputs.Length ?? 0);
+                                // Empty full/ready automatic producers before topping up inputs so halted 5/5 machines resume immediately.
+                                if (addAutoOut)
                                     AddWantedUnique(new GivenJob(TaskType.OperateAutomaticMachinery, d.Site), TaskType.OperateAutomaticMachinery);
+                                if (addStorageOrFill)
+                                    AddWantedUnique(new GivenJob(TaskType.OperateStorage, d.Site), TaskType.OperateStorage);
                             }
                             break;
                         case CustomDutyKind.StandPost:
@@ -1008,7 +1038,7 @@ public sealed partial class FiefdomSystem
                             AppendTownMining(world, town, id, townMinePicks, townMines);
                             break;
                         case CustomDutyKind.TownFarming:
-                            AppendTownFarming(town, id, townFarms, townFarmers);
+                            AppendTownFarming(world, town, id, townFarms, townFarmers, appendCropStorage: true);
                             break;
                         case CustomDutyKind.Rest:
                             AddWantedUnique(new GivenJob((TaskType)RestRow, ""), (TaskType)RestRow);
@@ -1132,45 +1162,72 @@ public sealed partial class FiefdomSystem
     }
 
     /// <summary>
-    /// Dynamically adds <see cref="TaskType.OperateStorage"/> (fill inputs) for every completed automatic or manual workstation with inputs in
-    /// <paramref name="town"/>, followed by <see cref="TaskType.OperateAutomaticMachinery"/> (empty outputs) for every completed automatic producer.
+    /// Classifies which engine jobs a <see cref="CustomDutyKind.HaulStorage"/> duty targeting a single site should queue:
+    /// automatic producers get <see cref="TaskType.OperateAutomaticMachinery"/> (empty output), and storage containers, furnaces,
+    /// fuel generators, automatic machines with inputs, and manual fillable workstations get <see cref="TaskType.OperateStorage"/>.
+    /// </summary>
+    internal static (bool AddAutoOutput, bool AddOperateStorage) ClassifyHaulStorageDuty(MachineData? data, bool hasStorage, int inputCount)
+    {
+        if (data is null) return (false, true);
+        bool addAutoOut = data.IsAutomatic && data.IsProducer;
+        bool isStorageOrFurnace = (data.IsStorageBuilding || data.IsFurnace) && hasStorage;
+        bool isFillable = (inputCount > 0 || data.IsCrafting)
+            && (data.IsHauledAutomatic || (data.IsProductionBuilding && !data.IsAutomatic && !isStorageOrFurnace));
+        bool addStorageOrFill = isStorageOrFurnace || !data.IsAutomatic || isFillable;
+        return (addAutoOut, addStorageOrFill);
+    }
+
+    /// <summary>
+    /// Classifies how a completed town machine participates in <see cref="AppendTownFillWorkstations"/>:
+    /// automatic producers empty outputs first, automatic machines with inputs fill second (they have no dedicated manual operator),
+    /// and manual fillable workstations fill third.
+    /// </summary>
+    internal static (bool EmptyAutomaticOutput, bool FillAutomaticInput, bool FillManualInput) ClassifyWorkstationService(MachineData data, int inputCount)
+    {
+        bool emptyAuto = data.IsAutomatic && data.IsProducer;
+        bool fillAuto = data.IsHauledAutomatic && (inputCount > 0 || data.IsCrafting);
+        bool fillManual = !data.IsAutomatic && data.IsProductionBuilding
+            && !((data.IsStorageBuilding || data.IsFurnace) && data.HasInventory)
+            && (inputCount > 0 || data.IsCrafting);
+        return (emptyAuto, fillAuto, fillManual);
+    }
+
+    /// <summary>
+    /// Dynamically adds automatic-machine output emptying (<see cref="TaskType.OperateAutomaticMachinery"/>) first, then input filling
+    /// (<see cref="TaskType.OperateStorage"/>) for automatic machines with inputs (Auto-Looms, Bread Ovens, Refineries III/IV, Grain Silos,
+    /// Fuel Generators, Campfires), followed by input filling for manual workstations in <paramref name="town"/>.
     /// </summary>
     void AppendTownFillWorkstations(World world, PlayerTown town, int workerOffset = 0)
     {
-        var fillSites = new List<string>();
         var autoOutSites = new List<string>();
+        var autoFillSites = new List<string>();
+        var manualFillSites = new List<string>();
         foreach (var (m, site) in GetWorldIndex(world).ForTown(town.Number).CompleteMachines)
         {
             if (!CanQueueAutoHaulOn(m, site)) continue;
-            if (IsFillableWorkstation(m))
-                fillSites.Add(site.Id);
-            if (m.Data.IsAutomatic && m.Data.IsProducer)
-                autoOutSites.Add(site.Id);
+            var (emptyAuto, fillAuto, fillManual) = ClassifyWorkstationService(m.Data, m.Inputs.Length);
+            if (emptyAuto) autoOutSites.Add(site.Id);
+            if (fillAuto) autoFillSites.Add(site.Id);
+            else if (fillManual) manualFillSites.Add(site.Id);
         }
-        fillSites.Sort(StringComparer.Ordinal);
-        autoOutSites.Sort(StringComparer.Ordinal);
-        int fn = fillSites.Count;
-        if (fn > 0)
+
+        void AppendRotated(List<string> sites, TaskType taskType)
         {
-            int foff = workerOffset > 0 ? workerOffset % fn : 0;
-            for (int i = 0; i < fn; i++)
+            int n = sites.Count;
+            if (n == 0) return;
+            sites.Sort(StringComparer.Ordinal);
+            int off = workerOffset > 0 ? workerOffset % n : 0;
+            for (int i = 0; i < n; i++)
             {
-                string siteId = fillSites[(foff + i) % fn];
+                string siteId = sites[(off + i) % n];
                 _autoHauledSites.Add(siteId);
-                AddWantedUnique(new GivenJob(TaskType.OperateStorage, siteId), TaskType.OperateStorage);
+                AddWantedUnique(new GivenJob(taskType, siteId), taskType);
             }
         }
-        int an = autoOutSites.Count;
-        if (an > 0)
-        {
-            int aoff = workerOffset > 0 ? workerOffset % an : 0;
-            for (int i = 0; i < an; i++)
-            {
-                string siteId = autoOutSites[(aoff + i) % an];
-                _autoHauledSites.Add(siteId);
-                AddWantedUnique(new GivenJob(TaskType.OperateAutomaticMachinery, siteId), TaskType.OperateAutomaticMachinery);
-            }
-        }
+
+        AppendRotated(autoOutSites, TaskType.OperateAutomaticMachinery);
+        AppendRotated(autoFillSites, TaskType.OperateStorage);
+        AppendRotated(manualFillSites, TaskType.OperateStorage);
     }
 
     /// <summary>
@@ -1419,21 +1476,26 @@ public sealed partial class FiefdomSystem
         }
     }
 
+    bool IsTownFarmSite(World world, int townNumber, string siteId)
+    {
+        foreach (var (site, _) in TownFarmSites(world, townNumber))
+            if (string.Equals(site.Id, siteId, StringComparison.Ordinal)) return true;
+        return false;
+    }
+
     /// <summary>
-    /// Collects all completed farm plots (outdoor crop farms and indoor hydroponics) per town and assigns every <see cref="CustomDutyKind.TownFarming"/>
-    /// holder a stable rank across all holders of that duty in their town (zero allocations when unused, zero MoveJob thrashing when one farmer eats or rests).
+    /// Collects all completed farm plots (outdoor crop farms, indoor hydroponics, and City Property public farms) per town and assigns every
+    /// built-in <see cref="TownRole.Farmer"/> and <see cref="CustomDutyKind.TownFarming"/> holder a stable, sorted rank across all farmers in
+    /// their town (zero allocations when unused, zero MoveJob thrashing when one farmer eats or rests).
     /// </summary>
     (Dictionary<int, List<string>>? FarmsByTown, Dictionary<int, List<ulong>>? FarmersByTown) PlanTownFarming(World world, CharacterTable table, double now)
     {
         Dictionary<int, List<string>>? farmsByTown = null;
         Dictionary<int, List<ulong>>? farmersByTown = null;
 
-        foreach (var (id, jobId) in _customJobHolders)
+        void RegisterFarmer(ulong id, string townKey)
         {
-            if (!_customJobs.TryGetValue(jobId, out var def) || !_residents.TryGetValue(id, out var res)) continue;
-            if (!def.Duties.Any(static d => d.Kind == CustomDutyKind.TownFarming)) continue;
-            if (FindTown(world, res.Town) is not { } town) continue;
-
+            if (FindTown(world, townKey) is not { } town) return;
             farmersByTown ??= new Dictionary<int, List<ulong>>();
             if (!farmersByTown.TryGetValue(town.Number, out var flist)) farmersByTown[town.Number] = flist = [];
             flist.Add(id);
@@ -1442,24 +1504,40 @@ public sealed partial class FiefdomSystem
             if (!farmsByTown.ContainsKey(town.Number))
             {
                 var sites = new List<string>();
-                foreach (var post in PostsOf(world, town.Number))
-                {
-                    if (post.Kind != PostKind.Machine) continue;
-                    if (world.Machines.Find(post.Site.Id) is not { Data.Farm: not null }) continue;
-                    sites.Add(post.Site.Id);
-                }
-                sites.Sort(StringComparer.Ordinal);
+                foreach (var (site, _) in TownFarmSites(world, town.Number))
+                    sites.Add(site.Id);
                 farmsByTown[town.Number] = sites;
             }
+        }
+
+        foreach (var (id, finfo) in _farmers)
+        {
+            if (_residents.TryGetValue(id, out var fres) && fres.Town == finfo.Town)
+                RegisterFarmer(id, finfo.Town);
+        }
+
+        foreach (var (id, jobId) in _customJobHolders)
+        {
+            if (!_customJobs.TryGetValue(jobId, out var def) || !_residents.TryGetValue(id, out var res)) continue;
+            if (!def.Duties.Any(static d => d.Kind == CustomDutyKind.TownFarming)) continue;
+            RegisterFarmer(id, res.Town);
+        }
+
+        if (farmersByTown is not null)
+        {
+            foreach (var list in farmersByTown.Values)
+                if (list.Count > 1) list.Sort();
         }
         return (farmsByTown, farmersByTown);
     }
 
     /// <summary>
     /// Appends every completed farm plot in <paramref name="town"/> in a stable, per-worker rotated order so farmers naturally distribute
-    /// across plots and fall through automatically to any plot that needs watering or harvesting.
+    /// across plots, fill water inputs, fall through automatically to any plot that needs watering or harvesting, and (when requested) haul
+    /// harvested crops into matching Town Stock containers.
     /// </summary>
-    void AppendTownFarming(PlayerTown town, ulong workerId, Dictionary<int, List<string>>? farmsByTown, Dictionary<int, List<ulong>>? farmersByTown)
+    void AppendTownFarming(World world, PlayerTown town, ulong workerId, Dictionary<int, List<string>>? farmsByTown, Dictionary<int, List<ulong>>? farmersByTown,
+        bool appendCropStorage = false)
     {
         if (farmsByTown is null || !farmsByTown.TryGetValue(town.Number, out var farms) || farms.Count == 0) return;
         int offset = 0;
@@ -1468,16 +1546,21 @@ public sealed partial class FiefdomSystem
             int idx = farmers.IndexOf(workerId);
             if (idx > 0) offset = idx % farms.Count;
         }
+        HashSet<string>? farmOutputs = null;
         for (int i = 0; i < farms.Count; i++)
         {
             string siteId = farms[(offset + i) % farms.Count];
             AddWantedUnique(new GivenJob(TaskType.OperateMachinery, siteId), TaskType.OperateMachinery);
+            if (appendCropStorage && world.Machines.Find(siteId)?.Data.Output is { Item.Length: > 0 } fout)
+                (farmOutputs ??= new(StringComparer.Ordinal)).Add(fout.Item);
         }
         for (int i = 0; i < farms.Count; i++)
         {
             string siteId = farms[(offset + i) % farms.Count];
             AddWantedUnique(new GivenJob(TaskType.OperateStorage, siteId), TaskType.OperateStorage);
         }
+        if (farmOutputs is { Count: > 0 })
+            AppendTownStockStorageForOutputs(world, town, farmOutputs);
     }
 
     #region Rest custom duty & lowest-priority idle life
@@ -2328,6 +2411,8 @@ public sealed partial class FiefdomSystem
             return OnShiftFor(world, id, CustomJobShiftOf(def, id), now, healthyAndFed: true);
         if (_holders.TryGetValue(id, out var h))
             return OnShiftFor(world, id, h.Shift, now, healthyAndFed: true);
+        if (_farmers.TryGetValue(id, out var f))
+            return OnShiftFor(world, id, f.Shift, now, healthyAndFed: true);
         if (IsGuard(id))
             return GuardOnShift(world, townKey, id);
         return false;
@@ -2725,7 +2810,7 @@ public sealed partial class FiefdomSystem
                         ? (_cityProperties.TryGetValue(def.Town, out var cpEntry)
                             ? (cpEntry.Active && (!TownOf(def.Town).PublicTownJobs
                                 || (!IsCityPropertyHostUnregistered(world, def.Town)
-                                    && (defTown is null || PostAt(world, defTown.Number, d.Site) is null))))
+                                    && (defTown is null || (PostAt(world, defTown.Number, d.Site) is null && !IsTownFarmSite(world, defTown.Number, d.Site))))))
                             : true)
                     : world.Buildings.Find(d.Site) is not { } bsite
                       || bsite.Dismantling

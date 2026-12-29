@@ -39,6 +39,37 @@ public static class EngineHooks
     static readonly Func<Meitou.Simulation.Production.ProductionSystem, Meitou.Data.Gameplay.Construction.IResourceNodes?>? s_getResourceNodes = BindGetResourceNodes();
     static readonly Func<Meitou.Simulation.Production.ProductionSystem, string, BuildSite?>? s_resolveNaturalSite = BindResolveNaturalSite();
     static readonly Func<Meitou.Simulation.Production.ProductionSystem, World, string, string>? s_canonicalSiteId = BindCanonicalSiteId();
+    static readonly Func<World, long>? s_clockTick = BindClockTick();
+
+    static Func<World, long>? BindClockTick()
+    {
+        try
+        {
+            var getter = typeof(World).GetProperty("ClockTick", BindingFlags.Public | BindingFlags.Instance)?.GetGetMethod();
+            if (getter is null || getter.ReturnType != typeof(long)) return null;
+            return (Func<World, long>)Delegate.CreateDelegate(typeof(Func<World, long>), getter);
+        }
+        catch
+        {
+            return null;
+        }
+    }
+
+    /// <summary>
+    /// Returns <c>World.ClockTick</c> and <see cref="WorldSettings.TickSeconds"/> on MeitouClient builds after 0.58.0 (where engine timestamps
+    /// such as <c>DiedTick</c> count in <c>ClockTick</c> steps of the configured tick length), falling back to <see cref="World.Tick"/> and
+    /// <see cref="World.TickSeconds"/> on 0.58.0 and earlier.
+    /// </summary>
+    internal static (long NowTick, double StepSeconds) EngineClock(World world)
+    {
+        if (s_clockTick is not null)
+        {
+            double configured = world.Settings.TickSeconds;
+            return (s_clockTick(world), configured > 0 ? configured : (1.0 / 30.0));
+        }
+        double live = world.TickSeconds;
+        return (world.Tick, live > 0 ? live : (1.0 / 30.0));
+    }
 
     static Func<Meitou.Simulation.Production.ProductionSystem, Meitou.Data.Gameplay.Construction.IResourceNodes?>? BindGetResourceNodes()
     {

@@ -1001,6 +1001,7 @@ public sealed partial class FiefdomSystem
     string? KeepOrPickSlaveMachine(World world, int town, ulong slaveId, string currentSite)
     {
         var posts = PostsOf(world, town);
+        var farms = TownFarmSites(world, town);
         if (currentSite.Length > 0)
         {
             foreach (var post in posts)
@@ -1008,6 +1009,13 @@ public sealed partial class FiefdomSystem
                 if (post.Kind != PostKind.Machine || post.Site.Id != currentSite) continue;
                 if (world.Machines.Find(post.Site.Id) is { Output.Full: true }) break;
                 if (SlaveFits(world, town, posts, post, slaveId)) return currentSite;
+                break;
+            }
+            foreach (var (fsite, fm) in farms)
+            {
+                if (fsite.Id != currentSite) continue;
+                if (fm.Output is { Full: true }) break;
+                if (SlaveFitsFarm(world, town, farms, fsite, fm, slaveId)) return currentSite;
                 break;
             }
         }
@@ -1024,7 +1032,38 @@ public sealed partial class FiefdomSystem
             }
             return post.Site.Id;
         }
+        foreach (var (fsite, fm) in farms)
+        {
+            if (!SlaveFitsFarm(world, town, farms, fsite, fm, slaveId)) continue;
+            if (fm.Output is { Full: true })
+            {
+                fallbackFull ??= fsite.Id;
+                continue;
+            }
+            return fsite.Id;
+        }
         return fallbackFull;
+    }
+
+    bool SlaveFitsFarm(World world, int town, List<(BuildSite Site, Machine Machine)> farms, BuildSite site, Machine m, ulong slaveId)
+    {
+        int onSite = 0;
+        foreach (var (sid, srec) in _slaves)
+            if (sid != slaveId && srec.WorkSite == site.Id) onSite++;
+        if (onSite >= Math.Max(1, m.Data.MaxOperators)) return false;
+        if (FindTownByNumber(world, town) is not { } t || KeyOf(t) is not { } key) return true;
+        int totalPlaces = 0;
+        for (int i = 0; i < farms.Count; i++) totalPlaces += Math.Max(1, farms[i].Machine.Data.MaxOperators);
+        int cap = PlacesLimit(key, FarmerLine + key) is { } lim ? Math.Min(totalPlaces, lim) : totalPlaces;
+        if (cap <= 0) return false;
+        int count = FarmersOnShift(key, Shift.Day);
+        foreach (var (sid, srec) in _slaves)
+        {
+            if (sid == slaveId || srec.Town != key || srec.WorkSite.Length == 0) continue;
+            for (int i = 0; i < farms.Count; i++)
+                if (farms[i].Site.Id == srec.WorkSite) { count++; break; }
+        }
+        return count < cap;
     }
 
     /// <summary>

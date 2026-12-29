@@ -1141,7 +1141,7 @@ public sealed partial class FiefdomSystem
                 {
                     TownRole.Guard or TownRole.GateGuard or TownRole.PatrolLeader or TownRole.RoadGuard => GuardGreetings,
                     TownRole.CustomJob => IsGuardClassCustomHolder(id) ? GuardGreetings : WorkerGreetings,
-                    TownRole.Post or TownRole.Porter or TownRole.Jailor or TownRole.Trader or TownRole.CaravanGuard or TownRole.BeastHandler or TownRole.Steward => WorkerGreetings,
+                    TownRole.Post or TownRole.Porter or TownRole.Farmer or TownRole.Jailor or TownRole.Trader or TownRole.CaravanGuard or TownRole.BeastHandler or TownRole.Steward => WorkerGreetings,
                     TownRole.None => Greetings,
                 }, id, day);
             if (FiefdomApi.DecisionHooks.Length > 0) line = DecideGreeting(world, id, state.Key, line);

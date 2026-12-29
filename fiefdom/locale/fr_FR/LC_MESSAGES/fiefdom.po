@@ -5965,3 +5965,68 @@ msgstr "foyer"
 
 msgid "kept by another mod"
 msgstr "retenu par un autre mod"
+
+msgid "Fill & empty machines (all)"
+msgstr "Remplir et vider les machines (toutes)"
+
+msgid "Farmers"
+msgstr "Fermiers"
+
+msgid "{1} farms (owned & public)"
+msgstr "{1} fermes (propres et publiques)"
+
+msgid "{1} farms in town"
+msgstr "{1} fermes en ville"
+
+msgid "farmer, {1}"
+msgstr "fermier, {1}"
+
+msgid "Waters, tends, and harvests all farms in town and hauls crops to Town stock ({1}c/shift). To dedicate someone to one specific field, create a Custom job."
+msgstr "Arrose, entretient et récolte toutes les fermes de la ville et porte les récoltes au stock de la ville ({1} c/poste). Pour affecter quelqu'un à un seul champ, créez un travail personnalisé."
+
+msgid "Delivers food, tidies loose items, fills and empties automatic machines (Auto-Looms, ovens, refineries, drills, wells, generators), fills workstations, and hauls to storage ({1}c/day)."
+msgstr "Livre la nourriture, range les objets au sol, remplit et vide les machines automatiques (métiers auto, fours, raffineries, foreuses, puits, générateurs), alimente les postes et porte au stockage ({1} c/jour)."
+
+msgid "Assign a Porter on the Work tab (or a custom job with Fill & empty machines) to keep inputs filled and outputs emptied for: {1}."
+msgstr "Affectez un porteur dans l'onglet Travail (ou un travail personnalisé avec Remplir et vider les machines) pour alimenter et vider : {1}."
+
+msgid "Farming at {1}"
+msgstr "Cultive à {1}"
+
+msgid "Hauling water or crops"
+msgstr "Transporte eau ou récoltes"
+
+msgid "Tending town farms"
+msgstr "Entretient les fermes de la ville"
+
+msgid "{1} is now a town farmer ({2})"
+msgstr "{1} est maintenant fermier de la ville ({2})"
+
+msgid "{1} is no longer a town farmer"
+msgstr "{1} n'est plus fermier de la ville"
+
+msgid "{1} is no longer a farmer: the new hours have no place for them"
+msgstr "{1} n'est plus fermier : les nouveaux horaires n'ont plus de place"
+
+msgid "Farmers now keep {1}"
+msgstr "Les fermiers travaillent désormais : {1}"
+
+msgid "{1} is no longer a farmer: the work takes fewer people"
+msgstr "{1} n'est plus fermier : ce travail demande moins de monde"
+
+msgid "{1} was paid and works as a farmer again"
+msgstr "{1} a reçu sa paie et travaille à nouveau comme fermier"
+
+msgid "{1} went unpaid and stopped farming"
+msgstr "{1} n'a pas été payé et a cessé de cultiver"
+
+msgid "town farmer"
+msgstr "fermier de la ville"
+
+msgid "farmer"
+msgstr "fermier"
+
+msgid "{1} automatic machine has no Porter assigned"
+msgid_plural "{1} automatic machines have no Porter assigned"
+msgstr[0] "{1} machine automatique sans porteur affecté"
+msgstr[1] "{1} machines automatiques sans porteur affecté"

@@ -354,13 +354,48 @@ public sealed partial class FiefdomSystem
     }
 
     /// <summary>
-    /// How many porters a town may have: one for every five people at work or on guard, and at least one.
+    /// Whether <paramref name="data"/> is an industrial or utility automatic machine (powered automatic producer, multi-input automatic refinery
+    /// such as a Bread Oven, automated mine/well/drill, rain collector, or fuel generator; excludes 1-input unpowered decorative campfires) that
+    /// counts toward Porter capacity and the "no Porter" town alert.
     /// </summary>
-    int RunnerPlaces(string key) => Math.Max(1, _residents.Count(r => r.Value.Town == key && HasRole(r.Key) && !_runners.ContainsKey(r.Key)) / 5 + 1);
+    internal static bool IsServiceableAutomaticMachine(Meitou.Data.Gameplay.Construction.MachineData data) =>
+        data.IsHauledAutomatic
+        && (data.PowerOutput != 0f
+            || data.Inputs.Count >= 2
+            || data.Function is Meitou.Data.Gameplay.Construction.MachineData.MineFunction
+                or Meitou.Data.Gameplay.Construction.MachineData.RainCollectorFunction
+                or Meitou.Data.Gameplay.Construction.MachineData.GeneratorFunction);
 
-    int EffectiveRunnerPlaces(string key)
+    int CountServiceableAutomaticMachines(World world, int townNumber)
     {
-        int all = RunnerPlaces(key);
+        int count = 0;
+        foreach (var (m, site) in GetWorldIndex(world).ForTown(townNumber).CompleteMachines)
+            if (IsServiceableAutomaticMachine(m.Data) && CanQueueAutoHaulOn(m, site)) count++;
+        return count;
+    }
+
+    bool HasServiceableAutomaticMachines(World world, int townNumber)
+    {
+        foreach (var (m, site) in GetWorldIndex(world).ForTown(townNumber).CompleteMachines)
+            if (IsServiceableAutomaticMachine(m.Data) && CanQueueAutoHaulOn(m, site)) return true;
+        return false;
+    }
+
+    /// <summary>
+    /// How many porters a town may have: one for every five people at work or on guard (at least one), scaled up when the town runs many
+    /// automatic machines so automated outposts are never starved for haulers.
+    /// </summary>
+    int RunnerPlaces(World world, int townNumber, string key)
+    {
+        int byWorkers = Math.Max(1, _residents.Count(r => r.Value.Town == key && HasRole(r.Key) && !_runners.ContainsKey(r.Key)) / 5 + 1);
+        int autoCount = CountServiceableAutomaticMachines(world, townNumber);
+        int byAuto = autoCount > 0 ? (autoCount + 3) / 4 : 0;
+        return Math.Max(byWorkers, byAuto);
+    }
+
+    int EffectiveRunnerPlaces(World world, int townNumber, string key)
+    {
+        int all = RunnerPlaces(world, townNumber, key);
         return PlacesLimit(key, RunnerLine + key) is { } lim ? Math.Min(all, lim) : all;
     }
 
@@ -376,7 +411,7 @@ public sealed partial class FiefdomSystem
                 ulong id = add.Character.IsNone ? FirstEligibleIdle(world, key, add.Line) : ResidentLasting(world, add.Character);
                 if (id == 0 || _residents[id].Town != key || _runners.ContainsKey(id) || (add.Character.IsNone && IsGuard(id))
                     || !EligibleForLine(world, key, add.Line, id)
-                    || _runners.Count(r => r.Value == key) >= EffectiveRunnerPlaces(key)) return true;
+                    || _runners.Count(r => r.Value == key) >= EffectiveRunnerPlaces(world, town.Number, key)) return true;
                 if (RefusesJobForLowWage(world, key, id, isGuard: false, isMerchant: false, automatic: false, out string? runWhy))
                 {
                     if (runWhy is not null) PostFactionMessage(world, town.Owner, runWhy);

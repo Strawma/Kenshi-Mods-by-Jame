@@ -739,11 +739,18 @@ sealed partial class FiefdomUi
             }
             AddTraderSalesHistorySection(into, keys, town, inspW);
         }
-        else if (line.Kind is PostKind.Machine or PostKind.Turret or PostKind.Offer or PostKind.Custom or PostKind.Cosmetic or PostKind.Furnace)
+        else if (line.Kind is PostKind.Machine or PostKind.Turret or PostKind.Offer or PostKind.Custom or PostKind.Cosmetic or PostKind.Furnace or PostKind.Farmer)
         {
             into.Children.Add(MakeShiftRow(keys, line.Hours, inspW));
             if (line.AllPlaces >= 0) into.Children.Add(MakePlacesRow(keys, line, inspW));
             if (line.Kind == PostKind.Furnace) AddIncinerateControls(into, keys, town, inspW);
+            if (line.Kind == PostKind.Farmer)
+            {
+                int farmerShiftWage = town.Economy.EffectiveWorkerWage;
+                AddWrappedLines(into, keys, "insp-farmer-note",
+                    FiefdomText.T($"Waters, tends, and harvests all farms in town and hauls crops to Town stock ({farmerShiftWage}c/shift). To dedicate someone to one specific field, create a Custom job."),
+                    inspW, keys.Note, 0.85f, 17f);
+            }
         }
         else if (line.Kind == PostKind.PatrolLeader)
         {
@@ -788,7 +795,7 @@ sealed partial class FiefdomUi
                 PostKind.Jailor => FiefdomText.T($"Cages hostiles, feeds prisoners, and attempts recruitment on prisoners marked to recruit ({roleDayWage}c/day)."),
                 PostKind.CaravanGuard => FiefdomText.T($"Each walks with their own caravan and rescues its downed ({roleDayWage}c/day). Click a guard's caravan to move them (* = set by hand)."),
                 PostKind.BeastHandler => FiefdomText.T($"Feeds, heals, repairs, trains town animals up to skill {FiefdomSettings.Current.BeastTrainingCap}, and butchers fallen wild animals ({roleDayWage}c/day)."),
-                PostKind.Runner => FiefdomText.T($"Delivers food, tidies loose items (including near gates), fills workstations, and hauls to storage ({roleDayWage}c/day)."),
+                PostKind.Runner => FiefdomText.T($"Delivers food, tidies loose items, fills and empties automatic machines (Auto-Looms, ovens, refineries, drills, wells, generators), fills workstations, and hauls to storage ({roleDayWage}c/day)."),
                 PostKind.RoadGuard => FiefdomText.T($"Each walks the road with their own Road patrol, keeping its hours, and carries its downed home ({roadGuardDayWage}c/day). Click a guard's patrol to move them (* = set by hand)."),
                 _ when line.Key.StartsWith(FiefdomSystem.PackAnimalLine, StringComparison.Ordinal) => "Pack animals wearing a backpack haul extra goods for their own caravan's trader. Click an animal's caravan to move it (* = set by hand).",
                 _ when line.Key.StartsWith(FiefdomSystem.GuardAnimalLine, StringComparison.Ordinal) => "Guard animals patrol and muster with your town guards.",
@@ -845,7 +852,7 @@ sealed partial class FiefdomUi
             for (int j = 0; j < line.Holders.Count; j++)
             {
                 var h = line.Holders[j];
-                bool canSwap = line.Kind is PostKind.Machine or PostKind.Turret or PostKind.Counter or PostKind.Offer or PostKind.Custom or PostKind.Cosmetic or PostKind.Furnace
+                bool canSwap = line.Kind is PostKind.Machine or PostKind.Turret or PostKind.Counter or PostKind.Offer or PostKind.Custom or PostKind.Cosmetic or PostKind.Furnace or PostKind.Farmer
                     && line.Hours == Hours.TwoShifts;
                 bool caravanBtn = line.Kind is PostKind.Trader or PostKind.CaravanGuard or PostKind.PatrolLeader or PostKind.RoadGuard || IsCaravanAnimalLine(line);
                 string groupSuffix = line.Kind switch

@@ -164,7 +164,7 @@ public sealed partial class FiefdomSystem
         if (!string.IsNullOrEmpty(b.InsideOf)) return false;
         if (!world.Fixtures.IsPublic(b.Key)) return false;
         if (_production.Data(b.BuildingId) is not { } mdata) return false;
-        if (!IsAssignableWorkMachine(mdata)) return false;
+        if (!IsOperableMachine(mdata)) return false;
         if (mdata.Function == ObjectRanges.TurretFunction || mdata.Function == ShopCounterFunction || mdata.IsStorage) return false;
         return mdata.Farm is not null || mdata.IsProducer || mdata.IsCrafting;
     }
@@ -601,7 +601,11 @@ public sealed partial class FiefdomSystem
         }
         _cityPropertyRev++;
         InvalidateWorldIndex();
-        if (!cmd.On) PruneCustomJobs(world);
+        if (!cmd.On)
+        {
+            TrimFarmersToPlaces(world, town, key, []);
+            PruneCustomJobs(world);
+        }
         state.Tell(world.GameHours, $"{ActorPrefix(world, cmd)}public town jobs {(cmd.On ? "enabled" : "disabled")}");
         Log($"{town.Name}: public town jobs {(cmd.On ? "enabled" : "disabled")}");
         _dirty = true;

@@ -83,7 +83,10 @@ internal readonly record struct TownHealthMetrics(
     bool OutpostClosedToPublic = false,
     int PrivatePublicBuildings = 0,
     string PrivatePublicBuildingNames = "",
-    bool CanBuyFoodInHostCity = false);
+    bool CanBuyFoodInHostCity = false,
+    int AutomaticMachines = 0,
+    string AutomaticMachineNames = "",
+    int Porters = 0);
 
 public sealed partial class FiefdomSystem
 {
@@ -208,6 +211,16 @@ public sealed partial class FiefdomSystem
                 FiefdomWindow.WorkTab, ""));
         }
 
+        if (m.AutomaticMachines > 0 && m.Porters <= 0)
+        {
+            string summary = FiefdomText.Plural(
+                "{1} automatic machine has no Porter assigned",
+                "{1} automatic machines have no Porter assigned",
+                m.AutomaticMachines, m.AutomaticMachines);
+            string detail = FiefdomText.T($"Assign a Porter on the Work tab (or a custom job with Fill & empty machines) to keep inputs filled and outputs emptied for: {m.AutomaticMachineNames}.");
+            alerts.Add(new TownHealthAlert(HealthSeverity.Warning, summary, detail, FiefdomWindow.WorkTab, ""));
+        }
+
         if (m.ReachFailCount > 0)
         {
             string summary = FiefdomText.Plural(
@@ -302,12 +315,12 @@ public sealed partial class FiefdomSystem
         return records;
     }
 
-    bool AnyTownStockCanStore(string record, List<(Machine Box, Inventory Stock)> boxes)
+    bool AnyTownStockCanStore(string record, List<(Machine Box, Inventory Stock)> boxes, bool resourceStorageOnly = false)
     {
         if (boxes.Count == 0 || _data.Items.Create(record, 1) is not { } sample) return false;
         foreach (var (box, stock) in boxes)
         {
-            if (!box.Data.IsStorage) continue;
+            if (resourceStorageOnly ? !box.Data.IsStorageBuilding : !box.Data.IsStorage) continue;
             if (box.Data.StorageLimit.Count > 0 && !box.Data.StorageLimit.Contains(record)) continue;
             if (box.Data.ItemTypeLimit != FcsRecordType.Item && box.Data.ItemTypeLimit != sample.Type) continue;
             if (stock.HasRoomFor(sample)) return true;
@@ -343,7 +356,7 @@ public sealed partial class FiefdomSystem
 
         if (m.Output is { Full: true } mo)
         {
-            if (!AnyTownStockCanStore(mo.Recipe.Item, stockBoxes))
+            if (!AnyTownStockCanStore(mo.Recipe.Item, stockBoxes, resourceStorageOnly: true))
             {
                 isFullOutput = true;
                 reason = FiefdomText.T("Output full (needs storage)");
@@ -428,17 +441,52 @@ public sealed partial class FiefdomSystem
             if (world.Buildings.Find(h.Site) is { } hSite && ResolveCanonicalParentKey(world, hSite) is { Length: > 0 } parent)
                 activeWorkBuildings.Add(parent);
         }
+        // Count built-in Porters and custom-job machine fillers, plus built-in Farmers and custom-job farmers
+        int porters = 0;
+        foreach (var (_, rt) in _runners) if (rt == state.Key) porters++;
+        bool hasTownFarmers = _farmers.Values.Any(f => f.Town == state.Key);
+        var customHaulMachineSites = new HashSet<string>(StringComparer.Ordinal);
         foreach (var (cid, jid) in _customJobHolders)
         {
             if (!_residents.TryGetValue(cid, out var cr) || cr.Town != state.Key || !_customJobs.TryGetValue(jid, out var def)) continue;
             foreach (var d in def.Duties)
             {
+                if (d.Kind == CustomDutyKind.FillWorkstations) porters++;
+                else if (d.Kind == CustomDutyKind.TownFarming) hasTownFarmers = true;
+                else if (d.Kind == CustomDutyKind.HaulStorage && d.Site.Length > 0) customHaulMachineSites.Add(d.Site);
                 if (d.Kind is CustomDutyKind.OperateMachine or CustomDutyKind.ManTurret && d.Site.Length > 0)
                 {
                     staffedSites.Add(d.Site);
                     if (world.Buildings.Find(d.Site) is { } dSite && ResolveCanonicalParentKey(world, dSite) is { Length: > 0 } parent)
                         activeWorkBuildings.Add(parent);
                 }
+            }
+        }
+        if (hasTownFarmers)
+        {
+            foreach (var (fsite, _) in TownFarmSites(world, town.Number))
+            {
+                staffedSites.Add(fsite.Id);
+                if (ResolveCanonicalParentKey(world, fsite) is { Length: > 0 } parent)
+                    activeWorkBuildings.Add(parent);
+            }
+        }
+        int unstaffedAutoMachines = 0;
+        var unstaffedAutoNames = new List<string>();
+        foreach (var (m, site) in GetWorldIndex(world).ForTown(town.Number).CompleteMachines)
+        {
+            if (!CanQueueAutoHaulOn(m, site) || !m.Data.IsHauledAutomatic) continue;
+            bool servicedByPorterOrCustom = porters > 0 || customHaulMachineSites.Contains(site.Id);
+            if (servicedByPorterOrCustom)
+            {
+                staffedSites.Add(site.Id);
+                if (ResolveCanonicalParentKey(world, site) is { Length: > 0 } parent)
+                    activeWorkBuildings.Add(parent);
+            }
+            else if (IsServiceableAutomaticMachine(m.Data))
+            {
+                unstaffedAutoMachines++;
+                if (unstaffedAutoNames.Count < 3) unstaffedAutoNames.Add(EngineHooks.SiteDisplayName(site));
             }
         }
 
@@ -561,7 +609,10 @@ public sealed partial class FiefdomSystem
             OutpostClosedToPublic: !IsCityProperty(town) && hasAnyShopOrInn && !town.Public,
             PrivatePublicBuildings: privatePublicBuildingIds.Count,
             PrivatePublicBuildingNames: JoinSample(privatePublicBuildingNames, privatePublicBuildingIds.Count),
-            CanBuyFoodInHostCity: IsCityProperty(town) && state.LocalResidentLife && OpenNpcCityFoodShops(world, town).Count > 0);
+            CanBuyFoodInHostCity: IsCityProperty(town) && state.LocalResidentLife && OpenNpcCityFoodShops(world, town).Count > 0,
+            AutomaticMachines: unstaffedAutoMachines,
+            AutomaticMachineNames: JoinSample(unstaffedAutoNames, unstaffedAutoMachines),
+            Porters: porters);
 
         return BuildHealthAlertList(in metrics);
     }
@@ -688,6 +739,18 @@ public sealed partial class FiefdomSystem
                 if (task is (TaskType)RestRow or (TaskType)IdleRestRow)
                     return (ResidentActivityKind.Resting, FiefdomText.T("Resting"));
                 return (ResidentActivityKind.Working, FiefdomText.T("Hauling around town"));
+            }
+            case TownRole.Farmer when _farmers.TryGetValue(id, out var finfo):
+            {
+                if (!OnShiftFor(world, id, finfo.Shift, world.GameHours, healthyAndFed: true))
+                    return (ResidentActivityKind.OffShift, FormatOffShiftActivity(finfo.Shift));
+                if (task == TaskType.OperateMachinery && !string.IsNullOrEmpty(cold.OperateSite))
+                    return (ResidentActivityKind.Working, FiefdomText.T($"Farming at {NameOfSite(world, cold.OperateSite)}"));
+                if (task == TaskType.OperateStorage)
+                    return (ResidentActivityKind.Working, FiefdomText.T("Hauling water or crops"));
+                if (task is (TaskType)RestRow or (TaskType)IdleRestRow)
+                    return (ResidentActivityKind.Resting, FiefdomText.T("Resting"));
+                return (ResidentActivityKind.Working, FiefdomText.T("Tending town farms"));
             }
             case TownRole.Jailor:
             {

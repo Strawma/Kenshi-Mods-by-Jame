@@ -5991,3 +5991,69 @@ msgstr "дом"
 
 msgid "kept by another mod"
 msgstr "удерживается другим модом"
+
+msgid "Fill & empty machines (all)"
+msgstr "Загружать и разгружать машины (все)"
+
+msgid "Farmers"
+msgstr "Фермеры"
+
+msgid "{1} farms (owned & public)"
+msgstr "{1} ферм (свои и общие)"
+
+msgid "{1} farms in town"
+msgstr "{1} ферм в городе"
+
+msgid "farmer, {1}"
+msgstr "фермер, {1}"
+
+msgid "Waters, tends, and harvests all farms in town and hauls crops to Town stock ({1}c/shift). To dedicate someone to one specific field, create a Custom job."
+msgstr "Поливает, ухаживает за всеми фермами в городе, собирает урожай и относит его на городской склад ({1} к/смена). Чтобы закрепить работника за одним полем, создайте особую работу."
+
+msgid "Delivers food, tidies loose items, fills and empties automatic machines (Auto-Looms, ovens, refineries, drills, wells, generators), fills workstations, and hauls to storage ({1}c/day)."
+msgstr "Разносит еду, убирает разбросанные вещи, загружает и разгружает автоматы (автоткацкие станки, печи, переработчики, буры, колодцы, генераторы), снабжает рабочие места и носит на склад ({1} к/день)."
+
+msgid "Assign a Porter on the Work tab (or a custom job with Fill & empty machines) to keep inputs filled and outputs emptied for: {1}."
+msgstr "Назначьте носильщика на вкладке «Работа» (или особую работу с задачей «Загружать и разгружать машины»), чтобы снабжать сырьём и забирать продукцию: {1}."
+
+msgid "Farming at {1}"
+msgstr "Работает на ферме: {1}"
+
+msgid "Hauling water or crops"
+msgstr "Носит воду или урожай"
+
+msgid "Tending town farms"
+msgstr "Ухаживает за фермами города"
+
+msgid "{1} is now a town farmer ({2})"
+msgstr "{1} теперь городской фермер ({2})"
+
+msgid "{1} is no longer a town farmer"
+msgstr "{1} больше не городской фермер"
+
+msgid "{1} is no longer a farmer: the new hours have no place for them"
+msgstr "{1} больше не фермер: в новом расписании нет места"
+
+msgid "Farmers now keep {1}"
+msgstr "Фермеры теперь работают по графику: {1}"
+
+msgid "{1} is no longer a farmer: the work takes fewer people"
+msgstr "{1} больше не фермер: теперь требуется меньше работников"
+
+msgid "{1} was paid and works as a farmer again"
+msgstr "{1} получил жалованье и снова работает фермером"
+
+msgid "{1} went unpaid and stopped farming"
+msgstr "{1} остался без жалованья и прекратил работу на ферме"
+
+msgid "town farmer"
+msgstr "городской фермер"
+
+msgid "farmer"
+msgstr "фермер"
+
+msgid "{1} automatic machine has no Porter assigned"
+msgid_plural "{1} automatic machines have no Porter assigned"
+msgstr[0] "{1} автоматическая машина без носильщика"
+msgstr[1] "{1} автоматические машины без носильщика"
+msgstr[2] "{1} автоматических машин без носильщика"

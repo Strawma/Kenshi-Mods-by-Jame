@@ -64,6 +64,7 @@ public sealed partial class FiefdomSystem
         if (role == TownRole.CustomJob)
             return CustomJobOf(lid) is { } def && OnShift(CustomJobShiftOf(def, lid), world.GameHours);
         if (role == TownRole.Post) return _holders.TryGetValue(lid, out var h) && OnShift(h.Shift, world.GameHours);
+        if (role == TownRole.Farmer) return _farmers.TryGetValue(lid, out var f) && OnShift(f.Shift, world.GameHours);
         return role != TownRole.None;
     }
 

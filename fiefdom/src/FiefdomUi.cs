@@ -1831,7 +1831,7 @@ sealed partial class FiefdomUi : IUiExtension
     {
         PostKind.Counter => 2,
         PostKind.Guard or PostKind.GateGuard or PostKind.Turret or PostKind.PatrolLeader or PostKind.RoadGuard => 3,
-        PostKind.Runner or PostKind.Jailor or PostKind.Trader or PostKind.CaravanGuard or PostKind.BeastHandler => 4,
+        PostKind.Runner or PostKind.Farmer or PostKind.Jailor or PostKind.Trader or PostKind.CaravanGuard or PostKind.BeastHandler => 4,
         PostKind.AnimalRole or PostKind.AnimalOffer => 5,
         PostKind.CustomJob => 6,
         _ => 1,

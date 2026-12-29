@@ -1096,6 +1096,14 @@ public sealed partial class FiefdomSystem
             var d = new CustomDuty(k, p.Site.Id, p.Offer);
             list.Add(new CustomDutyOption(k, p.Site.Id, p.Offer, DutyLabel(world, d)));
         }
+        // Individual farm fields stay selectable inside Custom Jobs so players can still dedicate someone to 1 specific field.
+        foreach (var (farmSite, _) in TownFarmSites(world, town.Number))
+        {
+            string dedup = $"{(int)CustomDutyKind.OperateMachine}|{farmSite.Id}|0";
+            if (!seen.Add(dedup)) continue;
+            var d = new CustomDuty(CustomDutyKind.OperateMachine, farmSite.Id);
+            list.Add(new CustomDutyOption(d.Kind, d.Site, 0, DutyLabel(world, d)));
+        }
         var bucket = GetWorldIndex(world).ForTown(town.Number);
         if (!isCity)
         {
@@ -1288,6 +1296,14 @@ public sealed partial class FiefdomSystem
             workerWages += shiftWage * shifts;
         }
 
+        foreach (var (id, f) in _farmers)
+        {
+            if (f.Town != state.Key || !ShouldFiefdomPay(world, id)) continue;
+            long shiftWage = Math.Max(0, TownWage(id, defaultShiftWage, world, state.Key));
+            int shifts = f.Shift == Shift.Always ? 2 : 1;
+            workerWages += shiftWage * shifts;
+        }
+
         long guardWages = 0;
         foreach (var (id, r) in _residents)
         {
@@ -1438,7 +1454,7 @@ public sealed partial class FiefdomSystem
                 });
             }
         }
-        int allRunnerPlaces = RunnerPlaces(state.Key);
+        int allRunnerPlaces = RunnerPlaces(world, town.Number, state.Key);
         int? runnerLim = PlacesLimit(state.Key, RunnerLine + state.Key);
         int shownRunnerPlaces = runnerLim is not null ? Math.Min(allRunnerPlaces, runnerLim.Value) : Math.Max(allRunnerPlaces, runners.Count);
         lines.Add(new WorkLine(RunnerLine + state.Key, "Porters", isCity ? "owned buildings" : "around town", PostKind.Runner,
@@ -1451,6 +1467,46 @@ public sealed partial class FiefdomSystem
             UniformKey = RunnerTitleKey,
             Uniform = UniformNames(state.JobUniforms.GetValueOrDefault(RunnerTitleKey)),
         });
+        var farmSites = TownFarmSites(world, town.Number);
+        int allFarmPlaces = 0;
+        var farmSiteIds = new List<string>(farmSites.Count);
+        foreach (var (fsite, fm) in farmSites)
+        {
+            allFarmPlaces += Math.Max(1, fm.Data.MaxOperators);
+            farmSiteIds.Add(fsite.Id);
+        }
+        int? farmerLim = PlacesLimit(state.Key, FarmerLine + state.Key);
+        bool anyTownFarmers = _farmers.Values.Any(f => f.Town == state.Key);
+        if (allFarmPlaces > 0 || anyTownFarmers || farmerLim is not null)
+        {
+            var farmers = new List<HolderLine>();
+            foreach (var (id, finfo) in _farmers)
+            {
+                if (finfo.Town != state.Key || !_residents.TryGetValue(id, out var r)) continue;
+                var c = world.LastingIds.Find(new LastingId(id));
+                var fpay = _pay.GetValueOrDefault(id);
+                farmers.Add(new HolderLine(c, WindowDisplayName(id, r.Name), finfo.Shift, fpay?.Eating ?? false, fpay?.Unpaid > 0)
+                {
+                    LastingId = id,
+                    Status = ResidentStatusOf(world, id, state.Key),
+                    RawName = r.Name,
+                });
+            }
+            string farmLineKey = FarmerLine + state.Key;
+            int shownFarmPlaces = farmerLim is not null ? Math.Min(allFarmPlaces, farmerLim.Value) : Math.Max(allFarmPlaces, farmers.Count);
+            string farmWhere = farmSites.Count == 1 ? EngineHooks.SiteDisplayName(farmSites[0].Site)
+                : isCity ? FiefdomText.T($"{farmSites.Count} farms (owned & public)")
+                : FiefdomText.T($"{farmSites.Count} farms in town");
+            lines.Add(new WorkLine(farmLineKey, "Farmers", farmWhere, PostKind.Farmer, shownFarmPlaces,
+                HoursOf(state.Key, farmLineKey), farmers, farmSiteIds, Goods.None)
+            {
+                AllPlaces = allFarmPlaces,
+                Limited = farmerLim is not null,
+                TitleKey = FarmerTitleKey,
+                UniformKey = FarmerTitleKey,
+                Uniform = UniformNames(state.JobUniforms.GetValueOrDefault(FarmerTitleKey)),
+            });
+        }
         int jailorPlaces = isCity ? 0 : JailorPlaces(world, town.Number);
         int? jailorLim = PlacesLimit(state.Key, JailorLine + state.Key);
         if (!isCity && (jailorPlaces > 0 || _jailors.Values.Contains(state.Key) || jailorLim is not null))
@@ -1963,6 +2019,7 @@ public sealed partial class FiefdomSystem
             {
                 TownRole.Post => $"{NameOfPost(world, _holders[id])}, {Names.Of(_holders[id].Shift)}",
                 TownRole.Porter => "porter, day and night",
+                TownRole.Farmer => FiefdomText.T($"farmer, {Names.Of(_farmers[id].Shift)}"),
                 TownRole.Jailor => "jailor, day and night",
                 TownRole.Trader => _traderTrips.TryGetValue(id, out var tr) ? FiefdomText.T($"caravan trader ({tr.Stage.ToString().ToLowerInvariant()} {tr.DestinationName})") : "caravan trader",
                 TownRole.CaravanGuard => "caravan guard",

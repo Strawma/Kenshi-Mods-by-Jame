@@ -106,6 +106,7 @@ public sealed partial class FiefdomSystem
     internal static ReadOnlySpan<CustomDutyKind> BuiltInRoleDuties(TownRole role) => role switch
     {
         TownRole.Porter => s_porterDuties,
+        TownRole.Farmer => s_farmerBaselineDuties,
         TownRole.Jailor => s_jailorDuties,
         TownRole.BeastHandler => s_handlerDuties,
         TownRole.Guard => s_patrolGuardDuties,

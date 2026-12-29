@@ -460,6 +460,10 @@ public sealed partial class FiefdomSystem
             postSite = h.Site;
             shift = h.Shift;
         }
+        else if (_farmers.TryGetValue(id, out var farmer))
+        {
+            shift = farmer.Shift;
+        }
         else if (_gateGuards.TryGetValue(id, out var gg))
         {
             postSite = gg.Gate;

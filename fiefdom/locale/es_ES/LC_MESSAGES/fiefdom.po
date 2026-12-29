@@ -5965,3 +5965,68 @@ msgstr "hogar"
 
 msgid "kept by another mod"
 msgstr "retenido por otro mod"
+
+msgid "Fill & empty machines (all)"
+msgstr "Llenar y vaciar máquinas (todas)"
+
+msgid "Farmers"
+msgstr "Granjeros"
+
+msgid "{1} farms (owned & public)"
+msgstr "{1} granjas (propias y públicas)"
+
+msgid "{1} farms in town"
+msgstr "{1} granjas en el pueblo"
+
+msgid "farmer, {1}"
+msgstr "granjero, {1}"
+
+msgid "Waters, tends, and harvests all farms in town and hauls crops to Town stock ({1}c/shift). To dedicate someone to one specific field, create a Custom job."
+msgstr "Riega, cuida y cosecha todas las granjas del pueblo y lleva los cultivos al almacén del pueblo ({1} c/turno). Para dedicar a alguien a un campo concreto, crea un trabajo personalizado."
+
+msgid "Delivers food, tidies loose items, fills and empties automatic machines (Auto-Looms, ovens, refineries, drills, wells, generators), fills workstations, and hauls to storage ({1}c/day)."
+msgstr "Entrega comida, recoge objetos del suelo, llena y vacía máquinas automáticas (telares auto, hornos, refinerías, taladros, pozos, generadores), abastece estaciones y lleva al almacén ({1} c/día)."
+
+msgid "Assign a Porter on the Work tab (or a custom job with Fill & empty machines) to keep inputs filled and outputs emptied for: {1}."
+msgstr "Asigna un porteador en la pestaña Trabajo (o un trabajo personalizado con Llenar y vaciar máquinas) para mantener abastecidas y vacías: {1}."
+
+msgid "Farming at {1}"
+msgstr "Cultivando en {1}"
+
+msgid "Hauling water or crops"
+msgstr "Llevando agua o cultivos"
+
+msgid "Tending town farms"
+msgstr "Cuidando las granjas del pueblo"
+
+msgid "{1} is now a town farmer ({2})"
+msgstr "{1} ahora es granjero del pueblo ({2})"
+
+msgid "{1} is no longer a town farmer"
+msgstr "{1} ya no es granjero del pueblo"
+
+msgid "{1} is no longer a farmer: the new hours have no place for them"
+msgstr "{1} ya no es granjero: el nuevo horario no tiene plaza"
+
+msgid "Farmers now keep {1}"
+msgstr "Los granjeros ahora trabajan en horario: {1}"
+
+msgid "{1} is no longer a farmer: the work takes fewer people"
+msgstr "{1} ya no es granjero: el trabajo requiere menos gente"
+
+msgid "{1} was paid and works as a farmer again"
+msgstr "{1} recibió su paga y vuelve a trabajar como granjero"
+
+msgid "{1} went unpaid and stopped farming"
+msgstr "{1} se quedó sin paga y dejó de cultivar"
+
+msgid "town farmer"
+msgstr "granjero del pueblo"
+
+msgid "farmer"
+msgstr "granjero"
+
+msgid "{1} automatic machine has no Porter assigned"
+msgid_plural "{1} automatic machines have no Porter assigned"
+msgstr[0] "{1} máquina automática sin porteador asignado"
+msgstr[1] "{1} máquinas automáticas sin porteador asignado"

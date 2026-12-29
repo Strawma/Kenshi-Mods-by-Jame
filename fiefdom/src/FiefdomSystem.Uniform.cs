@@ -252,6 +252,7 @@ public sealed partial class FiefdomSystem
         SlaveUniformKey => "slave",
         CounterTitleKey => "merchant",
         RunnerTitleKey => "porter",
+        FarmerTitleKey => "farmer",
         JailorTitleKey => "jailor",
         TraderTitleKey => "caravan trader",
         CaravanGuardTitleKey => "caravan guard",

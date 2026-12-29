@@ -83,6 +83,9 @@ public enum PostKind : byte
 
     /// <summary>An item furnace incinerator worker (empties Raw Iron output and burns unwanted items from disposal boxes or loose ground).</summary>
     Furnace,
+
+    /// <summary>A town farmer (waters, tends, and harvests all crop farms and hydroponic plots in town and hauls crops to town stock).</summary>
+    Farmer,
 }
 
 /// <summary>
@@ -299,6 +302,7 @@ public sealed partial class FiefdomSystem
             }
         }
         PayRunners(world);
+        PayFarmers(world);
         PayJailors(world);
         PayStewards(world);
         PayTraders(world);
@@ -580,6 +584,7 @@ public sealed partial class FiefdomSystem
         if (line.StartsWith(PatrolGuardLine, StringComparison.Ordinal)) return "Town guards";
         if (line.StartsWith(GateGuardLine, StringComparison.Ordinal)) return "Gate guards";
         if (line.StartsWith(RunnerLine, StringComparison.Ordinal)) return "Porters";
+        if (line.StartsWith(FarmerLine, StringComparison.Ordinal)) return "Farmers";
         if (line.StartsWith(JailorLine, StringComparison.Ordinal)) return "Jailors";
         if (line.StartsWith(TraderLine, StringComparison.Ordinal)) return "Caravan traders";
         if (line.StartsWith(CaravanGuardLine, StringComparison.Ordinal)) return "Caravan guards";
@@ -627,6 +632,11 @@ public sealed partial class FiefdomSystem
         {
             foreach (ulong id in _runners.Where(p => p.Value == key).Select(p => p.Key).ToList())
                 if (!MatchesWorkSexRule(world, id, rule)) { StopRunner(world, id); removed++; }
+        }
+        else if (line.StartsWith(FarmerLine, StringComparison.Ordinal))
+        {
+            foreach (ulong id in _farmers.Where(p => p.Value.Town == key).Select(p => p.Key).ToList())
+                if (!MatchesWorkSexRule(world, id, rule)) { StopFarmer(world, id); removed++; }
         }
         else if (line.StartsWith(JailorLine, StringComparison.Ordinal))
         {
@@ -818,7 +828,7 @@ public sealed partial class FiefdomSystem
     /// whether someone is idle) switches over it, and the compiler refuses a switch that leaves a role out, so a new role is added here and then
     /// wherever the build points.
     /// </summary>
-    internal enum TownRole : byte { None, Post, Guard, GateGuard, Porter, Jailor, Trader, CaravanGuard, BeastHandler, PatrolLeader, RoadGuard, Steward, CustomJob }
+    internal enum TownRole : byte { None, Post, Guard, GateGuard, Porter, Jailor, Trader, CaravanGuard, BeastHandler, PatrolLeader, RoadGuard, Steward, CustomJob, Farmer }
 
     /// <summary>
     /// The role resident <paramref name="id"/> holds (assigning one role clears the others, so there is at most one).
@@ -834,6 +844,7 @@ public sealed partial class FiefdomSystem
     /// </summary>
     TownRole OtherRoleOf(ulong id) =>
         _runners.ContainsKey(id) ? TownRole.Porter
+        : _farmers.ContainsKey(id) ? TownRole.Farmer
         : _jailors.ContainsKey(id) ? TownRole.Jailor
         : _traders.ContainsKey(id) ? TownRole.Trader
         : _caravanGuards.ContainsKey(id) ? TownRole.CaravanGuard
@@ -851,6 +862,7 @@ public sealed partial class FiefdomSystem
     static string? RoleKey(TownRole role) => role switch
     {
         TownRole.Porter => RunnerTitleKey,
+        TownRole.Farmer => FarmerTitleKey,
         TownRole.Jailor => JailorTitleKey,
         TownRole.Trader => TraderTitleKey,
         TownRole.CaravanGuard => CaravanGuardTitleKey,
@@ -872,6 +884,7 @@ public sealed partial class FiefdomSystem
             Action<World, ulong>? stop = OtherRoleOf(id) switch
             {
                 TownRole.Porter => StopRunner,
+                TownRole.Farmer => (w, rid) => StopFarmer(w, rid),
                 TownRole.Jailor => StopJailor,
                 TownRole.Trader => StopTrader,
                 TownRole.CaravanGuard => StopCaravanGuard,
@@ -985,6 +998,13 @@ public sealed partial class FiefdomSystem
                         TownOf(key).Tell(world.GameHours, $"{gname} left the town guards: the new hours have no place for them");
                     }
                 }
+                if (set.Line.StartsWith(FarmerLine, StringComparison.Ordinal))
+                {
+                    RebalanceFarmerHours(world, town, key, set.Hours);
+                    Log($"{town.Name}: line {set.Line} keeps {set.Hours}");
+                    _dirty = true;
+                    return true;
+                }
                 var workers = _holders.Where(h => h.Value.Town == key && LineOf(world, h.Value) == set.Line)
                     .Select(h => (Id: h.Key, JobKey: JobUniformKeyOf(world, h.Key))).ToList();
                 foreach (var (w, _) in workers) _holders.Remove(w);
@@ -1013,7 +1033,7 @@ public sealed partial class FiefdomSystem
                 int rePlaced = 0;
                 if (places.Line.StartsWith(RunnerLine, StringComparison.Ordinal))
                 {
-                    int cap = EffectiveRunnerPlaces(key);
+                    int cap = EffectiveRunnerPlaces(world, town.Number, key);
                     var cur = _runners.Where(r => r.Value == key).Select(r => r.Key).ToList();
                     rePlaced = cur.Count;
                     for (int i = cur.Count - 1; i >= cap; i--)
@@ -1021,6 +1041,10 @@ public sealed partial class FiefdomSystem
                         if (_residents.TryGetValue(cur[i], out var rr)) lost.Add(rr.Name);
                         StopRunner(world, cur[i]);
                     }
+                }
+                else if (places.Line.StartsWith(FarmerLine, StringComparison.Ordinal))
+                {
+                    rePlaced = TrimFarmersToPlaces(world, town, key, lost);
                 }
                 else if (places.Line.StartsWith(JailorLine, StringComparison.Ordinal))
                 {
@@ -1171,6 +1195,8 @@ public sealed partial class FiefdomSystem
 
         if (line.StartsWith(RunnerLine, StringComparison.Ordinal))
             return stats.Athletics + 0.25f * stats.Strength;
+        if (line.StartsWith(FarmerLine, StringComparison.Ordinal))
+            return stats[StatsEnumerated.Farming];
         if (line.StartsWith(JailorLine, StringComparison.Ordinal))
             return stats[StatsEnumerated.MeleeAttack] + 0.5f * stats.Toughness + 0.25f * stats.Strength;
         if (line.StartsWith(HandlerLine, StringComparison.Ordinal))
@@ -1257,14 +1283,15 @@ public sealed partial class FiefdomSystem
             result.Add(HandlerLine + key);
         }
 
-        // 3. Baseline Porter (1 slot when unclosed, >= 2 residents, and at least one other worker/guard or food in Town Stock).
-        if (EffectiveRunnerPlaces(key) >= 1
+        // 3. Baseline Porter (1 slot when unclosed: opens whenever the town has automatic machines, or >= 2 residents with other work or food in Town Stock).
+        bool hasAutoMachines = HasServiceableAutomaticMachines(world, town.Number);
+        if (EffectiveRunnerPlaces(world, town.Number, key) >= 1
             && !state.HiddenLines.Contains(RunnerLine + key)
             && !_runners.Values.Contains(key)
-            && !_customJobHolders.Any(p => _residents.TryGetValue(p.Key, out var rr) && rr.Town == key && (HasCustomDuty(p.Key, CustomDutyKind.DeliverMeals) || HasCustomDuty(p.Key, CustomDutyKind.TidyItems)))
-            && ResidentsOf(key) >= 2)
+            && !_customJobHolders.Any(p => _residents.TryGetValue(p.Key, out var rr) && rr.Town == key && (HasCustomDuty(p.Key, CustomDutyKind.DeliverMeals) || HasCustomDuty(p.Key, CustomDutyKind.TidyItems) || HasCustomDuty(p.Key, CustomDutyKind.FillWorkstations)))
+            && (hasAutoMachines || ResidentsOf(key) >= 2))
         {
-            bool hasOtherWork = _residents.Any(r => r.Value.Town == key && HasRole(r.Key));
+            bool hasOtherWork = hasAutoMachines || _residents.Any(r => r.Value.Town == key && HasRole(r.Key));
             bool hasFood = hasOtherWork || TownStock(world, town.Number).Any(b => b.Stock.Items.Any(i => i.IsFood && i.Charges > 0f));
             if (hasFood) result.Add(RunnerLine + key);
         }
@@ -1281,7 +1308,7 @@ public sealed partial class FiefdomSystem
 
         if (line.StartsWith(RunnerLine, StringComparison.Ordinal))
         {
-            if (_runners.Count(r => r.Value == key) >= EffectiveRunnerPlaces(key) || !EligibleForLine(world, key, line, idleId)) return false;
+            if (_runners.Count(r => r.Value == key) >= EffectiveRunnerPlaces(world, town.Number, key) || !EligibleForLine(world, key, line, idleId)) return false;
             if (RefusesJobForLowWage(world, key, idleId, isGuard: false, isMerchant: false, automatic: true, out _)) { wageRefused = true; return false; }
             if (!EnsureOffGuardDuty(world, town, idleId)) return false;
             ClearOtherRoles(world, idleId);
@@ -1289,6 +1316,20 @@ public sealed partial class FiefdomSystem
             state.Tell(world.GameHours, $"{res.Name} is now a town porter");
             Log($"{town.Name}: {res.Name} is a porter (auto)");
             assignedLabel = "Porters";
+            _dirty = true;
+            return true;
+        }
+        if (line.StartsWith(FarmerLine, StringComparison.Ordinal))
+        {
+            if (!EligibleForLine(world, key, line, idleId)) return false;
+            if (FreeFarmerShift(world, town.Number, key, idleId) is not { } fshift) return false;
+            if (RefusesJobForLowWage(world, key, idleId, isGuard: false, isMerchant: false, automatic: true, out _)) { wageRefused = true; return false; }
+            if (!EnsureOffGuardDuty(world, town, idleId)) return false;
+            ClearOtherRoles(world, idleId);
+            _farmers[idleId] = new FarmerAssignment(key, fshift);
+            state.Tell(world.GameHours, $"{res.Name} is now a town farmer ({Names.Of(fshift)})");
+            Log($"{town.Name}: {res.Name} is a farmer ({Names.Of(fshift)}, auto)");
+            assignedLabel = "Farmers";
             _dirty = true;
             return true;
         }
@@ -1353,7 +1394,13 @@ public sealed partial class FiefdomSystem
         if (!EligibleForLine(world, key, line, idleId)) return false;
         if (line.StartsWith(RunnerLine, StringComparison.Ordinal))
         {
-            if (_runners.Count(r => r.Value == key) >= EffectiveRunnerPlaces(key)) return false;
+            if (_runners.Count(r => r.Value == key) >= EffectiveRunnerPlaces(world, town.Number, key)) return false;
+            if (RefusesJobForLowWage(world, key, idleId, isGuard: false, isMerchant: false, automatic: true, out _)) { wageRefused = true; return false; }
+            return true;
+        }
+        if (line.StartsWith(FarmerLine, StringComparison.Ordinal))
+        {
+            if (FreeFarmerShift(world, town.Number, key, idleId) is null) return false;
             if (RefusesJobForLowWage(world, key, idleId, isGuard: false, isMerchant: false, automatic: true, out _)) { wageRefused = true; return false; }
             return true;
         }
@@ -1428,6 +1475,7 @@ public sealed partial class FiefdomSystem
         }
 
         foreach (string rl in roleLines) Consider(rl, tier: 2);
+        if (FarmerPlaces(world, town.Number) > 0) Consider(FarmerLine + state.Key, tier: 1);
         var postLines = new HashSet<string>(StringComparer.Ordinal);
         foreach (var post in PostsOf(world, town.Number))
         {
@@ -1454,6 +1502,7 @@ public sealed partial class FiefdomSystem
             var roleLines = OpenAutoStaffRoleLines(world, town, state);
             var candidateLines = new List<(string Line, int Tier)>(roleLines.Count + 16);
             foreach (string rl in roleLines) candidateLines.Add((rl, 2));
+            if (FarmerPlaces(world, town.Number) > 0) candidateLines.Add((FarmerLine + key, 1));
             var seen = new HashSet<string>(StringComparer.Ordinal);
             foreach (var post in PostsOf(world, town.Number))
             {
@@ -1544,10 +1593,18 @@ public sealed partial class FiefdomSystem
         CanQueueAutoHaulOnData(m.Data, site.Record, _hijackedHaulRecords);
 
     /// <summary>
-    /// Whether a machine takes a manual operator post. Automatic, unattended, and furnace machines never take a worker to stand beside them.
+    /// Whether a machine takes a manual operator (including farm plots for Custom Jobs, slaves, and public city farms). Automatic, unattended,
+    /// and furnace machines never take a manual operator to stand beside them.
+    /// </summary>
+    internal static bool IsOperableMachine(MachineData data) =>
+        data.Operable && !data.IsAutomatic && !data.Unattended && !data.IsFurnace;
+
+    /// <summary>
+    /// Whether a machine gets its own individual Work-tab post line. Farm plots are excluded because farming is consolidated under the built-in
+    /// <see cref="TownRole.Farmer"/> town role (individual fields remain selectable inside Custom Jobs).
     /// </summary>
     internal static bool IsAssignableWorkMachine(MachineData data) =>
-        data.Operable && !data.IsAutomatic && !data.Unattended && !data.IsFurnace;
+        IsOperableMachine(data) && data.Farm is null;
 
     /// <summary>
     /// The complete posts of the player's in town <paramref name="town"/>, in the machine table's order: every machine people work and every gun
@@ -1954,14 +2011,18 @@ public sealed partial class FiefdomSystem
             var c = world.LastingIds.Find(new LastingId(id));
             if (c.IsNone) continue;
             idle++;
+            bool taken = false;
             foreach (var post in posts)
             {
                 string pl = LineOf(post);
                 if (state.HiddenLines.Contains(pl) || !EligibleForLine(world, state.Key, pl, id)) continue;
                 if (HoldersOn(post, Shift.Day) >= post.Places && HoldersOn(post, Shift.Night) >= post.Places) continue;
                 Assign(world, new AssignPost(town.Number, c, post.Site.Id, post.Offer) { Tick = world.Tick });
+                taken = true;
                 break;
             }
+            if (!taken && FarmerPlaces(world, town.Number) > 0 && !state.HiddenLines.Contains(FarmerLine + state.Key))
+                TryAssignAutoLine(world, town, state, FarmerLine + state.Key, id, out _, out _);
         }
         Log($"{town.Name}: {posts.Count} post(s) ({string.Join(", ", posts.Select(p => $"{p.Site.Name} x{p.Places}"))}), {idle} resident(s) had none (testing)");
     }
@@ -2043,6 +2104,15 @@ public sealed partial class FiefdomSystem
 
         if (PostAt(world, town.Number, holder.Site, holder.Offer, holder.CustomKind) is not { } post)
         {
+            // Seamlessly migrate any legacy farm-post holder whose farm site just streamed in (e.g. a City Property public farm).
+            if (holder.Offer == 0 && holder.CustomKind is null && world.Machines.Find(holder.Site) is { Data.Farm: not null })
+            {
+                _holders.Remove(id);
+                _farmers[id] = new FarmerAssignment(holder.Town, holder.Shift);
+                _dirty = true;
+                Log($"{town.Name}: migrated legacy farm-post worker {r!.Name} to the Farmers town role");
+                return;
+            }
             // Keep public town-machine assignments intact while the host NPC city is unloaded or still registering.
             if (IsCityProperty(town) && ProductionSystem.IsTownWork(holder.Site) && TownOf(holder.Town).PublicTownJobs
                 && IsCityPropertyHostUnregistered(world, holder.Town))
@@ -2477,7 +2547,7 @@ public sealed partial class FiefdomSystem
     void DropLeftovers(World world)
     {
         if (_given.Count > 0)
-            foreach (ulong id in _given.Keys.Where(k => !_holders.ContainsKey(k) && !_customJobHolders.ContainsKey(k) && !_runners.ContainsKey(k)).ToList()) DropGiven(world, id);
+            foreach (ulong id in _given.Keys.Where(k => !_holders.ContainsKey(k) && !_customJobHolders.ContainsKey(k) && !_runners.ContainsKey(k) && !_farmers.ContainsKey(k)).ToList()) DropGiven(world, id);
 
         // Every ten seconds, as they only ever linger, on townspeople without a custom job: duty jobs (given before Fiefdom recorded them) on those
         // holding no post, and on anyone a custom duty's row their own role does not run (left by leaving a custom job before that dropped them).
@@ -2500,7 +2570,7 @@ public sealed partial class FiefdomSystem
                 DropRow(world, slot, cold, row);
                 Log($"{cold.Name}: took off the leftover job row {row}, which no role of theirs runs");
             }
-            if (_holders.ContainsKey(id)) continue;
+            if (_holders.ContainsKey(id) || _farmers.ContainsKey(id)) continue;
             bool isIndependent = world.Squads.Find(cold.SquadId) is { Independent: true };
             bool isRoadEscort = _caravanGuards.ContainsKey(id) || _roadGuards.ContainsKey(id) || IsInPrisonerConvoy(id);
             for (int i = cold.Jobs.Count - 1; i >= 0; i--)
