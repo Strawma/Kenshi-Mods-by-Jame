@@ -1,0 +1,729 @@
+{
+  "other": {
+    "in": "in {name}",
+    "to": "nach {name}",
+    "from": "aus {name}"
+  },
+  "towns": {
+    "Altes Dorf": {
+      "in": "im Alten Dorf",
+      "to": "zum Alten Dorf",
+      "from": "aus dem Alten Dorf"
+    },
+    "Angesiedelte Nomaden": {
+      "in": "bei den Angesiedelten Nomaden",
+      "to": "zu den Angesiedelten Nomaden",
+      "from": "von den Angesiedelten Nomaden"
+    },
+    "Arche": {
+      "in": "in der Arche",
+      "to": "zur Arche",
+      "from": "aus der Arche"
+    },
+    "Ark": {
+      "in": "in der Arche",
+      "to": "zur Arche",
+      "from": "aus der Arche"
+    },
+    "Ausgestoßenenlager": {
+      "in": "im Ausgestoßenenlager",
+      "to": "zum Ausgestoßenenlager",
+      "from": "aus dem Ausgestoßenenlager"
+    },
+    "Bad Teeth": {
+      "in": "in Faulzahn",
+      "to": "nach Faulzahn",
+      "from": "aus Faulzahn"
+    },
+    "Bauerndorf": {
+      "in": "im Bauerndorf",
+      "to": "ins Bauerndorf",
+      "from": "aus dem Bauerndorf"
+    },
+    "Berserkerdorf": {
+      "in": "im Berserkerdorf",
+      "to": "zum Berserkerdorf",
+      "from": "aus dem Berserkerdorf"
+    },
+    "Black Desert City": {
+      "in": "in der Schwarzen Wüstenstadt",
+      "to": "in die Schwarze Wüstenstadt",
+      "from": "aus der Schwarzen Wüstenstadt"
+    },
+    "Black Scratch": {
+      "in": "in Schwarzriss",
+      "to": "nach Schwarzriss",
+      "from": "aus Schwarzriss"
+    },
+    "Blister Hill": {
+      "in": "in Blisterhügel",
+      "to": "nach Blisterhügel",
+      "from": "aus Blisterhügel"
+    },
+    "Blisterhügel": {
+      "in": "in Blisterhügel",
+      "to": "nach Blisterhügel",
+      "from": "aus Blisterhügel"
+    },
+    "Cannibal Capital": {
+      "in": "in der Kannibalen-Hauptstadt",
+      "to": "zur Kannibalen-Hauptstadt",
+      "from": "aus der Kannibalen-Hauptstadt"
+    },
+    "Cannibal Village": {
+      "in": "im Kannibalendorf",
+      "to": "ins Kannibalendorf",
+      "from": "aus dem Kannibalendorf"
+    },
+    "Cult Village": {
+      "in": "im Kultdorf",
+      "to": "ins Kultdorf",
+      "from": "aus dem Kultdorf"
+    },
+    "Das Alte Gefängnis": {
+      "in": "im Alten Gefängnis",
+      "to": "zum Alten Gefängnis",
+      "from": "aus dem Alten Gefängnis"
+    },
+    "Das Zentrum": {
+      "in": "im Zentrum",
+      "to": "zum Zentrum",
+      "from": "aus dem Zentrum"
+    },
+    "Dead Fishing Village": {
+      "in": "im Toten Fischerdorf",
+      "to": "ins Tote Fischerdorf",
+      "from": "aus dem Toten Fischerdorf"
+    },
+    "Dein Außenposten": {
+      "in": "in unserem Außenposten",
+      "to": "zu unserem Außenposten",
+      "from": "aus unserem Außenposten"
+    },
+    "Der Hub": {
+      "in": "im Hub",
+      "to": "zum Hub",
+      "from": "aus dem Hub"
+    },
+    "Der Vergessene Thron": {
+      "in": "am Vergessenen Thron",
+      "to": "zum Vergessenen Thron",
+      "from": "vom Vergessenen Thron"
+    },
+    "Die Bastion": {
+      "in": "in der Bastion",
+      "to": "zur Bastion",
+      "from": "aus der Bastion"
+    },
+    "Die Freie Stadt": {
+      "in": "in der Freien Stadt",
+      "to": "zur Freien Stadt",
+      "from": "aus der Freien Stadt"
+    },
+    "Die Große Festung": {
+      "in": "in der Großen Festung",
+      "to": "zur Großen Festung",
+      "from": "aus der Großen Festung"
+    },
+    "Distant Hive Village": {
+      "in": "im Entfernten Schwarmdorf",
+      "to": "ins Entfernte Schwarmdorf",
+      "from": "aus dem Entfernten Schwarmdorf"
+    },
+    "Dorf angesiedelter Nomaden": {
+      "in": "im Dorf angesiedelter Nomaden",
+      "to": "zum Dorf angesiedelter Nomaden",
+      "from": "aus dem Dorf angesiedelter Nomaden"
+    },
+    "Dorf der Sesshaften Nomaden": {
+      "in": "im Dorf der Sesshaften Nomaden",
+      "to": "ins Dorf der Sesshaften Nomaden",
+      "from": "aus dem Dorf der Sesshaften Nomaden"
+    },
+    "Dorf des Kaiserreichs": {
+      "in": "im Dorf des Kaiserreichs",
+      "to": "zum Dorf des Kaiserreichs",
+      "from": "aus dem Dorf des Kaiserreichs"
+    },
+    "Drifter's Last": {
+      "in": "in Verwehte Rast",
+      "to": "nach Verwehte Rast",
+      "from": "aus Verwehte Rast"
+    },
+    "Eisenhauptquartier": {
+      "in": "im Eisenhauptquartier",
+      "to": "zum Eisenhauptquartier",
+      "from": "aus dem Eisenhauptquartier"
+    },
+    "Ende der Welt": {
+      "in": "am Ende der Welt",
+      "to": "ans Ende der Welt",
+      "from": "vom Ende der Welt"
+    },
+    "Entferntes Schwarmdorf": {
+      "in": "im Entfernten Schwarmdorf",
+      "to": "ins Entfernte Schwarmdorf",
+      "from": "aus dem Entfernten Schwarmdorf"
+    },
+    "Erstes Dorf": {
+      "in": "im Ersten Dorf",
+      "to": "ins Erste Dorf",
+      "from": "aus dem Ersten Dorf"
+    },
+    "Farming Village": {
+      "in": "im Bauerndorf",
+      "to": "ins Bauerndorf",
+      "from": "aus dem Bauerndorf"
+    },
+    "Faulzahn": {
+      "in": "in Faulzahn",
+      "to": "nach Faulzahn",
+      "from": "aus Faulzahn"
+    },
+    "Fernes Schwarmdorf": {
+      "in": "im Fernen Schwarmdorf",
+      "to": "zum Fernen Schwarmdorf",
+      "from": "aus dem Fernen Schwarmdorf"
+    },
+    "First Village": {
+      "in": "im Ersten Dorf",
+      "to": "ins Erste Dorf",
+      "from": "aus dem Ersten Dorf"
+    },
+    "Fischerdorf": {
+      "in": "im Fischerdorf",
+      "to": "ins Fischerdorf",
+      "from": "aus dem Fischerdorf"
+    },
+    "Fischinsel": {
+      "in": "auf der Fischinsel",
+      "to": "auf die Fischinsel",
+      "from": "von der Fischinsel"
+    },
+    "Fish Isle": {
+      "in": "auf der Fischinsel",
+      "to": "auf die Fischinsel",
+      "from": "von der Fischinsel"
+    },
+    "Fishing Village": {
+      "in": "im Fischerdorf",
+      "to": "ins Fischerdorf",
+      "from": "aus dem Fischerdorf"
+    },
+    "Flache Lagune": {
+      "in": "in der Flachen Lagune",
+      "to": "zur Flachen Lagune",
+      "from": "aus der Flachen Lagune"
+    },
+    "Flachlagune": {
+      "in": "in der Flachlagune",
+      "to": "zur Flachlagune",
+      "from": "aus der Flachlagune"
+    },
+    "Flats Lagoon": {
+      "in": "in der Flachlagune",
+      "to": "zur Flachlagune",
+      "from": "aus der Flachlagune"
+    },
+    "Flotsam Village": {
+      "in": "im Plunderheim-Dorf",
+      "to": "zum Plunderheim-Dorf",
+      "from": "aus dem Plunderheim-Dorf"
+    },
+    "Flotsam-Dorf": {
+      "in": "im Flotsam-Dorf",
+      "to": "ins Flotsam-Dorf",
+      "from": "aus dem Flotsam-Dorf"
+    },
+    "Free Settlement": {
+      "in": "in der Freien Siedlung",
+      "to": "zur Freien Siedlung",
+      "from": "aus der Freien Siedlung"
+    },
+    "Freie Siedlung": {
+      "in": "in der Freien Siedlung",
+      "to": "zur Freien Siedlung",
+      "from": "aus der Freien Siedlung"
+    },
+    "Geisterdorf": {
+      "in": "im Geisterdorf",
+      "to": "ins Geisterdorf",
+      "from": "aus dem Geisterdorf"
+    },
+    "Ghost Village": {
+      "in": "im Geisterdorf",
+      "to": "ins Geisterdorf",
+      "from": "aus dem Geisterdorf"
+    },
+    "Grauschänderdorf": {
+      "in": "im Grauschänderdorf",
+      "to": "zum Grauschänderdorf",
+      "from": "aus dem Grauschänderdorf"
+    },
+    "Hauptquartier der Sklavengegner": {
+      "in": "im Hauptquartier der Sklavengegner",
+      "to": "zum Hauptquartier der Sklavengegner",
+      "from": "aus dem Hauptquartier der Sklavengegner"
+    },
+    "Hauthaus": {
+      "in": "im Hauthaus",
+      "to": "zum Hauthaus",
+      "from": "aus dem Hauthaus"
+    },
+    "Hauthaus-Hauptquartier": {
+      "in": "im Hauthaus-Hauptquartier",
+      "to": "zum Hauthaus-Hauptquartier",
+      "from": "aus dem Hauthaus-Hauptquartier"
+    },
+    "Heilige Farm": {
+      "in": "auf der Heiligen Farm",
+      "to": "zur Heiligen Farm",
+      "from": "von der Heiligen Farm"
+    },
+    "Heilige Militärbasis": {
+      "in": "in der Heiligen Militärbasis",
+      "to": "zur Heiligen Militärbasis",
+      "from": "aus der Heiligen Militärbasis"
+    },
+    "Heilige Mine": {
+      "in": "in der Heiligen Mine",
+      "to": "zur Heiligen Mine",
+      "from": "aus der Heiligen Mine"
+    },
+    "Heilige Minen": {
+      "in": "in den Heiligen Minen",
+      "to": "zu den Heiligen Minen",
+      "from": "aus den Heiligen Minen"
+    },
+    "Heiliger Hof": {
+      "in": "auf dem Heiligen Hof",
+      "to": "zum Heiligen Hof",
+      "from": "vom Heiligen Hof"
+    },
+    "Hive Village": {
+      "in": "im Schwarmdorf",
+      "to": "ins Schwarmdorf",
+      "from": "aus dem Schwarmdorf"
+    },
+    "Holy Farm": {
+      "in": "auf der Heiligen Farm",
+      "to": "zur Heiligen Farm",
+      "from": "von der Heiligen Farm"
+    },
+    "Holy Military Base": {
+      "in": "in der Heiligen Militärbasis",
+      "to": "zur Heiligen Militärbasis",
+      "from": "aus der Heiligen Militärbasis"
+    },
+    "Holy Mine": {
+      "in": "in der Heiligen Mine",
+      "to": "zur Heiligen Mine",
+      "from": "aus der Heiligen Mine"
+    },
+    "Holy Mines": {
+      "in": "in den Heiligen Minen",
+      "to": "zu den Heiligen Minen",
+      "from": "aus den Heiligen Minen"
+    },
+    "Händlerecke": {
+      "in": "in der Händlerecke",
+      "to": "zur Händlerecke",
+      "from": "aus der Händlerecke"
+    },
+    "Händlerrand": {
+      "in": "am Händlerrand",
+      "to": "zum Händlerrand",
+      "from": "vom Händlerrand"
+    },
+    "Häuterdorf": {
+      "in": "im Häuterdorf",
+      "to": "ins Häuterdorf",
+      "from": "aus dem Häuterdorf"
+    },
+    "Kannibalen-Hauptstadt": {
+      "in": "in der Kannibalen-Hauptstadt",
+      "to": "zur Kannibalen-Hauptstadt",
+      "from": "aus der Kannibalen-Hauptstadt"
+    },
+    "Kannibalendorf": {
+      "in": "im Kannibalendorf",
+      "to": "ins Kannibalendorf",
+      "from": "aus dem Kannibalendorf"
+    },
+    "Kannibalenhauptstadt": {
+      "in": "in der Kannibalenhauptstadt",
+      "to": "zur Kannibalenhauptstadt",
+      "from": "aus der Kannibalenhauptstadt"
+    },
+    "Krabbendorf": {
+      "in": "im Krabbendorf",
+      "to": "zum Krabbendorf",
+      "from": "aus dem Krabbendorf"
+    },
+    "Krabbenstadt": {
+      "in": "in Krabbenstadt",
+      "to": "nach Krabbenstadt",
+      "from": "aus Krabbenstadt"
+    },
+    "Kultdorf": {
+      "in": "im Kultdorf",
+      "to": "ins Kultdorf",
+      "from": "aus dem Kultdorf"
+    },
+    "Lehmstadt": {
+      "in": "in Lehmstadt",
+      "to": "nach Lehmstadt",
+      "from": "aus Lehmstadt"
+    },
+    "Letzte Befestigung": {
+      "in": "in der Letzten Befestigung",
+      "to": "zur Letzten Befestigung",
+      "from": "aus der Letzten Befestigung"
+    },
+    "Letzte Zuflucht": {
+      "in": "in der Letzten Zuflucht",
+      "to": "zur Letzten Zuflucht",
+      "from": "aus der Letzten Zuflucht"
+    },
+    "Lost Library": {
+      "in": "in der Verlorenen Bibliothek",
+      "to": "zur Verlorenen Bibliothek",
+      "from": "aus der Verlorenen Bibliothek"
+    },
+    "Okran's Fist": {
+      "in": "in Okrans Faust",
+      "to": "nach Okrans Faust",
+      "from": "aus Okrans Faust"
+    },
+    "Okran's Shield": {
+      "in": "in Okrans Schild",
+      "to": "nach Okrans Schild",
+      "from": "aus Okrans Schild"
+    },
+    "Okrans Faust": {
+      "in": "in Okrans Faust",
+      "to": "nach Okrans Faust",
+      "from": "aus Okrans Faust"
+    },
+    "Okrans Schild": {
+      "in": "in Okrans Schild",
+      "to": "nach Okrans Schild",
+      "from": "aus Okrans Schild"
+    },
+    "Plunderheim-Dorf": {
+      "in": "im Plunderheim-Dorf",
+      "to": "zum Plunderheim-Dorf",
+      "from": "aus dem Plunderheim-Dorf"
+    },
+    "Plunderheim-Unterschlupf": {
+      "in": "im Plunderheim-Unterschlupf",
+      "to": "zum Plunderheim-Unterschlupf",
+      "from": "aus dem Plunderheim-Unterschlupf"
+    },
+    "Polizeikaserne": {
+      "in": "in der Polizeikaserne",
+      "to": "zur Polizeikaserne",
+      "from": "aus der Polizeikaserne"
+    },
+    "Raptoreninsel": {
+      "in": "auf der Raptoreninsel",
+      "to": "auf die Raptoreninsel",
+      "from": "von der Raptoreninsel"
+    },
+    "Rebellenbasis": {
+      "in": "in der Rebellenbasis",
+      "to": "zur Rebellenbasis",
+      "from": "aus der Rebellenbasis"
+    },
+    "Rebirth": {
+      "in": "in der Wiedergeburtsmine",
+      "to": "zur Wiedergeburtsmine",
+      "from": "aus der Wiedergeburtsmine"
+    },
+    "Sammlerdorf": {
+      "in": "im Sammlerdorf",
+      "to": "ins Sammlerdorf",
+      "from": "aus dem Sammlerdorf"
+    },
+    "Scavenger Village": {
+      "in": "im Sammlerdorf",
+      "to": "ins Sammlerdorf",
+      "from": "aus dem Sammlerdorf"
+    },
+    "Schmugglerbar": {
+      "in": "in der Schmugglerbar",
+      "to": "zur Schmugglerbar",
+      "from": "aus der Schmugglerbar"
+    },
+    "Schrotthaus": {
+      "in": "im Schrotthaus",
+      "to": "zum Schrotthaus",
+      "from": "aus dem Schrotthaus"
+    },
+    "Schwarmdorf": {
+      "in": "im Schwarmdorf",
+      "to": "ins Schwarmdorf",
+      "from": "aus dem Schwarmdorf"
+    },
+    "Schwarze Wüstenstadt": {
+      "in": "in der Schwarzen Wüstenstadt",
+      "to": "in die Schwarze Wüstenstadt",
+      "from": "aus der Schwarzen Wüstenstadt"
+    },
+    "Schwarzer Kratzer": {
+      "in": "im Schwarzen Kratzer",
+      "to": "zum Schwarzen Kratzer",
+      "from": "aus dem Schwarzen Kratzer"
+    },
+    "Schwarzriss": {
+      "in": "in Schwarzriss",
+      "to": "nach Schwarzriss",
+      "from": "aus Schwarzriss"
+    },
+    "Sesshafte Nomaden": {
+      "in": "bei den Sesshaften Nomaden",
+      "to": "zu den Sesshaften Nomaden",
+      "from": "von den Sesshaften Nomaden"
+    },
+    "Settled Nomad Village": {
+      "in": "im Dorf der Sesshaften Nomaden",
+      "to": "ins Dorf der Sesshaften Nomaden",
+      "from": "aus dem Dorf der Sesshaften Nomaden"
+    },
+    "Settled Nomads": {
+      "in": "bei den Angesiedelten Nomaden",
+      "to": "zu den Angesiedelten Nomaden",
+      "from": "von den Angesiedelten Nomaden"
+    },
+    "Skinhouse": {
+      "in": "im Häuterhaus",
+      "to": "ins Häuterhaus",
+      "from": "aus dem Häuterhaus"
+    },
+    "Sklavenfarm": {
+      "in": "auf der Sklavenfarm",
+      "to": "zur Sklavenfarm",
+      "from": "von der Sklavenfarm"
+    },
+    "Sklavenfarm – Süden": {
+      "in": "auf der Sklavenfarm – Süden",
+      "to": "zur Sklavenfarm – Süden",
+      "from": "von der Sklavenfarm – Süden"
+    },
+    "Sklavenlager": {
+      "in": "im Sklavenlager",
+      "to": "zum Sklavenlager",
+      "from": "aus dem Sklavenlager"
+    },
+    "Sklavenmarkt": {
+      "in": "auf dem Sklavenmarkt",
+      "to": "zum Sklavenmarkt",
+      "from": "vom Sklavenmarkt"
+    },
+    "Sklavenmärkte": {
+      "in": "auf den Sklavenmärkten",
+      "to": "zu den Sklavenmärkten",
+      "from": "von den Sklavenmärkten"
+    },
+    "Slave Farm": {
+      "in": "auf der Sklavenfarm",
+      "to": "zur Sklavenfarm",
+      "from": "von der Sklavenfarm"
+    },
+    "Slave Market": {
+      "in": "auf dem Sklavenmarkt",
+      "to": "zum Sklavenmarkt",
+      "from": "vom Sklavenmarkt"
+    },
+    "Slave Markets": {
+      "in": "auf den Sklavenmärkten",
+      "to": "zu den Sklavenmärkten",
+      "from": "von den Sklavenmärkten"
+    },
+    "South Hive Village": {
+      "in": "im Südlichen Schwarmdorf",
+      "to": "ins Südliche Schwarmdorf",
+      "from": "aus dem Südlichen Schwarmdorf"
+    },
+    "South Slave Market": {
+      "in": "auf dem Südlichen Sklavenmarkt",
+      "to": "zum Südlichen Sklavenmarkt",
+      "from": "vom Südlichen Sklavenmarkt"
+    },
+    "Southern Hive": {
+      "in": "beim Südschwarm",
+      "to": "zum Südschwarm",
+      "from": "vom Südschwarm"
+    },
+    "Späherposten": {
+      "in": "am Späherposten",
+      "to": "zum Späherposten",
+      "from": "vom Späherposten"
+    },
+    "Stadt der Schwarzen Wüste": {
+      "in": "in der Stadt der Schwarzen Wüste",
+      "to": "in die Stadt der Schwarzen Wüste",
+      "from": "aus der Stadt der Schwarzen Wüste"
+    },
+    "Steinlager": {
+      "in": "im Steinlager",
+      "to": "zum Steinlager",
+      "from": "aus dem Steinlager"
+    },
+    "Steinrattendorf": {
+      "in": "im Steinrattendorf",
+      "to": "ins Steinrattendorf",
+      "from": "aus dem Steinrattendorf"
+    },
+    "Stone Rat Village": {
+      "in": "im Steinrattendorf",
+      "to": "ins Steinrattendorf",
+      "from": "aus dem Steinrattendorf"
+    },
+    "Streuners Rast": {
+      "in": "in Streuners Rast",
+      "to": "nach Streuners Rast",
+      "from": "aus Streuners Rast"
+    },
+    "Sumpfdorf": {
+      "in": "im Sumpfdorf",
+      "to": "ins Sumpfdorf",
+      "from": "aus dem Sumpfdorf"
+    },
+    "Sumpfninja-Basis": {
+      "in": "in der Sumpfninja-Basis",
+      "to": "zur Sumpfninja-Basis",
+      "from": "aus der Sumpfninja-Basis"
+    },
+    "Swamp Village": {
+      "in": "im Sumpfdorf",
+      "to": "ins Sumpfdorf",
+      "from": "aus dem Sumpfdorf"
+    },
+    "Südlicher Schwarm": {
+      "in": "beim Südlichen Schwarm",
+      "to": "zum Südlichen Schwarm",
+      "from": "vom Südlichen Schwarm"
+    },
+    "Südlicher Sklavenmarkt": {
+      "in": "auf dem Südlichen Sklavenmarkt",
+      "to": "zum Südlichen Sklavenmarkt",
+      "from": "vom Südlichen Sklavenmarkt"
+    },
+    "Südliches Schwarmdorf": {
+      "in": "im Südlichen Schwarmdorf",
+      "to": "ins Südliche Schwarmdorf",
+      "from": "aus dem Südlichen Schwarmdorf"
+    },
+    "Südliches Steinlager": {
+      "in": "im Südlichen Steinlager",
+      "to": "zum Südlichen Steinlager",
+      "from": "aus dem Südlichen Steinlager"
+    },
+    "Südschwarm": {
+      "in": "beim Südschwarm",
+      "to": "zum Südschwarm",
+      "from": "vom Südschwarm"
+    },
+    "Südschwarm-Dorf": {
+      "in": "im Südschwarm-Dorf",
+      "to": "zum Südschwarm-Dorf",
+      "from": "aus dem Südschwarm-Dorf"
+    },
+    "The Hub": {
+      "in": "im Zentrum",
+      "to": "zum Zentrum",
+      "from": "aus dem Zentrum"
+    },
+    "Totes Fischerdorf": {
+      "in": "im Toten Fischerdorf",
+      "to": "ins Tote Fischerdorf",
+      "from": "aus dem Toten Fischerdorf"
+    },
+    "Trader's Edge": {
+      "in": "in der Händlerecke",
+      "to": "zur Händlerecke",
+      "from": "aus der Händlerecke"
+    },
+    "Vagabundenlager": {
+      "in": "im Vagabundenlager",
+      "to": "zum Vagabundenlager",
+      "from": "aus dem Vagabundenlager"
+    },
+    "Verlassene Stadt": {
+      "in": "in der Verlassenen Stadt",
+      "to": "zur Verlassenen Stadt",
+      "from": "aus der Verlassenen Stadt"
+    },
+    "Verlorene Bibliothek": {
+      "in": "in der Verlorenen Bibliothek",
+      "to": "zur Verlorenen Bibliothek",
+      "from": "aus der Verlorenen Bibliothek"
+    },
+    "Verwehte Rast": {
+      "in": "in Verwehte Rast",
+      "to": "nach Verwehte Rast",
+      "from": "aus Verwehte Rast"
+    },
+    "Wachaußenposten": {
+      "in": "am Wachaußenposten",
+      "to": "zum Wachaußenposten",
+      "from": "vom Wachaußenposten"
+    },
+    "Wachturm": {
+      "in": "am Wachturm",
+      "to": "zum Wachturm",
+      "from": "vom Wachturm"
+    },
+    "Waystation": {
+      "in": "am Wegpunkt",
+      "to": "zum Wegpunkt",
+      "from": "vom Wegpunkt"
+    },
+    "Wegpunkt": {
+      "in": "am Wegpunkt",
+      "to": "zum Wegpunkt",
+      "from": "vom Wegpunkt"
+    },
+    "Wegpunkt Vier": {
+      "in": "am Wegpunkt Vier",
+      "to": "zum Wegpunkt Vier",
+      "from": "vom Wegpunkt Vier"
+    },
+    "Wegstation": {
+      "in": "an der Wegstation",
+      "to": "zur Wegstation",
+      "from": "von der Wegstation"
+    },
+    "Western Hive": {
+      "in": "beim Westschwarm",
+      "to": "zum Westschwarm",
+      "from": "vom Westschwarm"
+    },
+    "Westlicher Schwarm": {
+      "in": "beim Westlichen Schwarm",
+      "to": "zum Westlichen Schwarm",
+      "from": "vom Westlichen Schwarm"
+    },
+    "Westschwarm": {
+      "in": "beim Westschwarm",
+      "to": "zum Westschwarm",
+      "from": "vom Westschwarm"
+    },
+    "Wiedergeburtsmine": {
+      "in": "in der Wiedergeburtsmine",
+      "to": "zur Wiedergeburtsmine",
+      "from": "aus der Wiedergeburtsmine"
+    },
+    "Winzige Siedlung": {
+      "in": "in der Winzigen Siedlung",
+      "to": "zur Winzigen Siedlung",
+      "from": "aus der Winzigen Siedlung"
+    },
+    "World's End": {
+      "in": "am Ende der Welt",
+      "to": "ans Ende der Welt",
+      "from": "vom Ende der Welt"
+    }
+  }
+}

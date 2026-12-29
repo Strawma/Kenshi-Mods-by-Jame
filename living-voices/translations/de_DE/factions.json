@@ -1,0 +1,1838 @@
+{
+  "Alte Maschinen": {
+    "name": "die Alten Maschinen",
+    "acc": "die Alten Maschinen",
+    "dat": "den Alten Maschinen",
+    "gen": "der Alten Maschinen"
+  },
+  "Alte Ruinen": {
+    "name": "die Antiken Ruinen",
+    "acc": "die Antiken Ruinen",
+    "dat": "den Antiken Ruinen",
+    "gen": "der Antiken Ruinen"
+  },
+  "Altes Imperium": {
+    "name": "das Alte Imperium",
+    "acc": "das Alte Imperium",
+    "dat": "dem Alten Imperium",
+    "gen": "des Alten Imperiums"
+  },
+  "Ancient Ruins": {
+    "name": "die Antiken Ruinen",
+    "acc": "die Antiken Ruinen",
+    "dat": "den Antiken Ruinen",
+    "gen": "der Antiken Ruinen"
+  },
+  "Anti-Sklaverei": {
+    "name": "die Sklavengegner",
+    "acc": "die Sklavengegner",
+    "dat": "den Sklavengegnern",
+    "gen": "der Sklavengegner"
+  },
+  "Anti-Slavers": {
+    "name": "die Sklavenbefreier",
+    "acc": "die Sklavenbefreier",
+    "dat": "den Sklavenbefreiern",
+    "gen": "der Sklavenbefreier"
+  },
+  "Antike Ruinen": {
+    "name": "die Antiken Ruinen",
+    "acc": "die Antiken Ruinen",
+    "dat": "den Antiken Ruinen",
+    "gen": "der Antiken Ruinen"
+  },
+  "Aufständische Bauern": {
+    "name": "die Rebellenbauern",
+    "acc": "die Rebellenbauern",
+    "dat": "den Rebellenbauern",
+    "gen": "der Rebellenbauern"
+  },
+  "Auserwählte Krals": {
+    "name": "Krals Auserwählte",
+    "acc": "Krals Auserwählte",
+    "dat": "Krals Auserwählten",
+    "gen": "Krals Auserwählter"
+  },
+  "Ausgestoßener des Zweiten Kaiserreichs": {
+    "name": "die Ausgestoßenen des Zweiten Kaiserreichs",
+    "acc": "die Ausgestoßenen des Zweiten Kaiserreichs",
+    "dat": "den Ausgestoßenen des Zweiten Kaiserreichs",
+    "gen": "der Ausgestoßenen des Zweiten Kaiserreichs"
+  },
+  "Ausweider": {
+    "name": "die Schnabeldinger",
+    "acc": "die Schnabeldinger",
+    "dat": "den Schnabeldingern",
+    "gen": "der Schnabeldinger"
+  },
+  "Band der Knochen": {
+    "name": "die Knochenbande",
+    "acc": "die Knochenbande",
+    "dat": "der Knochenbande",
+    "gen": "der Knochenbande"
+  },
+  "Band of Bones": {
+    "name": "die Knochenbande",
+    "acc": "die Knochenbande",
+    "dat": "der Knochenbande",
+    "gen": "der Knochenbande"
+  },
+  "Bandits": {
+    "name": "die Räuber",
+    "acc": "die Räuber",
+    "dat": "den Räubern",
+    "gen": "der Räuber"
+  },
+  "Bar Thugs": {
+    "name": "die Barschläger",
+    "acc": "die Barschläger",
+    "dat": "den Barschlägern",
+    "gen": "der Barschläger"
+  },
+  "Barschläger": {
+    "name": "die Barschläger",
+    "acc": "die Barschläger",
+    "dat": "den Barschlägern",
+    "gen": "der Barschläger"
+  },
+  "Beak Thing": {
+    "name": "die Schnabeldinger",
+    "acc": "die Schnabeldinger",
+    "dat": "den Schnabeldingern",
+    "gen": "der Schnabeldinger"
+  },
+  "Berserker": {
+    "name": "die Berserker",
+    "acc": "die Berserker",
+    "dat": "den Berserkern",
+    "gen": "der Berserker"
+  },
+  "Berserkers": {
+    "name": "die Berserker",
+    "acc": "die Berserker",
+    "dat": "den Berserkern",
+    "gen": "der Berserker"
+  },
+  "Black Desert Ninjas": {
+    "name": "die Ninja der Schwarzen Wüste",
+    "acc": "die Ninja der Schwarzen Wüste",
+    "dat": "den Ninja der Schwarzen Wüste",
+    "gen": "der Ninja der Schwarzen Wüste"
+  },
+  "Black Dog": {
+    "name": "der Schwarze Hund",
+    "acc": "den Schwarzen Hund",
+    "dat": "dem Schwarzen Hund",
+    "gen": "des Schwarzen Hundes"
+  },
+  "Black Dragon Ninjas": {
+    "name": "die Schwarzen Drachenninja",
+    "acc": "die Schwarzen Drachenninja",
+    "dat": "den Schwarzen Drachenninja",
+    "gen": "der Schwarzen Drachenninja"
+  },
+  "Blackshifters": {
+    "name": "die Schattenwandler",
+    "acc": "die Schattenwandler",
+    "dat": "den Schattenwandlern",
+    "gen": "der Schattenwandler"
+  },
+  "Bloodraiders": {
+    "name": "die Bluträuber",
+    "acc": "die Bluträuber",
+    "dat": "den Bluträubern",
+    "gen": "der Bluträuber"
+  },
+  "Bluthunde": {
+    "name": "die Hunde",
+    "acc": "die Hunde",
+    "dat": "den Hunden",
+    "gen": "der Hunde"
+  },
+  "Blutplünderer": {
+    "name": "die Bluträuber",
+    "acc": "die Bluträuber",
+    "dat": "den Bluträubern",
+    "gen": "der Bluträuber"
+  },
+  "Bluträuber": {
+    "name": "die Bluträuber",
+    "acc": "die Bluträuber",
+    "dat": "den Bluträubern",
+    "gen": "der Bluträuber"
+  },
+  "Bounty Hunters": {
+    "name": "die Kopfgeldjäger",
+    "acc": "die Kopfgeldjäger",
+    "dat": "den Kopfgeldjägern",
+    "gen": "der Kopfgeldjäger"
+  },
+  "Brigands": {
+    "name": "die Räuber",
+    "acc": "die Räuber",
+    "dat": "den Räubern",
+    "gen": "der Räuber"
+  },
+  "Broken Ones": {
+    "name": "die Kaputten",
+    "acc": "die Kaputten",
+    "dat": "den Kaputten",
+    "gen": "der Kaputten"
+  },
+  "Cannibal Hunters": {
+    "name": "die Kannibalenjäger",
+    "acc": "die Kannibalenjäger",
+    "dat": "den Kannibalenjägern",
+    "gen": "der Kannibalenjäger"
+  },
+  "Cannibals": {
+    "name": "die Kannibalen",
+    "acc": "die Kannibalen",
+    "dat": "den Kannibalen",
+    "gen": "der Kannibalen"
+  },
+  "Cloud Ninjas": {
+    "name": "die Wolken-Ninja",
+    "acc": "die Wolken-Ninja",
+    "dat": "den Wolken-Ninja",
+    "gen": "der Wolken-Ninja"
+  },
+  "Crab Raiders": {
+    "name": "die Krabbenräuber",
+    "acc": "die Krabbenräuber",
+    "dat": "den Krabbenräubern",
+    "gen": "der Krabbenräuber"
+  },
+  "Crabs": {
+    "name": "die Krabben",
+    "acc": "die Krabben",
+    "dat": "den Krabben",
+    "gen": "der Krabben"
+  },
+  "Crimper": {
+    "name": "die Quetsche",
+    "acc": "die Quetsche",
+    "dat": "der Quetsche",
+    "gen": "der Quetsche"
+  },
+  "Das Alte Imperium": {
+    "name": "das Alte Imperium",
+    "acc": "das Alte Imperium",
+    "dat": "dem Alten Imperium",
+    "gen": "des Alten Imperiums"
+  },
+  "Das Alte Kaiserreich": {
+    "name": "das Alte Kaiserreich",
+    "acc": "das Alte Kaiserreich",
+    "dat": "dem Alten Kaiserreich",
+    "gen": "des Alten Kaiserreichs"
+  },
+  "Deadcat": {
+    "name": "Deadcat",
+    "acc": "Deadcat",
+    "dat": "Deadcat",
+    "gen": "Deadcats"
+  },
+  "Deadhive": {
+    "name": "die Nebelmenschen",
+    "acc": "die Nebelmenschen",
+    "dat": "den Nebelmenschen",
+    "gen": "der Nebelmenschen"
+  },
+  "Defekte Skelette": {
+    "name": "die Defekten Skelette",
+    "acc": "die Defekten Skelette",
+    "dat": "den Defekten Skeletten",
+    "gen": "der Defekten Skelette"
+  },
+  "Die Gorillo-Banditen": {
+    "name": "die Gorillo-Banditen",
+    "acc": "die Gorillo-Banditen",
+    "dat": "den Gorillo-Banditen",
+    "gen": "der Gorillo-Banditen"
+  },
+  "Die Heilige Nation": {
+    "name": "die Heilige Nation",
+    "acc": "die Heilige Nation",
+    "dat": "der Heiligen Nation",
+    "gen": "der Heiligen Nation"
+  },
+  "Die Kaputten": {
+    "name": "die Kaputten",
+    "acc": "die Kaputten",
+    "dat": "den Kaputten",
+    "gen": "der Kaputten"
+  },
+  "Die Vereinigten Städte": {
+    "name": "die Vereinigten Städte",
+    "acc": "die Vereinigten Städte",
+    "dat": "den Vereinigten Städten",
+    "gen": "der Vereinigten Städte"
+  },
+  "Doppelklingen": {
+    "name": "die Doppelklingen",
+    "acc": "die Doppelklingen",
+    "dat": "den Doppelklingen",
+    "gen": "der Doppelklingen"
+  },
+  "Dorf Bastard": {
+    "name": "Dorf Bastard",
+    "acc": "Dorf Bastard",
+    "dat": "Dorf Bastard",
+    "gen": "Dorf Bastards"
+  },
+  "Drifters": {
+    "name": "die Verwehten",
+    "acc": "die Verwehten",
+    "dat": "den Verwehten",
+    "gen": "der Verwehten"
+  },
+  "Dust Bandits": {
+    "name": "die Staubbanditen",
+    "acc": "die Staubbanditen",
+    "dat": "den Staubbanditen",
+    "gen": "der Staubbanditen"
+  },
+  "Empire Peasants": {
+    "name": "die Kleinbauern des Kaiserreichs",
+    "acc": "die Kleinbauern des Kaiserreichs",
+    "dat": "den Kleinbauern des Kaiserreichs",
+    "gen": "der Kleinbauern des Kaiserreichs"
+  },
+  "Error Skeletons": {
+    "name": "die Defekten Skelette",
+    "acc": "die Defekten Skelette",
+    "dat": "den Defekten Skeletten",
+    "gen": "der Defekten Skelette"
+  },
+  "Exil des Zweiten Imperiums": {
+    "name": "das Exil des Zweiten Imperiums",
+    "acc": "das Exil des Zweiten Imperiums",
+    "dat": "dem Exil des Zweiten Imperiums",
+    "gen": "des Exils des Zweiten Imperiums"
+  },
+  "Fischer": {
+    "name": "die Fischer",
+    "acc": "die Fischer",
+    "dat": "den Fischern",
+    "gen": "der Fischer"
+  },
+  "Fischmenschen": {
+    "name": "die Fischmenschen",
+    "acc": "die Fischmenschen",
+    "dat": "den Fischmenschen",
+    "gen": "der Fischmenschen"
+  },
+  "Fisherman": {
+    "name": "die Fischer",
+    "acc": "die Fischer",
+    "dat": "den Fischern",
+    "gen": "der Fischer"
+  },
+  "Fishmen": {
+    "name": "die Fischmenschen",
+    "acc": "die Fischmenschen",
+    "dat": "den Fischmenschen",
+    "gen": "der Fischmenschen"
+  },
+  "Floodlands Ruins": {
+    "name": "die Ruinen der Flutlande",
+    "acc": "die Ruinen der Flutlande",
+    "dat": "den Ruinen der Flutlande",
+    "gen": "der Ruinen der Flutlande"
+  },
+  "Flotsam Ninjas": {
+    "name": "die Plunderheim-Ninja",
+    "acc": "die Plunderheim-Ninja",
+    "dat": "den Plunderheim-Ninja",
+    "gen": "der Plunderheim-Ninja"
+  },
+  "Flotsam-Ninjas": {
+    "name": "die Flotsam-Ninjas",
+    "acc": "die Flotsam-Ninjas",
+    "dat": "den Flotsam-Ninjas",
+    "gen": "der Flotsam-Ninjas"
+  },
+  "Flutland-Ruinen": {
+    "name": "die Ruinen der Flutlande",
+    "acc": "die Ruinen der Flutlande",
+    "dat": "den Ruinen der Flutlande",
+    "gen": "der Ruinen der Flutlande"
+  },
+  "Fogmen": {
+    "name": "die Nebelschwärmer",
+    "acc": "die Nebelschwärmer",
+    "dat": "den Nebelschwärmern",
+    "gen": "der Nebelschwärmer"
+  },
+  "Free Traders": {
+    "name": "die Freien Händler",
+    "acc": "die Freien Händler",
+    "dat": "den Freien Händlern",
+    "gen": "der Freien Händler"
+  },
+  "Freie Händler": {
+    "name": "die Freien Händler",
+    "acc": "die Freien Händler",
+    "dat": "den Freien Händlern",
+    "gen": "der Freien Händler"
+  },
+  "Gesetzlose": {
+    "name": "die Gesetzlosen",
+    "acc": "die Gesetzlosen",
+    "dat": "den Gesetzlosen",
+    "gen": "der Gesetzlosen"
+  },
+  "Gesetzlose der Heiligen Nation": {
+    "name": "die Gesetzlosen der Heiligen Nation",
+    "acc": "die Gesetzlosen der Heiligen Nation",
+    "dat": "den Gesetzlosen der Heiligen Nation",
+    "gen": "der Gesetzlosen der Heiligen Nation"
+  },
+  "Geächtete der Heiligen Nation": {
+    "name": "die Geächteten der Heiligen Nation",
+    "acc": "die Geächteten der Heiligen Nation",
+    "dat": "den Geächteten der Heiligen Nation",
+    "gen": "der Geächteten der Heiligen Nation"
+  },
+  "Geächteter": {
+    "name": "die Geächteten",
+    "acc": "die Geächteten",
+    "dat": "den Geächteten",
+    "gen": "der Geächteten"
+  },
+  "Gorillo": {
+    "name": "die Gorillos",
+    "acc": "die Gorillos",
+    "dat": "den Gorillos",
+    "gen": "der Gorillos"
+  },
+  "Gorillo Bandits": {
+    "name": "die Gorillo-Banditen",
+    "acc": "die Gorillo-Banditen",
+    "dat": "den Gorillo-Banditen",
+    "gen": "der Gorillo-Banditen"
+  },
+  "Gorillo-Banditen": {
+    "name": "die Gorillo-Banditen",
+    "acc": "die Gorillo-Banditen",
+    "dat": "den Gorillo-Banditen",
+    "gen": "der Gorillo-Banditen"
+  },
+  "Gorillos": {
+    "name": "die Gorillos",
+    "acc": "die Gorillos",
+    "dat": "den Gorillos",
+    "gen": "der Gorillos"
+  },
+  "Graspiraten": {
+    "name": "die Graspiraten",
+    "acc": "die Graspiraten",
+    "dat": "den Graspiraten",
+    "gen": "der Graspiraten"
+  },
+  "Grass Pirates": {
+    "name": "die Graspiraten",
+    "acc": "die Graspiraten",
+    "dat": "den Graspiraten",
+    "gen": "der Graspiraten"
+  },
+  "Grauhäuter": {
+    "name": "die Grauhäuter",
+    "acc": "die Grauhäuter",
+    "dat": "den Grauhäutern",
+    "gen": "der Grauhäuter"
+  },
+  "Grauschänder": {
+    "name": "die Grauschänder",
+    "acc": "die Grauschänder",
+    "dat": "den Grauschändern",
+    "gen": "der Grauschänder"
+  },
+  "Grayflayers": {
+    "name": "die Grauschänder",
+    "acc": "die Grauschänder",
+    "dat": "den Grauschändern",
+    "gen": "der Grauschänder"
+  },
+  "Gurgler": {
+    "name": "die Gurgler",
+    "acc": "die Gurgler",
+    "dat": "den Gurglern",
+    "gen": "der Gurgler"
+  },
+  "Gurglers": {
+    "name": "die Gurgler",
+    "acc": "die Gurgler",
+    "dat": "den Gurglern",
+    "gen": "der Gurgler"
+  },
+  "Gutter": {
+    "name": "die Schnabeldinger",
+    "acc": "die Schnabeldinger",
+    "dat": "den Schnabeldingern",
+    "gen": "der Schnabeldinger"
+  },
+  "Gutters": {
+    "name": "die Schnabeldinger",
+    "acc": "die Schnabeldinger",
+    "dat": "den Schnabeldingern",
+    "gen": "der Schnabeldinger"
+  },
+  "Handels-Ninjas": {
+    "name": "die Handels-Ninjas",
+    "acc": "die Handels-Ninjas",
+    "dat": "den Handels-Ninjas",
+    "gen": "der Handels-Ninjas"
+  },
+  "Handelsninja": {
+    "name": "die Handelsninja",
+    "acc": "die Handelsninja",
+    "dat": "den Handelsninja",
+    "gen": "der Handelsninja"
+  },
+  "Hautbanditen": {
+    "name": "die Hautbanditen",
+    "acc": "die Hautbanditen",
+    "dat": "den Hautbanditen",
+    "gen": "der Hautbanditen"
+  },
+  "Hauträuber": {
+    "name": "die Hauträuber",
+    "acc": "die Hauträuber",
+    "dat": "den Hauträubern",
+    "gen": "der Hauträuber"
+  },
+  "Heilige Nation": {
+    "name": "die Heilige Nation",
+    "acc": "die Heilige Nation",
+    "dat": "der Heiligen Nation",
+    "gen": "der Heiligen Nation"
+  },
+  "Herbivore": {
+    "name": "die Pflanzenfresser",
+    "acc": "die Pflanzenfresser",
+    "dat": "den Pflanzenfressern",
+    "gen": "der Pflanzenfresser"
+  },
+  "Holy Nation": {
+    "name": "die Heilige Nation",
+    "acc": "die Heilige Nation",
+    "dat": "der Heiligen Nation",
+    "gen": "der Heiligen Nation"
+  },
+  "Holy Nation Outlaws": {
+    "name": "die Geächteten der Heiligen Nation",
+    "acc": "die Geächteten der Heiligen Nation",
+    "dat": "den Geächteten der Heiligen Nation",
+    "gen": "der Geächteten der Heiligen Nation"
+  },
+  "Holzkopf MkII": {
+    "name": "die Holzköpfe MkII",
+    "acc": "die Holzköpfe MkII",
+    "dat": "den Holzköpfen MkII",
+    "gen": "der Holzköpfe MkII"
+  },
+  "Hounds": {
+    "name": "die Hunde",
+    "acc": "die Hunde",
+    "dat": "den Hunden",
+    "gen": "der Hunde"
+  },
+  "Hunde": {
+    "name": "die Hunde",
+    "acc": "die Hunde",
+    "dat": "den Hunden",
+    "gen": "der Hunde"
+  },
+  "Hungernde Banditen": {
+    "name": "die Hungernden Banditen",
+    "acc": "die Hungernden Banditen",
+    "dat": "den Hungernden Banditen",
+    "gen": "der Hungernden Banditen"
+  },
+  "Hungry Bandits": {
+    "name": "die Hungernden Banditen",
+    "acc": "die Hungernden Banditen",
+    "dat": "den Hungernden Banditen",
+    "gen": "der Hungernden Banditen"
+  },
+  "Händler-Ninjas": {
+    "name": "die Handels-Ninjas",
+    "acc": "die Handels-Ninjas",
+    "dat": "den Handels-Ninjas",
+    "gen": "der Handels-Ninjas"
+  },
+  "Händlergilde": {
+    "name": "die Händlergilde",
+    "acc": "die Händlergilde",
+    "dat": "der Händlergilde",
+    "gen": "der Händlergilde"
+  },
+  "Häscher": {
+    "name": "die Häscher",
+    "acc": "die Häscher",
+    "dat": "den Häschern",
+    "gen": "der Häscher"
+  },
+  "Häuter": {
+    "name": "die Häuter",
+    "acc": "die Häuter",
+    "dat": "den Häutern",
+    "gen": "der Häuter"
+  },
+  "Imperial Lords": {
+    "name": "die Kaiserlichen Fürsten",
+    "acc": "die Kaiserlichen Fürsten",
+    "dat": "den Kaiserlichen Fürsten",
+    "gen": "der Kaiserlichen Fürsten"
+  },
+  "Imperiale Lords": {
+    "name": "die Kaiserlichen Fürsten",
+    "acc": "die Kaiserlichen Fürsten",
+    "dat": "den Kaiserlichen Fürsten",
+    "gen": "der Kaiserlichen Fürsten"
+  },
+  "Imperiums-Bauern": {
+    "name": "die Kaiserlichen Bauern",
+    "acc": "die Kaiserlichen Bauern",
+    "dat": "den Kaiserlichen Bauern",
+    "gen": "der Kaiserlichen Bauern"
+  },
+  "Kaiserliche Bauern": {
+    "name": "die Kaiserlichen Bauern",
+    "acc": "die Kaiserlichen Bauern",
+    "dat": "den Kaiserlichen Bauern",
+    "gen": "der Kaiserlichen Bauern"
+  },
+  "Kaiserliche Fürsten": {
+    "name": "die Kaiserlichen Fürsten",
+    "acc": "die Kaiserlichen Fürsten",
+    "dat": "den Kaiserlichen Fürsten",
+    "gen": "der Kaiserlichen Fürsten"
+  },
+  "Kaiserliche Lords": {
+    "name": "die Kaiserlichen Lords",
+    "acc": "die Kaiserlichen Lords",
+    "dat": "den Kaiserlichen Lords",
+    "gen": "der Kaiserlichen Lords"
+  },
+  "Kannibalen": {
+    "name": "die Kannibalen",
+    "acc": "die Kannibalen",
+    "dat": "den Kannibalen",
+    "gen": "der Kannibalen"
+  },
+  "Kannibalenjäger": {
+    "name": "die Kannibalenjäger",
+    "acc": "die Kannibalenjäger",
+    "dat": "den Kannibalenjägern",
+    "gen": "der Kannibalenjäger"
+  },
+  "Kaputte": {
+    "name": "die Defekten Skelette",
+    "acc": "die Defekten Skelette",
+    "dat": "den Defekten Skeletten",
+    "gen": "der Defekten Skelette"
+  },
+  "Keine Fraktion": {
+    "name": "die Fraktionslosen",
+    "acc": "die Fraktionslosen",
+    "dat": "den Fraktionslosen",
+    "gen": "der Fraktionslosen"
+  },
+  "Klan der Weißen Braue": {
+    "name": "der Klan der Weißen Braue",
+    "acc": "den Klan der Weißen Braue",
+    "dat": "dem Klan der Weißen Braue",
+    "gen": "des Klans der Weißen Braue"
+  },
+  "Kleinbauern des Kaiserreichs": {
+    "name": "die Kleinbauern des Kaiserreichs",
+    "acc": "die Kleinbauern des Kaiserreichs",
+    "dat": "den Kleinbauern des Kaiserreichs",
+    "gen": "der Kleinbauern des Kaiserreichs"
+  },
+  "Kneipenschläger": {
+    "name": "die Kneipenschläger",
+    "acc": "die Kneipenschläger",
+    "dat": "den Kneipenschlägern",
+    "gen": "der Kneipenschläger"
+  },
+  "Knochenbande": {
+    "name": "die Knochenbande",
+    "acc": "die Knochenbande",
+    "dat": "der Knochenbande",
+    "gen": "der Knochenbande"
+  },
+  "Knochenhunde": {
+    "name": "die Knochenhunde",
+    "acc": "die Knochenhunde",
+    "dat": "den Knochenhunden",
+    "gen": "der Knochenhunde"
+  },
+  "Kopfgeldjäger": {
+    "name": "die Kopfgeldjäger",
+    "acc": "die Kopfgeldjäger",
+    "dat": "den Kopfgeldjägern",
+    "gen": "der Kopfgeldjäger"
+  },
+  "Krabben": {
+    "name": "die Krabben",
+    "acc": "die Krabben",
+    "dat": "den Krabben",
+    "gen": "der Krabben"
+  },
+  "Krabbenplünderer": {
+    "name": "die Krabbenräuber",
+    "acc": "die Krabbenräuber",
+    "dat": "den Krabbenräubern",
+    "gen": "der Krabbenräuber"
+  },
+  "Krabbenräuber": {
+    "name": "die Krabbenräuber",
+    "acc": "die Krabbenräuber",
+    "dat": "den Krabbenräubern",
+    "gen": "der Krabbenräuber"
+  },
+  "Kral's Chosen": {
+    "name": "Krals Auserwählte",
+    "acc": "Krals Auserwählte",
+    "dat": "Krals Auserwählten",
+    "gen": "Krals Auserwählter"
+  },
+  "Krals Auserwählte": {
+    "name": "Krals Auserwählte",
+    "acc": "Krals Auserwählte",
+    "dat": "Krals Auserwählten",
+    "gen": "Krals Auserwählter"
+  },
+  "Kreischbanditen": {
+    "name": "die Kreischenden Banditen",
+    "acc": "die Kreischenden Banditen",
+    "dat": "den Kreischenden Banditen",
+    "gen": "der Kreischenden Banditen"
+  },
+  "Kreischende Banditen": {
+    "name": "die Kreischenden Banditen",
+    "acc": "die Kreischenden Banditen",
+    "dat": "den Kreischenden Banditen",
+    "gen": "der Kreischenden Banditen"
+  },
+  "Kreischer MkII": {
+    "name": "die Kreischer MkII",
+    "acc": "die Kreischer MkII",
+    "dat": "den Kreischern MkII",
+    "gen": "der Kreischer MkII"
+  },
+  "Krimper": {
+    "name": "der Crimper",
+    "acc": "den Crimper",
+    "dat": "dem Crimper",
+    "gen": "des Crimpers"
+  },
+  "Königreich Shek": {
+    "name": "das Königreich Shek",
+    "acc": "das Königreich Shek",
+    "dat": "dem Königreich Shek",
+    "gen": "des Königreichs Shek"
+  },
+  "Königreich der Shek": {
+    "name": "das Königreich der Shek",
+    "acc": "das Königreich der Shek",
+    "dat": "dem Königreich der Shek",
+    "gen": "des Königreichs der Shek"
+  },
+  "Landbat": {
+    "name": "die Landfledermäuse",
+    "acc": "die Landfledermäuse",
+    "dat": "den Landfledermäusen",
+    "gen": "der Landfledermäuse"
+  },
+  "Landfledermaus": {
+    "name": "die Landfledermäuse",
+    "acc": "die Landfledermäuse",
+    "dat": "den Landfledermäusen",
+    "gen": "der Landfledermäuse"
+  },
+  "Landfledermäuse": {
+    "name": "die Landfledermäuse",
+    "acc": "die Landfledermäuse",
+    "dat": "den Landfledermäusen",
+    "gen": "der Landfledermäuse"
+  },
+  "Landstreicher": {
+    "name": "die Streuner",
+    "acc": "die Streuner",
+    "dat": "den Streunern",
+    "gen": "der Streuner"
+  },
+  "Liga der Vereinten Helden": {
+    "name": "die Liga der Vereinten Helden",
+    "acc": "die Liga der Vereinten Helden",
+    "dat": "der Liga der Vereinten Helden",
+    "gen": "der Liga der Vereinten Helden"
+  },
+  "Liga der vereinten Helden": {
+    "name": "die Liga der vereinten Helden",
+    "acc": "die Liga der vereinten Helden",
+    "dat": "der Liga der vereinten Helden",
+    "gen": "der Liga der vereinten Helden"
+  },
+  "Log-Head MkII": {
+    "name": "die Holzköpfe MkII",
+    "acc": "die Holzköpfe MkII",
+    "dat": "den Holzköpfen MkII",
+    "gen": "der Holzköpfe MkII"
+  },
+  "Machinists": {
+    "name": "die Mechaniker",
+    "acc": "die Mechaniker",
+    "dat": "den Mechanikern",
+    "gen": "der Mechaniker"
+  },
+  "Manhunters": {
+    "name": "die Menschenjäger",
+    "acc": "die Menschenjäger",
+    "dat": "den Menschenjägern",
+    "gen": "der Menschenjäger"
+  },
+  "Marauders": {
+    "name": "die Marodeure",
+    "acc": "die Marodeure",
+    "dat": "den Marodeuren",
+    "gen": "der Marodeure"
+  },
+  "Marodeure": {
+    "name": "die Marodeure",
+    "acc": "die Marodeure",
+    "dat": "den Marodeuren",
+    "gen": "der Marodeure"
+  },
+  "Maschinisten": {
+    "name": "die Maschinisten",
+    "acc": "die Maschinisten",
+    "dat": "den Maschinisten",
+    "gen": "der Maschinisten"
+  },
+  "Mechaniker": {
+    "name": "die Mechaniker",
+    "acc": "die Mechaniker",
+    "dat": "den Mechanikern",
+    "gen": "der Mechaniker"
+  },
+  "Medic Guild": {
+    "name": "die Ärztegilde",
+    "acc": "die Ärztegilde",
+    "dat": "der Ärztegilde",
+    "gen": "der Ärztegilde"
+  },
+  "Medics": {
+    "name": "die Ärztegilde",
+    "acc": "die Ärztegilde",
+    "dat": "der Ärztegilde",
+    "gen": "der Ärztegilde"
+  },
+  "Megacity": {
+    "name": "die Megastadt",
+    "acc": "die Megastadt",
+    "dat": "der Megastadt",
+    "gen": "der Megastadt"
+  },
+  "Megastadt": {
+    "name": "die Megastadt",
+    "acc": "die Megastadt",
+    "dat": "der Megastadt",
+    "gen": "der Megastadt"
+  },
+  "Meister der Leibeigenen": {
+    "name": "die Meister der Leibeigenen",
+    "acc": "die Meister der Leibeigenen",
+    "dat": "den Meistern der Leibeigenen",
+    "gen": "der Meister der Leibeigenen"
+  },
+  "Menschenjäger": {
+    "name": "die Menschenjäger",
+    "acc": "die Menschenjäger",
+    "dat": "den Menschenjägern",
+    "gen": "der Menschenjäger"
+  },
+  "Mercenary Guild": {
+    "name": "die Söldnergilde",
+    "acc": "die Söldnergilde",
+    "dat": "der Söldnergilde",
+    "gen": "der Söldnergilde"
+  },
+  "Mercenary Police": {
+    "name": "die Söldnerpolizei",
+    "acc": "die Söldnerpolizei",
+    "dat": "der Söldnerpolizei",
+    "gen": "der Söldnerpolizei"
+  },
+  "Mongrel": {
+    "name": "Dorf Bastard",
+    "acc": "Dorf Bastard",
+    "dat": "Dorf Bastard",
+    "gen": "Dorf Bastards"
+  },
+  "Nameless": {
+    "name": "die Namenlosen",
+    "acc": "die Namenlosen",
+    "dat": "den Namenlosen",
+    "gen": "der Namenlosen"
+  },
+  "Namenlos": {
+    "name": "die Namenlosen",
+    "acc": "die Namenlosen",
+    "dat": "den Namenlosen",
+    "gen": "der Namenlosen"
+  },
+  "Namenlose": {
+    "name": "die Namenlosen",
+    "acc": "die Namenlosen",
+    "dat": "den Namenlosen",
+    "gen": "der Namenlosen"
+  },
+  "Nebelmenschen": {
+    "name": "die Nebelmenschen",
+    "acc": "die Nebelmenschen",
+    "dat": "den Nebelmenschen",
+    "gen": "der Nebelmenschen"
+  },
+  "Nebelschwärmer": {
+    "name": "die Nebelschwärmer",
+    "acc": "die Nebelschwärmer",
+    "dat": "den Nebelschwärmern",
+    "gen": "der Nebelschwärmer"
+  },
+  "Ninja der Schwarzen Wüste": {
+    "name": "die Ninja der Schwarzen Wüste",
+    "acc": "die Ninja der Schwarzen Wüste",
+    "dat": "den Ninja der Schwarzen Wüste",
+    "gen": "der Ninja der Schwarzen Wüste"
+  },
+  "Ninjas der Schwarzen Wüste": {
+    "name": "die Schwarze-Wüste-Ninjas",
+    "acc": "die Schwarze-Wüste-Ninjas",
+    "dat": "den Schwarze-Wüste-Ninjas",
+    "gen": "der Schwarze-Wüste-Ninjas"
+  },
+  "Ninjas des Schwarzen Drachen": {
+    "name": "die Schwarzer-Drache-Ninjas",
+    "acc": "die Schwarzer-Drache-Ninjas",
+    "dat": "den Schwarzer-Drache-Ninjas",
+    "gen": "der Schwarzer-Drache-Ninjas"
+  },
+  "No Faction": {
+    "name": "die Fraktionslosen",
+    "acc": "die Fraktionslosen",
+    "dat": "den Fraktionslosen",
+    "gen": "der Fraktionslosen"
+  },
+  "Nomaden": {
+    "name": "die Nomaden",
+    "acc": "die Nomaden",
+    "dat": "den Nomaden",
+    "gen": "der Nomaden"
+  },
+  "Nomads": {
+    "name": "die Nomaden",
+    "acc": "die Nomaden",
+    "dat": "den Nomaden",
+    "gen": "der Nomaden"
+  },
+  "Okraniten": {
+    "name": "die Okraniten",
+    "acc": "die Okraniten",
+    "dat": "den Okraniten",
+    "gen": "der Okraniten"
+  },
+  "Okranites": {
+    "name": "die Okraniten",
+    "acc": "die Okraniten",
+    "dat": "den Okraniten",
+    "gen": "der Okraniten"
+  },
+  "Old Empire": {
+    "name": "das Alte Imperium",
+    "acc": "das Alte Imperium",
+    "dat": "dem Alten Imperium",
+    "gen": "des Alten Imperiums"
+  },
+  "Old Machines": {
+    "name": "die Alten Maschinen",
+    "acc": "die Alten Maschinen",
+    "dat": "den Alten Maschinen",
+    "gen": "der Alten Maschinen"
+  },
+  "Outlaws": {
+    "name": "die Gesetzlosen",
+    "acc": "die Gesetzlosen",
+    "dat": "den Gesetzlosen",
+    "gen": "der Gesetzlosen"
+  },
+  "Pflanzenfresser": {
+    "name": "die Pflanzenfresser",
+    "acc": "die Pflanzenfresser",
+    "dat": "den Pflanzenfressern",
+    "gen": "der Pflanzenfresser"
+  },
+  "Plunderheim-Ninja": {
+    "name": "die Plunderheim-Ninja",
+    "acc": "die Plunderheim-Ninja",
+    "dat": "den Plunderheim-Ninja",
+    "gen": "der Plunderheim-Ninja"
+  },
+  "Plünderer": {
+    "name": "die Plünderer",
+    "acc": "die Plünderer",
+    "dat": "den Plünderern",
+    "gen": "der Plünderer"
+  },
+  "Police": {
+    "name": "die Polizei",
+    "acc": "die Polizei",
+    "dat": "der Polizei",
+    "gen": "der Polizei"
+  },
+  "Polizei": {
+    "name": "die Polizei",
+    "acc": "die Polizei",
+    "dat": "der Polizei",
+    "gen": "der Polizei"
+  },
+  "Preacher Cult": {
+    "name": "der Prediger-Kult",
+    "acc": "den Prediger-Kult",
+    "dat": "dem Prediger-Kult",
+    "gen": "des Prediger-Kults"
+  },
+  "Prediger-Kult": {
+    "name": "der Prediger-Kult",
+    "acc": "den Prediger-Kult",
+    "dat": "dem Prediger-Kult",
+    "gen": "des Prediger-Kults"
+  },
+  "Predigerkult": {
+    "name": "der Predigerkult",
+    "acc": "den Predigerkult",
+    "dat": "dem Predigerkult",
+    "gen": "des Predigerkults"
+  },
+  "Quetsche": {
+    "name": "die Quetsche",
+    "acc": "die Quetsche",
+    "dat": "der Quetsche",
+    "gen": "der Quetsche"
+  },
+  "Raptoren": {
+    "name": "die Sumpfraptoren",
+    "acc": "die Sumpfraptoren",
+    "dat": "den Sumpfraptoren",
+    "gen": "der Sumpfraptoren"
+  },
+  "Raptors": {
+    "name": "die Sumpfraptoren",
+    "acc": "die Sumpfraptoren",
+    "dat": "den Sumpfraptoren",
+    "gen": "der Sumpfraptoren"
+  },
+  "Reavers": {
+    "name": "die Räuber",
+    "acc": "die Räuber",
+    "dat": "den Räubern",
+    "gen": "der Räuber"
+  },
+  "Rebel Farmers": {
+    "name": "die Rebellenbauern",
+    "acc": "die Rebellenbauern",
+    "dat": "den Rebellenbauern",
+    "gen": "der Rebellenbauern"
+  },
+  "Rebel Swordsmen": {
+    "name": "die Rebellenschwertkämpfer",
+    "acc": "die Rebellenschwertkämpfer",
+    "dat": "den Rebellenschwertkämpfern",
+    "gen": "der Rebellenschwertkämpfer"
+  },
+  "Rebellenbauern": {
+    "name": "die Rebellenbauern",
+    "acc": "die Rebellenbauern",
+    "dat": "den Rebellenbauern",
+    "gen": "der Rebellenbauern"
+  },
+  "Rebellenschwertkämpfer": {
+    "name": "die Rebellenschwertkämpfer",
+    "acc": "die Rebellenschwertkämpfer",
+    "dat": "den Rebellenschwertkämpfern",
+    "gen": "der Rebellenschwertkämpfer"
+  },
+  "Rebirth Slaves": {
+    "name": "die Sklaven der Wiedergeburtsmine",
+    "acc": "die Sklaven der Wiedergeburtsmine",
+    "dat": "den Sklaven der Wiedergeburtsmine",
+    "gen": "der Sklaven der Wiedergeburtsmine"
+  },
+  "Red Sabres": {
+    "name": "die Rotsäbel",
+    "acc": "die Rotsäbel",
+    "dat": "den Rotsäbeln",
+    "gen": "der Rotsäbel"
+  },
+  "Republic of Tertius": {
+    "name": "die Republik Tertius",
+    "acc": "die Republik Tertius",
+    "dat": "der Republik Tertius",
+    "gen": "der Republik Tertius"
+  },
+  "Republik Tertius": {
+    "name": "die Republik Tertius",
+    "acc": "die Republik Tertius",
+    "dat": "der Republik Tertius",
+    "gen": "der Republik Tertius"
+  },
+  "Rote Säbel": {
+    "name": "die Roten Säbel",
+    "acc": "die Roten Säbel",
+    "dat": "den Roten Säbeln",
+    "gen": "der Roten Säbel"
+  },
+  "Rotsäbel": {
+    "name": "die Rotsäbel",
+    "acc": "die Rotsäbel",
+    "dat": "den Rotsäbeln",
+    "gen": "der Rotsäbel"
+  },
+  "Ruinen der Flutgebiete": {
+    "name": "die Ruinen der Flutgebiete",
+    "acc": "die Ruinen der Flutgebiete",
+    "dat": "den Ruinen der Flutgebiete",
+    "gen": "der Ruinen der Flutgebiete"
+  },
+  "Ruinen der Flutlande": {
+    "name": "die Ruinen der Flutlande",
+    "acc": "die Ruinen der Flutlande",
+    "dat": "den Ruinen der Flutlande",
+    "gen": "der Ruinen der Flutlande"
+  },
+  "Räuber": {
+    "name": "die Räuber",
+    "acc": "die Räuber",
+    "dat": "den Räubern",
+    "gen": "der Räuber"
+  },
+  "Sand Ninjas": {
+    "name": "die Sand-Ninjas",
+    "acc": "die Sand-Ninjas",
+    "dat": "den Sand-Ninjas",
+    "gen": "der Sand-Ninjas"
+  },
+  "Sand-Ninjas": {
+    "name": "die Sand-Ninjas",
+    "acc": "die Sand-Ninjas",
+    "dat": "den Sand-Ninjas",
+    "gen": "der Sand-Ninjas"
+  },
+  "Sandninja": {
+    "name": "die Sandninja",
+    "acc": "die Sandninja",
+    "dat": "den Sandninja",
+    "gen": "der Sandninja"
+  },
+  "Sandninjas": {
+    "name": "die Sand-Ninjas",
+    "acc": "die Sand-Ninjas",
+    "dat": "den Sand-Ninjas",
+    "gen": "der Sand-Ninjas"
+  },
+  "Sanitätergilde": {
+    "name": "die Ärztegilde",
+    "acc": "die Ärztegilde",
+    "dat": "der Ärztegilde",
+    "gen": "der Ärztegilde"
+  },
+  "Scavengers": {
+    "name": "die Plünderer",
+    "acc": "die Plünderer",
+    "dat": "den Plünderern",
+    "gen": "der Plünderer"
+  },
+  "Schattenwandler": {
+    "name": "die Schattenwandler",
+    "acc": "die Schattenwandler",
+    "dat": "den Schattenwandlern",
+    "gen": "der Schattenwandler"
+  },
+  "Schnabelding": {
+    "name": "die Schnabeldinger",
+    "acc": "die Schnabeldinger",
+    "dat": "den Schnabeldingern",
+    "gen": "der Schnabeldinger"
+  },
+  "Schnabeldinger": {
+    "name": "die Schnabeldinger",
+    "acc": "die Schnabeldinger",
+    "dat": "den Schnabeldingern",
+    "gen": "der Schnabeldinger"
+  },
+  "Schnitter": {
+    "name": "die Häscher",
+    "acc": "die Häscher",
+    "dat": "den Häschern",
+    "gen": "der Häscher"
+  },
+  "Schwarze Drachenninja": {
+    "name": "die Schwarzen Drachenninja",
+    "acc": "die Schwarzen Drachenninja",
+    "dat": "den Schwarzen Drachenninja",
+    "gen": "der Schwarzen Drachenninja"
+  },
+  "Schwarze Hunde": {
+    "name": "die Schwarzhunde",
+    "acc": "die Schwarzhunde",
+    "dat": "den Schwarzhunden",
+    "gen": "der Schwarzhunde"
+  },
+  "Schwarze-Wüste-Ninjas": {
+    "name": "die Schwarze-Wüste-Ninjas",
+    "acc": "die Schwarze-Wüste-Ninjas",
+    "dat": "den Schwarze-Wüste-Ninjas",
+    "gen": "der Schwarze-Wüste-Ninjas"
+  },
+  "Schwarzer Hund": {
+    "name": "der Schwarze Hund",
+    "acc": "den Schwarzen Hund",
+    "dat": "dem Schwarzen Hund",
+    "gen": "des Schwarzen Hundes"
+  },
+  "Schwarzer-Drache-Ninjas": {
+    "name": "die Schwarzer-Drache-Ninjas",
+    "acc": "die Schwarzer-Drache-Ninjas",
+    "dat": "den Schwarzer-Drache-Ninjas",
+    "gen": "der Schwarzer-Drache-Ninjas"
+  },
+  "Schwarzhunde": {
+    "name": "die Schwarzhunde",
+    "acc": "die Schwarzhunde",
+    "dat": "den Schwarzhunden",
+    "gen": "der Schwarzhunde"
+  },
+  "Screamer MkII": {
+    "name": "die Kreischer MkII",
+    "acc": "die Kreischer MkII",
+    "dat": "den Kreischern MkII",
+    "gen": "der Kreischer MkII"
+  },
+  "Second Empire": {
+    "name": "das Zweite Kaiserreich",
+    "acc": "das Zweite Kaiserreich",
+    "dat": "dem Zweiten Kaiserreich",
+    "gen": "des Zweiten Kaiserreichs"
+  },
+  "Second Empire Exile": {
+    "name": "die Ausgestoßenen des Zweiten Kaiserreichs",
+    "acc": "die Ausgestoßenen des Zweiten Kaiserreichs",
+    "dat": "den Ausgestoßenen des Zweiten Kaiserreichs",
+    "gen": "der Ausgestoßenen des Zweiten Kaiserreichs"
+  },
+  "Shattered Cities": {
+    "name": "die Zerstörten Städte",
+    "acc": "die Zerstörten Städte",
+    "dat": "den Zerstörten Städten",
+    "gen": "der Zerstörten Städte"
+  },
+  "Shek Kingdom": {
+    "name": "das Königreich Shek",
+    "acc": "das Königreich Shek",
+    "dat": "dem Königreich Shek",
+    "gen": "des Königreichs Shek"
+  },
+  "Shek-Königreich": {
+    "name": "das Königreich der Shek",
+    "acc": "das Königreich der Shek",
+    "dat": "dem Königreich der Shek",
+    "gen": "des Königreichs der Shek"
+  },
+  "Shinobi Thieves": {
+    "name": "die Shinobi-Diebe",
+    "acc": "die Shinobi-Diebe",
+    "dat": "den Shinobi-Dieben",
+    "gen": "der Shinobi-Diebe"
+  },
+  "Shinobi-Diebe": {
+    "name": "die Shinobi-Diebe",
+    "acc": "die Shinobi-Diebe",
+    "dat": "den Shinobi-Dieben",
+    "gen": "der Shinobi-Diebe"
+  },
+  "Shrieking Bandits": {
+    "name": "die Kreischenden Banditen",
+    "acc": "die Kreischenden Banditen",
+    "dat": "den Kreischenden Banditen",
+    "gen": "der Kreischenden Banditen"
+  },
+  "Skeleton Bandits": {
+    "name": "die Skelett-Banditen",
+    "acc": "die Skelett-Banditen",
+    "dat": "den Skelett-Banditen",
+    "gen": "der Skelett-Banditen"
+  },
+  "Skeleton Legion": {
+    "name": "die Skelettlegion",
+    "acc": "die Skelettlegion",
+    "dat": "der Skelettlegion",
+    "gen": "der Skelettlegion"
+  },
+  "Skeleton MkII": {
+    "name": "die Skelette MkII",
+    "acc": "die Skelette MkII",
+    "dat": "den Skeletten MkII",
+    "gen": "der Skelette MkII"
+  },
+  "Skeletons": {
+    "name": "die Skelette",
+    "acc": "die Skelette",
+    "dat": "den Skeletten",
+    "gen": "der Skelette"
+  },
+  "Skelett Mk II": {
+    "name": "die Skelette Mk II",
+    "acc": "die Skelette Mk II",
+    "dat": "den Skeletten Mk II",
+    "gen": "der Skelette Mk II"
+  },
+  "Skelett Mk II – Holzkopf": {
+    "name": "die Holzköpfe Mk II",
+    "acc": "die Holzköpfe Mk II",
+    "dat": "den Holzköpfen Mk II",
+    "gen": "der Holzköpfe Mk II"
+  },
+  "Skelett MkII": {
+    "name": "die Skelette MkII",
+    "acc": "die Skelette MkII",
+    "dat": "den Skeletten MkII",
+    "gen": "der Skelette MkII"
+  },
+  "Skelett-Banditen": {
+    "name": "die Skelett-Banditen",
+    "acc": "die Skelett-Banditen",
+    "dat": "den Skelett-Banditen",
+    "gen": "der Skelett-Banditen"
+  },
+  "Skelett-Schreier Mk II": {
+    "name": "die Skelett-Schreier Mk II",
+    "acc": "die Skelett-Schreier Mk II",
+    "dat": "den Skelett-Schreiern Mk II",
+    "gen": "der Skelett-Schreier Mk II"
+  },
+  "Skelettbanditen": {
+    "name": "die Skelettbanditen",
+    "acc": "die Skelettbanditen",
+    "dat": "den Skelettbanditen",
+    "gen": "der Skelettbanditen"
+  },
+  "Skelette": {
+    "name": "die Skelette",
+    "acc": "die Skelette",
+    "dat": "den Skeletten",
+    "gen": "der Skelette"
+  },
+  "Skelettlegion": {
+    "name": "die Skelettlegion",
+    "acc": "die Skelettlegion",
+    "dat": "der Skelettlegion",
+    "gen": "der Skelettlegion"
+  },
+  "Skimmer": {
+    "name": "die Skimmer",
+    "acc": "die Skimmer",
+    "dat": "den Skimmern",
+    "gen": "der Skimmer"
+  },
+  "Skin Bandits": {
+    "name": "die Hauträuber",
+    "acc": "die Hauträuber",
+    "dat": "den Hauträubern",
+    "gen": "der Hauträuber"
+  },
+  "Skinners": {
+    "name": "die Häuter",
+    "acc": "die Häuter",
+    "dat": "den Häutern",
+    "gen": "der Häuter"
+  },
+  "Sklaven": {
+    "name": "die Sklaven",
+    "acc": "die Sklaven",
+    "dat": "den Sklaven",
+    "gen": "der Sklaven"
+  },
+  "Sklaven der Wiedergeburtsmine": {
+    "name": "die Sklaven der Wiedergeburtsmine",
+    "acc": "die Sklaven der Wiedergeburtsmine",
+    "dat": "den Sklaven der Wiedergeburtsmine",
+    "gen": "der Sklaven der Wiedergeburtsmine"
+  },
+  "Sklaven von Wiedergeburt": {
+    "name": "die Sklaven von Wiedergeburt",
+    "acc": "die Sklaven von Wiedergeburt",
+    "dat": "den Sklaven von Wiedergeburt",
+    "gen": "der Sklaven von Wiedergeburt"
+  },
+  "Sklavenbefreier": {
+    "name": "die Sklavenbefreier",
+    "acc": "die Sklavenbefreier",
+    "dat": "den Sklavenbefreiern",
+    "gen": "der Sklavenbefreier"
+  },
+  "Sklavengegner": {
+    "name": "die Sklavengegner",
+    "acc": "die Sklavengegner",
+    "dat": "den Sklavengegnern",
+    "gen": "der Sklavengegner"
+  },
+  "Sklavenhalter": {
+    "name": "die Sklavenmeister",
+    "acc": "die Sklavenmeister",
+    "dat": "den Sklavenmeistern",
+    "gen": "der Sklavenmeister"
+  },
+  "Sklavenhändler": {
+    "name": "die Sklavenhändler",
+    "acc": "die Sklavenhändler",
+    "dat": "den Sklavenhändlern",
+    "gen": "der Sklavenhändler"
+  },
+  "Sklavenjäger": {
+    "name": "die Sklavenjäger",
+    "acc": "die Sklavenjäger",
+    "dat": "den Sklavenjägern",
+    "gen": "der Sklavenjäger"
+  },
+  "Sklavenmeister": {
+    "name": "die Sklavenmeister",
+    "acc": "die Sklavenmeister",
+    "dat": "den Sklavenmeistern",
+    "gen": "der Sklavenmeister"
+  },
+  "Slave Hunters": {
+    "name": "die Sklavenjäger",
+    "acc": "die Sklavenjäger",
+    "dat": "den Sklavenjägern",
+    "gen": "der Sklavenjäger"
+  },
+  "Slave Masters": {
+    "name": "die Sklavenmeister",
+    "acc": "die Sklavenmeister",
+    "dat": "den Sklavenmeistern",
+    "gen": "der Sklavenmeister"
+  },
+  "Slave Traders": {
+    "name": "die Sklavenhändler",
+    "acc": "die Sklavenhändler",
+    "dat": "den Sklavenhändlern",
+    "gen": "der Sklavenhändler"
+  },
+  "Slaves": {
+    "name": "die Sklaven",
+    "acc": "die Sklaven",
+    "dat": "den Sklaven",
+    "gen": "der Sklaven"
+  },
+  "Southern Hive": {
+    "name": "der Südschwarm",
+    "acc": "den Südschwarm",
+    "dat": "dem Südschwarm",
+    "gen": "des Südschwarms"
+  },
+  "Spiders": {
+    "name": "die Spinnen",
+    "acc": "die Spinnen",
+    "dat": "den Spinnen",
+    "gen": "der Spinnen"
+  },
+  "Spinnen": {
+    "name": "die Spinnen",
+    "acc": "die Spinnen",
+    "dat": "den Spinnen",
+    "gen": "der Spinnen"
+  },
+  "Starving Bandits": {
+    "name": "die Hungernden Banditen",
+    "acc": "die Hungernden Banditen",
+    "dat": "den Hungernden Banditen",
+    "gen": "der Hungernden Banditen"
+  },
+  "Staubbanditen": {
+    "name": "die Staubbanditen",
+    "acc": "die Staubbanditen",
+    "dat": "den Staubbanditen",
+    "gen": "der Staubbanditen"
+  },
+  "Steinratten": {
+    "name": "die Steinratten",
+    "acc": "die Steinratten",
+    "dat": "den Steinratten",
+    "gen": "der Steinratten"
+  },
+  "Stone Rats": {
+    "name": "die Steinratten",
+    "acc": "die Steinratten",
+    "dat": "den Steinratten",
+    "gen": "der Steinratten"
+  },
+  "Streuner": {
+    "name": "die Streuner",
+    "acc": "die Streuner",
+    "dat": "den Streunern",
+    "gen": "der Streuner"
+  },
+  "Sumpf-Ninjas": {
+    "name": "die Sumpf-Ninjas",
+    "acc": "die Sumpf-Ninjas",
+    "dat": "den Sumpf-Ninjas",
+    "gen": "der Sumpf-Ninjas"
+  },
+  "Sumpfkreaturen": {
+    "name": "die Sumpfkreaturen",
+    "acc": "die Sumpfkreaturen",
+    "dat": "den Sumpfkreaturen",
+    "gen": "der Sumpfkreaturen"
+  },
+  "Sumpfler": {
+    "name": "die Sumpfler",
+    "acc": "die Sumpfler",
+    "dat": "den Sumpflern",
+    "gen": "der Sumpfler"
+  },
+  "Sumpfleute": {
+    "name": "die Sumpfleute",
+    "acc": "die Sumpfleute",
+    "dat": "den Sumpfleuten",
+    "gen": "der Sumpfleute"
+  },
+  "Sumpfninja": {
+    "name": "die Sumpfninja",
+    "acc": "die Sumpfninja",
+    "dat": "den Sumpfninja",
+    "gen": "der Sumpfninja"
+  },
+  "Sumpfninjas": {
+    "name": "die Sumpf-Ninjas",
+    "acc": "die Sumpf-Ninjas",
+    "dat": "den Sumpf-Ninjas",
+    "gen": "der Sumpf-Ninjas"
+  },
+  "Sumpfraptoren": {
+    "name": "die Sumpfraptoren",
+    "acc": "die Sumpfraptoren",
+    "dat": "den Sumpfraptoren",
+    "gen": "der Sumpfraptoren"
+  },
+  "Swamp Creatures": {
+    "name": "die Sumpfkreaturen",
+    "acc": "die Sumpfkreaturen",
+    "dat": "den Sumpfkreaturen",
+    "gen": "der Sumpfkreaturen"
+  },
+  "Swamp Ninjas": {
+    "name": "die Sumpfninja",
+    "acc": "die Sumpfninja",
+    "dat": "den Sumpfninja",
+    "gen": "der Sumpfninja"
+  },
+  "Swampers": {
+    "name": "die Sumpfleute",
+    "acc": "die Sumpfleute",
+    "dat": "den Sumpfleuten",
+    "gen": "der Sumpfleute"
+  },
+  "Söldnergilde": {
+    "name": "die Söldnergilde",
+    "acc": "die Söldnergilde",
+    "dat": "der Söldnergilde",
+    "gen": "der Söldnergilde"
+  },
+  "Söldnerpolizei": {
+    "name": "die Söldnerpolizei",
+    "acc": "die Söldnerpolizei",
+    "dat": "der Söldnerpolizei",
+    "gen": "der Söldnerpolizei"
+  },
+  "Südlicher Schwarm": {
+    "name": "der Südliche Schwarm",
+    "acc": "den Südlichen Schwarm",
+    "dat": "dem Südlichen Schwarm",
+    "gen": "des Südlichen Schwarms"
+  },
+  "Südschwarm": {
+    "name": "der Südschwarm",
+    "acc": "den Südschwarm",
+    "dat": "dem Südschwarm",
+    "gen": "des Südschwarms"
+  },
+  "Tech Hunters": {
+    "name": "die Technologiejäger",
+    "acc": "die Technologiejäger",
+    "dat": "den Technologiejägern",
+    "gen": "der Technologiejäger"
+  },
+  "Tech-Jäger": {
+    "name": "die Tech-Jäger",
+    "acc": "die Tech-Jäger",
+    "dat": "den Tech-Jägern",
+    "gen": "der Tech-Jäger"
+  },
+  "Technologie-Jäger": {
+    "name": "die Tech-Jäger",
+    "acc": "die Tech-Jäger",
+    "dat": "den Tech-Jägern",
+    "gen": "der Tech-Jäger"
+  },
+  "Technologiejäger": {
+    "name": "die Technologiejäger",
+    "acc": "die Technologiejäger",
+    "dat": "den Technologiejägern",
+    "gen": "der Technologiejäger"
+  },
+  "Tempel der Wahrheit": {
+    "name": "der Tempel der Wahrheit",
+    "acc": "den Tempel der Wahrheit",
+    "dat": "dem Tempel der Wahrheit",
+    "gen": "des Tempels der Wahrheit"
+  },
+  "Temple of Truth": {
+    "name": "der Tempel der Wahrheit",
+    "acc": "den Tempel der Wahrheit",
+    "dat": "dem Tempel der Wahrheit",
+    "gen": "des Tempels der Wahrheit"
+  },
+  "The Gorillo Bandits": {
+    "name": "die Gorillo-Banditen",
+    "acc": "die Gorillo-Banditen",
+    "dat": "den Gorillo-Banditen",
+    "gen": "der Gorillo-Banditen"
+  },
+  "The Holy Nation": {
+    "name": "die Heilige Nation",
+    "acc": "die Heilige Nation",
+    "dat": "der Heiligen Nation",
+    "gen": "der Heiligen Nation"
+  },
+  "The Hounds": {
+    "name": "die Hunde",
+    "acc": "die Hunde",
+    "dat": "den Hunden",
+    "gen": "der Hunde"
+  },
+  "The Old Empire": {
+    "name": "das Alte Kaiserreich",
+    "acc": "das Alte Kaiserreich",
+    "dat": "dem Alten Kaiserreich",
+    "gen": "des Alten Kaiserreichs"
+  },
+  "Tierwelt": {
+    "name": "die Wildtiere",
+    "acc": "die Wildtiere",
+    "dat": "den Wildtieren",
+    "gen": "der Wildtiere"
+  },
+  "Todeskatze": {
+    "name": "Deadcat",
+    "acc": "Deadcat",
+    "dat": "Deadcat",
+    "gen": "Deadcats"
+  },
+  "Totenschwarm": {
+    "name": "die Nebelmenschen",
+    "acc": "die Nebelmenschen",
+    "dat": "den Nebelmenschen",
+    "gen": "der Nebelmenschen"
+  },
+  "Trade Ninjas": {
+    "name": "die Handelsninja",
+    "acc": "die Handelsninja",
+    "dat": "den Handelsninja",
+    "gen": "der Handelsninja"
+  },
+  "Traders Guild": {
+    "name": "die Händlergilde",
+    "acc": "die Händlergilde",
+    "dat": "der Händlergilde",
+    "gen": "der Händlergilde"
+  },
+  "Treibgut-Ninjas": {
+    "name": "die Flotsam-Ninjas",
+    "acc": "die Flotsam-Ninjas",
+    "dat": "den Flotsam-Ninjas",
+    "gen": "der Flotsam-Ninjas"
+  },
+  "Twinblades": {
+    "name": "die Zwillingsklingen",
+    "acc": "die Zwillingsklingen",
+    "dat": "den Zwillingsklingen",
+    "gen": "der Zwillingsklingen"
+  },
+  "United Cities": {
+    "name": "die Vereinigten Städte",
+    "acc": "die Vereinigten Städte",
+    "dat": "den Vereinigten Städten",
+    "gen": "der Vereinigten Städte"
+  },
+  "United Heroes League": {
+    "name": "die Liga der vereinten Helden",
+    "acc": "die Liga der vereinten Helden",
+    "dat": "der Liga der vereinten Helden",
+    "gen": "der Liga der vereinten Helden"
+  },
+  "Vereinigte Städte": {
+    "name": "die Vereinigten Städte",
+    "acc": "die Vereinigten Städte",
+    "dat": "den Vereinigten Städten",
+    "gen": "der Vereinigten Städte"
+  },
+  "Vereinte Heldenliga": {
+    "name": "die Liga der Vereinten Helden",
+    "acc": "die Liga der Vereinten Helden",
+    "dat": "der Liga der Vereinten Helden",
+    "gen": "der Liga der Vereinten Helden"
+  },
+  "Verhungernde Banditen": {
+    "name": "die Hungernden Banditen",
+    "acc": "die Hungernden Banditen",
+    "dat": "den Hungernden Banditen",
+    "gen": "der Hungernden Banditen"
+  },
+  "Verwehte": {
+    "name": "die Verwehten",
+    "acc": "die Verwehten",
+    "dat": "den Verwehten",
+    "gen": "der Verwehten"
+  },
+  "Weißbrauen-Klan": {
+    "name": "der Klan der Weißen Braue",
+    "acc": "den Klan der Weißen Braue",
+    "dat": "dem Klan der Weißen Braue",
+    "gen": "des Klans der Weißen Braue"
+  },
+  "Weißbrauenklan": {
+    "name": "der Weißbrauenklan",
+    "acc": "den Weißbrauenklan",
+    "dat": "dem Weißbrauenklan",
+    "gen": "des Weißbrauenklans"
+  },
+  "Western Hive": {
+    "name": "der Westschwarm",
+    "acc": "den Westschwarm",
+    "dat": "dem Westschwarm",
+    "gen": "des Westschwarms"
+  },
+  "Westlicher Schwarm": {
+    "name": "der Westliche Schwarm",
+    "acc": "den Westlichen Schwarm",
+    "dat": "dem Westlichen Schwarm",
+    "gen": "des Westlichen Schwarms"
+  },
+  "Westschwarm": {
+    "name": "der Westschwarm",
+    "acc": "den Westschwarm",
+    "dat": "dem Westschwarm",
+    "gen": "des Westschwarms"
+  },
+  "White Eyebrow Clan": {
+    "name": "der Weißbrauenklan",
+    "acc": "den Weißbrauenklan",
+    "dat": "dem Weißbrauenklan",
+    "gen": "des Weißbrauenklans"
+  },
+  "Wiedergeburt-Sklaven": {
+    "name": "die Sklaven von Wiedergeburt",
+    "acc": "die Sklaven von Wiedergeburt",
+    "dat": "den Sklaven von Wiedergeburt",
+    "gen": "der Sklaven von Wiedergeburt"
+  },
+  "Wildlife": {
+    "name": "die Wildtiere",
+    "acc": "die Wildtiere",
+    "dat": "den Wildtieren",
+    "gen": "der Wildtiere"
+  },
+  "Wildtiere": {
+    "name": "die Wildtiere",
+    "acc": "die Wildtiere",
+    "dat": "den Wildtieren",
+    "gen": "der Wildtiere"
+  },
+  "Wirtshausschläger": {
+    "name": "die Kneipenschläger",
+    "acc": "die Kneipenschläger",
+    "dat": "den Kneipenschlägern",
+    "gen": "der Kneipenschläger"
+  },
+  "Wolves": {
+    "name": "die Knochenhunde",
+    "acc": "die Knochenhunde",
+    "dat": "den Knochenhunden",
+    "gen": "der Knochenhunde"
+  },
+  "Wölfe": {
+    "name": "die Knochenhunde",
+    "acc": "die Knochenhunde",
+    "dat": "den Knochenhunden",
+    "gen": "der Knochenhunde"
+  },
+  "Yabuta Outlaws": {
+    "name": "die Yabuta-Gesetzlosen",
+    "acc": "die Yabuta-Gesetzlosen",
+    "dat": "den Yabuta-Gesetzlosen",
+    "gen": "der Yabuta-Gesetzlosen"
+  },
+  "Yabuta-Gesetzlose": {
+    "name": "die Yabuta-Gesetzlosen",
+    "acc": "die Yabuta-Gesetzlosen",
+    "dat": "den Yabuta-Gesetzlosen",
+    "gen": "der Yabuta-Gesetzlosen"
+  },
+  "Yabutas Gesetzlose": {
+    "name": "die Yabuta-Gesetzlosen",
+    "acc": "die Yabuta-Gesetzlosen",
+    "dat": "den Yabuta-Gesetzlosen",
+    "gen": "der Yabuta-Gesetzlosen"
+  },
+  "Zerstörte Städte": {
+    "name": "die Zerstörten Städte",
+    "acc": "die Zerstörten Städte",
+    "dat": "den Zerstörten Städten",
+    "gen": "der Zerstörten Städte"
+  },
+  "Zweites Imperium": {
+    "name": "das Zweite Imperium",
+    "acc": "das Zweite Imperium",
+    "dat": "dem Zweiten Imperium",
+    "gen": "des Zweiten Imperiums"
+  },
+  "Zweites Kaiserreich": {
+    "name": "das Zweite Kaiserreich",
+    "acc": "das Zweite Kaiserreich",
+    "dat": "dem Zweiten Kaiserreich",
+    "gen": "des Zweiten Kaiserreichs"
+  },
+  "Zweites Reich": {
+    "name": "das Zweite Imperium",
+    "acc": "das Zweite Imperium",
+    "dat": "dem Zweiten Imperium",
+    "gen": "des Zweiten Imperiums"
+  },
+  "Zwillingsklingen": {
+    "name": "die Zwillingsklingen",
+    "acc": "die Zwillingsklingen",
+    "dat": "den Zwillingsklingen",
+    "gen": "der Zwillingsklingen"
+  },
+  "Ärztegilde": {
+    "name": "die Ärztegilde",
+    "acc": "die Ärztegilde",
+    "dat": "der Ärztegilde",
+    "gen": "der Ärztegilde"
+  }
+}

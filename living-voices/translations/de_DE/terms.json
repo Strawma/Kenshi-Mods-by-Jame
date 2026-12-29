@@ -1,0 +1,23 @@
+{
+  "pal": "{you:Kumpel|Freundin}",
+  "old friend": "{you:alter Freund|alte Freundin}",
+  "chief": "Chef",
+  "friend": "{you:Freund|Freundin}",
+  "fool": "{you:Narr|Närrin}",
+  "warleader": "{you:Kriegsherr|Kriegsherrin}",
+  "leader": "{you:Anführer|Anführerin}",
+  "my lord": "mein Herr",
+  "my lady": "meine Dame",
+  "commander": "{you:Kommandant|Kommandantin}",
+  "captain": "Hauptmann",
+  "boss": "Boss",
+  "love": "Liebling",
+  "dear": "{you:mein Lieber|meine Liebe}",
+  "clutchmate": "Brutgeschwister",
+  "sis": "Schwesterchen",
+  "bro": "Bruder",
+  "kid": "{you:Kleiner|Kleine}",
+  "mentor": "Meister",
+  "Quiet stretch.": "Ruhige Ecke.",
+  "idiot": "{you:Idiot|Idiotin}"
+}

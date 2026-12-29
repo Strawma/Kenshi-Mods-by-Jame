@@ -1,0 +1,27 @@
+{
+  "crimes": {
+    "Theft": "Diebstahl",
+    "Burglary": "Einbruch",
+    "CropTheft": "Felddiebstahl",
+    "UniformTheft": "Uniformdiebstahl",
+    "Fencing": "Hehlerei",
+    "Smuggling": "Schmuggel",
+    "Looting": "Plünderei",
+    "Trespassing": "Hausfriedensbruch",
+    "Assault": "Körperverletzung",
+    "Murder": "Mord",
+    "AttackingNoble": "Angriff auf Adlige",
+    "Enslaving": "Versklavung",
+    "Kidnapping": "Entführung",
+    "Jailbreak": "Gefängnisausbruch",
+    "FreeingPrisoners": "Gefangenenbefreiung"
+  },
+  "fallbacks": {
+    "speaker": "ich",
+    "listener": "du",
+    "subject": "jemand von uns",
+    "hunter": "den Jägern",
+    "hunt_kind": "Kopfgeldjäger",
+    "rival": "unser Rivale"
+  }
+}

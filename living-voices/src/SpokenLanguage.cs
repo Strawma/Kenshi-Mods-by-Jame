@@ -93,7 +93,7 @@ public static class SpokenLanguage
     /// <summary>
     /// Fills a translated line's placeholders: <c>{me:his|her}</c> and <c>{you:his|her}</c> by the speaker's and the listener's sex, <c>{subject:his|her}</c> and
     /// <c>{dead:his|her}</c> by that of the person spoken of, <c>{town:in}</c> and
-    /// the other town forms, <c>{enemy}</c> and <c>{hunter}</c> (both factions) with their article or case (joined to a "de", "a" or "à" before it), the crime words, and the names or this language's words for them.
+    /// the other town forms, <c>{enemy}</c> and <c>{hunter}</c> (both factions) with their article or case (contracted with preceding prepositions in Spanish, French, and German dative), the crime words, and the names or this language's words for them.
     /// </summary>
     internal static string Fill(string text, string speaker, string subject, string listener, string hunter, string huntKind, string rival, in DialogueContext ctx, bool dropVocative = false)
     {
@@ -124,7 +124,8 @@ public static class SpokenLanguage
                 "rival" => Named(rival, "rival"),
                 _ => s[open..(close + 1)],
             };
-            if (form.Length == 0 && token is "enemy" or "hunter") value = Contract(sb, value);
+            if ((Code.StartsWith("de", StringComparison.Ordinal) ? form == "dat" : form.Length == 0) && token is "enemy" or "hunter")
+                value = Contract(sb, value);
             sb.Append(value.Length > 0 && OpensSentence(sb) ? char.ToUpperInvariant(value[0]) + value[1..] : value);
             pos = close + 1;
         }
@@ -153,19 +154,25 @@ public static class SpokenLanguage
         s_factions.TryGetValue(name, out var forms) && forms.TryGetValue(form.Length == 0 ? "name" : form, out string? known) && known.Length > 0 ? known : name;
 
     /// <summary>
-    /// Joins a faction's article to the "de", "a" or "à" written right before it, the way Spanish and French do ("de" and "el Imperio" make
-    /// "del Imperio"; "à" and "les Cannibales" make "aux Cannibales"). The preposition already in <paramref name="before"/> is rewritten and the
-    /// name comes back without its article; anything else comes back as it was. This is what lets a line say whose something is.
+    /// Joins a faction's article to the preposition written right before it: Spanish ("de el" -> "del", "a el" -> "al"), French ("de le" -> "du",
+    /// "de les" -> "des", "à le" -> "au", "à les" -> "aux"), and German dative ("von dem" -> "vom", "bei dem" -> "beim", "zu dem" -> "zum",
+    /// "zu der" -> "zur", "in dem" -> "im", "an dem" -> "am"). The preposition already in <paramref name="before"/> is rewritten and the name
+    /// comes back without its article; anything else comes back as it was.
     /// </summary>
     static string Contract(StringBuilder before, string value)
     {
         bool spanish = Code.StartsWith("es", StringComparison.Ordinal);
-        if (!spanish && !Code.StartsWith("fr", StringComparison.Ordinal)) return value;
+        bool french = Code.StartsWith("fr", StringComparison.Ordinal);
+        bool german = Code.StartsWith("de", StringComparison.Ordinal);
+        if (!spanish && !french && !german) return value;
         string article = spanish
             ? value.StartsWith("el ", StringComparison.Ordinal) ? "el" : ""
-            : value.StartsWith("les ", StringComparison.Ordinal) ? "les" : value.StartsWith("le ", StringComparison.Ordinal) ? "le" : "";
+            : french
+                ? value.StartsWith("les ", StringComparison.Ordinal) ? "les" : value.StartsWith("le ", StringComparison.Ordinal) ? "le" : ""
+                : value.StartsWith("dem ", StringComparison.Ordinal) ? "dem" : value.StartsWith("der ", StringComparison.Ordinal) ? "der" : "";
         if (article.Length == 0) return value;
-        foreach (string preposition in spanish ? s_spanishJoins : s_frenchJoins)
+        string[] preps = spanish ? s_spanishJoins : french ? s_frenchJoins : article == "dem" ? s_germanDemJoins : s_germanDerJoins;
+        foreach (string preposition in preps)
         {
             int at = before.Length - preposition.Length - 1;
             if (at < 0 || before[^1] != ' ' || (at > 0 && char.IsLetter(before[at - 1]))) continue;
@@ -179,8 +186,16 @@ public static class SpokenLanguage
                 ("de", "le") => "du",
                 ("de", "les") => "des",
                 ("à", "le") => "au",
-                _ => "aux",
+                ("à", "les") => "aux",
+                ("von", "dem") => "vom",
+                ("bei", "dem") => "beim",
+                ("zu", "dem") => "zum",
+                ("zu", "der") => "zur",
+                ("in", "dem") => "im",
+                ("an", "dem") => "am",
+                _ => "",
             };
+            if (joined.Length == 0) continue;
             bool capital = char.IsUpper(before[at]);
             before.Length = at;
             before.Append(capital ? char.ToUpperInvariant(joined[0]) + joined[1..] : joined).Append(' ');
@@ -191,6 +206,8 @@ public static class SpokenLanguage
 
     static readonly string[] s_spanishJoins = ["de", "a"];
     static readonly string[] s_frenchJoins = ["de", "à"];
+    static readonly string[] s_germanDemJoins = ["von", "bei", "zu", "in", "an"];
+    static readonly string[] s_germanDerJoins = ["zu"];
 
     /// <summary>Resolves the words written in two forms, <c>{me:his|her}</c>, <c>{you:}</c>, <c>{subject:}</c> and <c>{dead:}</c>.</summary>
     static string BySex(string text, in DialogueContext ctx)
