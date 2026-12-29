@@ -47,4 +47,4 @@ Build with the .NET 11 SDK against official MeitouClient releases, in two steps:
 
 ## License
 
-GNU General Public License, version 3 or (at your option) any later version, the same as MeitouClient. See [LICENSE](LICENSE).
+Public domain under The Unlicense (see [LICENSE](LICENSE)).

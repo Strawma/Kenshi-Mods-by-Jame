@@ -26,7 +26,7 @@ Adds surgery: two operating tables where your surgeon removes a squad member's l
 
 [b]Languages:[/b] English, Русский, Français, Español, 简体中文. The mod follows the language the game is set to.
 
-This mod contains code (OperatingTables.dll), as all MeitouClient code mods do. Source code and license (GPL 3.0 or later): [url=https://github.com/teppuM/meitou-amputations]github.com/teppuM/meitou-amputations[/url]
+This mod contains code (OperatingTables.dll), as all MeitouClient code mods do. Code, scripts, and translations are public domain (The Unlicense); the packaged operating table models are kit-bashed from stock Kenshi furniture and remain Lo-Fi Games's property for use with Kenshi. Source code: [url=https://github.com/teppuM/Kenshi-Mods-by-Jame/tree/main/amputations]github.com/teppuM/Kenshi-Mods-by-Jame[/url]
 
 [url=https://discord.gg/DVAHH2n9DR][img]https://raw.githubusercontent.com/VlcekM/MeitouClient/de994987a7360df10cb9b03fef81e37f4c032579/assets/branding/header.png[/img][/url]
 New to MeitouClient? Join its community on [url=https://discord.gg/DVAHH2n9DR]Discord[/url].

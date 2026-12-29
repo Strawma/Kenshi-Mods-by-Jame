@@ -15,8 +15,8 @@ Have a bug report or suggestion for any mod listed here? [Open an issue](https:/
 | [Dynamic Names](dynamic-names/) | Culture- and faction-aware procedural character name generator driven by customizable name packs. | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3853164842) | [The Unlicense](dynamic-names/LICENSE) |
 | [Age of Industry](age-of-industry/) | Makes eleven stock Kenshi items craftable with a custom workbench while stepping aside for other mods. | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3864449833) | [The Unlicense](age-of-industry/LICENSE) |
 | [Building Variety](building-variety/) | Original Swamp, Ancient, Hive, Metal, and Desert player-buildable buildings for MeitouClient and original Kenshi with RE_Kenshi. | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3846561746) | [The Unlicense](building-variety/LICENSE) |
-| [Amputations](amputations/) | Operating tables for surgical amputations and limb replacements. | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3842289155) | [GNU General Public License v3.0](amputations/LICENSE) |
-| [Execution](execution/) | Adds execute and maim orders and an autonomous Executing job for downed enemies. | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3838346946) | [GNU General Public License v3.0](execution/LICENSE) |
+| [Amputations](amputations/) | Operating tables for surgical amputations and limb replacements. | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3842289155) | [The Unlicense](amputations/LICENSE) (code and scripts) |
+| [Execution](execution/) | Adds execute and maim orders and an autonomous Executing job for downed enemies. | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3838346946) | [The Unlicense](execution/LICENSE) |
 
 ## Releases
 
@@ -24,4 +24,4 @@ Most players install and update through the Steam Workshop links above. Manual d
 
 ## Licensing
 
-Each mod is governed by the `LICENSE` file inside its own folder. Most mods here are public domain under The Unlicense; `amputations` and `execution` are licensed under the GNU General Public License version 3.0.
+All code, scripts, translations, and original art in this repository are public domain under [The Unlicense](LICENSE). Packaged release models for Amputations are kit-bashed from stock Kenshi furniture and remain Lo-Fi Games's property for use with Kenshi.

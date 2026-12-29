@@ -32,4 +32,4 @@ Subscribe on the Steam Workshop, or unzip the release into Kenshi's `mods` folde
 
 ## License
 
-GPL 3.0 or later (see `LICENSE`).
+Public domain under The Unlicense (see `LICENSE`) for all code, scripts, and translations in this folder. The packaged operating table models distributed in releases and on Steam Workshop are kit-bashed from stock Kenshi furniture and remain Lo-Fi Games's property for use with Kenshi.
