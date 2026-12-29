@@ -1,0 +1,1601 @@
+{
+  "packId": "lv_unique_valamon",
+  "version": "0.9.0",
+  "properStarts": [
+    "Ark",
+    "Black",
+    "Blooded",
+    "Crab",
+    "Empire",
+    "Garden",
+    "Heft",
+    "High",
+    "Hive",
+    "I",
+    "Ironclad",
+    "Ironclads",
+    "Lord",
+    "New",
+    "Outlands",
+    "Reaver",
+    "Reavers",
+    "Scratch",
+    "Shek",
+    "Skeleton",
+    "Stobe",
+    "Tengu",
+    "United",
+    "Valamon"
+  ],
+  "characterSets": [
+    {
+      "id": "valamon",
+      "recordIds": [
+        "95756-__december17.mod"
+      ],
+      "names": [
+        "Valamon",
+        "Lord Valamon"
+      ],
+      "exclusive": true
+    }
+  ],
+  "pools": {
+    "character.valamon.tavern.open": [
+      {
+        "id": "uniq_valamon_tav_o_01",
+        "text": "Fat nobles inherit thrones; Reavers take theirs in iron, whelp!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_tav_o_02",
+        "text": "Fifty thousand cats Heft offers for Valamon! Tengu's terrified!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_valamon_tav_o_03",
+        "text": "Whelps cry over Ark's collars until battle burns the softness out.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_tav_o_04",
+        "text": "Look around {town}, soft townies begging to be remade into Reavers!",
+        "stance": "Bragging",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_tav_o_05",
+        "text": "In Ark's hall, Ironclads feast while whelps drill in the dirt.",
+        "stance": "Bragging",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_tav_o_06",
+        "text": "Crab lunatics east, mask cultists north... Ark crushes both!",
+        "stance": "Bragging",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_tav_o_07",
+        "text": "Empire slavers breed farm cattle; my collars forge warriors!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_valamon_tav_o_08",
+        "text": "We are not dogs, we are warriors!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_valamon_tav_o_09",
+        "text": "Sit briefly under this roof, comfort rots warriors into townies...",
+        "stance": "Grumbling",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_valamon_tav_o_10",
+        "text": "Spot any downed drifters out there, {listener}? Fresh whelps for Ark!",
+        "stance": "Neutral",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_tav_o_11",
+        "text": "Why do {town}'s guards kneel to coin-clerks instead of warlords?",
+        "stance": "Accusing",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_valamon_tav_o_12",
+        "text": "Night raids crack settler gates before they pull boots on!",
+        "stance": "Bragging",
+        "when": {
+          "night": true,
+          "inSettlement": false
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_tav_o_13",
+        "text": "Ash wind across Stobe's Garden tempers Ironclads...",
+        "stance": "Bragging",
+        "when": {
+          "weather": "Dust"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_tav_o_14",
+        "text": "Ready to rise above whelp rank beside me?",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.valamon.tavern.reply": [
+      {
+        "id": "uniq_valamon_tav_r_01",
+        "text": "Spoken like an Ironclad!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_tav_r_02",
+        "text": "Whelps whine about cages, then thank me once they survive combat.",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "prevStance": "Grumbling"
+        }
+      },
+      {
+        "id": "uniq_valamon_tav_r_03",
+        "text": "Enough bar laziness indoors, revolutions march on iron!",
+        "stance": "Grumbling",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_tav_r_04",
+        "text": "When Heft burns, Ark's Blooded take the palaces.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_valamon_tav_r_05",
+        "text": "Anyone moving out there either wears our collar or dies...",
+        "stance": "Bragging",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_tav_r_06",
+        "text": "Mercy keeps men weak; trial makes them free.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_valamon_tav_r_07",
+        "text": "All Heft's coin couldn't buy one Blooded fighter from Ark!",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Gain",
+        "when": {
+          "prevStance": "Bragging"
+        }
+      },
+      {
+        "id": "uniq_valamon_tav_r_08",
+        "text": "Keep sharp out here, Crab Raiders skulk near the coast.",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_tav_r_09",
+        "text": "You grasp power cleaner than most whelps.",
+        "stance": "Reassuring",
+        "when": {
+          "respect": "High"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_tav_r_10",
+        "text": "Mind your tongue before Ark's king, whelp!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Gain",
+        "when": {
+          "prevStance": "Accusing"
+        }
+      },
+      {
+        "id": "uniq_valamon_tav_r_11",
+        "text": "Ready the hackers and slave collars?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_tav_r_12",
+        "text": "Hail the revolution!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.valamon.road.open": [
+      {
+        "id": "uniq_valamon_rd_o_01",
+        "text": "{town}'s gates... future barracks once we burn the noble banners.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_rd_o_02",
+        "text": "Eyes on {town}'s samurai, {listener}, my bounty tempts fools.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_valamon_rd_o_03",
+        "text": "Every soft citizen in {town} is just an uncollared whelp.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_valamon_rd_o_04",
+        "text": "Walk into {town} like conquerors, not peddlers!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_rd_o_05",
+        "text": "Keep pace! Stragglers in the Outlands sleep in cages!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_valamon_rd_o_06",
+        "text": "High ground ahead, just like our hills south of Black Scratch.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_valamon_rd_o_07",
+        "text": "Why waste Blooded veterans when whelps can draw crossbow fire?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_rd_o_08",
+        "text": "Even Crab Raiders think twice before climbing Ark's plateau...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_rd_o_09",
+        "text": "Night camp. Post Blooded guards so zero whelps slip their irons...",
+        "stance": "Wary",
+        "when": {
+          "night": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_rd_o_10",
+        "text": "Hackers and med kits counted?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_rd_o_11",
+        "text": "Every mile spreads Ark's brotherhood wider.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_valamon_rd_o_12",
+        "text": "Stop here, whelps?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.valamon.road.reply": [
+      {
+        "id": "uniq_valamon_rd_r_01",
+        "text": "Leading beside you.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_rd_r_02",
+        "text": "Watching the trade trail...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_valamon_rd_r_03",
+        "text": "Make the whelps haul crates, warlords save their sword arms!",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Grumbling"
+        }
+      },
+      {
+        "id": "uniq_valamon_rd_r_04",
+        "text": "Solid high ground.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_rd_r_05",
+        "text": "Ready to push forward?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_rd_r_06",
+        "text": "March!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.valamon.afterbattle.open": [
+      {
+        "id": "uniq_valamon_ab_o_01",
+        "text": "New beginnings! Collar every survivor of {enemy}!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_ab_o_02",
+        "text": "{enemy} broke before Ark's king!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_ab_o_03",
+        "text": "Shackle the whelps left in {enemy} and throw them up front next fight!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_ab_o_04",
+        "text": "Tengu hides in silk while we bleed {enemy} in the dirt!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_valamon_ab_o_05",
+        "text": "Strip every weapon into our chests!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_ab_o_06",
+        "text": "Ironclad savagery against {enemy}, {listener}!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_valamon_ab_o_07",
+        "text": "Bandage our Blooded first, whelps wait their turn!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_ab_o_08",
+        "text": "Post sentries, other packs behind {enemy} might test us...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_ab_o_09",
+        "text": "{enemy} fought like pampered city dogs!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_ab_o_10",
+        "text": "Trial by iron sorts masters from whelps fast, doesn't it?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_ab_o_11",
+        "text": "Count the surviving captives and usable med kits.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_ab_o_12",
+        "text": "Hail Ark!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.valamon.afterbattle.reply": [
+      {
+        "id": "uniq_valamon_ab_r_01",
+        "text": "Might makes right, proven in blood!",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Bragging"
+        }
+      },
+      {
+        "id": "uniq_valamon_ab_r_02",
+        "text": "A scratch on Valamon means the whelp screen failed!",
+        "stance": "Grumbling",
+        "when": {
+          "wounded": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_ab_r_03",
+        "text": "Holding high ground while you strip {enemy}.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_ab_r_04",
+        "text": "Worthy of Ironclad plate.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_valamon_ab_r_05",
+        "text": "{enemy} lacked the spine for our crucible.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_ab_r_06",
+        "text": "Bandage our fighters and haul the loot.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_ab_r_07",
+        "text": "The brotherhood grows stronger...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_ab_r_08",
+        "text": "Push on!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.valamon.patching.open": [
+      {
+        "id": "uniq_valamon_pat_o_01",
+        "text": "Wrap it quick, warlords never bleed in front of whelps!",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_pat_o_02",
+        "text": "Fall unconscious in the Outlands and your own whelps bolt... hurry!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_pat_o_03",
+        "text": "Firm bandage, you earn rank in Ark.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_pat_o_04",
+        "text": "The front whelps should've eaten that swing instead of me!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_pat_o_05",
+        "text": "Eyes outward while my armor's unbuckled.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_pat_o_06",
+        "text": "Trial by blood tempers the king alongside his men...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_pat_o_07",
+        "text": "Tie it snug so my sword arm swings full.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_pat_o_08",
+        "text": "Passable med kit work. Step back.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_pat_o_09",
+        "text": "Bleeding's stopped. Valamon stands!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_pat_o_10",
+        "text": "Good service, {listener}.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.valamon.patching.reply": [
+      {
+        "id": "uniq_valamon_pat_r_01",
+        "text": "Be strong, whelp... proven fighters earn Valamon's own med kit.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_valamon_pat_r_02",
+        "text": "Clamping your plating shut, useful machine.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_pat_r_03",
+        "text": "Don't pass out in the dirt!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_pat_r_04",
+        "text": "Wrenching your struts tight.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_pat_r_05",
+        "text": "Pain burns away city softness, bandage holds!",
+        "stance": "Bragging",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_pat_r_06",
+        "text": "Joint bolted solid again.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_pat_r_07",
+        "text": "Survive this cut and earn Blooded rank!",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_valamon_pat_r_08",
+        "text": "Bandaged tight. Quit groaning.",
+        "stance": "Neutral",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_pat_r_09",
+        "text": "Stand tall in front of the whelps!",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_pat_r_10",
+        "text": "Fit for battle again?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.valamon.grief.open": [
+      {
+        "id": "uniq_valamon_grf_o_01",
+        "text": "{dead} passed the final trial unbroken, no whelp.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_grf_o_02",
+        "text": "Twenty collared whelps won't replace one veteran like {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_grf_o_03",
+        "text": "Losing {dead} costs Ark real iron.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_grf_o_04",
+        "text": "{dead} earned a seat in Ark's hall.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_grf_o_05",
+        "text": "We replace {dead} by breaking their killers into slave recruits!",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_grf_o_06",
+        "text": "Salute {dead}, warriors.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.valamon.grief.reply": [
+      {
+        "id": "uniq_valamon_grf_r_01",
+        "text": "{dead} died a warrior, never Empire cattle.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_valamon_grf_r_02",
+        "text": "Harden up around {dead}'s loss, tears do nothing.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_grf_r_03",
+        "text": "Guard yourself closer, Blooded veterans like {dead} are scarce...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_grf_r_04",
+        "text": "Burning fat cities pays {dead}'s blood back.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_valamon_grf_r_05",
+        "text": "Take {dead}'s weapon for the armory.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_grf_r_06",
+        "text": "Ark remembers {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.valamon.crime.open": [
+      {
+        "id": "uniq_valamon_crm_o_01",
+        "text": "Collaring fresh whelps?! Throw them straight into the vanguard!",
+        "stance": "Bragging",
+        "when": {
+          "crime": "Enslaving",
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_valamon_crm_o_02",
+        "text": "Bring slaver irons near MY people and I break you myself!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Enslaving",
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 2,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_valamon_crm_o_03",
+        "text": "Hauling captives off? Fresh conscripts for Ark!",
+        "stance": "Bragging",
+        "when": {
+          "crime": "Kidnapping",
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_crm_o_04",
+        "text": "Cutting down a fat noble?! Now that's revolutionary work!",
+        "stance": "Bragging",
+        "when": {
+          "crime": "AttackingNoble"
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_valamon_crm_o_05",
+        "text": "Stirring {town}'s samurai over {crime} springs our raid early...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_crm_o_06",
+        "text": "Insolent whelp! Don't drag {crime} near Valamon!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_crm_o_07",
+        "text": "Petty alarms over {crime} waste Blooded fighters.",
+        "stance": "Grumbling",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_valamon_crm_o_08",
+        "text": "Town horns blowing over {crime}, ready weapons?",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.valamon.crime.reply": [
+      {
+        "id": "uniq_valamon_crm_r_01",
+        "text": "Out of {town}! Ark's king doesn't sit in cells over {crime}!",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_crm_r_02",
+        "text": "Shut your mouth about {crime}, conquerors take what they need!",
+        "stance": "Grumbling",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_crm_r_03",
+        "text": "Accuse Valamon of {crime} and sleep as a whelp in a cage!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_valamon_crm_r_04",
+        "text": "Guards pressing us over {crime}? Collar the survivors!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_valamon_crm_r_05",
+        "text": "Stride straight past the gatehouse.",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_crm_r_06",
+        "text": "Hackers ready if they chase!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.valamon.combat.taunt": [
+      {
+        "id": "uniq_valamon_taunt_01",
+        "text": "Sleep in a cage or die in dirt, whelp!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_valamon_taunt_02",
+        "text": "When the kings are dead, the brotherhood will spread!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_valamon_taunt_03",
+        "text": "{enemy} challenged the king of Ark!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_taunt_04",
+        "text": "Heft sent whelps for my head?!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_valamon_taunt_05",
+        "text": "Break them and collar the strong ones!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_valamon_taunt_06",
+        "text": "{enemy} rotted soft like city nobles!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_taunt_07",
+        "text": "Survive my whelps and earn a collar!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_taunt_08",
+        "text": "You are not dogs, stand and fight!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_taunt_09",
+        "text": "Ironclads, crush {enemy}!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_taunt_10",
+        "text": "Be strong, whelp, or bleed!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_taunt_11",
+        "text": "Welcome to revolution!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_taunt_12",
+        "text": "Hail Valamon!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.valamon.combat.ally_down": [
+      {
+        "id": "uniq_valamon_ad_01",
+        "text": "{subject} fell! Don't let scavengers strip {subject}!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_ad_02",
+        "text": "Step off {subject} or wear a slave collar!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_valamon_ad_03",
+        "text": "{subject} lost a limb! Wrap {subject} fast, whelps!",
+        "stance": "Wary",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": false
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_ad_04",
+        "text": "{subject} buckled! Cover {subject} for repairs!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_ad_05",
+        "text": "Stand over {subject}, whelps!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_ad_06",
+        "text": "Bandages on {subject} now!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_ad_07",
+        "text": "Touch {subject} and taste my sword!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_ad_08",
+        "text": "Drag {subject} behind the whelp screen!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_ad_09",
+        "text": "Clamp {subject}'s bleeding shut!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_ad_10",
+        "text": "Get up, {subject}, prove your rank!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.valamon.intro.give": [
+      {
+        "id": "uniq_valamon_int_g_01",
+        "text": "Look at me, whelp. I am Valamon, king of Ark.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_int_g_02",
+        "text": "Valamon of the Reavers! Welcome to revolution!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_int_g_03",
+        "text": "Valamon, nightmare of Heft's fat nobles.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_valamon_int_g_04",
+        "text": "Valamon. Prove your strength or march up front in a collar.",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_int_g_05",
+        "text": "Lord Valamon of Ark, forger of Ironclads.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_int_g_06",
+        "text": "Valamon. Are you a warrior, or a whelp?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.valamon.intro.reply": [
+      {
+        "id": "uniq_valamon_int_r_01",
+        "text": "Decent stance on you, better ally than whelp.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_int_r_02",
+        "text": "When Empire walls crack, Ark takes the throne.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_int_r_03",
+        "text": "Travel light in the Outlands, {listener}, or end up in my cages...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_valamon_int_r_04",
+        "text": "Strength alone earns air out here.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_int_r_05",
+        "text": "Let's see whether battle proves your rank.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_int_r_06",
+        "text": "Be strong.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.valamon.any": [
+      {
+        "id": "uniq_valamon_any_01",
+        "text": "Nobles rule by soft birth; I rule by iron.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_any_02",
+        "text": "Break a city whelp in Ark and out comes a soldier.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_any_03",
+        "text": "Crab Raiders, Elder's tin-masked fools... surrounded by lunatics...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_valamon_any_04",
+        "text": "Watching the hills for slow caravans and fresh whelps.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_valamon_any_05",
+        "text": "Whelp, Neophyte, Blooded, Ironclad... blood decides.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_valamon_any_06",
+        "text": "Revolutions aren't gentle.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.valamon.mask_strain.compliance": [
+      {
+        "id": "uniq_valamon_msc_01",
+        "text": "Barking at Ark's warlord... enjoy this truce while it lasts.",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "maskStrain": true
+        }
+      },
+      {
+        "id": "uniq_valamon_msc_02",
+        "text": "Biting my tongue only for the march.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "maskStrain": true
+        }
+      },
+      {
+        "id": "uniq_valamon_msc_03",
+        "text": "Whelps take scolding; warlords weigh replacements...",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "maskStrain": true
+        }
+      }
+    ],
+    "character.valamon.mask_strain.defiance": [
+      {
+        "id": "uniq_valamon_msd_01",
+        "text": "Insolent whelp! Valamon takes zero barking from you!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "defianceReady": true
+        }
+      },
+      {
+        "id": "uniq_valamon_msd_02",
+        "text": "Loud mouth earns no command over me!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "defianceReady": true
+        }
+      },
+      {
+        "id": "uniq_valamon_msd_03",
+        "text": "Snap at me again, and wake up in a Reaver collar!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "defianceReady": true
+        }
+      }
+    ],
+    "character.valamon.silence.reply": [
+      {
+        "id": "uniq_valamon_sil_01",
+        "text": "Hmph.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_valamon_sil_02",
+        "text": "...",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_valamon_sil_03",
+        "text": "... Whelp.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.valamon.memory.snapped_at_ally": [
+      {
+        "id": "uniq_valamon_snp_01",
+        "text": "Harsh correction earlier, drilling whelps breeds rough habits.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_valamon_snp_02",
+        "text": "You fight well past whelp rank, forget my snarl.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_snp_03",
+        "text": "Proven Blooded allies don't deserve whelp lashings.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.valamon.stress": [
+      {
+        "id": "uniq_valamon_str_01",
+        "text": "Here's the crucible! Whelps break, Ironclads rise!",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_valamon_str_02",
+        "text": "Crab freaks, masked cultists, samurai... hit them harder!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_valamon_str_03",
+        "text": "Run and taste my sword yourself!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_valamon_str_04",
+        "text": "Hard ground breeds harder killers than noble palaces...",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Truth",
+        "when": {
+          "underStress": true
+        }
+      }
+    ],
+    "character.valamon.scar.active.starvation_scarred": [
+      {
+        "id": "uniq_valamon_sas_01",
+        "text": "Hungry troops mutiny before Heft burns, raid the granaries!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_sas_02",
+        "text": "Whelps eat last when rations drop thin.",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.valamon.scar.weathered.starvation_scarred": [
+      {
+        "id": "uniq_valamon_sws_01",
+        "text": "Lean Outland seasons taught strict rationing.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "uniq_valamon_sws_02",
+        "text": "Keep the Blooded fed first.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.valamon.scar.active.betrayal_hardened": [
+      {
+        "id": "uniq_valamon_sab_01",
+        "text": "Ungrateful whelps bolt the instant locks open...",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_valamon_sab_02",
+        "text": "Every neighboring boss smiles while eyeing Ark's walls.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.valamon.scar.weathered.betrayal_hardened": [
+      {
+        "id": "uniq_valamon_swb_01",
+        "text": "Runaways taught me only blooded veterans stay true.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_valamon_swb_02",
+        "text": "Shared slaughter binds tighter than promises.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Truth"
+      }
+    ],
+    "character.valamon.scar.active.battle_tested": [
+      {
+        "id": "uniq_valamon_sat_01",
+        "text": "Survivors of that meatgrinder graduate past whelp!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_valamon_sat_02",
+        "text": "Check armor straps before a second wave hits.",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "robot": false
+        }
+      }
+    ],
+    "character.valamon.scar.weathered.battle_tested": [
+      {
+        "id": "uniq_valamon_swt_01",
+        "text": "Carved Ark between three mad factions, battle dust feels normal.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_valamon_swt_02",
+        "text": "Might decides who walks away.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ],
+    "character.valamon.scar.active.mercy_touched": [
+      {
+        "id": "uniq_valamon_sam_01",
+        "text": "Expected shackles while down... getting bandaged free feels strange.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_valamon_sam_02",
+        "text": "You pulled Valamon out of blood without demanding tribute...",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "robot": false
+        }
+      }
+    ],
+    "character.valamon.scar.weathered.mercy_touched": [
+      {
+        "id": "uniq_valamon_swm_01",
+        "text": "One saved veteran beats ten collared whelps.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_valamon_swm_02",
+        "text": "You raised me from the dirt, Ark backs you.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.valamon.scar.active.limb_lost": [
+      {
+        "id": "uniq_valamon_sal_01",
+        "text": "Lost flesh is just shedding city softness! Strap iron on!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "uniq_valamon_sal_02",
+        "text": "Do not dare look at Valamon with pity, whelp!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.valamon.scar.weathered.limb_lost": [
+      {
+        "id": "uniq_valamon_swl_01",
+        "text": "True Ironclad now, an iron limb hits harder than bone!",
+        "stance": "Bragging",
+        "specificity": 2,
+        "domain": "Honor",
+        "when": {
+          "prosthetic": true,
+          "robot": false
+        }
+      },
+      {
+        "id": "uniq_valamon_swl_02",
+        "text": "Maimed and deadlier than before!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ]
+  }
+}

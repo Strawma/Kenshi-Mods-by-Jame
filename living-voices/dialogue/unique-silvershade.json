@@ -1,0 +1,1365 @@
+{
+  "packId": "lv_unique_silvershade",
+  "version": "0.9.0",
+  "properStarts": [
+    "Hive",
+    "Hiveless",
+    "Hiver",
+    "Hivers",
+    "I",
+    "Queen",
+    "Silvershade"
+  ],
+  "characterSets": [
+    {
+      "id": "silvershade",
+      "recordIds": [
+        "20018-Dialogue.mod"
+      ],
+      "names": [
+        "Silvershade"
+      ],
+      "exclusive": false
+    }
+  ],
+  "pools": {
+    "character.silvershade.tavern.open": [
+      {
+        "id": "uniq_silvershade_tav_o_01",
+        "text": "Noisy bars keep my head off things... don't mind the racket.",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_tav_o_02",
+        "text": "Getting used to crowds isn't missing the Hive, I'd rather die than go back.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_silvershade_tav_o_03",
+        "text": "Loud enough in here to drown out the quiet...",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_tav_o_04",
+        "text": "People in {town} actually argue for themselves instead of marching blind.",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_tav_o_05",
+        "text": "Dead silence out here gets under my shell... say something, {listener}.",
+        "stance": "Somber",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_tav_o_06",
+        "text": "Never trust swamp casino dice, nearly cost me my legs.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_tav_o_07",
+        "text": "Sitting with a crew beats drinking alone in a corner...",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_tav_o_08",
+        "text": "Pickpocket, bandit, hired sword... bit of a jack of all trades, me.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_silvershade_tav_o_09",
+        "text": "Acid rain never bothers Hive shell. Watch your gear out here.",
+        "stance": "Neutral",
+        "when": {
+          "weather": "Acid"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_tav_o_10",
+        "text": "Too quiet out there in the dark...",
+        "stance": "Wary",
+        "when": {
+          "night": true,
+          "inSettlement": false
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_tav_o_11",
+        "text": "Anyone in {town} up for cards, or are we broke again?",
+        "stance": "Reassuring",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_tav_o_12",
+        "text": "Something out in that brush, or just wind...?",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_tav_o_13",
+        "text": "Survival is a drag, yet here we are clinging to it.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_tav_o_14",
+        "text": "Even listening to you lot complain beats walking alone.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.silvershade.tavern.reply": [
+      {
+        "id": "uniq_silvershade_tav_r_01",
+        "text": "Keep talking, cuts the quiet.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_tav_r_02",
+        "text": "Long as nobody brings out loaded dice under this roof...",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_tav_r_03",
+        "text": "Complain all you want, better than dead silence.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Grumbling"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_tav_r_04",
+        "text": "Checking the doors out of old debt-dodging habit...",
+        "stance": "Wary",
+        "when": {
+          "indoors": true,
+          "prevStance": "Wary"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_tav_r_05",
+        "text": "Stay within earshot out here...",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false,
+          "prevStance": "Wary"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_tav_r_06",
+        "text": "Smart call.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Reassuring,Neutral"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_tav_r_07",
+        "text": "Easy... nobody owns me, not anymore.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Accusing,Bragging"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_silvershade_tav_r_08",
+        "text": "Don't wander off alone with dark thoughts.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Somber"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_tav_r_09",
+        "text": "Talking shrinks empty country.",
+        "stance": "Reassuring",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_silvershade_tav_r_10",
+        "text": "Fine by me.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_tav_r_11",
+        "text": "Just give me a little breathing room...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_tav_r_12",
+        "text": "I'm watching our backs.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.silvershade.road.open": [
+      {
+        "id": "uniq_silvershade_rd_o_01",
+        "text": "Can hear {town} past the walls already... good.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_rd_o_02",
+        "text": "Do any of my old gambling creditors live in {town}?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_rd_o_03",
+        "text": "Busy alleys in {town} beat staring at empty dirt.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_rd_o_04",
+        "text": "Mind your coin pouch in {town}, {listener}, I know a cutpurse crowd.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_rd_o_05",
+        "text": "Hearing footsteps behind me beats walking alone...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_rd_o_06",
+        "text": "Trail ahead looks empty.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_rd_o_07",
+        "text": "Hiver stomachs stretch thin rations fine.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_rd_o_08",
+        "text": "Don't stray off into the dark alone...",
+        "stance": "Wary",
+        "when": {
+          "night": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_rd_o_09",
+        "text": "Are we resting here a minute?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_rd_o_10",
+        "text": "Give me two paces of personal space while we stop...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_rd_o_11",
+        "text": "Walking on my own terms, no Queen, no boss.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_rd_o_12",
+        "text": "I'll stand lookout close enough to hear you lot.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.silvershade.road.reply": [
+      {
+        "id": "uniq_silvershade_rd_r_01",
+        "text": "Right behind you, just not too close.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_rd_r_02",
+        "text": "Watching that scrub ahead...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary,Somber"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_rd_r_03",
+        "text": "Gripe away, beats marching mute.",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Grumbling,Accusing"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_rd_r_04",
+        "text": "Good hearing voices out here.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Bragging,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_rd_r_05",
+        "text": "Want me scouting ahead first?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_silvershade_rd_r_06",
+        "text": "Walking right with you.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.silvershade.afterbattle.open": [
+      {
+        "id": "uniq_silvershade_ab_o_01",
+        "text": "Everyone still answering back? Good...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_ab_o_02",
+        "text": "{enemy} didn't last long.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_ab_o_03",
+        "text": "Beats getting jumped alone in an alley by {enemy}.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_ab_o_04",
+        "text": "Sound off, who's hurt?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_ab_o_05",
+        "text": "{enemy} rushed in blind and lost.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_silvershade_ab_o_06",
+        "text": "Clinging to life with med kits again after {enemy}...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_ab_o_07",
+        "text": "Keep an eye out in case more of {enemy} crawl back.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_ab_o_08",
+        "text": "Handled {enemy} cleanly, {listener}.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_ab_o_09",
+        "text": "Search whatever {enemy} dropped for cats and med kits.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_silvershade_ab_o_10",
+        "text": "Both legs intact and nobody dead. I'll take it.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_silvershade_ab_o_11",
+        "text": "Hivers bleed out quick, wrap any deep cuts first...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_ab_o_12",
+        "text": "Winning's exhausting... everyone okay?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.silvershade.afterbattle.reply": [
+      {
+        "id": "uniq_silvershade_ab_r_01",
+        "text": "Glad everybody's still talking.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_ab_r_02",
+        "text": "Just a scrape... don't hover over me.",
+        "stance": "Neutral",
+        "when": {
+          "wounded": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_ab_r_03",
+        "text": "Watching the brush while you search {enemy}.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary,Somber"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_ab_r_04",
+        "text": "Decent work out there.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Reassuring,Bragging"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_ab_r_05",
+        "text": "{enemy} fell apart once we hit back.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_ab_r_06",
+        "text": "Relax, we're still standing, aren't we?",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Grumbling,Accusing"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_ab_r_07",
+        "text": "Survived another day... hell if I know how.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_ab_r_08",
+        "text": "Wiping my sword off, give me a second.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.silvershade.patching.open": [
+      {
+        "id": "uniq_silvershade_pat_o_01",
+        "text": "Whoa, wait, I need space... fine, just wrap it quick.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_pat_o_02",
+        "text": "No, don't touch me... okay, hurry it up.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_silvershade_pat_o_03",
+        "text": "Too close... tie it off and step back.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_pat_o_04",
+        "text": "I don't like people touching me, just stop the bleeding.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_silvershade_pat_o_05",
+        "text": "... Thanks, now give me room to breathe.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_pat_o_06",
+        "text": "Why so close? Wrap it and back off...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_pat_o_07",
+        "text": "Keep an eye on the brush instead of staring at me.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_pat_o_08",
+        "text": "Long as I keep my legs, I'll manage...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_pat_o_09",
+        "text": "Quick hands at least, {listener}... appreciate it.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_pat_o_10",
+        "text": "Done? Good, step back a bit.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.silvershade.patching.reply": [
+      {
+        "id": "uniq_silvershade_pat_r_01",
+        "text": "Hold still, no-hive... wrapping this quick for you.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_pat_r_02",
+        "text": "Clamping that cracked plate, jack of all trades...",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_pat_r_03",
+        "text": "Fragile soft-skins leaking everywhere... stay awake!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_pat_r_04",
+        "text": "Bolts seated snug again.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_pat_r_05",
+        "text": "Keep breathing, don't go quiet on us.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_pat_r_06",
+        "text": "Seam's clamped shut.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_pat_r_07",
+        "text": "Making this quick so neither of us has to linger.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_pat_r_08",
+        "text": "Bandaged up, catch your breath.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_pat_r_09",
+        "text": "Patched up. Try to stay upright.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_pat_r_10",
+        "text": "Can you walk on that?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.silvershade.grief.open": [
+      {
+        "id": "uniq_silvershade_grf_o_01",
+        "text": "One less voice around us without {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_grf_o_02",
+        "text": "Losing {dead} brings back that first empty day outside the Hive.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_grf_o_03",
+        "text": "{dead} treated an exile like real company...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_grf_o_04",
+        "text": "Hate how quiet it went after {dead} fell.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_silvershade_grf_o_05",
+        "text": "Survival's a drag without {dead} around...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_grf_o_06",
+        "text": "Rest free of every master, {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.silvershade.grief.reply": [
+      {
+        "id": "uniq_silvershade_grf_r_01",
+        "text": "The silence where {dead} stood hits hard...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_grf_r_02",
+        "text": "Don't wander off alone with it, not after {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_grf_r_03",
+        "text": "Stay close, can't afford losing another voice after {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_grf_r_04",
+        "text": "{dead} lived free right to the end.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_grf_r_05",
+        "text": "Let's bury {dead} and get moving...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_grf_r_06",
+        "text": "Won't forget {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.silvershade.crime.open": [
+      {
+        "id": "uniq_silvershade_crm_o_01",
+        "text": "Drop those shackles! Nobody puts chains on free people here!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Enslaving"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_silvershade_crm_o_02",
+        "text": "Getting pinched for {crime} in {town} gets us barred from the bars...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_crm_o_03",
+        "text": "Move along, stranger, don't pin {crime} on us!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_crm_o_04",
+        "text": "I've pulled shady jobs, getting sloppy with {crime} costs limbs.",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_silvershade_crm_o_05",
+        "text": "Picking cage locks? Good, just watch the crossbows.",
+        "stance": "Wary",
+        "when": {
+          "crime": "FreeingPrisoners"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_silvershade_crm_o_06",
+        "text": "Getting locked in a quiet cell for {crime} sounds miserable...",
+        "stance": "Grumbling",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_crm_o_07",
+        "text": "Crowd in {town} just went quiet... someone noticed {crime}.",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_crm_o_08",
+        "text": "Guards looked over after {crime}, act normal.",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.silvershade.crime.reply": [
+      {
+        "id": "uniq_silvershade_crm_r_01",
+        "text": "Don't bolt, blend into the street before they pin {crime} on me...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_crm_r_02",
+        "text": "Old habits die hard... keep quiet about {crime} so I don't end up caged.",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_crm_r_03",
+        "text": "Mind your own purse, stranger, yelling about {crime} won't pay you.",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_crm_r_04",
+        "text": "Keep walking calm, don't let the guards pin {crime} on me...",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_crm_r_05",
+        "text": "Weapon stays down unless guards corner me.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_crm_r_06",
+        "text": "Easy pace past the gate...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.silvershade.combat.taunt": [
+      {
+        "id": "uniq_silvershade_taunt_01",
+        "text": "I fight for me! No-one else!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_silvershade_taunt_02",
+        "text": "Never serving another master!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_silvershade_taunt_03",
+        "text": "{enemy} rushed in sloppy!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_silvershade_taunt_04",
+        "text": "Too close! Back off!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_taunt_05",
+        "text": "Kept my legs through worse than you!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_taunt_06",
+        "text": "{enemy} picked the wrong Hiveless!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_taunt_07",
+        "text": "Stay back!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_taunt_08",
+        "text": "Hands off me!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_taunt_09",
+        "text": "{enemy} folded already?!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_silvershade_taunt_10",
+        "text": "Too many unanswered questions to die now!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_taunt_11",
+        "text": "Drop!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_taunt_12",
+        "text": "Get off me!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.silvershade.combat.ally_down": [
+      {
+        "id": "uniq_silvershade_ad_01",
+        "text": "{subject} went down, block 'em off!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_ad_02",
+        "text": "Step away from {subject}!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_ad_03",
+        "text": "{subject} lost a limb, wrap that quick!",
+        "stance": "Wary",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": false
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_ad_04",
+        "text": "{subject} collapsed, get a repair kit!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_ad_05",
+        "text": "Don't go quiet on us, {subject}! Bandages now!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_ad_06",
+        "text": "Stay with me, {subject}!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_ad_07",
+        "text": "Come near {subject} and get cut!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_silvershade_ad_08",
+        "text": "Pull {subject} clear quick!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_ad_09",
+        "text": "Get bandages on {subject}!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_ad_10",
+        "text": "Keep talking to us, {subject}!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.silvershade.intro.give": [
+      {
+        "id": "uniq_silvershade_int_g_01",
+        "text": "Silvershade. Hiveless, jack of all trades, fond of noisy bars.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_int_g_02",
+        "text": "I'm Silvershade, walked out of the Hive and kept walking.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_silvershade_int_g_03",
+        "text": "Name's Silvershade, swear off crooked dice if you know what's good for you.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_int_g_04",
+        "text": "Silvershade. Friendly voices are rare enough out here...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_int_g_05",
+        "text": "I'm Silvershade. Just don't crowd my personal space.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_silvershade_int_g_06",
+        "text": "Call me Silvershade. What's the word?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.silvershade.intro.reply": [
+      {
+        "id": "uniq_silvershade_int_r_01",
+        "text": "Silvershade. Good hearing a civil voice.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_int_r_02",
+        "text": "Stay away from swamp gambling dens...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_silvershade_int_r_03",
+        "text": "Travel with company, silence wears the mind thin.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_int_r_04",
+        "text": "Well met.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_int_r_05",
+        "text": "I'll remember the voice, {listener}.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_int_r_06",
+        "text": "Safe trails.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.silvershade.any": [
+      {
+        "id": "uniq_silvershade_any_01",
+        "text": "Footsteps and voices beat empty desert quiet...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_any_02",
+        "text": "Don't miss the Hive, don't miss my bar tab either.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_any_03",
+        "text": "Whoa, bit too close...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_any_04",
+        "text": "Left one master behind forever.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_silvershade_any_05",
+        "text": "Wonder what the odds were on us making it this far?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_silvershade_any_06",
+        "text": "Too quiet out there...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.silvershade.mask_strain.compliance": [
+      {
+        "id": "uniq_silvershade_msc_01",
+        "text": "Heard you, drop the Queen-and-drone tone...",
+        "stance": "Grumbling",
+        "when": {
+          "maskStrain": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_silvershade_msc_02",
+        "text": "Paying a man's bar debt doesn't buy you a slave.",
+        "stance": "Wary",
+        "when": {
+          "maskStrain": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.silvershade.mask_strain.defiance": [
+      {
+        "id": "uniq_silvershade_msd_01",
+        "text": "Nobody owns me! I walked out on a Queen, don't push me!",
+        "stance": "Accusing",
+        "when": {
+          "defianceReady": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_silvershade_msd_02",
+        "text": "I won't serve another master, talk civil.",
+        "stance": "Accusing",
+        "when": {
+          "defianceReady": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.silvershade.silence.reply": [
+      {
+        "id": "uniq_silvershade_sil_01",
+        "text": "...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_sil_02",
+        "text": "Tch...",
+        "stance": "Wary",
+        "when": {
+          "robot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.silvershade.memory.snapped_at_ally": [
+      {
+        "id": "uniq_silvershade_snp_01",
+        "text": "Sorry I snapped earlier, cold silence is worse...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_snp_02",
+        "text": "My fault back there, got crowded and jumpy.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.silvershade.stress": [
+      {
+        "id": "uniq_silvershade_str_01",
+        "text": "Rough odds still beat dying alone in the quiet...",
+        "stance": "Reassuring",
+        "when": {
+          "underStress": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_silvershade_str_02",
+        "text": "Don't panic and scatter, stay within earshot.",
+        "stance": "Wary",
+        "when": {
+          "underStress": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ]
+  }
+}

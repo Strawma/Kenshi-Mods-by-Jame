@@ -1,0 +1,1373 @@
+{
+  "packId": "lv_unique_dust_king",
+  "version": "0.9.0",
+  "properStarts": [
+    "Border",
+    "Boss",
+    "Bosses",
+    "Cat",
+    "Dust",
+    "Guild",
+    "Hub",
+    "I",
+    "King",
+    "Shem",
+    "Squin",
+    "Stack",
+    "Starving",
+    "The",
+    "Zone"
+  ],
+  "characterSets": [
+    {
+      "id": "dust_king",
+      "recordIds": [
+        "2849-gamedata.base"
+      ],
+      "names": [
+        "Dust King",
+        "The Dust King"
+      ],
+      "exclusive": false
+    }
+  ],
+  "pools": {
+    "character.dust_king.tavern.open": [
+      {
+        "id": "uniq_dust_king_tav_o_01",
+        "text": "Thirty-five thousand cats on my head across three kingdoms... not bad, eh?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_tav_o_02",
+        "text": "Every caravan crossing the Border Zone owes me cats, plus backpack tax.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_tav_o_03",
+        "text": "Don't lump us in with Starving Bandits, my boys carry real crossbows.",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_tav_o_04",
+        "text": "Look at the fat backpacks walking around {town}...",
+        "stance": "Bragging",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_tav_o_05",
+        "text": "Miss my tower crossbows... low ceilings make me jumpy.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_tav_o_06",
+        "text": "Every canyon bend out here looks like a toll booth.",
+        "stance": "Bragging",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_tav_o_07",
+        "text": "Locking broke drifters in cages brings zero ransom cats...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_tav_o_08",
+        "text": "Build near my hills without paying tribute and we kick your gate down.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_tav_o_09",
+        "text": "Pour real grog, barkeep, not watered slop.",
+        "stance": "Bragging",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_tav_o_10",
+        "text": "Who's that behind the rocks, {listener}? Bounty hunters?",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_tav_o_11",
+        "text": "Guards in {town} run the exact same shakedown I do, just with badges.",
+        "stance": "Bragging",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_tav_o_12",
+        "text": "Dark trails slow pack bulls right down...",
+        "stance": "Bragging",
+        "when": {
+          "night": true,
+          "inSettlement": false
+        },
+        "specificity": 2,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_tav_o_13",
+        "text": "Dust storm's great for robbing people blind.",
+        "stance": "Bragging",
+        "when": {
+          "weather": "Dust"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_dust_king_tav_o_14",
+        "text": "Stick with the Dust King, and we do the shaking down.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.dust_king.tavern.reply": [
+      {
+        "id": "uniq_dust_king_tav_r_01",
+        "text": "Hah, spoken like a proper Dust Boss.",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Gain",
+        "when": {
+          "prevStance": "Bragging"
+        }
+      },
+      {
+        "id": "uniq_dust_king_tav_r_02",
+        "text": "Never settle for three hundred cats when their backpack's bulging.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_tav_r_03",
+        "text": "Keep it down at the bar, Squin and Stack both want my head...",
+        "stance": "Wary",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_tav_r_04",
+        "text": "Stab one of my collectors and twice the gang comes back.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_tav_r_05",
+        "text": "Marks or bounty hounds on that trail?",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_tav_r_06",
+        "text": "Starving bums beg for bread, we take cats and boots.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_tav_r_07",
+        "text": "You hit mean enough to captain my tower.",
+        "stance": "Reassuring",
+        "when": {
+          "respect": "High"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_tav_r_08",
+        "text": "Crossbows on high rocks own the Border Zone.",
+        "stance": "Neutral",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_dust_king_tav_r_09",
+        "text": "Dead thugs don't spend loot, check our med kits first.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Gain",
+        "when": {
+          "prevStance": "Grumbling"
+        }
+      },
+      {
+        "id": "uniq_dust_king_tav_r_10",
+        "text": "Save that nasty attitude for fat traders.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Accusing"
+        }
+      },
+      {
+        "id": "uniq_dust_king_tav_r_11",
+        "text": "Bounty hunters sniffing around?",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_tav_r_12",
+        "text": "Move it, meatbags.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.dust_king.road.open": [
+      {
+        "id": "uniq_dust_king_rd_o_01",
+        "text": "{town} ahead... keep quiet, my face is on the wall.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_rd_o_02",
+        "text": "Watch which caravans leave {town} loaded heavy, {listener}.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_rd_o_03",
+        "text": "Buy bolts and med kits in {town}, no dumb fights under the turrets.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_rd_o_04",
+        "text": "Walked right into {town} and the lazy guards didn't blink.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_rd_o_05",
+        "text": "Narrow pass ahead... prime shakedown spot.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_rd_o_06",
+        "text": "Beats sitting in my tower waiting on ransoms that never pay...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_rd_o_07",
+        "text": "Put crossbows on the rocks before we sit.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_rd_o_08",
+        "text": "Big backpacks always hide extra cats.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_rd_o_09",
+        "text": "Kill the fire so bounty hunters don't sneak up...",
+        "stance": "Wary",
+        "when": {
+          "night": true
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_rd_o_10",
+        "text": "Count the rations before lazy thugs pocket extra.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_rd_o_11",
+        "text": "How the hell do bounty hunters always find my camps?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_dust_king_rd_o_12",
+        "text": "Eyes on the canyon mouth.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.dust_king.road.reply": [
+      {
+        "id": "uniq_dust_king_rd_r_01",
+        "text": "Right here.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_rd_r_02",
+        "text": "Checking the rocks for bounty hounds...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_rd_r_03",
+        "text": "Do I look like a mule? Pack only stuff worth cats!",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Gain",
+        "when": {
+          "prevStance": "Grumbling"
+        }
+      },
+      {
+        "id": "uniq_dust_king_rd_r_04",
+        "text": "High perch, almost like my tower.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_rd_r_05",
+        "text": "Moving yet?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_rd_r_06",
+        "text": "Let's roll.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.dust_king.afterbattle.open": [
+      {
+        "id": "uniq_dust_king_ab_o_01",
+        "text": "Should've just paid the five hundred cats while {enemy} had legs!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_ab_o_02",
+        "text": "{enemy} tried jumping the Dust King and ate dirt.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_ab_o_03",
+        "text": "Check their backpack linings first, fools always hide cats there.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_ab_o_04",
+        "text": "Patch the bleeders... veterans cost more than green thugs.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_ab_o_05",
+        "text": "{enemy} swung worse than Hub beggars.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_ab_o_06",
+        "text": "Nasty work against {enemy}, {listener}, earned a boss cut.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_dust_king_ab_o_07",
+        "text": "Lookouts up, noise brings bounty mercs...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_ab_o_08",
+        "text": "Make sure {enemy} can actually pay ransom before bothering with cages.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_ab_o_09",
+        "text": "Strip boots, weapons, and med kits off {enemy}.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_ab_o_10",
+        "text": "Kick {enemy} away from any dropped crossbows.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_ab_o_11",
+        "text": "Nobody cashes in the Dust King's head!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_ab_o_12",
+        "text": "Pockets heavier? Good.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.dust_king.afterbattle.reply": [
+      {
+        "id": "uniq_dust_king_ab_r_01",
+        "text": "Collected in full.",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Gain",
+        "when": {
+          "prevStance": "Bragging"
+        }
+      },
+      {
+        "id": "uniq_dust_king_ab_r_02",
+        "text": "Bastard clipped me... still tougher than ten regular Dust Bosses.",
+        "stance": "Grumbling",
+        "when": {
+          "wounded": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_dust_king_ab_r_03",
+        "text": "Watching the pass while ya strip {enemy}.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_ab_r_04",
+        "text": "Earned top share out there.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_ab_r_05",
+        "text": "{enemy} picked the wrong stabbin' party.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_ab_r_06",
+        "text": "Grab the pricey stuff and move.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_ab_r_07",
+        "text": "Everybody upright?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_ab_r_08",
+        "text": "Clear out before guards show up...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.dust_king.patching.open": [
+      {
+        "id": "uniq_dust_king_pat_o_01",
+        "text": "Wrap it quick, bleeding bosses give thugs bad ideas...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_dust_king_pat_o_02",
+        "text": "Takes deeper cuts than that to drop me.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_pat_o_03",
+        "text": "Decent med kit work, {listener}.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_pat_o_04",
+        "text": "Tie the bandage snug so my sabre hand holds.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_pat_o_05",
+        "text": "Crossbows watching the rocks while I'm getting patched?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_pat_o_06",
+        "text": "Fix the rest of the muscle next.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_pat_o_07",
+        "text": "Lucky swing got past me...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_pat_o_08",
+        "text": "Don't burn a whole med kit on a scratch, those cost cats.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_pat_o_09",
+        "text": "Holds fine. Hand me my club.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_pat_o_10",
+        "text": "Back upright.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.dust_king.patching.reply": [
+      {
+        "id": "uniq_dust_king_pat_r_01",
+        "text": "Hold still, idiot, I'm fixin' ya.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_pat_r_02",
+        "text": "Clamping your metal chest shut... beats a tower door.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_pat_r_03",
+        "text": "Quit squirming and breathe, dying forfeits your cut!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_pat_r_04",
+        "text": "Bolts wrenched tight on your tin chest.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_pat_r_05",
+        "text": "Wasting my good med kit on ya, don't get hit again.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_pat_r_06",
+        "text": "Plating's locked tight.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_pat_r_07",
+        "text": "Shut up and hold still...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_pat_r_08",
+        "text": "Rough bandage, holds fine.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_pat_r_09",
+        "text": "Catch your breath before standing.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Gain",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_dust_king_pat_r_10",
+        "text": "Ready to rob folks again?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.dust_king.grief.open": [
+      {
+        "id": "uniq_dust_king_grf_o_01",
+        "text": "Damn... {dead} was worth ten of my lazy tower thugs.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_dust_king_grf_o_02",
+        "text": "Bandits die young, sure, losing {dead} still stinks...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_dust_king_grf_o_03",
+        "text": "Pile of cats doesn't replace reliable muscle like {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_grf_o_04",
+        "text": "{dead} never ran when fights turned ugly.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_dust_king_grf_o_05",
+        "text": "Whoever dropped {dead} pays blood and every cat they own!",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_grf_o_06",
+        "text": "See ya, {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.dust_king.grief.reply": [
+      {
+        "id": "uniq_dust_king_grf_r_01",
+        "text": "Losing {dead} cuts into the whole crew.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_dust_king_grf_r_02",
+        "text": "Next caravan pays double for {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_grf_r_03",
+        "text": "Watch your back... not losing another earner after {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_dust_king_grf_r_04",
+        "text": "{dead} earned a full boss share.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_dust_king_grf_r_05",
+        "text": "Pile rocks over {dead} so bonedogs stay off.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_dust_king_grf_r_06",
+        "text": "... Rotten luck for {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.dust_king.crime.open": [
+      {
+        "id": "uniq_dust_king_crm_o_01",
+        "text": "Cleaning out {town}'s shops? Save my cut and mind the guards!",
+        "stance": "Bragging",
+        "when": {
+          "crime": "Stealing",
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 3,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_crm_o_02",
+        "text": "Stealing off the Dust King's gang?! Lose your fingers!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Stealing",
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_crm_o_03",
+        "text": "Nabbing ransom meat? Check they're actually rich first...",
+        "stance": "Wary",
+        "when": {
+          "crime": "Kidnapping",
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_crm_o_04",
+        "text": "Slavers muscling in on bandit turf?! Smash 'em!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Enslaving",
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 2,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_dust_king_crm_o_05",
+        "text": "Tripping alarms in {town} over {crime} wakes every bounty hunter!",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_crm_o_06",
+        "text": "Back off, meatbag! Think {crime} flies near the Dust King?!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_crm_o_07",
+        "text": "All that guard heat over {crime} better pay real cats...",
+        "stance": "Grumbling",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_crm_o_08",
+        "text": "Alarms ringing over {crime}, run for the hills!",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.dust_king.crime.reply": [
+      {
+        "id": "uniq_dust_king_crm_r_01",
+        "text": "Out {town}'s side gate, my head's worth thirty-five grand if {crime} pins us!",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_crm_r_02",
+        "text": "Hell yeah it's {crime}, shut up and watch the alley!",
+        "stance": "Grumbling",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_crm_r_03",
+        "text": "Snitch on the Dust King for {crime} and eat spiked iron, meatbag!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_crm_r_04",
+        "text": "Call it {crime} or call it road tax, bash through if guards block us.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_crm_r_05",
+        "text": "Move till Border Zone rocks hide us...",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_dust_king_crm_r_06",
+        "text": "Weapons ready if bounty dogs follow.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Gain"
+      }
+    ],
+    "character.dust_king.combat.taunt": [
+      {
+        "id": "uniq_dust_king_taunt_01",
+        "text": "How the hell'd you find me?! Stabbin' party!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_taunt_02",
+        "text": "Dust King's turf, meatbags!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_taunt_03",
+        "text": "{enemy} thought my bounty was easy money?!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_taunt_04",
+        "text": "Drop your backpacks and bleed!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_taunt_05",
+        "text": "Five hundred cats... plus your boots!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_dust_king_taunt_06",
+        "text": "{enemy} hit weaker than starving bums!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_taunt_07",
+        "text": "Nobody collects my head!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_taunt_08",
+        "text": "Break their legs and check their pockets!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_taunt_09",
+        "text": "{enemy} forgot who runs the Border Zone!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_dust_king_taunt_10",
+        "text": "Pay up, bastards!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_taunt_11",
+        "text": "Gut 'em and count the cats!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_taunt_12",
+        "text": "Dust King rules here!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.dust_king.combat.ally_down": [
+      {
+        "id": "uniq_dust_king_ad_01",
+        "text": "{subject} dropped, keep bounty dogs off {subject}!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_ad_02",
+        "text": "Off {subject}, meatbags!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_dust_king_ad_03",
+        "text": "{subject} lost a limb, bandages tight!",
+        "stance": "Wary",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": false
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_dust_king_ad_04",
+        "text": "Repair kit on {subject}, move!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_dust_king_ad_05",
+        "text": "Nobody loots {subject} while I'm here!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_dust_king_ad_06",
+        "text": "Med kits on {subject}, quick!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_dust_king_ad_07",
+        "text": "Touch {subject} again and bleed out!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_dust_king_ad_08",
+        "text": "Drag {subject} behind the rocks!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_dust_king_ad_09",
+        "text": "Stop {subject}'s bleeding, idiot!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_dust_king_ad_10",
+        "text": "Get up, lazy bastard, {subject}!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.dust_king.intro.give": [
+      {
+        "id": "uniq_dust_king_int_g_01",
+        "text": "Dust King... wanted in three nations, so keep your hands visible.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_int_g_02",
+        "text": "Name's Dust King. Nice fat backpack you've got there...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_dust_king_int_g_03",
+        "text": "Dust King. Everything from Squin to Shem pays my boys.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_int_g_04",
+        "text": "I'm the Dust King, real bandits, not starving stick-beggars.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_int_g_05",
+        "text": "Dust King... fold up any bounty posters if ya like breathing.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_int_g_06",
+        "text": "They call me the Dust King.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      }
+    ],
+    "character.dust_king.intro.reply": [
+      {
+        "id": "uniq_dust_king_int_r_01",
+        "text": "Tuck your coin pouch deeper on Border Zone roads.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_dust_king_int_r_02",
+        "text": "Talking polite beats storming crossbow towers.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_int_r_03",
+        "text": "Pay the toll clean if my boys stop ya.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_int_r_04",
+        "text": "Tip from me: never kidnap broke idiots for ransom...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_int_r_05",
+        "text": "Respect my hills and we're square.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_dust_king_int_r_06",
+        "text": "Mind your backpack out there, {listener}.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      }
+    ],
+    "character.dust_king.any": [
+      {
+        "id": "uniq_dust_king_any_01",
+        "text": "Half the Border Zone owes me cats, other half wants my head...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_any_02",
+        "text": "Spiked club cracks fancy helmets fine.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_any_03",
+        "text": "Every canyon bend looks like easy toll money.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_any_04",
+        "text": "Did somebody follow us from the last bar?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_any_05",
+        "text": "Big backpacks mean hidden cats.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_dust_king_any_06",
+        "text": "Wonder if my tower thugs drank my stash...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.dust_king.mask_strain.compliance": [
+      {
+        "id": "uniq_dust_king_msc_01",
+        "text": "Bossing the Dust King around? Pushing your luck...",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "maskStrain": true
+        }
+      },
+      {
+        "id": "uniq_dust_king_msc_02",
+        "text": "Playing nice while the cats roll in, quit barking.",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Gain",
+        "when": {
+          "maskStrain": true
+        }
+      }
+    ],
+    "character.dust_king.mask_strain.defiance": [
+      {
+        "id": "uniq_dust_king_msd_01",
+        "text": "Shove it! The Dust King doesn't take orders like a cheap thug!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "defianceReady": true
+        }
+      },
+      {
+        "id": "uniq_dust_king_msd_02",
+        "text": "Not enough cats in three kingdoms to make me take lip from you!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "defianceReady": true
+        }
+      }
+    ],
+    "character.dust_king.silence.reply": [
+      {
+        "id": "uniq_dust_king_sil_01",
+        "text": "Tch.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "uniq_dust_king_sil_02",
+        "text": "...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      }
+    ],
+    "character.dust_king.memory.snapped_at_ally": [
+      {
+        "id": "uniq_dust_king_snp_01",
+        "text": "Snapped too loud earlier... tower paranoia.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_dust_king_snp_02",
+        "text": "My bad barking back there, good earners get fair treatment.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Gain"
+      }
+    ],
+    "character.dust_king.stress": [
+      {
+        "id": "uniq_dust_king_str_01",
+        "text": "Three nations hunt me nonstop, tight spots are nothing new...",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_dust_king_str_02",
+        "text": "High rocks and crossbows, make 'em bleed for every step!",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "underStress": true
+        }
+      }
+    ]
+  }
+}

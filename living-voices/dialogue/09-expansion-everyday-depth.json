@@ -1,0 +1,5089 @@
+{
+  "packId": "lv_expansion_everyday",
+  "version": "0.6.0",
+  "pools": {
+    "tavern.stoic.open": [
+      {
+        "id": "x9_tav_sto_o_01",
+        "text": "Check your straps while it's quiet.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_tav_sto_o_02",
+        "text": "Dry boots matter more than a heavy purse out here.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_03",
+        "text": "Too much noise in {town}...",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_04",
+        "text": "Four walls and a roof. Rest while we've got 'em.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_05",
+        "text": "Keep the packs by the wall in case we leave quick.",
+        "stance": "Wary",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_06",
+        "text": "Plain rations and water... keeps you upright.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_07",
+        "text": "Good time to oil my hinges and check for loose bolts.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_08",
+        "text": "Don't all these border towns start looking the same?",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_09",
+        "text": "Quiet hour... might as well patch this leather.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_10",
+        "text": "Anyone check the bounty board in {town} yet?",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_11",
+        "text": "Sit down and rest your legs.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_12",
+        "text": "Lamps are burning low... keep an eye on the door.",
+        "stance": "Wary",
+        "when": {
+          "night": true,
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_13",
+        "text": "Air's still cool. Good hour to pack up.",
+        "stance": "Neutral",
+        "when": {
+          "morning": true
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_14",
+        "text": "Good having steady company.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_15",
+        "text": "Need something?",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_16",
+        "text": "Count our med kits and bolts before {town}'s shops shut.",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_17",
+        "text": "Shake the sand out of your scabbard while we're stopped.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_tav_sto_o_18",
+        "text": "Joint pins wear thin on long roads... best tighten them now.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_19",
+        "text": "You did solid work out there, {listener}. Sit.",
+        "stance": "Reassuring",
+        "when": {
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_20",
+        "text": "Walls keep the wind out, not trouble.",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": true
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_21",
+        "text": "Half the drifters in here couldn't last an hour outside.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "High",
+          "indoors": true,
+          "inTown": true,
+          "roomGuarded": true
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_22",
+        "text": "Quiet corner's plenty.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "NotHigh",
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_23",
+        "text": "Rest now. Whatever's down the road can wait.",
+        "stance": "Reassuring",
+        "when": {
+          "boldness": "High"
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_24",
+        "text": "How are our supplies holding up?",
+        "stance": "Neutral",
+        "when": {
+          "boldness": "Neutral"
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_25",
+        "text": "We don't have to talk. You fight well enough.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_26",
+        "text": "Check your kit again. Rather keep you alive.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_27",
+        "text": "You're useful in a fight, {listener}... still keeping an eye on you.",
+        "stance": "Wary",
+        "when": {
+          "trust": "Low",
+          "respect": "High",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_sto_o_28",
+        "text": "Glad you're still with us.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "trust": "High",
+          "respect": "High"
+        }
+      }
+    ],
+    "tavern.stoic.reply": [
+      {
+        "id": "x9_tav_sto_r_01",
+        "text": "... Makes sense to me.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_tav_sto_r_02",
+        "text": "Can't afford broken gear out here.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_tav_sto_r_03",
+        "text": "Quiet never lasts long.",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Neutral,Reassuring,Wary"
+        }
+      },
+      {
+        "id": "x9_tav_sto_r_04",
+        "text": "Sit while we can, then.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        }
+      },
+      {
+        "id": "x9_tav_sto_r_05",
+        "text": "Makes sense.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_tav_sto_r_06",
+        "text": "I'll keep an eye on the bags.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_tav_sto_r_07",
+        "text": "Did we grab everything we needed in {town}?",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_sto_r_08",
+        "text": "Good call.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "prevStance": "Neutral,Reassuring"
+        }
+      },
+      {
+        "id": "x9_tav_sto_r_09",
+        "text": "Traders first, then we move.",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_sto_r_10",
+        "text": "Half an hour out of the sun does plenty.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_sto_r_11",
+        "text": "I'll stay up first if we're stopping here.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_tav_sto_r_12",
+        "text": "... Keep the bags buckled.",
+        "stance": "Neutral",
+        "when": {
+          "trust": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_sto_r_13",
+        "text": "Sloppy habits get people killed.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "High"
+        }
+      },
+      {
+        "id": "x9_tav_sto_r_14",
+        "text": "Work's work.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_tav_sto_r_15",
+        "text": "Say when we're moving.",
+        "stance": "Neutral",
+        "when": {
+          "boldness": "High"
+        }
+      },
+      {
+        "id": "x9_tav_sto_r_16",
+        "text": "Better to sort that out before we step outside.",
+        "stance": "Neutral",
+        "when": {
+          "boldness": "Neutral",
+          "prevStance": "Neutral,Reassuring,Wary"
+        }
+      },
+      {
+        "id": "x9_tav_sto_r_17",
+        "text": "Long as the job gets done...",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_tav_sto_r_18",
+        "text": "You mean well. Just slow down out there.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      }
+    ],
+    "tavern.drywit.open": [
+      {
+        "id": "x9_tav_dry_o_01",
+        "text": "Not a single floorboard in here sits level...",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_02",
+        "text": "Nothing like {town} water... tastes like an old bucket.",
+        "stance": "Grumbling",
+        "when": {
+          "inTown": true,
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_03",
+        "text": "Think {town}'s traders would sell their own mothers for ten cats?",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_04",
+        "text": "Do people in here ever sweep, or just push the dirt around?",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_05",
+        "text": "Dry floor and nobody trying to eat us. Pure luxury.",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true,
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_06",
+        "text": "One more patch on this coat and there won't be any coat left.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_tav_dry_o_07",
+        "text": "Funny how the guards look asleep right up until you sneeze.",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true,
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_08",
+        "text": "Don't ask what animal this meatwrap came off...",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true,
+          "robot": false,
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_09",
+        "text": "Humans hurry indoors just to sit and complain about outside...",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true,
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_10",
+        "text": "My oldest leg joint squeaks less than this roof.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true,
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_11",
+        "text": "Ah, {town}... double the prices and slightly fewer beak things.",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_12",
+        "text": "Smells like cheap grog and bad decisions in here.",
+        "stance": "Neutral",
+        "when": {
+          "night": true,
+          "indoors": true,
+          "robot": false,
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_13",
+        "text": "Morning sun through cracked shutters. Lovely.",
+        "stance": "Neutral",
+        "when": {
+          "morning": true,
+          "indoors": true,
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_14",
+        "text": "Sun's up already? Ugh...",
+        "stance": "Grumbling",
+        "when": {
+          "morning": true,
+          "indoors": true,
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_15",
+        "text": "You make this dump almost bearable, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_16",
+        "text": "One more shop visit and we're eating sand, aren't we?",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true,
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_17",
+        "text": "Suspiciously quiet right now...",
+        "stance": "Neutral",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_18",
+        "text": "Half the thugs in here take better care of their swords than their teeth.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true,
+          "inTown": true,
+          "roomGuarded": true
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_19",
+        "text": "Amazing what a roof does for everyone's mood.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_20",
+        "text": "Keep glaring like that and you'll sour the drinks.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_21",
+        "text": "Look at this crowd... miracle the building's still standing.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "High",
+          "indoors": true,
+          "inTown": true,
+          "roomGuarded": true
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_22",
+        "text": "We fit right in with the rest of {town}'s bad ideas.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_23",
+        "text": "Dry bench, four walls, and nobody bleeding on my boots yet.",
+        "stance": "Neutral",
+        "when": {
+          "cadence": "High",
+          "indoors": true,
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_24",
+        "text": "... Well, I've sheltered in worse dumps.",
+        "stance": "Neutral",
+        "when": {
+          "cadence": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_25",
+        "text": "Awful company, though irritatingly good in a fight.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_26",
+        "text": "How are you still in one piece, {listener}?",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_27",
+        "text": "Nice swordwork earlier... still checking my pockets around you.",
+        "stance": "Wary",
+        "when": {
+          "trust": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_tav_dry_o_28",
+        "text": "Wouldn't want anyone else stuck out here with me.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "trust": "High",
+          "respect": "High"
+        }
+      }
+    ],
+    "tavern.drywit.reply": [
+      {
+        "id": "x9_tav_dry_r_01",
+        "text": "You could make an empty room sound ominous.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true,
+          "prevStance": "Wary,Grumbling"
+        }
+      },
+      {
+        "id": "x9_tav_dry_r_02",
+        "text": "... Always a ray of sunshine, aren't you?",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Grumbling,Somber,Wary"
+        }
+      },
+      {
+        "id": "x9_tav_dry_r_03",
+        "text": "Don't make me laugh, my ribs still hurt.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_dry_r_04",
+        "text": "Careful, talk sense twice and they'll put you in charge.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_tav_dry_r_05",
+        "text": "Low standards keep you sane out here.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_tav_dry_r_06",
+        "text": "Nobody's dead. I'll take it.",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        }
+      },
+      {
+        "id": "x9_tav_dry_r_07",
+        "text": "At least nobody's shooting harpoons at us right now.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_tav_dry_r_08",
+        "text": "... Suppose you've got a point.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_tav_dry_r_09",
+        "text": "Say that louder, maybe {town}'s guards need a laugh.",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_dry_r_10",
+        "text": "Small mercies...",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        }
+      },
+      {
+        "id": "x9_tav_dry_r_11",
+        "text": "All my parts are still attached, so I can't complain.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_tav_dry_r_12",
+        "text": "... Charming.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_dry_r_13",
+        "text": "Somebody around here has to have standards.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "High"
+        }
+      },
+      {
+        "id": "x9_tav_dry_r_14",
+        "text": "Can't get disappointed if you expect nothing.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "NotHigh",
+          "prevStance": "Neutral,Reassuring"
+        }
+      },
+      {
+        "id": "x9_tav_dry_r_15",
+        "text": "Keep talking like that and people might think we have a plan.",
+        "stance": "Neutral",
+        "when": {
+          "cadence": "High"
+        }
+      },
+      {
+        "id": "x9_tav_dry_r_16",
+        "text": "Might as well sit before the next disaster finds us.",
+        "stance": "Neutral",
+        "when": {
+          "cadence": "NotHigh",
+          "prevStance": "Neutral,Reassuring"
+        }
+      },
+      {
+        "id": "x9_tav_dry_r_17",
+        "text": "Hate agreeing with you...",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_tav_dry_r_18",
+        "text": "Never boring with you around. Terrifying, maybe.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      }
+    ],
+    "tavern.prickly.open": [
+      {
+        "id": "x9_tav_pri_o_01",
+        "text": "Ugh... this crooked bench wasn't built for sitting.",
+        "stance": "Grumbling",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_02",
+        "text": "Why does everybody in {town} shout?",
+        "stance": "Grumbling",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_03",
+        "text": "Why do shopkeepers here price rusty junk like ancient treasure?",
+        "stance": "Grumbling",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_04",
+        "text": "Barely room to turn round in here without bumping elbows.",
+        "stance": "Grumbling",
+        "when": {
+          "indoors": true,
+          "robot": false,
+          "inTown": true,
+          "roomGuarded": true
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_05",
+        "text": "Five minutes in {town} and half our cats are gone.",
+        "stance": "Grumbling",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_06",
+        "text": "Buy the med kits and let's get out of here.",
+        "stance": "Grumbling",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_07",
+        "text": "Dust drops off this ceiling every time the wind blows...",
+        "stance": "Grumbling",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_08",
+        "text": "They watered this grog down till it tastes like ditch mud.",
+        "stance": "Grumbling",
+        "when": {
+          "indoors": true,
+          "robot": false,
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_09",
+        "text": "Filthy floor, rusty latches... what a dump.",
+        "stance": "Grumbling",
+        "when": {
+          "indoors": true,
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_10",
+        "text": "Middle of the night and idiots are still yelling in here.",
+        "stance": "Grumbling",
+        "when": {
+          "night": true,
+          "indoors": true,
+          "inTown": true,
+          "roomGuarded": true
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_11",
+        "text": "Don't talk to me yet. Too early.",
+        "stance": "Grumbling",
+        "when": {
+          "morning": true
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_12",
+        "text": "At least you know when to shut up, {listener}.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_13",
+        "text": "Stop bumping my elbow.",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "x9_tav_pri_o_14",
+        "text": "Gate tax, bed fee, shop markup... is {town} robbing us or what?",
+        "stance": "Grumbling",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_15",
+        "text": "Get your muddy bag out of my corner.",
+        "stance": "Grumbling",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_16",
+        "text": "What're you hovering over me for?",
+        "stance": "Accusing",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_17",
+        "text": "That bastard keeps staring over here, we're stepping outside.",
+        "stance": "Grumbling",
+        "when": {
+          "boldness": "High",
+          "indoors": true,
+          "inTown": true,
+          "roomGuarded": true
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_18",
+        "text": "Hate noisy rooms. Can't hear yourself think...",
+        "stance": "Grumbling",
+        "when": {
+          "boldness": "NotHigh",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_19",
+        "text": "Don't sit there expecting small talk.",
+        "stance": "Grumbling",
+        "when": {
+          "personalWarmth": "Low",
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_20",
+        "text": "Eat your own chewstick. You're not getting mine.",
+        "stance": "Neutral",
+        "when": {
+          "personalWarmth": "NotLow",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_21",
+        "text": "Still can't stand you... can't fault how you fight, though.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_22",
+        "text": "Quit tripping over your own pack.",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_23",
+        "text": "You're handy in a brawl, {listener}. Still locking my bag around you.",
+        "stance": "Wary",
+        "when": {
+          "trust": "Low",
+          "respect": "High",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_pri_o_24",
+        "text": "Most people out here are useless. Not you.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "trust": "High",
+          "respect": "High"
+        }
+      }
+    ],
+    "tavern.prickly.reply": [
+      {
+        "id": "x9_tav_pri_r_01",
+        "text": "Yeah, yeah. Whatever gets us moving.",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "x9_tav_pri_r_02",
+        "text": "Just keep your boots off my bag.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_pri_r_03",
+        "text": "Figures for {town}...",
+        "stance": "Grumbling",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_pri_r_04",
+        "text": "First sensible thing anyone's said today.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_tav_pri_r_05",
+        "text": "Fine. Five minutes.",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "x9_tav_pri_r_06",
+        "text": "Did I ask you?",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_pri_r_07",
+        "text": "Suit yourself. Leave me out of it.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_tav_pri_r_08",
+        "text": "... Hate admitting it, but you're right.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "High",
+          "prevStance": "Neutral,Reassuring"
+        }
+      },
+      {
+        "id": "x9_tav_pri_r_09",
+        "text": "Worry about your own kit.",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "x9_tav_pri_r_10",
+        "text": "Don't jinx the quiet...",
+        "stance": "Grumbling",
+        "when": {
+          "indoors": true,
+          "prevStance": "Neutral,Reassuring"
+        }
+      },
+      {
+        "id": "x9_tav_pri_r_11",
+        "text": "Let 'em try starting something.",
+        "stance": "Grumbling",
+        "when": {
+          "boldness": "High"
+        }
+      },
+      {
+        "id": "x9_tav_pri_r_12",
+        "text": "Fine, long as nobody crowds my bench.",
+        "stance": "Grumbling",
+        "when": {
+          "boldness": "NotHigh",
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_pri_r_13",
+        "text": "I heard you the first time.",
+        "stance": "Grumbling",
+        "when": {
+          "personalWarmth": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_pri_r_14",
+        "text": "Hmph. You're less annoying when we're sitting down.",
+        "stance": "Neutral",
+        "when": {
+          "personalWarmth": "NotLow"
+        }
+      },
+      {
+        "id": "x9_tav_pri_r_15",
+        "text": "Can't stand your mouth... you aren't wrong, though.",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_tav_pri_r_16",
+        "text": "Sit still and stop coming up with bright ideas.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "High",
+          "respect": "Low",
+          "indoors": true
+        }
+      }
+    ],
+    "tavern.warmhearted.open": [
+      {
+        "id": "x9_tav_war_o_01",
+        "text": "Dry bench and hot food... needed this.",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true,
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_war_o_02",
+        "text": "Glad we made {town} in one piece.",
+        "stance": "Reassuring",
+        "when": {
+          "inTown": true,
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_war_o_03",
+        "text": "Drop that heavy bag a minute. Your back's gotta ache.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_war_o_04",
+        "text": "Nice hearing normal chatter instead of wind for once.",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true,
+          "inTown": true,
+          "roomGuarded": true
+        }
+      },
+      {
+        "id": "x9_tav_war_o_05",
+        "text": "Anybody running low on food or bandages?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_war_o_06",
+        "text": "{town}'s busy, at least.",
+        "stance": "Reassuring",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_war_o_07",
+        "text": "Get some sleep if you need it. I'm awake.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_war_o_08",
+        "text": "Sit down. I don't get tired, I'll run the shop errands.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_tav_war_o_09",
+        "text": "Warm lamps and four walls... could be worse.",
+        "stance": "Reassuring",
+        "when": {
+          "night": true,
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_war_o_10",
+        "text": "Morning already. Everyone ready to roll?",
+        "stance": "Reassuring",
+        "when": {
+          "morning": true
+        }
+      },
+      {
+        "id": "x9_tav_war_o_11",
+        "text": "Don't know where we'd be without you.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_tav_war_o_12",
+        "text": "Good sitting down with you for five minutes.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_war_o_13",
+        "text": "Check your splints and meds before we head out.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_tav_war_o_14",
+        "text": "Even a dusty street in {town} beats dodging beak things.",
+        "stance": "Reassuring",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_war_o_15",
+        "text": "Hand over any dented armor, I'll knock it straight.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_tav_war_o_16",
+        "text": "No need to snap... just take a rest.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_war_o_17",
+        "text": "You look completely worn out... why don't you sit down before you fall over?",
+        "stance": "Reassuring",
+        "when": {
+          "cadence": "High"
+        }
+      },
+      {
+        "id": "x9_tav_war_o_18",
+        "text": "Take five minutes.",
+        "stance": "Reassuring",
+        "when": {
+          "cadence": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_tav_war_o_19",
+        "text": "Glad I fell in with decent people out here...",
+        "stance": "Reassuring",
+        "when": {
+          "pride": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_war_o_20",
+        "text": "Everyone holding up alright?",
+        "stance": "Reassuring",
+        "when": {
+          "pride": "NotLow"
+        }
+      },
+      {
+        "id": "x9_tav_war_o_21",
+        "text": "We don't always get along, still glad you're steady.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_war_o_22",
+        "text": "Sit here, {listener}. Let me check that strap before it snaps.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_war_o_23",
+        "text": "Nobody doubts your skill, {listener}... just wish I could read you.",
+        "stance": "Wary",
+        "when": {
+          "trust": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_tav_war_o_24",
+        "text": "Glad you're here with us. Mean that.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "trust": "High",
+          "respect": "High"
+        }
+      }
+    ],
+    "tavern.warmhearted.reply": [
+      {
+        "id": "x9_tav_war_r_01",
+        "text": "Yeah, sounds right to me.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        }
+      },
+      {
+        "id": "x9_tav_war_r_02",
+        "text": "Was thinking the exact same thing.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        }
+      },
+      {
+        "id": "x9_tav_war_r_03",
+        "text": "Let's grab supplies in {town} and rest our legs a bit.",
+        "stance": "Reassuring",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_war_r_04",
+        "text": "No rush.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        }
+      },
+      {
+        "id": "x9_tav_war_r_05",
+        "text": "Appreciate you looking out for folks.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_tav_war_r_06",
+        "text": "Makes the rough stretches easier.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_tav_war_r_07",
+        "text": "Sit down while we've got a roof.",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_war_r_08",
+        "text": "I'll help sort the med kits before we go.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_tav_war_r_09",
+        "text": "Works better for everybody that way.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_tav_war_r_10",
+        "text": "... Alright. Heard you.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_war_r_11",
+        "text": "Five quiet minutes does almost as much good as a med kit.",
+        "stance": "Reassuring",
+        "when": {
+          "cadence": "High",
+          "prevStance": "Neutral,Reassuring"
+        }
+      },
+      {
+        "id": "x9_tav_war_r_12",
+        "text": "Good to hear.",
+        "stance": "Reassuring",
+        "when": {
+          "cadence": "NotHigh",
+          "prevStance": "Neutral,Reassuring"
+        }
+      },
+      {
+        "id": "x9_tav_war_r_13",
+        "text": "Just pitching in where I can...",
+        "stance": "Reassuring",
+        "when": {
+          "pride": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_war_r_14",
+        "text": "Think we earned a quiet ten minutes.",
+        "stance": "Reassuring",
+        "when": {
+          "pride": "NotLow"
+        }
+      },
+      {
+        "id": "x9_tav_war_r_15",
+        "text": "Fair point.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_tav_war_r_16",
+        "text": "You worry me half to death sometimes...",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "respect": "Low",
+          "robot": false
+        }
+      }
+    ],
+    "tavern.guarded.open": [
+      {
+        "id": "x9_tav_gua_o_01",
+        "text": "Shopkeeper's got a heavy club under the counter. Smart.",
+        "stance": "Wary",
+        "when": {
+          "indoors": true,
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_02",
+        "text": "Go easy on the drinks in {town}.",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_03",
+        "text": "Keep your weapon in reach, even sitting down.",
+        "stance": "Wary",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_04",
+        "text": "Know which gate's closest in {town}, just in case...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_05",
+        "text": "Don't count your cats out in the street.",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_06",
+        "text": "Did you see that guy slip out right when we walked in?",
+        "stance": "Wary",
+        "when": {
+          "indoors": true,
+          "inTown": true,
+          "roomGuarded": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_07",
+        "text": "Big walls don't make honest people...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_08",
+        "text": "My joints are oiled. I've got an eye on the door.",
+        "stance": "Wary",
+        "when": {
+          "indoors": true,
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_09",
+        "text": "Check your belt pouches... crowded rooms get sticky fingers after dark.",
+        "stance": "Wary",
+        "when": {
+          "night": true,
+          "indoors": true,
+          "inTown": true,
+          "roomGuarded": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_10",
+        "text": "Best to leave early before the alleys fill up.",
+        "stance": "Wary",
+        "when": {
+          "morning": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_11",
+        "text": "You don't miss much, {listener}. Good.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_12",
+        "text": "Sit with a wall behind your back, not a window.",
+        "stance": "Wary",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_13",
+        "text": "Those guys by the bar... manhunters, you reckon?",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_14",
+        "text": "Don't tell strangers where we're headed.",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_15",
+        "text": "Keep your hands where I can see 'em.",
+        "stance": "Wary",
+        "when": {
+          "trust": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_16",
+        "text": "Anyone smiling at you in {town} wants your cats.",
+        "stance": "Wary",
+        "when": {
+          "personalWarmth": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_17",
+        "text": "Face the door when you sit.",
+        "stance": "Wary",
+        "when": {
+          "personalWarmth": "NotLow",
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_18",
+        "text": "Doors and windows look clear... for now.",
+        "stance": "Wary",
+        "when": {
+          "cadence": "Low",
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_19",
+        "text": "Who's that sitting over in the back corner...?",
+        "stance": "Wary",
+        "when": {
+          "cadence": "NotLow",
+          "indoors": true,
+          "inTown": true,
+          "roomGuarded": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_20",
+        "text": "Don't like you much, though you've got sharp eyes.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_21",
+        "text": "Put your purse away. You're begging to get robbed.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_22",
+        "text": "You move like hired muscle...",
+        "stance": "Wary",
+        "when": {
+          "trust": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_tav_gua_o_23",
+        "text": "There aren't three people alive I trust, {listener}. You're one.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "trust": "High",
+          "respect": "High"
+        }
+      }
+    ],
+    "tavern.guarded.reply": [
+      {
+        "id": "x9_tav_gua_r_01",
+        "text": "Don't get too comfortable yet.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_tav_gua_r_02",
+        "text": "Keep the packs buckled in case things turn ugly.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_tav_gua_r_03",
+        "text": "Roof overhead doesn't mean it's safe...",
+        "stance": "Wary",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_r_04",
+        "text": "Just don't let anyone block the door.",
+        "stance": "Wary",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_r_05",
+        "text": "Glad somebody else pays attention around here.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_tav_gua_r_06",
+        "text": "Got the street side.",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_r_07",
+        "text": "Keep your voice down and finish buying.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_tav_gua_r_08",
+        "text": "Check the bags twice before we leave.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_tav_gua_r_09",
+        "text": "... Don't think I'm turning my back on you, either.",
+        "stance": "Wary",
+        "when": {
+          "trust": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_gua_r_10",
+        "text": "Check it yourself, don't take anyone's word.",
+        "stance": "Wary",
+        "when": {
+          "personalWarmth": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_gua_r_11",
+        "text": "Long as it keeps us out of cages...",
+        "stance": "Neutral",
+        "when": {
+          "personalWarmth": "NotLow"
+        }
+      },
+      {
+        "id": "x9_tav_gua_r_12",
+        "text": "Yeah. Eyes open.",
+        "stance": "Wary",
+        "when": {
+          "cadence": "Low",
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_r_13",
+        "text": "Lower your voice... walls have ears in places like this.",
+        "stance": "Wary",
+        "when": {
+          "cadence": "NotLow",
+          "robot": false,
+          "prevStance": "Neutral,Reassuring,Wary"
+        }
+      },
+      {
+        "id": "x9_tav_gua_r_14",
+        "text": "You read a room quick.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High",
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_gua_r_15",
+        "text": "You trust people way too fast. Stay near me.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      }
+    ],
+    "tavern.rattled.open": [
+      {
+        "id": "x9_tav_rat_o_01",
+        "text": "Feels weird having a real roof over us...",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true,
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_02",
+        "text": "Think {town}'s gate guards actually stay awake?",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_03",
+        "text": "Tell me we're staying in {town} a while...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_04",
+        "text": "Ugh, my shoulders still haven't unclenched.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_05",
+        "text": "Every bang outside makes me jump...",
+        "stance": "Wary",
+        "when": {
+          "indoors": true,
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_06",
+        "text": "At least nothing can charge us in here, right?",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_07",
+        "text": "Alleys look pitch-black out there... glad we're inside.",
+        "stance": "Wary",
+        "when": {
+          "night": true,
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_08",
+        "text": "Morning already? Feels like we barely sat down...",
+        "stance": "Neutral",
+        "when": {
+          "morning": true
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_09",
+        "text": "Glad you're sitting over here.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_10",
+        "text": "Did that guard at {town}'s gate just stare right at us?",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_11",
+        "text": "Even my wrist joints haven't stopped rattling yet...",
+        "stance": "Wary",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_12",
+        "text": "Can we buy extra med kits while the shops are open?",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_13",
+        "text": "Don't walk up behind me like that, {listener}!",
+        "stance": "Wary",
+        "when": {
+          "indoors": true,
+          "trust": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_14",
+        "text": "I'll take four walls over open desert any time.",
+        "stance": "Reassuring",
+        "when": {
+          "pride": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_15",
+        "text": "I'm not jumpy! Just watching the door, is all...",
+        "stance": "Wary",
+        "when": {
+          "pride": "NotLow",
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_16",
+        "text": "Did you hear footsteps outside just now...?",
+        "stance": "Wary",
+        "when": {
+          "cadence": "High",
+          "indoors": true,
+          "robot": false,
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_17",
+        "text": "Nice being out of the wind...",
+        "stance": "Reassuring",
+        "when": {
+          "cadence": "NotHigh",
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_18",
+        "text": "You scare me half to death... glad bandits hate you worse.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_19",
+        "text": "Stick by me, {listener}. Neither of us can fight worth a damn alone.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_20",
+        "text": "Hell of a fighter, just don't sneak up on me...",
+        "stance": "Wary",
+        "when": {
+          "trust": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_tav_rat_o_21",
+        "text": "Only reason I haven't bolted yet is you.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "trust": "High",
+          "respect": "High"
+        }
+      }
+    ],
+    "tavern.rattled.reply": [
+      {
+        "id": "x9_tav_rat_r_01",
+        "text": "Trying to relax... easier said than done.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_tav_rat_r_02",
+        "text": "Sticking right with you lot.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_tav_rat_r_03",
+        "text": "Phew... glad to hear it.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        }
+      },
+      {
+        "id": "x9_tav_rat_r_04",
+        "text": "Okay... breathe. Nobody's swinging at us in here.",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true,
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_rat_r_05",
+        "text": "Appreciate it.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_tav_rat_r_06",
+        "text": "Long as {town}'s walls hold up...",
+        "stance": "Reassuring",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_rat_r_07",
+        "text": "Warn me before we head back out, alright?",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_tav_rat_r_08",
+        "text": "Checking my med kits twice anyway...",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_tav_rat_r_09",
+        "text": "Sure... just give me some space.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_rat_r_10",
+        "text": "Honestly, I needed five quiet minutes.",
+        "stance": "Reassuring",
+        "when": {
+          "pride": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_rat_r_11",
+        "text": "I knew that! Just making sure...",
+        "stance": "Neutral",
+        "when": {
+          "pride": "NotLow"
+        }
+      },
+      {
+        "id": "x9_tav_rat_r_12",
+        "text": "Yeah... let's not jinx the quiet.",
+        "stance": "Wary",
+        "when": {
+          "cadence": "High"
+        }
+      },
+      {
+        "id": "x9_tav_rat_r_13",
+        "text": "Fine by me, long as nothing jumps us.",
+        "stance": "Wary",
+        "when": {
+          "cadence": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_tav_rat_r_14",
+        "text": "You're rough, though at least you keep folks alive.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_tav_rat_r_15",
+        "text": "Wish I felt half as calm about this place as you...",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      }
+    ],
+    "tavern.blunt.open": [
+      {
+        "id": "x9_tav_blu_o_01",
+        "text": "Check your boots and eat something.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_blu_o_02",
+        "text": "Need to tighten a few bolts.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_tav_blu_o_03",
+        "text": "Got a roof. Use the break.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_blu_o_04",
+        "text": "Buy extra meds while we're in {town}.",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_blu_o_05",
+        "text": "Sell off this heavy junk first.",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_blu_o_06",
+        "text": "Quiet enough in here. Sit down.",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_blu_o_07",
+        "text": "Getting dark. Who's up first?",
+        "stance": "Wary",
+        "when": {
+          "night": true
+        }
+      },
+      {
+        "id": "x9_tav_blu_o_08",
+        "text": "Sun's up. Grab your bags.",
+        "stance": "Neutral",
+        "when": {
+          "morning": true
+        }
+      },
+      {
+        "id": "x9_tav_blu_o_09",
+        "text": "Solid crew. No complaints.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_tav_blu_o_10",
+        "text": "How many bolts have we got left?",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_blu_o_11",
+        "text": "Dry floor beats dirt.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_blu_o_12",
+        "text": "Spit it out or move.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_blu_o_13",
+        "text": "Don't crowd my bench.",
+        "stance": "Neutral",
+        "when": {
+          "personalWarmth": "Low",
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_blu_o_14",
+        "text": "Decent place. Sit.",
+        "stance": "Reassuring",
+        "when": {
+          "personalWarmth": "NotLow",
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_blu_o_15",
+        "text": "Rested plenty. Ready whenever.",
+        "stance": "Neutral",
+        "when": {
+          "boldness": "High"
+        }
+      },
+      {
+        "id": "x9_tav_blu_o_16",
+        "text": "Grab med kits before the stalls shut.",
+        "stance": "Neutral",
+        "when": {
+          "boldness": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_tav_blu_o_17",
+        "text": "Don't like you. You fight well, though.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_tav_blu_o_18",
+        "text": "Your footwork's awful, {listener}... we'll fix it.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "respect": "Low",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_blu_o_19",
+        "text": "Good fighter, {listener}. Still don't trust you.",
+        "stance": "Wary",
+        "when": {
+          "trust": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_tav_blu_o_20",
+        "text": "Trust you with my back.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "trust": "High",
+          "respect": "High"
+        }
+      }
+    ],
+    "tavern.blunt.reply": [
+      {
+        "id": "x9_tav_blu_r_01",
+        "text": "Why rush out early?",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_tav_blu_r_02",
+        "text": "Sounds right.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_tav_blu_r_03",
+        "text": "Plain enough.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_tav_blu_r_04",
+        "text": "My bag's packed. Ready whenever.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_tav_blu_r_05",
+        "text": "No argument here.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_tav_blu_r_06",
+        "text": "Finish shopping first.",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_blu_r_07",
+        "text": "Works for me.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_tav_blu_r_08",
+        "text": "Yeah. Heard you.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_tav_blu_r_09",
+        "text": "Sounds like your problem.",
+        "stance": "Neutral",
+        "when": {
+          "personalWarmth": "Low",
+          "warmth": "Low",
+          "prevStance": "Grumbling,Wary"
+        }
+      },
+      {
+        "id": "x9_tav_blu_r_10",
+        "text": "Deal.",
+        "stance": "Neutral",
+        "when": {
+          "personalWarmth": "NotLow"
+        }
+      },
+      {
+        "id": "x9_tav_blu_r_11",
+        "text": "Point the way.",
+        "stance": "Neutral",
+        "when": {
+          "boldness": "High"
+        }
+      },
+      {
+        "id": "x9_tav_blu_r_12",
+        "text": "Save the cats for meds.",
+        "stance": "Neutral",
+        "when": {
+          "boldness": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_tav_blu_r_13",
+        "text": "Sour bastard... not wrong, though.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_tav_blu_r_14",
+        "text": "Don't push your luck.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      }
+    ],
+    "tavern.brash.open": [
+      {
+        "id": "x9_tav_bra_o_01",
+        "text": "Sitting around indoors makes my sword arm stiff!",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_02",
+        "text": "Who's buying the grog, then?",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true,
+          "robot": false,
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_03",
+        "text": "Half the thugs in {town} couldn't swing a broom.",
+        "stance": "Bragging",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_04",
+        "text": "Let's check {town}'s weapon shop before we blow all our cats.",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_05",
+        "text": "Hah, look how quick that table went quiet when we walked in.",
+        "stance": "Bragging",
+        "when": {
+          "indoors": true,
+          "inTown": true,
+          "roomGuarded": true
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_06",
+        "text": "Think {town}'s smith sells anything worth swinging?",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_07",
+        "text": "Bolts are tight and I'm bored stiff in here...",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true,
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_08",
+        "text": "Oi, don't fall asleep yet! Night's barely started!",
+        "stance": "Neutral",
+        "when": {
+          "night": true,
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_09",
+        "text": "Sun's up! Let's go make some cats!",
+        "stance": "Neutral",
+        "when": {
+          "morning": true
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_10",
+        "text": "Wouldn't trade this crew for Tengu's whole purse!",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_11",
+        "text": "Let's check the police station for a fat bounty.",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_12",
+        "text": "Can't sit still much longer...",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_13",
+        "text": "Got a problem, {listener}, or just staring?",
+        "stance": "Accusing",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_14",
+        "text": "First round in {town}'s on whoever bled least!",
+        "stance": "Reassuring",
+        "when": {
+          "personalWarmth": "High",
+          "indoors": true,
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_15",
+        "text": "That guy by the bar keeps eyeing my sword. Let him try.",
+        "stance": "Bragging",
+        "when": {
+          "personalWarmth": "NotHigh",
+          "indoors": true,
+          "inTown": true,
+          "roomGuarded": true
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_16",
+        "text": "Heavy pockets and a dry chair... not bad.",
+        "stance": "Reassuring",
+        "when": {
+          "cadence": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_17",
+        "text": "Sitting round town bores me to death. Let's go find a bounty!",
+        "stance": "Grumbling",
+        "when": {
+          "cadence": "High",
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_18",
+        "text": "You're a miserable bastard, and the second-best fighter here.",
+        "stance": "Bragging",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_19",
+        "text": "Stick close, {listener}. Somebody's gotta keep you out of trouble.",
+        "stance": "Bragging",
+        "when": {
+          "warmth": "High",
+          "respect": "Low",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_20",
+        "text": "Love how hard you hit... still sleeping with one eye open.",
+        "stance": "Wary",
+        "when": {
+          "trust": "Low",
+          "respect": "High",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_bra_o_21",
+        "text": "You and me against half the desert? Easy odds!",
+        "stance": "Bragging",
+        "when": {
+          "warmth": "High",
+          "trust": "High",
+          "respect": "High"
+        }
+      }
+    ],
+    "tavern.brash.reply": [
+      {
+        "id": "x9_tav_bra_r_01",
+        "text": "Damn straight!",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_tav_bra_r_02",
+        "text": "Quick breather, then we move.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "indoors": true,
+          "prevStance": "Neutral,Reassuring"
+        }
+      },
+      {
+        "id": "x9_tav_bra_r_03",
+        "text": "Hah, that's more like it!",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_tav_bra_r_04",
+        "text": "Bet I beat you out {town}'s gate!",
+        "stance": "Bragging",
+        "when": {
+          "inTown": true
+        }
+      },
+      {
+        "id": "x9_tav_bra_r_05",
+        "text": "Hah, you've got good taste!",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_tav_bra_r_06",
+        "text": "Grab what we need before I die of boredom in here.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "x9_tav_bra_r_07",
+        "text": "Count me in!",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_tav_bra_r_08",
+        "text": "Talk's cheap. Just keep up outside.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "x9_tav_bra_r_09",
+        "text": "Stick with me, we'll clean up out there!",
+        "stance": "Bragging",
+        "when": {
+          "personalWarmth": "High"
+        }
+      },
+      {
+        "id": "x9_tav_bra_r_10",
+        "text": "I still get first pick of the loot, right?",
+        "stance": "Neutral",
+        "when": {
+          "personalWarmth": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_tav_bra_r_11",
+        "text": "Say when.",
+        "stance": "Reassuring",
+        "when": {
+          "cadence": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_tav_bra_r_12",
+        "text": "Rest fast, I wanna go crack some heads.",
+        "stance": "Reassuring",
+        "when": {
+          "cadence": "High"
+        }
+      },
+      {
+        "id": "x9_tav_bra_r_13",
+        "text": "You're a pain in my arse... got nerve, though.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_tav_bra_r_14",
+        "text": "Good thing I swing hard enough for both of us!",
+        "stance": "Bragging",
+        "when": {
+          "warmth": "High",
+          "respect": "Low",
+          "robot": false
+        }
+      }
+    ],
+    "wilds.stoic.open": [
+      {
+        "id": "x9_wld_sto_o_01",
+        "text": "Dust's blowing hard upwind... keep your eyes open.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_sto_o_02",
+        "text": "Go easy on the water.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_sto_o_03",
+        "text": "Broken ground ahead. Watch for skimmers or dogs.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_sto_o_04",
+        "text": "Stay on hard dirt where you can... deep sand wears your legs out.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_sto_o_05",
+        "text": "Spread out a little so we aren't bunched together.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_sto_o_06",
+        "text": "Ground's flat here. Let's make good time.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_sto_o_07",
+        "text": "Beak things love wide flats like this... don't drift off.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_sto_o_08",
+        "text": "Spot anything moving out there yet?",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_sto_o_09",
+        "text": "My legs don't tire. I'll walk up front.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_wld_sto_o_10",
+        "text": "Gets cold fast out here after dark. Keep walking.",
+        "stance": "Neutral",
+        "when": {
+          "night": true,
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_sto_o_11",
+        "text": "First light across the hills... easier spotting movement now.",
+        "stance": "Wary",
+        "when": {
+          "morning": true
+        }
+      },
+      {
+        "id": "x9_wld_sto_o_12",
+        "text": "Check your bag straps so nothing drops in the dirt.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_sto_o_13",
+        "text": "Holding up alright?",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_wld_sto_o_14",
+        "text": "Half the drifters in town wouldn't make it five miles out here.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "High"
+        }
+      },
+      {
+        "id": "x9_wld_sto_o_15",
+        "text": "Just rocks and miles... keep walking.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_wld_sto_o_16",
+        "text": "Anything blocking the road ahead can move or get dropped.",
+        "stance": "Neutral",
+        "when": {
+          "boldness": "High"
+        }
+      },
+      {
+        "id": "x9_wld_sto_o_17",
+        "text": "Pace yourselves before that climb.",
+        "stance": "Wary",
+        "when": {
+          "boldness": "Neutral"
+        }
+      },
+      {
+        "id": "x9_wld_sto_o_18",
+        "text": "Take the rough side, {listener}. Don't like you, trust your sword.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_wld_sto_o_19",
+        "text": "Stay off the loose gravel.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "respect": "Low",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_sto_o_20",
+        "text": "Walk up front where I can see you, {listener}.",
+        "stance": "Wary",
+        "when": {
+          "trust": "Low",
+          "respect": "High"
+        }
+      }
+    ],
+    "wilds.stoic.reply": [
+      {
+        "id": "x9_wld_sto_r_01",
+        "text": "Got an eye on the high rocks.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_sto_r_02",
+        "text": "Pace is fine.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_sto_r_03",
+        "text": "Keeping an eye on my side.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_wld_sto_r_04",
+        "text": "Let's cover some ground before dark.",
+        "stance": "Neutral",
+        "when": {
+          "night": false,
+          "prevStance": "Neutral,Reassuring"
+        }
+      },
+      {
+        "id": "x9_wld_sto_r_05",
+        "text": "Ground's firm over here.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_sto_r_06",
+        "text": "Nothing trailing us so far...",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_sto_r_07",
+        "text": "Sharp eyes.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_wld_sto_r_08",
+        "text": "Just don't get sloppy.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "High"
+        }
+      },
+      {
+        "id": "x9_wld_sto_r_09",
+        "text": "... Stay sharp.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_wld_sto_r_10",
+        "text": "Let 'em try us.",
+        "stance": "Reassuring",
+        "when": {
+          "boldness": "High"
+        }
+      },
+      {
+        "id": "x9_wld_sto_r_11",
+        "text": "Steady across the flat, then.",
+        "stance": "Neutral",
+        "when": {
+          "boldness": "Neutral"
+        }
+      },
+      {
+        "id": "x9_wld_sto_r_12",
+        "text": "Can't argue with your eyes.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_wld_sto_r_13",
+        "text": "Good having you out here.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "trust": "High",
+          "respect": "High"
+        }
+      }
+    ],
+    "wilds.drywit.open": [
+      {
+        "id": "x9_wld_dry_o_01",
+        "text": "Miles of gravel and thorn scrub... breathtaking view.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_dry_o_02",
+        "text": "If anything hungry charges, heavy armor says hello first.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_dry_o_03",
+        "text": "Funny how the wind always blows sand straight into your face...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_dry_o_04",
+        "text": "My boots quit miles back. Pure spite holding 'em together now.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_dry_o_05",
+        "text": "Look at that view... dirt all the way to the horizon.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_dry_o_06",
+        "text": "Ever notice blank spots on maps just mean the mapmaker got eaten?",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_dry_o_07",
+        "text": "At least nobody taxes you for standing on gravel out here.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_dry_o_08",
+        "text": "Why are we hauling half a scrapyard across the desert again?",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_dry_o_09",
+        "text": "Survived an empire collapsing just to kick rocks in the scrub...",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_wld_dry_o_10",
+        "text": "Pitch dark and surrounded by boulders. Lovely shortcut.",
+        "stance": "Wary",
+        "when": {
+          "night": true
+        }
+      },
+      {
+        "id": "x9_wld_dry_o_11",
+        "text": "Got half the desert in my teeth...",
+        "stance": "Neutral",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_dry_o_12",
+        "text": "At least talking to you beats talking to rocks.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_wld_dry_o_13",
+        "text": "You'd think bandits out here could afford better rags.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "High"
+        }
+      },
+      {
+        "id": "x9_wld_dry_o_14",
+        "text": "Well, we haven't lost a fight to the scenery yet.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_wld_dry_o_15",
+        "text": "Can we rest soon, or are we walking till something falls off?",
+        "stance": "Neutral",
+        "when": {
+          "cadence": "High"
+        }
+      },
+      {
+        "id": "x9_wld_dry_o_16",
+        "text": "... Still miles of nothing.",
+        "stance": "Neutral",
+        "when": {
+          "cadence": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_wld_dry_o_17",
+        "text": "If beak things show up, I'm standing behind you, {listener}.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_wld_dry_o_18",
+        "text": "Mind that ditch. Keeping you alive is full-time work.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      },
+      {
+        "id": "x9_wld_dry_o_19",
+        "text": "You walk in front. Nothing personal.",
+        "stance": "Wary",
+        "when": {
+          "trust": "Low",
+          "respect": "High"
+        }
+      }
+    ],
+    "wilds.drywit.reply": [
+      {
+        "id": "x9_wld_dry_r_01",
+        "text": "Only the finest dirt for us.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_dry_r_02",
+        "text": "Standing still out here won't make it prettier.",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Neutral,Grumbling"
+        }
+      },
+      {
+        "id": "x9_wld_dry_r_03",
+        "text": "... Thrilling country, isn't it?",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_dry_r_04",
+        "text": "Remind me to buy thicker boots if we live.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_dry_r_05",
+        "text": "Music to my sand-filled ears.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "prevStance": "Neutral,Reassuring"
+        }
+      },
+      {
+        "id": "x9_wld_dry_r_06",
+        "text": "My knee joints share your enthusiasm...",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_wld_dry_r_07",
+        "text": "Long as nothing big and hungry spots us.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_wld_dry_r_08",
+        "text": "Look at you using your head.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "High"
+        }
+      },
+      {
+        "id": "x9_wld_dry_r_09",
+        "text": "Glad I'm not the only idiot thinking it.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_wld_dry_r_10",
+        "text": "Say something smart again and we'll make you carry the map.",
+        "stance": "Neutral",
+        "when": {
+          "cadence": "High",
+          "prevStance": "Neutral,Reassuring,Grumbling"
+        }
+      },
+      {
+        "id": "x9_wld_dry_r_11",
+        "text": "... Well, that's comforting.",
+        "stance": "Neutral",
+        "when": {
+          "cadence": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_wld_dry_r_12",
+        "text": "Good eyes. Shame about your personality.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_wld_dry_r_13",
+        "text": "Wouldn't cross this dump with anyone else.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "trust": "High",
+          "respect": "High"
+        }
+      }
+    ],
+    "wilds.prickly.open": [
+      {
+        "id": "x9_wld_pri_o_01",
+        "text": "Stone in my boot, sun in my eyes... bloody brilliant.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "night": false
+        }
+      },
+      {
+        "id": "x9_wld_pri_o_02",
+        "text": "Quit staring at the ruins and walk.",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "x9_wld_pri_o_03",
+        "text": "Damn wind cuts right through everything.",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "x9_wld_pri_o_04",
+        "text": "Why is every road in this country uphill?",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "x9_wld_pri_o_05",
+        "text": "Pick up the pace back there, we aren't sightseeing.",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "x9_wld_pri_o_06",
+        "text": "Sand's grinding in every joint I've got...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_wld_pri_o_07",
+        "text": "Walking around in the dark... great way to get eaten.",
+        "stance": "Grumbling",
+        "when": {
+          "night": true
+        }
+      },
+      {
+        "id": "x9_wld_pri_o_08",
+        "text": "Quit kicking dust onto me.",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "x9_wld_pri_o_09",
+        "text": "How much farther is this bloody town?",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "x9_wld_pri_o_10",
+        "text": "Wish whatever's skulking out there would hurry up and try us.",
+        "stance": "Grumbling",
+        "when": {
+          "boldness": "High"
+        }
+      },
+      {
+        "id": "x9_wld_pri_o_11",
+        "text": "My back's killing me and these rocks are pure ankle-breakers.",
+        "stance": "Grumbling",
+        "when": {
+          "boldness": "NotHigh",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_pri_o_12",
+        "text": "Back off three steps. Hate people breathing down my neck.",
+        "stance": "Grumbling",
+        "when": {
+          "personalWarmth": "Low",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_pri_o_13",
+        "text": "Watch that loose rock. Not carrying you if you fall.",
+        "stance": "Wary",
+        "when": {
+          "personalWarmth": "NotLow"
+        }
+      },
+      {
+        "id": "x9_wld_pri_o_14",
+        "text": "Save the chat. Just cover my left like usual.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_wld_pri_o_15",
+        "text": "Out of that soft sand! Not pulling you out twice!",
+        "stance": "Wary",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      },
+      {
+        "id": "x9_wld_pri_o_16",
+        "text": "You know what you're doing, {listener}... that's why I watch your hands.",
+        "stance": "Wary",
+        "when": {
+          "trust": "Low",
+          "respect": "High",
+          "robot": false
+        }
+      }
+    ],
+    "wilds.prickly.reply": [
+      {
+        "id": "x9_wld_pri_r_01",
+        "text": "Yeah, yeah. I heard you.",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "x9_wld_pri_r_02",
+        "text": "Less talking, more walking.",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "x9_wld_pri_r_03",
+        "text": "Mind your own footing.",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "x9_wld_pri_r_04",
+        "text": "Tell me when there's actual walls in sight.",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "x9_wld_pri_r_05",
+        "text": "... Fine, long as nothing jumps us.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_pri_r_06",
+        "text": "Shut up and watch the scrub.",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "x9_wld_pri_r_07",
+        "text": "Good. Been itching to hit something anyway.",
+        "stance": "Neutral",
+        "when": {
+          "boldness": "High",
+          "prevStance": "Wary"
+        }
+      },
+      {
+        "id": "x9_wld_pri_r_08",
+        "text": "Whining won't make the road shorter.",
+        "stance": "Grumbling",
+        "when": {
+          "boldness": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_wld_pri_r_09",
+        "text": "Keep it to yourself and walk.",
+        "stance": "Grumbling",
+        "when": {
+          "personalWarmth": "Low"
+        }
+      },
+      {
+        "id": "x9_wld_pri_r_10",
+        "text": "Yeah, fine... just don't wander off where I can't see you.",
+        "stance": "Neutral",
+        "when": {
+          "personalWarmth": "NotLow"
+        }
+      },
+      {
+        "id": "x9_wld_pri_r_11",
+        "text": "Hate admitting it, but good catch.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_wld_pri_r_12",
+        "text": "Long as you've got my back, let 'em try.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "trust": "High",
+          "respect": "High"
+        }
+      }
+    ],
+    "wilds.warmhearted.open": [
+      {
+        "id": "x9_wld_war_o_01",
+        "text": "Stick close through these hills so nobody gets separated.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_wld_war_o_02",
+        "text": "Anybody need water?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_war_o_03",
+        "text": "Ugly stretch of dirt, though we're making decent time.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_wld_war_o_04",
+        "text": "Almost peaceful out here when nothing's chasing us...",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_wld_war_o_05",
+        "text": "Say something if your pack's digging in. We can swap loads.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_war_o_06",
+        "text": "Stay close in the dark.",
+        "stance": "Reassuring",
+        "when": {
+          "night": true
+        }
+      },
+      {
+        "id": "x9_wld_war_o_07",
+        "text": "Air feels nice before the sun starts baking us.",
+        "stance": "Reassuring",
+        "when": {
+          "morning": true,
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_war_o_08",
+        "text": "Hand me the heavy ore sack if you're slowing down. Doesn't bother me.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_wld_war_o_09",
+        "text": "Long roads go quicker with you around, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_wld_war_o_10",
+        "text": "Just hang in there... we'll find somewhere dry to rest soon.",
+        "stance": "Reassuring",
+        "when": {
+          "cadence": "High"
+        }
+      },
+      {
+        "id": "x9_wld_war_o_11",
+        "text": "Everyone's legs still working?",
+        "stance": "Reassuring",
+        "when": {
+          "cadence": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_wld_war_o_12",
+        "text": "Holler if your bag's getting heavy. Happy to take some.",
+        "stance": "Reassuring",
+        "when": {
+          "pride": "Low"
+        }
+      },
+      {
+        "id": "x9_wld_war_o_13",
+        "text": "We've crossed worse country than this.",
+        "stance": "Reassuring",
+        "when": {
+          "pride": "NotLow"
+        }
+      },
+      {
+        "id": "x9_wld_war_o_14",
+        "text": "Glad you're leading up front, grumpy or not.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_war_o_15",
+        "text": "Walk beside me. Just focus on keeping your footing.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      },
+      {
+        "id": "x9_wld_war_o_16",
+        "text": "You know these trails well... just shoot straight with us.",
+        "stance": "Wary",
+        "when": {
+          "trust": "Low",
+          "respect": "High"
+        }
+      }
+    ],
+    "wilds.warmhearted.reply": [
+      {
+        "id": "x9_wld_war_r_01",
+        "text": "Holding up fine back here.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_wld_war_r_02",
+        "text": "Right with you.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_wld_war_r_03",
+        "text": "Beats walking out here alone...",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_wld_war_r_04",
+        "text": "Say the word if you want to swap spots.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_wld_war_r_05",
+        "text": "Hang in there, we'll eat soon...",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_war_r_06",
+        "text": "Glad you're here too.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_wld_war_r_07",
+        "text": "Just take it one hill at a time.",
+        "stance": "Reassuring",
+        "when": {
+          "cadence": "High"
+        }
+      },
+      {
+        "id": "x9_wld_war_r_08",
+        "text": "Staying right at your shoulder.",
+        "stance": "Reassuring",
+        "when": {
+          "cadence": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_wld_war_r_09",
+        "text": "Just trying to keep up with the rest of you...",
+        "stance": "Reassuring",
+        "when": {
+          "pride": "Low"
+        }
+      },
+      {
+        "id": "x9_wld_war_r_10",
+        "text": "We're doing alright out here.",
+        "stance": "Reassuring",
+        "when": {
+          "pride": "NotLow"
+        }
+      },
+      {
+        "id": "x9_wld_war_r_11",
+        "text": "Can't argue with that.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_wld_war_r_12",
+        "text": "Easier walking when I know you've got our backs.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "trust": "High",
+          "respect": "High"
+        }
+      }
+    ],
+    "wilds.guarded.open": [
+      {
+        "id": "x9_wld_gua_o_01",
+        "text": "Fresh bootprints across the dirt... watch those boulders.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_gua_o_02",
+        "text": "Don't walk along the top of the hill. Draws crossbows.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_gua_o_03",
+        "text": "Glance back down the trail every now and then.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_gua_o_04",
+        "text": "What's sitting behind that blind rise up ahead...?",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_gua_o_05",
+        "text": "Keep it quiet through this gully.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_gua_o_06",
+        "text": "Wind's drowning out footsteps... stay close.",
+        "stance": "Wary",
+        "when": {
+          "night": true
+        }
+      },
+      {
+        "id": "x9_wld_gua_o_07",
+        "text": "Skirt wide around that hollow up ahead.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_gua_o_08",
+        "text": "Stay where I can see you, {listener}.",
+        "stance": "Wary",
+        "when": {
+          "trust": "Low"
+        }
+      },
+      {
+        "id": "x9_wld_gua_o_09",
+        "text": "Don't bunch up together.",
+        "stance": "Wary",
+        "when": {
+          "personalWarmth": "Low"
+        }
+      },
+      {
+        "id": "x9_wld_gua_o_10",
+        "text": "Don't drift out of sight.",
+        "stance": "Wary",
+        "when": {
+          "personalWarmth": "NotLow"
+        }
+      },
+      {
+        "id": "x9_wld_gua_o_11",
+        "text": "Fresh tracks in the dirt...",
+        "stance": "Wary",
+        "when": {
+          "cadence": "Low"
+        }
+      },
+      {
+        "id": "x9_wld_gua_o_12",
+        "text": "Did you hear rocks shifting over to the left?",
+        "stance": "Wary",
+        "when": {
+          "cadence": "NotLow"
+        }
+      },
+      {
+        "id": "x9_wld_gua_o_13",
+        "text": "Check that blind gully. You aren't careless, at least.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_wld_gua_o_14",
+        "text": "Get off the skyline. Trying to get shot?",
+        "stance": "Wary",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      },
+      {
+        "id": "x9_wld_gua_o_15",
+        "text": "Good trail sense... just don't walk up behind me.",
+        "stance": "Wary",
+        "when": {
+          "trust": "Low",
+          "respect": "High"
+        }
+      }
+    ],
+    "wilds.guarded.reply": [
+      {
+        "id": "x9_wld_gua_r_01",
+        "text": "Checking the rocks ahead.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_gua_r_02",
+        "text": "Back trail's clear so far.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_gua_r_03",
+        "text": "Stay low and watch the open ground.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_gua_r_04",
+        "text": "Ready if anything rushes us.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        }
+      },
+      {
+        "id": "x9_wld_gua_r_05",
+        "text": "Yeah... spread out a bit over these rocks.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary,Neutral"
+        }
+      },
+      {
+        "id": "x9_wld_gua_r_06",
+        "text": "Trust your eyes. I've got the left side.",
+        "stance": "Reassuring",
+        "when": {
+          "trust": "High"
+        }
+      },
+      {
+        "id": "x9_wld_gua_r_07",
+        "text": "Quiet. Sound carries out here.",
+        "stance": "Wary",
+        "when": {
+          "personalWarmth": "Low"
+        }
+      },
+      {
+        "id": "x9_wld_gua_r_08",
+        "text": "Cover my blind side and I've got yours.",
+        "stance": "Neutral",
+        "when": {
+          "personalWarmth": "NotLow"
+        }
+      },
+      {
+        "id": "x9_wld_gua_r_09",
+        "text": "Clocked it. Keep your stride steady.",
+        "stance": "Neutral",
+        "when": {
+          "cadence": "Low"
+        }
+      },
+      {
+        "id": "x9_wld_gua_r_10",
+        "text": "Stay clear of those low ditches ahead.",
+        "stance": "Wary",
+        "when": {
+          "cadence": "NotLow"
+        }
+      },
+      {
+        "id": "x9_wld_gua_r_11",
+        "text": "Smart call.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_wld_gua_r_12",
+        "text": "You're about the only one here I trust on night watch.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "trust": "High",
+          "respect": "High"
+        }
+      }
+    ],
+    "wilds.rattled.open": [
+      {
+        "id": "x9_wld_rat_o_01",
+        "text": "Tell me that rumble was wind and not beak things...",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_rat_o_02",
+        "text": "Don't leave me behind if we have to run, alright?",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_rat_o_03",
+        "text": "Anything for three miles can see us out on these flats...",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_rat_o_04",
+        "text": "Why does every rusted wreck out here look like an ambush?",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_rat_o_05",
+        "text": "Can we walk a little faster?",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_rat_o_06",
+        "text": "Hate being out here after dark... stay close!",
+        "stance": "Wary",
+        "when": {
+          "night": true
+        }
+      },
+      {
+        "id": "x9_wld_rat_o_07",
+        "text": "Sun's up and nothing ate us. Phew...",
+        "stance": "Reassuring",
+        "when": {
+          "morning": true
+        }
+      },
+      {
+        "id": "x9_wld_rat_o_08",
+        "text": "Stay near me, please... empty country gives me the creeps.",
+        "stance": "Wary",
+        "when": {
+          "pride": "Low",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_rat_o_09",
+        "text": "I'm fine! Just don't like how quiet those rocks look...",
+        "stance": "Wary",
+        "when": {
+          "pride": "NotLow"
+        }
+      },
+      {
+        "id": "x9_wld_rat_o_10",
+        "text": "Did something just move behind that scrub...?",
+        "stance": "Wary",
+        "when": {
+          "cadence": "High"
+        }
+      },
+      {
+        "id": "x9_wld_rat_o_11",
+        "text": "Way too quiet out here...",
+        "stance": "Wary",
+        "when": {
+          "cadence": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_wld_rat_o_12",
+        "text": "Sticking right behind you. Rather get snapped at than eaten.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_wld_rat_o_13",
+        "text": "Watch your step! You trip out here and we're both dead!",
+        "stance": "Wary",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      },
+      {
+        "id": "x9_wld_rat_o_14",
+        "text": "Glad you handle ambushes well, {listener}... still makes me twitchy.",
+        "stance": "Wary",
+        "when": {
+          "trust": "Low",
+          "respect": "High"
+        }
+      }
+    ],
+    "wilds.rattled.reply": [
+      {
+        "id": "x9_wld_rat_r_01",
+        "text": "Don't wander out of earshot.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_rat_r_02",
+        "text": "Keep checking those rocks, please...",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_rat_r_03",
+        "text": "I'm moving, I'm moving!",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_rat_r_04",
+        "text": "Long as you don't see dust clouds...",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_rat_r_05",
+        "text": "Any sign of town walls yet?",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_rat_r_06",
+        "text": "Glad you're right here.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_wld_rat_r_07",
+        "text": "Good thing somebody knows where we're going.",
+        "stance": "Reassuring",
+        "when": {
+          "pride": "Low"
+        }
+      },
+      {
+        "id": "x9_wld_rat_r_08",
+        "text": "Who's panicking? I just asked a question!",
+        "stance": "Wary",
+        "when": {
+          "pride": "NotLow"
+        }
+      },
+      {
+        "id": "x9_wld_rat_r_09",
+        "text": "Keep talking... hate how dead quiet it is.",
+        "stance": "Neutral",
+        "when": {
+          "cadence": "High"
+        }
+      },
+      {
+        "id": "x9_wld_rat_r_10",
+        "text": "Sticking close, just in case...",
+        "stance": "Wary",
+        "when": {
+          "cadence": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_wld_rat_r_11",
+        "text": "Hate your attitude... trusting your eyes anyway.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_wld_rat_r_12",
+        "text": "My hands quit shaking long as you're up front.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "trust": "High",
+          "respect": "High",
+          "robot": false
+        }
+      }
+    ],
+    "wilds.blunt.open": [
+      {
+        "id": "x9_wld_blu_o_01",
+        "text": "Eyes on that hill ahead.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_blu_o_02",
+        "text": "Keep walking. Rest when we hit walls.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_blu_o_03",
+        "text": "Rough ground ahead. Stay closer.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_blu_o_04",
+        "text": "Eyes up. Keep moving.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_blu_o_05",
+        "text": "Dark underfoot. Mind the loose rocks.",
+        "stance": "Wary",
+        "when": {
+          "night": true
+        }
+      },
+      {
+        "id": "x9_wld_blu_o_06",
+        "text": "Flat dirt ahead. Pick up the pace.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_blu_o_07",
+        "text": "Sand's kicking up. Pull your wraps tight.",
+        "stance": "Wary",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_blu_o_08",
+        "text": "Fall behind out here, that's on you.",
+        "stance": "Neutral",
+        "when": {
+          "personalWarmth": "Low"
+        }
+      },
+      {
+        "id": "x9_wld_blu_o_09",
+        "text": "Keep pace so nobody drops behind.",
+        "stance": "Reassuring",
+        "when": {
+          "personalWarmth": "NotLow"
+        }
+      },
+      {
+        "id": "x9_wld_blu_o_10",
+        "text": "Anything blocks the road, we go through it.",
+        "stance": "Neutral",
+        "when": {
+          "boldness": "High"
+        }
+      },
+      {
+        "id": "x9_wld_blu_o_11",
+        "text": "Can't see behind those rocks. Go wide.",
+        "stance": "Wary",
+        "when": {
+          "boldness": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_wld_blu_o_12",
+        "text": "Save the chat and walk point.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_wld_blu_o_13",
+        "text": "Stick close. Easy dying out here.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      },
+      {
+        "id": "x9_wld_blu_o_14",
+        "text": "Sharp eyes, {listener}. Still want you in front of me.",
+        "stance": "Wary",
+        "when": {
+          "trust": "Low",
+          "respect": "High"
+        }
+      }
+    ],
+    "wilds.blunt.reply": [
+      {
+        "id": "x9_wld_blu_r_01",
+        "text": "Yeah. Keep walking.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_blu_r_02",
+        "text": "Nothing moving on my side.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_blu_r_03",
+        "text": "Don't lag.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_blu_r_04",
+        "text": "Fine back here.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_blu_r_05",
+        "text": "Eyes ahead.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_wld_blu_r_06",
+        "text": "Good pace.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "x9_wld_blu_r_07",
+        "text": "Save your breath for walking.",
+        "stance": "Neutral",
+        "when": {
+          "personalWarmth": "Low",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_blu_r_08",
+        "text": "Making decent time.",
+        "stance": "Neutral",
+        "when": {
+          "personalWarmth": "NotLow"
+        }
+      },
+      {
+        "id": "x9_wld_blu_r_09",
+        "text": "Let 'em come.",
+        "stance": "Neutral",
+        "when": {
+          "boldness": "High"
+        }
+      },
+      {
+        "id": "x9_wld_blu_r_10",
+        "text": "Mind the loose gravel.",
+        "stance": "Neutral",
+        "when": {
+          "boldness": "NotHigh",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_blu_r_11",
+        "text": "Sound call.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_wld_blu_r_12",
+        "text": "Glad you've got my back out here.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "trust": "High",
+          "respect": "High"
+        }
+      }
+    ],
+    "wilds.brash.open": [
+      {
+        "id": "x9_wld_bra_o_01",
+        "text": "Nothing out in this dirt scares us. Keep moving!",
+        "stance": "Bragging"
+      },
+      {
+        "id": "x9_wld_bra_o_02",
+        "text": "Hope some starving bandits try their luck today...",
+        "stance": "Bragging"
+      },
+      {
+        "id": "x9_wld_bra_o_03",
+        "text": "Move your legs, will you? We aren't sightseeing!",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_bra_o_04",
+        "text": "Beats sitting round a stuffy bar, eh?",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_wld_bra_o_05",
+        "text": "First ugly beast over that hill's mine!",
+        "stance": "Bragging"
+      },
+      {
+        "id": "x9_wld_bra_o_06",
+        "text": "Dark or not, nobody's pushing us off this road.",
+        "stance": "Bragging",
+        "when": {
+          "night": true
+        }
+      },
+      {
+        "id": "x9_wld_bra_o_07",
+        "text": "Joints are oiled and the road's empty. Try keeping up!",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_wld_bra_o_08",
+        "text": "Look at us eating up these miles!",
+        "stance": "Bragging",
+        "when": {
+          "personalWarmth": "High"
+        }
+      },
+      {
+        "id": "x9_wld_bra_o_09",
+        "text": "Keep up or eat my dust.",
+        "stance": "Bragging",
+        "when": {
+          "personalWarmth": "NotHigh",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_wld_bra_o_10",
+        "text": "Wide open dirt... let 'em try us!",
+        "stance": "Bragging",
+        "when": {
+          "cadence": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_wld_bra_o_11",
+        "text": "Bandits round here must've heard we were coming and hid.",
+        "stance": "Bragging",
+        "when": {
+          "cadence": "High"
+        }
+      },
+      {
+        "id": "x9_wld_bra_o_12",
+        "text": "Bet I beat you up that hill!",
+        "stance": "Bragging",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_wld_bra_o_13",
+        "text": "Walk behind me. I'll flatten whatever jumps out.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      },
+      {
+        "id": "x9_wld_bra_o_14",
+        "text": "Mean hands on you, {listener}... save 'em for the raiders.",
+        "stance": "Wary",
+        "when": {
+          "trust": "Low",
+          "respect": "High",
+          "robot": false
+        }
+      }
+    ],
+    "wilds.brash.reply": [
+      {
+        "id": "x9_wld_bra_r_01",
+        "text": "Right here and itching for a scrap!",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_wld_bra_r_02",
+        "text": "Leave one standing for me, yeah?",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_wld_bra_r_03",
+        "text": "Easy work out here today!",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_wld_bra_r_04",
+        "text": "Nothing out here's slowing us down.",
+        "stance": "Bragging"
+      },
+      {
+        "id": "x9_wld_bra_r_05",
+        "text": "Easy walk.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        }
+      },
+      {
+        "id": "x9_wld_bra_r_06",
+        "text": "Try keeping up!",
+        "stance": "Bragging",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "x9_wld_bra_r_07",
+        "text": "Hah, nothing out here stands a chance against us!",
+        "stance": "Bragging",
+        "when": {
+          "personalWarmth": "High"
+        }
+      },
+      {
+        "id": "x9_wld_bra_r_08",
+        "text": "Wait till something actually tries us.",
+        "stance": "Bragging",
+        "when": {
+          "personalWarmth": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_wld_bra_r_09",
+        "text": "Just warming our legs up!",
+        "stance": "Bragging",
+        "when": {
+          "cadence": "NotHigh",
+          "prevStance": "Neutral,Reassuring,Bragging"
+        }
+      },
+      {
+        "id": "x9_wld_bra_r_10",
+        "text": "Takes a lot worse than dust to slow me down.",
+        "stance": "Bragging",
+        "when": {
+          "cadence": "High"
+        }
+      },
+      {
+        "id": "x9_wld_bra_r_11",
+        "text": "... Hate to say it, good call.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_wld_bra_r_12",
+        "text": "Wouldn't run these roads with anybody else!",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "trust": "High",
+          "respect": "High",
+          "robot": false
+        }
+      }
+    ],
+    "road.stoic.open": [
+      {
+        "id": "x9_rd_sto_o_01",
+        "text": "{town} ahead... check the gate guards before we walk in.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_rd_sto_o_02",
+        "text": "Drop the heavy scrap first, then count our med kits.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_rd_sto_o_03",
+        "text": "Stay together till we see who's around.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_rd_sto_o_04",
+        "text": "Made it. Supplies first, rest second.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_rd_sto_o_05",
+        "text": "See if {town} has a robotics shop while we're here.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_rd_sto_o_06",
+        "text": "Made the march without losing anyone.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "High"
+        }
+      },
+      {
+        "id": "x9_rd_sto_o_07",
+        "text": "We're here. Set the bags down.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_rd_sto_o_08",
+        "text": "Ready to keep going whenever you are.",
+        "stance": "Neutral",
+        "when": {
+          "boldness": "High"
+        }
+      },
+      {
+        "id": "x9_rd_sto_o_09",
+        "text": "How much have we got left in the bags?",
+        "stance": "Neutral",
+        "when": {
+          "boldness": "Neutral"
+        }
+      },
+      {
+        "id": "x9_rd_sto_o_10",
+        "text": "Solid pace back there, {listener}.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_rd_sto_o_11",
+        "text": "Made {town} with all your limbs attached. Good.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      }
+    ],
+    "road.drywit.open": [
+      {
+        "id": "x9_rd_dry_o_01",
+        "text": "{town}... walls, grumpy guards, and stale chewsticks.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_rd_dry_o_02",
+        "text": "Try getting past {town}'s gate without starting a fight this time.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_rd_dry_o_03",
+        "text": "We stopped? Must be dreaming...",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_rd_dry_o_04",
+        "text": "Still alive at the end of the road... doesn't somebody owe me five cats?",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_rd_dry_o_05",
+        "text": "Ah, {town}. Exact same dust, plus taxes.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_rd_dry_o_06",
+        "text": "Walked in looking sharper than half the locals.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "High"
+        }
+      },
+      {
+        "id": "x9_rd_dry_o_07",
+        "text": "Look like hell, all of us... still standing, though.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "NotHigh",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_rd_dry_o_08",
+        "text": "Nobody lost an arm on the way here. Progress.",
+        "stance": "Neutral",
+        "when": {
+          "cadence": "High",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_rd_dry_o_09",
+        "text": "Finally stopped walking. Joy.",
+        "stance": "Neutral",
+        "when": {
+          "cadence": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_rd_dry_o_10",
+        "text": "Hard to like you... harder to fault your pace.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_rd_dry_o_11",
+        "text": "Look at that, {listener}, you made {town} without falling in a hole.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      }
+    ],
+    "road.prickly.open": [
+      {
+        "id": "x9_rd_pri_o_01",
+        "text": "{town}'s gate guards already look pissy. Buy quick and leave.",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "x9_rd_pri_o_02",
+        "text": "Keep an eye on our bags before something grows legs.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_rd_pri_o_03",
+        "text": "If {town}'s guards ask to search my bag, don't let me swing.",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "x9_rd_pri_o_04",
+        "text": "'Bout bloody time.",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "x9_rd_pri_o_05",
+        "text": "We're here. Anyone lurking round can clear off.",
+        "stance": "Wary",
+        "when": {
+          "boldness": "High"
+        }
+      },
+      {
+        "id": "x9_rd_pri_o_06",
+        "text": "Glad that miserable walk's over...",
+        "stance": "Grumbling",
+        "when": {
+          "boldness": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_rd_pri_o_07",
+        "text": "Unload your own pack and leave me alone.",
+        "stance": "Grumbling",
+        "when": {
+          "personalWarmth": "Low"
+        }
+      },
+      {
+        "id": "x9_rd_pri_o_08",
+        "text": "Take a minute off the road. I'll check the bags.",
+        "stance": "Neutral",
+        "when": {
+          "personalWarmth": "NotLow"
+        }
+      },
+      {
+        "id": "x9_rd_pri_o_09",
+        "text": "Kept up fine, {listener}. Still don't crowd me.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_rd_pri_o_10",
+        "text": "Stay by me in {town}, or the traders'll rob you blind.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      }
+    ],
+    "road.warmhearted.open": [
+      {
+        "id": "x9_rd_war_o_01",
+        "text": "There's {town}... good seeing real walls.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_rd_war_o_02",
+        "text": "Everyone okay after that walk?",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_rd_war_o_03",
+        "text": "Made it. Let's get something to eat.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_rd_war_o_04",
+        "text": "Inside {town}'s walls at last... let's patch up.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_rd_war_o_05",
+        "text": "Take a breather, everyone. I'll check the packs.",
+        "stance": "Reassuring",
+        "when": {
+          "cadence": "High",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_rd_war_o_06",
+        "text": "We're here. Sit down a minute.",
+        "stance": "Reassuring",
+        "when": {
+          "cadence": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_rd_war_o_07",
+        "text": "Wouldn't have made that road without you lot...",
+        "stance": "Reassuring",
+        "when": {
+          "pride": "Low"
+        }
+      },
+      {
+        "id": "x9_rd_war_o_08",
+        "text": "Made good time getting here.",
+        "stance": "Reassuring",
+        "when": {
+          "pride": "NotLow"
+        }
+      },
+      {
+        "id": "x9_rd_war_o_09",
+        "text": "We don't talk much, still glad you were here for that walk.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_rd_war_o_10",
+        "text": "Stick close in {town}, {listener}. Easy getting turned around.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      }
+    ],
+    "road.guarded.open": [
+      {
+        "id": "x9_rd_gua_o_01",
+        "text": "Check the colors on {town}'s gate guards before we get close.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_rd_gua_o_02",
+        "text": "Don't drop your bags till we check around.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_rd_gua_o_03",
+        "text": "Got anything illegal? Hide it before {town}'s gate.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_rd_gua_o_04",
+        "text": "Bounty hunters hang around {town}'s gates... keep your head down.",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_rd_gua_o_05",
+        "text": "Hands off my pack.",
+        "stance": "Wary",
+        "when": {
+          "personalWarmth": "Low"
+        }
+      },
+      {
+        "id": "x9_rd_gua_o_06",
+        "text": "Wait here a second while I check the corners.",
+        "stance": "Wary",
+        "when": {
+          "personalWarmth": "NotLow"
+        }
+      },
+      {
+        "id": "x9_rd_gua_o_07",
+        "text": "Look around before unpacking.",
+        "stance": "Wary",
+        "when": {
+          "cadence": "Low"
+        }
+      },
+      {
+        "id": "x9_rd_gua_o_08",
+        "text": "Anybody follow us in...?",
+        "stance": "Wary",
+        "when": {
+          "cadence": "NotLow"
+        }
+      },
+      {
+        "id": "x9_rd_gua_o_09",
+        "text": "Clean work on the road.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_rd_gua_o_10",
+        "text": "Tuck your coin pouch away in {town}, {listener}.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      }
+    ],
+    "road.rattled.open": [
+      {
+        "id": "x9_rd_rat_o_01",
+        "text": "Walls! Hurry up and get inside {town}'s gate!",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_rd_rat_o_02",
+        "text": "Are {town}'s guards doing bag checks today...?",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_rd_rat_o_03",
+        "text": "Thank god... thought that road would never end.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_rd_rat_o_04",
+        "text": "Don't wander off yet, open ground makes me nervous...",
+        "stance": "Wary"
+      },
+      {
+        "id": "x9_rd_rat_o_05",
+        "text": "Thought my legs were gonna give out back there...",
+        "stance": "Reassuring",
+        "when": {
+          "pride": "Low",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_rd_rat_o_06",
+        "text": "I kept up fine! Still glad we stopped, though.",
+        "stance": "Neutral",
+        "when": {
+          "pride": "NotLow"
+        }
+      },
+      {
+        "id": "x9_rd_rat_o_07",
+        "text": "Check behind us once more before we drop our bags?",
+        "stance": "Wary",
+        "when": {
+          "cadence": "High"
+        }
+      },
+      {
+        "id": "x9_rd_rat_o_08",
+        "text": "Think we're actually safe here?",
+        "stance": "Wary",
+        "when": {
+          "cadence": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_rd_rat_o_09",
+        "text": "Only made it here alive 'cause of you, mean as you are.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_rd_rat_o_10",
+        "text": "Don't lose sight of me in {town}, {listener}!",
+        "stance": "Wary",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      }
+    ],
+    "road.blunt.open": [
+      {
+        "id": "x9_rd_blu_o_01",
+        "text": "{town}'s gate is right there.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_rd_blu_o_02",
+        "text": "Sell scrap, buy food, move on.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_rd_blu_o_03",
+        "text": "Made {town}. Trade quick.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_rd_blu_o_04",
+        "text": "How many repair kits have we got left?",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "x9_rd_blu_o_05",
+        "text": "We stopped. Carry your own bag.",
+        "stance": "Neutral",
+        "when": {
+          "personalWarmth": "Low"
+        }
+      },
+      {
+        "id": "x9_rd_blu_o_06",
+        "text": "Made it in one piece. Good.",
+        "stance": "Reassuring",
+        "when": {
+          "personalWarmth": "NotLow"
+        }
+      },
+      {
+        "id": "x9_rd_blu_o_07",
+        "text": "Can keep walking if you want.",
+        "stance": "Neutral",
+        "when": {
+          "boldness": "High"
+        }
+      },
+      {
+        "id": "x9_rd_blu_o_08",
+        "text": "Check our food and med kits.",
+        "stance": "Neutral",
+        "when": {
+          "boldness": "NotHigh",
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_rd_blu_o_09",
+        "text": "Hard walk. You held up.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_rd_blu_o_10",
+        "text": "Stay beside me in {town}, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      }
+    ],
+    "road.brash.open": [
+      {
+        "id": "x9_rd_bra_o_01",
+        "text": "Here at last! Let's go sell this loot!",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "x9_rd_bra_o_02",
+        "text": "Walk tall through {town}'s gate!",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "x9_rd_bra_o_03",
+        "text": "Hope {town}'s shopkeepers brought enough cats for our haul.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_rd_bra_o_04",
+        "text": "Barely broke a stride. Everybody keeping up?",
+        "stance": "Bragging"
+      },
+      {
+        "id": "x9_rd_bra_o_05",
+        "text": "Hell of a crew we've got.",
+        "stance": "Reassuring",
+        "when": {
+          "personalWarmth": "High"
+        }
+      },
+      {
+        "id": "x9_rd_bra_o_06",
+        "text": "Beat you all here. Try keeping up next time!",
+        "stance": "Bragging",
+        "when": {
+          "personalWarmth": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_rd_bra_o_07",
+        "text": "Made it easy.",
+        "stance": "Reassuring",
+        "when": {
+          "cadence": "NotHigh"
+        }
+      },
+      {
+        "id": "x9_rd_bra_o_08",
+        "text": "Call that a hard road? Barely felt it!",
+        "stance": "Bragging",
+        "when": {
+          "cadence": "High"
+        }
+      },
+      {
+        "id": "x9_rd_bra_o_09",
+        "text": "Kept right up with me... not bad.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "Low",
+          "respect": "High"
+        }
+      },
+      {
+        "id": "x9_rd_bra_o_10",
+        "text": "Got you into {town} in one piece, {listener}! Stick by me at the bar.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "respect": "Low"
+        }
+      }
+    ],
+    "road.stoic.reply": [
+      {
+        "id": "x9_rd_sto_r_01",
+        "text": "Watch the gate guards till we're past.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        }
+      },
+      {
+        "id": "x9_rd_sto_r_02",
+        "text": "Grab supplies, then rest.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Reassuring,Neutral"
+        }
+      },
+      {
+        "id": "x9_rd_sto_r_03",
+        "text": "In quiet, out quiet.",
+        "stance": "Neutral"
+      }
+    ],
+    "road.drywit.reply": [
+      {
+        "id": "x9_rd_dry_r_01",
+        "text": "Smile nicely at the turret gunners...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        }
+      },
+      {
+        "id": "x9_rd_dry_r_02",
+        "text": "Try not blowing every cat at the first shop in {town}.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_rd_dry_r_03",
+        "text": "Miraculously intact, despite our best efforts.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Reassuring"
+        }
+      }
+    ],
+    "road.prickly.reply": [
+      {
+        "id": "x9_rd_pri_r_01",
+        "text": "Let a guard touch my bag and see what happens.",
+        "stance": "Grumbling",
+        "when": {
+          "prevStance": "Wary"
+        }
+      },
+      {
+        "id": "x9_rd_pri_r_02",
+        "text": "Quit gawking at {town} and find a trader.",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "x9_rd_pri_r_03",
+        "text": "Yeah, walls are great... still smells like {town}.",
+        "stance": "Grumbling",
+        "when": {
+          "prevStance": "Reassuring"
+        }
+      }
+    ],
+    "road.warmhearted.reply": [
+      {
+        "id": "x9_rd_war_r_01",
+        "text": "Just walk together past the gate, we'll be fine.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Wary"
+        }
+      },
+      {
+        "id": "x9_rd_war_r_02",
+        "text": "Let's find somewhere quiet in {town} to sit down.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Reassuring,Neutral"
+        }
+      },
+      {
+        "id": "x9_rd_war_r_03",
+        "text": "Med kits first, then rest.",
+        "stance": "Reassuring"
+      }
+    ],
+    "road.guarded.reply": [
+      {
+        "id": "x9_rd_gua_r_01",
+        "text": "Keep your hands off your weapons past the gate.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        }
+      },
+      {
+        "id": "x9_rd_gua_r_02",
+        "text": "Relax after {town}'s guards wave us through...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Reassuring"
+        }
+      },
+      {
+        "id": "x9_rd_gua_r_03",
+        "text": "Mind the side alleys.",
+        "stance": "Wary"
+      }
+    ],
+    "road.rattled.reply": [
+      {
+        "id": "x9_rd_rat_r_01",
+        "text": "Don't even joke about bag checks... just act normal!",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        }
+      },
+      {
+        "id": "x9_rd_rat_r_02",
+        "text": "Real walls between us and the desert. Phew...",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Reassuring,Neutral"
+        }
+      },
+      {
+        "id": "x9_rd_rat_r_03",
+        "text": "Right behind you through {town}'s gate...",
+        "stance": "Wary"
+      }
+    ],
+    "road.blunt.reply": [
+      {
+        "id": "x9_rd_blu_r_01",
+        "text": "Hands off weapons. Walk straight.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        }
+      },
+      {
+        "id": "x9_rd_blu_r_02",
+        "text": "Let's hit {town}'s shops.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_rd_blu_r_03",
+        "text": "Sit down a minute.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Reassuring"
+        }
+      }
+    ],
+    "road.brash.reply": [
+      {
+        "id": "x9_rd_bra_r_01",
+        "text": "Relax, {town}'s guards won't mess with us.",
+        "stance": "Bragging",
+        "when": {
+          "prevStance": "Wary"
+        }
+      },
+      {
+        "id": "x9_rd_bra_r_02",
+        "text": "Weapon shop first! Let's spend some cats!",
+        "stance": "Neutral"
+      },
+      {
+        "id": "x9_rd_bra_r_03",
+        "text": "Told you we'd stroll into {town} easy!",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Reassuring"
+        }
+      }
+    ]
+  }
+}

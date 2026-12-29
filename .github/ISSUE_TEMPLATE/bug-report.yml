@@ -1,0 +1,39 @@
+name: Bug report
+description: Report a problem in one of Jame's Kenshi mods.
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Mod
+      description: Which mod is this about?
+      options:
+        - Fiefdom
+        - Living Voices
+        - Body Sliders
+        - Unintrusive Character Titles
+        - Dynamic Names
+        - Age of Industry
+        - Building Variety
+        - Amputations
+        - Execution
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Game and mod version
+      placeholder: "For example: MeitouClient 0.57.0, Fiefdom 1.0.9, single-player or multiplayer"
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Describe what went wrong and how to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots (optional)
+      description: Attach your log file or screenshots if relevant.

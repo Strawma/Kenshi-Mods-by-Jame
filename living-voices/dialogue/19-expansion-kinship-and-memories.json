@@ -1,0 +1,2803 @@
+{
+  "packId": "lv_expansion_kinship_memories",
+  "version": "0.10.0",
+  "properStarts": [],
+  "pools": {
+    "kin.parent": [
+      {
+        "id": "x19_kpar_01",
+        "text": "Checked the rocks first. Good.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x19_kpar_02",
+        "text": "Making traders cry... almost proud.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "x19_kpar_03",
+        "text": "Quit hovering, you fought fine.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x19_kpar_04",
+        "text": "Put a clean cloth in your pack.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false,
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "x19_kpar_05",
+        "text": "Stay off that loose slope.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x19_kpar_06",
+        "text": "Stop diving into fights first!",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x19_kpar_07",
+        "text": "Raised you right.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x19_kpar_08",
+        "text": "Look at raiders bounce off my kid!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x19_kpar_09",
+        "text": "Looking out for tired crew? Good kid.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x19_kpar_10",
+        "text": "Awful country, yet you turned out tough...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "x19_kpar_11",
+        "text": "Hardly even need me watching your back now.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x19_kpar_12",
+        "text": "Still tilt your head just like I do...",
+        "stance": "Neutral",
+        "when": {
+          "adoptive": false,
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "x19_kpar_13",
+        "text": "Listen once, {listener}: proud of you.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "x19_kpar_14",
+        "text": "Did you actually drink any water?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Warmhearted,Smooth",
+          "indoors": false,
+          "night": false
+        }
+      },
+      {
+        "id": "x19_kpar_15",
+        "text": "Got my bad luck and my swing, huh?",
+        "stance": "Neutral",
+        "when": {
+          "adoptive": false,
+          "voice": "DryWit,Fatalist"
+        }
+      },
+      {
+        "id": "x19_kpar_16",
+        "text": "Nobody raised sharper company than mine!",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Brash,Earnest"
+        }
+      },
+      {
+        "id": "x19_kpar_17",
+        "text": "Eat yours or eyeing mine?",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Blunt,Prickly"
+        }
+      },
+      {
+        "id": "x19_kpar_18",
+        "text": "Still count your shadow first...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "x19_kpar_19",
+        "text": "Taking you in was my best call.",
+        "stance": "Reassuring",
+        "when": {
+          "adoptive": true,
+          "voice": "Stoic,Blunt,Warmhearted"
+        }
+      },
+      {
+        "id": "x19_kpar_20",
+        "text": "Zero shared blood, all my bad habits...",
+        "stance": "Reassuring",
+        "when": {
+          "adoptive": true,
+          "robot": false,
+          "voice": "DryWit,Smooth,Prickly"
+        }
+      },
+      {
+        "id": "x19_kpar_21",
+        "text": "Empires rusted, raising you mattered more.",
+        "stance": "Reassuring",
+        "when": {
+          "adoptive": true,
+          "robot": true,
+          "voice": "Stoic,Guarded,Fatalist"
+        }
+      },
+      {
+        "id": "x19_kpar_22",
+        "text": "Sand off your plate. Still my kid.",
+        "stance": "Reassuring",
+        "when": {
+          "adoptive": true,
+          "listenerRobot": true,
+          "voice": "Warmhearted,Earnest,Eccentric"
+        }
+      },
+      {
+        "id": "x19_kpar_23",
+        "text": "Argue later, follow my mark now.",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "x19_kpar_24",
+        "text": "Don't snap at me, I raised you!",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Prickly,Brash"
+        }
+      },
+      {
+        "id": "x19_kpar_25",
+        "text": "That glare again... parenting's fun.",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x19_kpar_26",
+        "text": "Stay mad, {listener}, just watch ahead.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Guarded,Fatalist"
+        }
+      },
+      {
+        "id": "x19_kpar_27",
+        "text": "Still got your back, even shut out...",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x19_kpar_28",
+        "text": "Still checking you made it out...",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Rattled,Eccentric"
+        }
+      }
+    ],
+    "kin.child": [
+      {
+        "id": "x19_kchd_01",
+        "text": "Patched that torn strap on your backpack.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false,
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x19_kchd_02",
+        "text": "Just sounded exactly like you... awful.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "x19_kchd_03",
+        "text": "Quit hovering, I'm not five anymore...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x19_kchd_04",
+        "text": "Sit down awhile, I'll sort gear.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "x19_kchd_05",
+        "text": "Save your legs, {listener}, I'll check.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Guarded",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x19_kchd_06",
+        "text": "Don't charge in solo, please...?",
+        "stance": "Wary",
+        "when": {
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x19_kchd_07",
+        "text": "My turn hauling the heavy crate.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x19_kchd_08",
+        "text": "Your kid doesn't back down!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x19_kchd_09",
+        "text": "Learned my good habits watching you.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x19_kchd_10",
+        "text": "Got lucky having a steady parent.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "x19_kchd_11",
+        "text": "Quick eyes run in the family, huh?",
+        "stance": "Reassuring",
+        "when": {
+          "adoptive": false,
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x19_kchd_12",
+        "text": "Notice you always took the windy side?",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "x19_kchd_13",
+        "text": "Hip stiff again? Slow down.",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false,
+          "voice": "Stoic,Blunt",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x19_kchd_14",
+        "text": "Free backup for all the food I ate.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "warmth": "High",
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x19_kchd_15",
+        "text": "Quit bragging about me, it's embarrassing!",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "NotLow",
+          "voice": "Prickly,Brash"
+        }
+      },
+      {
+        "id": "x19_kchd_16",
+        "text": "Take the thick meat strip.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "voice": "Warmhearted,Earnest",
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "x19_kchd_17",
+        "text": "Caution beats bragging, like you taught.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Guarded,Fatalist"
+        }
+      },
+      {
+        "id": "x19_kchd_18",
+        "text": "Ugly sky... walking near you helps.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled,Eccentric"
+        }
+      },
+      {
+        "id": "x19_kchd_19",
+        "text": "Took in a stray kid anyway.",
+        "stance": "Reassuring",
+        "when": {
+          "adoptive": true,
+          "robot": false,
+          "voice": "Stoic,Guarded,Blunt"
+        }
+      },
+      {
+        "id": "x19_kchd_20",
+        "text": "Got lucky when you took me in.",
+        "stance": "Reassuring",
+        "when": {
+          "adoptive": true,
+          "robot": false,
+          "voice": "DryWit,Warmhearted,Smooth"
+        }
+      },
+      {
+        "id": "x19_kchd_21",
+        "text": "Patched me when others saw scrap...",
+        "stance": "Reassuring",
+        "when": {
+          "adoptive": true,
+          "robot": true,
+          "voice": "Stoic,Earnest,Eccentric"
+        }
+      },
+      {
+        "id": "x19_kchd_22",
+        "text": "Hard keeping up with you, {listener}...",
+        "stance": "Reassuring",
+        "when": {
+          "adoptive": true,
+          "listenerRobot": true,
+          "voice": "Warmhearted,DryWit,Fatalist"
+        }
+      },
+      {
+        "id": "x19_kchd_23",
+        "text": "Stop hovering over me.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "x19_kchd_24",
+        "text": "Quit judging every step I take.",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Prickly,Blunt"
+        }
+      },
+      {
+        "id": "x19_kchd_25",
+        "text": "Guess where my stubborn streak came from?",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x19_kchd_26",
+        "text": "We argue, sure, nobody touches my parent.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Brash,Fatalist"
+        }
+      },
+      {
+        "id": "x19_kchd_27",
+        "text": "Be careful up ahead, alright?",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x19_kchd_28",
+        "text": "Still watching your blind spot...",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Rattled,Eccentric"
+        }
+      }
+    ],
+    "kin.sibling": [
+      {
+        "id": "x19_ksib_01",
+        "text": "Stole my whetstone again, didn't you?",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x19_ksib_02",
+        "text": "Pulling that innocent face when rations go missing... classic.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "DryWit",
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "x19_ksib_03",
+        "text": "Quit copying my footing.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x19_ksib_04",
+        "text": "Tossed my tarp over your bag.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "x19_ksib_05",
+        "text": "Whistle twice if it looks wrong.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Guarded",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x19_ksib_06",
+        "text": "Don't vanish behind rocks mid-fight!",
+        "stance": "Wary",
+        "when": {
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x19_ksib_07",
+        "text": "You draw 'em in, I sweep.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x19_ksib_08",
+        "text": "Bet five cats I drop two first!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x19_ksib_09",
+        "text": "Easier out here with my sibling.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x19_ksib_10",
+        "text": "Somehow we're both still kicking...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "x19_ksib_11",
+        "text": "Can't bluff my own sibling, huh?",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x19_ksib_12",
+        "text": "Still step over rocks on the same beat?",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "x19_ksib_13",
+        "text": "Nod once and we move.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "x19_ksib_14",
+        "text": "Trip and I'll mock you forever.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit,Prickly"
+        }
+      },
+      {
+        "id": "x19_ksib_15",
+        "text": "Split this chewstick quick?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "voice": "Warmhearted,Smooth",
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "x19_ksib_16",
+        "text": "Always check for your head first.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Guarded,Rattled"
+        }
+      },
+      {
+        "id": "x19_ksib_17",
+        "text": "Just like old times, {listener}!",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Brash,Earnest"
+        }
+      },
+      {
+        "id": "x19_ksib_18",
+        "text": "Both too restless to stay home, huh?",
+        "stance": "Neutral",
+        "when": {
+          "adoptive": false,
+          "robot": false,
+          "voice": "Fatalist,Eccentric"
+        }
+      },
+      {
+        "id": "x19_ksib_19",
+        "text": "Blood couldn't make us closer.",
+        "stance": "Reassuring",
+        "when": {
+          "adoptive": true,
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Warmhearted,Earnest,Stoic"
+        }
+      },
+      {
+        "id": "x19_ksib_20",
+        "text": "You still owe me five cats.",
+        "stance": "Neutral",
+        "when": {
+          "adoptive": true,
+          "voice": "DryWit,Brash,Blunt"
+        }
+      },
+      {
+        "id": "x19_ksib_21",
+        "text": "Same house raised us.",
+        "stance": "Reassuring",
+        "when": {
+          "adoptive": true,
+          "robot": true,
+          "voice": "Stoic,Guarded,Eccentric"
+        }
+      },
+      {
+        "id": "x19_ksib_22",
+        "text": "Never beating a Skeleton arm-wrestling...",
+        "stance": "Reassuring",
+        "when": {
+          "adoptive": true,
+          "listenerRobot": true,
+          "voice": "DryWit,Smooth,Warmhearted"
+        }
+      },
+      {
+        "id": "x19_ksib_23",
+        "text": "Save house fights for later.",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "x19_ksib_24",
+        "text": "Don't die owing me five cats!",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Prickly,Brash"
+        }
+      },
+      {
+        "id": "x19_ksib_25",
+        "text": "Six paces apart works fine...",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x19_ksib_26",
+        "text": "Still got your back, {listener}.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Guarded,Fatalist"
+        }
+      },
+      {
+        "id": "x19_ksib_27",
+        "text": "Don't let raiders corner you, alright?",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x19_ksib_28",
+        "text": "Stay on your side awhile.",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Rattled,Eccentric"
+        }
+      }
+    ],
+    "kin.clutchmate": [
+      {
+        "id": "x19_kclt_01",
+        "text": "Big quiet sky feels less weird with a clutchmate nearby.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x19_kclt_02",
+        "text": "Why do no-hives wear so many sweaty rags?",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "x19_kclt_03",
+        "text": "Don't let no-hive traders shortchange us. Count twice.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x19_kclt_04",
+        "text": "Brought extra salve for your shell seams. Sand chews 'em up.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "x19_kclt_05",
+        "text": "Wind smells wrong... keep low.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded"
+        }
+      },
+      {
+        "id": "x19_kclt_06",
+        "text": "Too much open sky out here... stay where I hear your steps!",
+        "stance": "Wary",
+        "when": {
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x19_kclt_07",
+        "text": "Our clutch hauls together.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x19_kclt_08",
+        "text": "Look at these slow soft-skins!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x19_kclt_09",
+        "text": "Same hatch-batch, still standing!",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x19_kclt_10",
+        "text": "Our batch came out stubborn...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "x19_kclt_11",
+        "text": "Know your stall price by one twitch.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x19_kclt_12",
+        "text": "Foul rain smells like hive mud, huh?",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "x19_kclt_13",
+        "text": "No-hives miss tremors in the dirt.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "x19_kclt_14",
+        "text": "Two free hivers, not broke yet.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x19_kclt_15",
+        "text": "Eat the dried meat anyway.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "Prickly,Blunt"
+        }
+      },
+      {
+        "id": "x19_kclt_16",
+        "text": "Doesn't feel hiveless beside you.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x19_kclt_17",
+        "text": "Soft-skins puffing while we trot past!",
+        "stance": "Bragging",
+        "when": {
+          "robot": false,
+          "voice": "Brash,DryWit",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x19_kclt_18",
+        "text": "Matching steps makes miles quiet...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled,Eccentric"
+        }
+      },
+      {
+        "id": "x19_kclt_19",
+        "text": "Same stubborn clutch.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Fatalist,Stoic"
+        }
+      },
+      {
+        "id": "x19_kclt_20",
+        "text": "Hide the copper wire deep, alright?",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded,Prickly"
+        }
+      },
+      {
+        "id": "x19_kclt_21",
+        "text": "Too noisy in town... stay right beside me, {listener}.",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "voice": "Warmhearted,Rattled"
+        }
+      },
+      {
+        "id": "x19_kclt_22",
+        "text": "You check the rocks, I'll check the brush.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt,Earnest"
+        }
+      },
+      {
+        "id": "x19_kclt_23",
+        "text": "Same hatch-batch doesn't excuse crowding my heels.",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "x19_kclt_24",
+        "text": "Stop clicking in my ear! Walking together's loud enough!",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Prickly,Brash"
+        }
+      },
+      {
+        "id": "x19_kclt_25",
+        "text": "Out of the whole clutch, I got stuck with the noisy one...",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x19_kclt_26",
+        "text": "Getting on my nerves bad, still won't leave a clutchmate.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Guarded,Fatalist"
+        }
+      },
+      {
+        "id": "x19_kclt_27",
+        "text": "Snap all you want, {listener}, clutchmates don't ditch each other.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x19_kclt_28",
+        "text": "Just walk quiet awhile, my head's buzzing...",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Rattled,Eccentric"
+        }
+      }
+    ],
+    "kin.extended": [
+      {
+        "id": "x19_kext_01",
+        "text": "Know that grip on a tool anywhere. Family habit.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x19_kext_02",
+        "text": "Our aunts would faint seeing how we make a living out here...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit",
+          "robot": false
+        }
+      },
+      {
+        "id": "x19_kext_03",
+        "text": "Cousin or in-law, you still carry your own pack.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x19_kext_04",
+        "text": "Nice having somebody around who remembers the old house.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted",
+          "robot": false
+        }
+      },
+      {
+        "id": "x19_kext_05",
+        "text": "Too few relatives left to lose another one out here.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded"
+        }
+      },
+      {
+        "id": "x19_kext_06",
+        "text": "Glad real kin's here... strangers don't look for you in a storm.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x19_kext_07",
+        "text": "Mess with my kin, deal with me too. Simple.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x19_kext_08",
+        "text": "Wait till the cousins hear what we walked out of!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x19_kext_09",
+        "text": "Just trying not to embarrass the family name out here.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x19_kext_10",
+        "text": "Most families out here are dead. Two of us standing isn't bad.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "x19_kext_11",
+        "text": "Marriage brought some decent help into the family, at least.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x19_kext_12",
+        "text": "Funny seeing the family squint twenty miles out in the dirt...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Eccentric",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x19_kext_13",
+        "text": "Don't trust strangers fast. With kin like you, {listener}, easy.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "x19_kext_14",
+        "text": "You haggle as mean as our elders did. Poor shopkeeps.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Prickly"
+        }
+      },
+      {
+        "id": "x19_kext_15",
+        "text": "Tucked extra bandages aside for family, just in case.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x19_kext_16",
+        "text": "Blood kin or married in, nobody pushes our family around!",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Blunt,Brash"
+        }
+      },
+      {
+        "id": "x19_kext_17",
+        "text": "Saves time not having to explain old family history.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Smooth,Fatalist"
+        }
+      },
+      {
+        "id": "x19_kext_18",
+        "text": "Old house songs travel easier when two people remember 'em.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Eccentric",
+          "robot": false
+        }
+      },
+      {
+        "id": "x19_kext_19",
+        "text": "Short on food? Family splits rations, no asking.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "warmth": "High",
+          "voice": "Stoic,Warmhearted",
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "x19_kext_20",
+        "text": "If another cousin turns up, hope they fight half as good as you.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Guarded,DryWit"
+        }
+      },
+      {
+        "id": "x19_kext_21",
+        "text": "Not letting our branch of the family look soft!",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Earnest,Brash"
+        }
+      },
+      {
+        "id": "x19_kext_22",
+        "text": "At least with relatives you already know the annoying habits...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly,Fatalist"
+        }
+      },
+      {
+        "id": "x19_kext_23",
+        "text": "Family means I watch your back, not chat all afternoon.",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "x19_kext_24",
+        "text": "Keep your unwanted advice on your side of the family!",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Prickly,Brash"
+        }
+      },
+      {
+        "id": "x19_kext_25",
+        "text": "Thirty miles together explains why relatives kept separate houses...",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x19_kext_26",
+        "text": "Don't have to like cousins to cover them, {listener}.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Guarded,Fatalist"
+        }
+      },
+      {
+        "id": "x19_kext_27",
+        "text": "Sick of old family grudges... just stay safe out here.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x19_kext_28",
+        "text": "Give me some breathing room when we camp, alright?",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false,
+          "warmth": "Low",
+          "voice": "Rattled,Eccentric"
+        }
+      }
+    ],
+    "kin.spouse": [
+      {
+        "id": "x19_ksps_01",
+        "text": "Stitched your torn sleeve earlier.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x19_ksps_02",
+        "text": "Gravel bed and wind... romantic, huh?",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit",
+          "indoors": false,
+          "night": true
+        }
+      },
+      {
+        "id": "x19_ksps_03",
+        "text": "Hand half that heavy pack over.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x19_ksps_04",
+        "text": "Sit down, bags are sorted.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "voice": "Warmhearted",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x19_ksps_05",
+        "text": "Things go bad, fall back to me?",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded"
+        }
+      },
+      {
+        "id": "x19_ksps_06",
+        "text": "Sleep easier hearing you breathe nearby...",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x19_ksps_07",
+        "text": "Half my cats, half my food.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x19_ksps_08",
+        "text": "Toughest married pair out here!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x19_ksps_09",
+        "text": "Still glad I married you.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x19_ksps_10",
+        "text": "Hasn't broken the two of us yet...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "x19_ksps_11",
+        "text": "Like how calm you stay under fire.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x19_ksps_12",
+        "text": "Prop your pack next to mine?",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "x19_ksps_13",
+        "text": "Just walk back to me in one piece, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "x19_ksps_14",
+        "text": "Ever get a real house, I'm still stealing half the blanket.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x19_ksps_15",
+        "text": "Anyone else nagged me like that, I'd bite. Lucky I like you.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Prickly,Blunt"
+        }
+      },
+      {
+        "id": "x19_ksps_16",
+        "text": "Still good seeing your face through all this dust.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x19_ksps_17",
+        "text": "Bandits never expect a married pair keeping score!",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Brash,DryWit"
+        }
+      },
+      {
+        "id": "x19_ksps_18",
+        "text": "Long as we're both standing after, I'll manage...",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "voice": "Rattled,Fatalist"
+        }
+      },
+      {
+        "id": "x19_ksps_19",
+        "text": "Two battered packs and one stubborn marriage. Works fine.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Eccentric,Warmhearted"
+        }
+      },
+      {
+        "id": "x19_ksps_20",
+        "text": "Sharpened your weapon after mine. Ready?",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "x19_ksps_21",
+        "text": "Check the market stalls with me once we drop the bags?",
+        "stance": "Reassuring",
+        "when": {
+          "inTown": true,
+          "voice": "Guarded,Smooth"
+        }
+      },
+      {
+        "id": "x19_ksps_22",
+        "text": "Eat something before you get cranky on the climb.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "voice": "Earnest,Prickly",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x19_ksps_23",
+        "text": "Save the argument till we're out of bandit country.",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Stoic,Blunt",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x19_ksps_24",
+        "text": "Being married to me doesn't make stupid stunts alright!",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Prickly,Brash"
+        }
+      },
+      {
+        "id": "x19_ksps_25",
+        "text": "Stick to trail calls till we stop snapping at each other...",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x19_ksps_26",
+        "text": "Mad at you or not, {listener}, still right beside you.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Guarded,Fatalist"
+        }
+      },
+      {
+        "id": "x19_ksps_27",
+        "text": "Hate walking silent like this... stay close in the brush.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x19_ksps_28",
+        "text": "Give me five paces till tempers cool off...",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Rattled,Eccentric"
+        }
+      }
+    ],
+    "kin.sworn": [
+      {
+        "id": "x19_kswr_01",
+        "text": "Shook hands on it in bad country. Good enough for life.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x19_kswr_02",
+        "text": "Swore we'd watch each other's backs, and nobody ran yet...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "x19_kswr_03",
+        "text": "Strangers laugh at sworn kin till they try jumping one of us.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x19_kswr_04",
+        "text": "Didn't have family left, so picking you counts double.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "x19_kswr_05",
+        "text": "Anyone hunting you goes through me first.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded"
+        }
+      },
+      {
+        "id": "x19_kswr_06",
+        "text": "Knowing sworn kin won't ditch me keeps me steady...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x19_kswr_07",
+        "text": "Split risk, split loot. Deal?",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x19_kswr_08",
+        "text": "Two sworn siblings hit like ten!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x19_kswr_09",
+        "text": "Glad we called each other kin.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x19_kswr_10",
+        "text": "Out here we pick our own kin.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "x19_kswr_11",
+        "text": "Best deal I ever shook on.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x19_kswr_12",
+        "text": "Same weapon notch... twins now?",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "x19_kswr_13",
+        "text": "Never had to wonder where you'd stand in a bad scrap.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "x19_kswr_14",
+        "text": "Still got the bruise from the day we called it kin!",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "voice": "DryWit,Brash"
+        }
+      },
+      {
+        "id": "x19_kswr_15",
+        "text": "Split my last meatwrap? Starving wasn't part of the deal.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Warmhearted,Smooth"
+        }
+      },
+      {
+        "id": "x19_kswr_16",
+        "text": "Skip the speeches. Point at the problem.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly,Blunt"
+        }
+      },
+      {
+        "id": "x19_kswr_17",
+        "text": "Where everyone sells everyone out, sworn kin's rare.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Earnest,Rattled"
+        }
+      },
+      {
+        "id": "x19_kswr_18",
+        "text": "Old clan names blow away. Chosen kin sticks.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Fatalist,Eccentric"
+        }
+      },
+      {
+        "id": "x19_kswr_19",
+        "text": "Bloodlines turn to dust. Chosen kin doesn't.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true,
+          "voice": "Stoic,Guarded,Fatalist"
+        }
+      },
+      {
+        "id": "x19_kswr_20",
+        "text": "Centuries rot paper contracts, not the word I gave you.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true,
+          "voice": "DryWit,Eccentric,Blunt"
+        }
+      },
+      {
+        "id": "x19_kswr_21",
+        "text": "Sworn kin with a Skeleton? Loyalty that never rusts.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true,
+          "voice": "Warmhearted,Earnest,Smooth"
+        }
+      },
+      {
+        "id": "x19_kswr_22",
+        "text": "Side by side all the way, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Brash,Stoic"
+        }
+      },
+      {
+        "id": "x19_kswr_23",
+        "text": "Don't have to like your mood to keep my word.",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "x19_kswr_24",
+        "text": "Calling you kin didn't sign me up for dumb ideas!",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Prickly,Brash"
+        }
+      },
+      {
+        "id": "x19_kswr_25",
+        "text": "Lifelong kin pact... try making it less exhausting?",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x19_kswr_26",
+        "text": "Things are frosty, {listener}, still not leaving your side.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Guarded,Fatalist"
+        }
+      },
+      {
+        "id": "x19_kswr_27",
+        "text": "Even mad as hell, I don't break word with sworn kin.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x19_kswr_28",
+        "text": "Rough patch or not, our deal holds...",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Rattled,Eccentric"
+        }
+      }
+    ],
+    "kin.mentor": [
+      {
+        "id": "x19_kmnt_01",
+        "text": "Hold the stone flat. Rush the edge and it chips.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x19_kmnt_02",
+        "text": "Checking footing before swinging now? Look at you.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "x19_kmnt_03",
+        "text": "Tuck that elbow in before somebody takes it off!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false,
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x19_kmnt_04",
+        "text": "Getting cleaner every week. Don't sweat one clumsy swing.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "x19_kmnt_05",
+        "text": "Check scuff marks on the rock first. Ambushes leave signs.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x19_kmnt_06",
+        "text": "Lesson one if we're outnumbered: run fast, live longer!",
+        "stance": "Wary",
+        "when": {
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x19_kmnt_07",
+        "text": "Shorter steps on loose gravel. Overreach and you fall.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x19_kmnt_08",
+        "text": "Hah! Clean follow-through! Taught you right!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x19_kmnt_09",
+        "text": "Catching your own mistakes mid-fight now. Good.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x19_kmnt_10",
+        "text": "Every scar I've got is a mistake you don't need to repeat.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "x19_kmnt_11",
+        "text": "Let loud idiots tire their arms out first, {listener}.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x19_kmnt_12",
+        "text": "Loosen your wrist half a notch. Strangling the grip slows you.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "x19_kmnt_13",
+        "text": "No wasted motion back there. Clean work.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "x19_kmnt_14",
+        "text": "Pretty soon people'll ask if you trained me...",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x19_kmnt_15",
+        "text": "Something feels awkward in the grip, ask.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x19_kmnt_16",
+        "text": "Don't stand admiring one hit while two more guys rush you!",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded,Prickly"
+        }
+      },
+      {
+        "id": "x19_kmnt_17",
+        "text": "Step aside and let their own rush dump 'em in the dirt.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Brash,Eccentric"
+        }
+      },
+      {
+        "id": "x19_kmnt_18",
+        "text": "Wrap your knuckles before practice. Busted hands kill fighters.",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false,
+          "voice": "Rattled,Fatalist"
+        }
+      },
+      {
+        "id": "x19_kmnt_19",
+        "text": "Recovery's faster than before. Keep doing that.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true,
+          "voice": "Stoic,Guarded,Blunt"
+        }
+      },
+      {
+        "id": "x19_kmnt_20",
+        "text": "Centuries of habits don't teach easy, yet you caught on quick.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true,
+          "voice": "DryWit,Fatalist,Eccentric"
+        }
+      },
+      {
+        "id": "x19_kmnt_21",
+        "text": "Plant your back leg first. Heavy metal carries extra swing.",
+        "stance": "Neutral",
+        "when": {
+          "listenerRobot": true,
+          "voice": "Stoic,Smooth,Earnest"
+        }
+      },
+      {
+        "id": "x19_kmnt_22",
+        "text": "Metal arms still telegraph a wide lunge, {listener}.",
+        "stance": "Neutral",
+        "when": {
+          "listenerRobot": true,
+          "voice": "DryWit,Brash,Prickly"
+        }
+      },
+      {
+        "id": "x19_kmnt_23",
+        "text": "Fix your footwork. Dead students waste my time.",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "x19_kmnt_24",
+        "text": "Quit glaring at me and get your off-hand up!",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Prickly,Brash"
+        }
+      },
+      {
+        "id": "x19_kmnt_25",
+        "text": "Amazing how fast you forgot every drill once the fight started...",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x19_kmnt_26",
+        "text": "Rushing gets rookies buried. Slow down.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Guarded,Fatalist"
+        }
+      },
+      {
+        "id": "x19_kmnt_27",
+        "text": "Nagging stings, sure... sloppy guard stings worse.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x19_kmnt_28",
+        "text": "Wild swings get teammates hit, reset your footing!",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Rattled,Eccentric"
+        }
+      }
+    ],
+    "kin.apprentice": [
+      {
+        "id": "x19_kapp_01",
+        "text": "Shortened my step like you said. Blocks feel solid.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x19_kapp_02",
+        "text": "Your ugly block trick works, even if my wrist hates it...",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "x19_kapp_03",
+        "text": "Spotting high-guard gaps myself now. Barely need the reminders.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x19_kapp_04",
+        "text": "Cleaned the sand out of your tools while doing mine.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "x19_kapp_05",
+        "text": "Starting to tell scout tracks apart from heavy groups now.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Guarded",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x19_kapp_06",
+        "text": "Hands don't shake half as bad since drilling with you.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x19_kapp_07",
+        "text": "Show me that disarm move again when we camp?",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x19_kapp_08",
+        "text": "Counters are landing faster every scrap! Catching up to you!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x19_kapp_09",
+        "text": "Fights look way clearer since you showed me the angles.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x19_kapp_10",
+        "text": "Most rookies feed beak things early. Glad you trained me.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "x19_kapp_11",
+        "text": "Stealing that sidestep trick of yours, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x19_kapp_12",
+        "text": "Watching their elbow instead of the weapon tip... works every time.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "x19_kapp_13",
+        "text": "Good catch on that blind gully. Remembering that one.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Stoic,Guarded",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x19_kapp_14",
+        "text": "Two more weeks and I might earn an actual nod from you...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x19_kapp_15",
+        "text": "Won't let sloppy habits waste what you taught me.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x19_kapp_16",
+        "text": "Go harder next practice! Done with beginner stuff!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Prickly,Brash"
+        }
+      },
+      {
+        "id": "x19_kapp_17",
+        "text": "Plain drills beat fancy spins. Got it.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt,Fatalist"
+        }
+      },
+      {
+        "id": "x19_kapp_18",
+        "text": "Still practicing telling dust storms apart from bandits...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Rattled,Eccentric"
+        }
+      },
+      {
+        "id": "x19_kapp_19",
+        "text": "Adjusted my block timing after watching you. Much cleaner.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true,
+          "voice": "Stoic,Guarded,Earnest"
+        }
+      },
+      {
+        "id": "x19_kapp_20",
+        "text": "Ran that feint twenty times till I saw why it works.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true,
+          "voice": "DryWit,Blunt,Eccentric"
+        }
+      },
+      {
+        "id": "x19_kapp_21",
+        "text": "Learning from someone centuries old feels unfair to bandits.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true,
+          "voice": "Stoic,Earnest,Warmhearted"
+        }
+      },
+      {
+        "id": "x19_kapp_22",
+        "text": "Easy for a Skeleton to hold low stance all hour...",
+        "stance": "Neutral",
+        "when": {
+          "listenerRobot": true,
+          "voice": "DryWit,Smooth,Brash"
+        }
+      },
+      {
+        "id": "x19_kapp_23",
+        "text": "Fixed the angle already. Stop hovering.",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "x19_kapp_24",
+        "text": "Give me five minutes without picking my footing apart!",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Prickly,Brash"
+        }
+      },
+      {
+        "id": "x19_kapp_25",
+        "text": "Yes, my footwork slipped, and yes, I'm fixing it...",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x19_kapp_26",
+        "text": "Hard lessons are fine, endless nitpicking just wears me thin.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Guarded,Fatalist"
+        }
+      },
+      {
+        "id": "x19_kapp_27",
+        "text": "Trying every drill you gave me, {listener}... lay off the sneering.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x19_kapp_28",
+        "text": "Yelling behind my ear just makes my grip stiffer...",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Rattled,Eccentric"
+        }
+      }
+    ],
+    "kin.overprotective": [
+      {
+        "id": "x19_kovp_01",
+        "text": "Saw you block that bolt meant for {subject}. Appreciated.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x19_kovp_02",
+        "text": "Finding three excuses an hour to walk near {subject} isn't subtle...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "x19_kovp_03",
+        "text": "Leave {subject} hanging in a fight once and you answer to me.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x19_kovp_04",
+        "text": "Be straight with {subject}. Country's rough enough as it is.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "x19_kovp_05",
+        "text": "Anyone getting close to {subject} gets watched twice.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded"
+        }
+      },
+      {
+        "id": "x19_kovp_06",
+        "text": "Don't talk {subject} into dumb detours just to show off, alright?",
+        "stance": "Wary",
+        "when": {
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x19_kovp_07",
+        "text": "Walk with {subject}, get family watching you. Deal with it.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x19_kovp_08",
+        "text": "Better have real guts if you're trying to keep up with {subject}!",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x19_kovp_09",
+        "text": "Glad {subject}'s got somebody steady helping haul the load.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x19_kovp_10",
+        "text": "Don't turn into another bad memory for {subject}.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "x19_kovp_11",
+        "text": "Tip for free, {listener}: {subject} hates big fake speeches.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x19_kovp_12",
+        "text": "Half the squad's watching how you treat {subject}, you know.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "x19_kovp_13",
+        "text": "Don't trust you yet. Watch yourself around {subject}.",
+        "stance": "Accusing",
+        "when": {
+          "trust": "Low",
+          "voice": "Stoic,Guarded,Blunt"
+        }
+      },
+      {
+        "id": "x19_kovp_14",
+        "text": "String {subject} along and we settle it ugly.",
+        "stance": "Accusing",
+        "when": {
+          "trust": "Low",
+          "voice": "Prickly,DryWit,Brash"
+        }
+      },
+      {
+        "id": "x19_kovp_15",
+        "text": "Don't like your habits, {listener}... don't make {subject} regret this.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low",
+          "voice": "Fatalist,Smooth,Rattled"
+        }
+      },
+      {
+        "id": "x19_kovp_16",
+        "text": "Hmph... {subject} could've picked worse. Don't prove me wrong.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Prickly,DryWit"
+        }
+      },
+      {
+        "id": "x19_kovp_17",
+        "text": "Haven't heard {subject} laugh that easy in ages.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Warmhearted,Smooth,Brash"
+        }
+      },
+      {
+        "id": "x19_kovp_18",
+        "text": "Seeing you cover {subject}'s back lets me worry less.",
+        "stance": "Reassuring",
+        "when": {
+          "trust": "High",
+          "voice": "Guarded,Earnest,Rattled"
+        }
+      },
+      {
+        "id": "x19_kovp_19",
+        "text": "Keep fighting beside {subject} that clean and we won't have issues.",
+        "stance": "Wary",
+        "when": {
+          "robot": true,
+          "voice": "Stoic,Guarded,DryWit"
+        }
+      },
+      {
+        "id": "x19_kovp_20",
+        "text": "Split water fair and back {subject} up, and we're fine.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "Stoic,Blunt,Eccentric"
+        }
+      }
+    ],
+    "memory.fallen_kin": [
+      {
+        "id": "mem_x19_fkin_01",
+        "text": "Still tie my pack straps the way {dead} showed me.",
+        "stance": "Somber",
+        "when": {
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_02",
+        "text": "{dead} could haggle a shopkeep out of his boots... quiet without 'em.",
+        "stance": "Somber",
+        "when": {
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_03",
+        "text": "Quit giving me pity looks, {dead} hated fuss.",
+        "stance": "Somber",
+        "when": {
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_04",
+        "text": "Sharing spare rations feels like something {dead} would do.",
+        "stance": "Somber",
+        "when": {
+          "robot": false,
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_05",
+        "text": "Check blind gullies twice since we lost {dead}...",
+        "stance": "Somber",
+        "when": {
+          "voice": "Guarded"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_06",
+        "text": "Saw a dusty coat ahead and thought it was {dead} for a second...",
+        "stance": "Somber",
+        "when": {
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_07",
+        "text": "{dead} didn't back down an inch. Best kin I had.",
+        "stance": "Somber",
+        "when": {
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_08",
+        "text": "Still kicking loud enough for both of us, {dead}...",
+        "stance": "Somber",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_09",
+        "text": "Told {dead} I'd see past these border hills. Still going.",
+        "stance": "Somber",
+        "when": {
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_10",
+        "text": "Wind buries everybody sooner or later... still miss {dead}.",
+        "stance": "Somber",
+        "when": {
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_11",
+        "text": "{dead} could joke over burnt rations and make you laugh.",
+        "stance": "Somber",
+        "when": {
+          "robot": false,
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_12",
+        "text": "Still carry that bent iron trinket {dead} picked up...",
+        "stance": "Somber",
+        "when": {
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_13",
+        "text": "Cleaned {dead}'s old weapon till I knew every nick.",
+        "stance": "Somber",
+        "when": {
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_14",
+        "text": "{dead} would take one look at this camp and scoff...",
+        "stance": "Somber",
+        "when": {
+          "voice": "DryWit,Prickly"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_15",
+        "text": "You've got that same calm streak {dead} had, {listener}.",
+        "stance": "Somber",
+        "when": {
+          "warmth": "High",
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_16",
+        "text": "Outliving family leaves you hollow... {dead}'d tell us to stay sharp.",
+        "stance": "Somber",
+        "when": {
+          "voice": "Guarded,Fatalist"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_17",
+        "text": "Late shifts drag worst, thinking what I never told {dead}...",
+        "stance": "Somber",
+        "when": {
+          "voice": "Rattled,Warmhearted"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_18",
+        "text": "Still standing upright, just like {dead} taught me.",
+        "stance": "Somber",
+        "when": {
+          "voice": "Brash,Earnest"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_19",
+        "text": "Picked up {dead}'s habit of grinning when odds turn awful.",
+        "stance": "Somber",
+        "when": {
+          "voice": "Smooth,DryWit"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_20",
+        "text": "Tracks blow away fast out here... {dead} didn't.",
+        "stance": "Somber",
+        "when": {
+          "voice": "Eccentric,Fatalist"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_21",
+        "text": "Don't bring up {dead} just to fill quiet air.",
+        "stance": "Somber",
+        "when": {
+          "voice": "Prickly,Guarded"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_22",
+        "text": "Don't talk about {dead} much, {listener}... easier around you.",
+        "stance": "Somber",
+        "when": {
+          "warmth": "High",
+          "voice": "Stoic,Smooth"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_23",
+        "text": "Still remember {dead}'s voice word for word.",
+        "stance": "Somber",
+        "when": {
+          "robot": true,
+          "voice": "Stoic,Guarded,Fatalist"
+        }
+      },
+      {
+        "id": "mem_x19_fkin_24",
+        "text": "Worst part of being a Skeleton is outliving kin like {dead}...",
+        "stance": "Somber",
+        "when": {
+          "robot": true,
+          "voice": "DryWit,Eccentric,Earnest"
+        }
+      }
+    ],
+    "memory.parted_ways": [
+      {
+        "id": "mem_x19_part_01",
+        "text": "Rope splice {dead} tied before leaving still holds.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "mem_x19_part_02",
+        "text": "Ten cats says {dead}'s arguing prices two towns over right now.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "mem_x19_part_03",
+        "text": "Hope {dead} found quieter work instead of new trouble.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "mem_x19_part_04",
+        "text": "Always check passing caravans in case {dead} signed on...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "mem_x19_part_05",
+        "text": "Hope {dead} reads contracts twice walking solo.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded"
+        }
+      },
+      {
+        "id": "mem_x19_part_06",
+        "text": "Weird walking miles together, and now {dead}'s just somewhere else...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "mem_x19_part_07",
+        "text": "{dead} wanted another road and took it. Fair enough.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "mem_x19_part_08",
+        "text": "Bet we bump into {dead} at a waystation sooner or later!",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "mem_x19_part_09",
+        "text": "Hope {dead} found dry cover and decent pay somewhere.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "mem_x19_part_10",
+        "text": "Parting ways alive out here is rare enough. Good luck to {dead}.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "mem_x19_part_11",
+        "text": "Missed {dead}'s company at first... everyone picks their own road.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "mem_x19_part_12",
+        "text": "Walk three hills together, wind shifts, and {dead} moves on...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "mem_x19_part_13",
+        "text": "Sent {dead} off with full bags and a clean weapon. Good parting.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "mem_x19_part_14",
+        "text": "Think {dead} ever opened that little shop they talked about?",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow",
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "mem_x19_part_15",
+        "text": "Even miss {dead}'s awful humming while packing up.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "mem_x19_part_16",
+        "text": "Wait till {dead} hears what we pulled off after they left!",
+        "stance": "Bragging",
+        "when": {
+          "warmth": "NotLow",
+          "voice": "Brash,Prickly"
+        }
+      },
+      {
+        "id": "mem_x19_part_17",
+        "text": "Wonder if {dead}'s dodging the same dust storms right now...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Rattled,Fatalist"
+        }
+      },
+      {
+        "id": "mem_x19_part_18",
+        "text": "Still look twice at drifters in town thinking it's {dead}.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt,Eccentric"
+        }
+      },
+      {
+        "id": "mem_x19_part_19",
+        "text": "Shared a long stretch of road with {dead}. Trails split eventually.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true,
+          "voice": "Stoic,Guarded,DryWit"
+        }
+      },
+      {
+        "id": "mem_x19_part_20",
+        "text": "Crews change over the years... glad {dead} walked off whole.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true,
+          "voice": "Fatalist,Eccentric,Smooth"
+        }
+      },
+      {
+        "id": "mem_x19_part_21",
+        "text": "Way less bickering on shift since {dead} headed out.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "voice": "Stoic,Blunt,Guarded"
+        }
+      },
+      {
+        "id": "mem_x19_part_22",
+        "text": "Glad {dead}'s fine, and gladder another camp hears the whining now.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "voice": "Prickly,Brash,DryWit"
+        }
+      },
+      {
+        "id": "mem_x19_part_23",
+        "text": "Smart call when {dead} moved on before tempers blew.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "voice": "Smooth,Fatalist,Eccentric"
+        }
+      },
+      {
+        "id": "mem_x19_part_24",
+        "text": "Never clicked with {dead}, honestly... still hope they're alright.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "voice": "Warmhearted,Earnest,Rattled"
+        }
+      }
+    ]
+  }
+}

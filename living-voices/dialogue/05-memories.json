@@ -1,0 +1,1750 @@
+{
+  "packId": "lv_memories",
+  "version": "0.6.0",
+  "pools": {
+    "memory.saved_my_life": [
+      {
+        "id": "mem_save_01",
+        "text": "Haven't forgotten you patching me up back there, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Guarded,Fatalist,Smooth",
+          "warmth": "NotLow"
+        }
+      },
+      {
+        "id": "mem_save_02",
+        "text": "You reached me just in time.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Warmhearted,Fatalist,Earnest"
+        }
+      },
+      {
+        "id": "mem_save_03",
+        "text": "Thought I was done for back there... I owe you one.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Brash,Fatalist,Earnest,Eccentric"
+        }
+      },
+      {
+        "id": "mem_save_04",
+        "text": "Thanks again for pulling me through.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "mem_save_05",
+        "text": "Good thing you had meds left, or I'd still be lying back there...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit,Smooth,Eccentric",
+          "robot": false
+        }
+      },
+      {
+        "id": "mem_save_06",
+        "text": "Good thing you had a repair kit handy, or I'd be scrap.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit,Smooth,Eccentric",
+          "robot": true
+        }
+      },
+      {
+        "id": "mem_save_07",
+        "text": "... I hate owing people, so don't get killed first.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Prickly,Eccentric",
+          "robot": false
+        }
+      },
+      {
+        "id": "mem_save_08",
+        "text": "You clamped my chest plate shut before I blacked out.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Prickly,Stoic,Blunt,Eccentric,Fatalist",
+          "robot": true
+        }
+      },
+      {
+        "id": "mem_save_09",
+        "text": "I owe you my neck, and I pay my debts.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Brash,Blunt,Earnest,Eccentric,Fatalist"
+        }
+      },
+      {
+        "id": "mem_save_10",
+        "text": "Honestly thought I was bleeding out till you showed up...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled,Fatalist",
+          "robot": false
+        }
+      },
+      {
+        "id": "mem_save_11",
+        "text": "You patched me up, sure. Doesn't make us drinking mates.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "robot": false
+        }
+      },
+      {
+        "id": "mem_save_12",
+        "text": "Next bad fight, I've got you.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "mem_save_13",
+        "text": "You kept me out of the scrap heap. Fair's fair.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low",
+          "robot": true
+        }
+      },
+      {
+        "id": "mem_save_14",
+        "text": "Wouldn't still be walking without you.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "mem_save_15",
+        "text": "You saved my neck. I don't forget.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Blunt,Fatalist"
+        }
+      },
+      {
+        "id": "mem_save_16",
+        "text": "Most drifters leave downed people behind... you didn't.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Guarded,Fatalist,Smooth"
+        }
+      }
+    ],
+    "memory.carried_me_out": [
+      {
+        "id": "mem_carry_01",
+        "text": "Hauled me clear when my legs gave out...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Guarded,Fatalist,Smooth",
+          "robot": false
+        }
+      },
+      {
+        "id": "mem_carry_02",
+        "text": "Do you have any idea how heavy a Skeleton is to carry?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "mem_carry_03",
+        "text": "Plenty of crews leave wounded people behind, and you didn't.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Rattled,Earnest,Fatalist"
+        }
+      },
+      {
+        "id": "mem_carry_04",
+        "text": "Riding over your shoulder was embarrassing, if better than dying...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit,Smooth,Eccentric",
+          "robot": false
+        }
+      },
+      {
+        "id": "mem_carry_05",
+        "text": "Hated getting hauled like a sack of grain, though it beat beak things.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly,Brash,Eccentric,Earnest"
+        }
+      },
+      {
+        "id": "mem_carry_06",
+        "text": "You hauled me out. I owe you.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Blunt,Stoic,Fatalist"
+        }
+      },
+      {
+        "id": "mem_carry_07",
+        "text": "You go down out here, I'm carrying you out too.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow"
+        }
+      },
+      {
+        "id": "mem_carry_08",
+        "text": "Thanks for hauling me out.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "mem_carry_09",
+        "text": "How's your back after hauling a whole Skeleton out?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true,
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "mem_carry_10",
+        "text": "You carried me clear. Debt's noted.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "mem_carry_11",
+        "text": "Waking up on a shoulder instead of in a slave cage...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled,Fatalist"
+        }
+      },
+      {
+        "id": "mem_carry_12",
+        "text": "Hell of a strong back on you!",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Brash,Earnest,Eccentric",
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "mem_carry_13",
+        "text": "Hauled me straight out of the mess, {listener}!",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Brash,Earnest,Eccentric",
+          "listenerRobot": true
+        }
+      },
+      {
+        "id": "mem_carry_14",
+        "text": "Didn't drop me once.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Guarded,Stoic,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_carry_15",
+        "text": "Next time I'll walk out myself, alright?",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "mem_carry_16",
+        "text": "Kept the slavers off me when I couldn't even stand.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Earnest"
+        }
+      }
+    ],
+    "memory.put_me_to_bed": [
+      {
+        "id": "mem_bed_01",
+        "text": "Thanks for dumping me on an actual bed when I blacked out.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "indoors": true
+        }
+      },
+      {
+        "id": "mem_bed_02",
+        "text": "Getting me onto a repair bed saved my joints from seizing.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "mem_bed_03",
+        "text": "Waking up in a bed instead of gravel? Owe you one.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit,Warmhearted,Smooth,Eccentric,Earnest",
+          "robot": false
+        }
+      },
+      {
+        "id": "mem_bed_04",
+        "text": "Got me off the cold dirt.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Blunt,Fatalist"
+        }
+      },
+      {
+        "id": "mem_bed_05",
+        "text": "... Didn't figure you'd bother hauling me to a bed.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Prickly,Guarded,Eccentric,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_bed_06",
+        "text": "Still glad I woke up safe instead of out in the open...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled,Warmhearted,Fatalist,Earnest",
+          "robot": false
+        }
+      },
+      {
+        "id": "mem_bed_07",
+        "text": "A proper repair bed makes all the difference.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true,
+          "voice": "Stoic,DryWit,Fatalist,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "mem_bed_08",
+        "text": "Thanks for getting me rested up safe.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "mem_bed_09",
+        "text": "You got me to a bed. We're square.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "mem_bed_10",
+        "text": "Patching is half the job, getting someone to a bed finishes it.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Guarded,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_bed_11",
+        "text": "Got me rested up and back in the fight!",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Brash,Earnest,Eccentric"
+        }
+      },
+      {
+        "id": "mem_bed_12",
+        "text": "Got me off the ground. Appreciated.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Blunt,Fatalist"
+        }
+      },
+      {
+        "id": "mem_bed_13",
+        "text": "Recovering in an actual bed... luxury out here.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "mem_bed_14",
+        "text": "Thought you lot might leave me lying out there...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled,Fatalist"
+        }
+      },
+      {
+        "id": "mem_bed_15",
+        "text": "Hmph. At least you dumped me somewhere dry.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly,Eccentric"
+        }
+      },
+      {
+        "id": "mem_bed_16",
+        "text": "You drop next time, {listener}, I'll find you a bed too.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow"
+        }
+      }
+    ],
+    "memory.freed_from_cage": [
+      {
+        "id": "mem_cage_01",
+        "text": "Never forgetting you picking that cage lock, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Warmhearted,Fatalist,Earnest"
+        }
+      },
+      {
+        "id": "mem_cage_02",
+        "text": "Out of irons thanks to you.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "mem_cage_03",
+        "text": "Nothing builds trust quite like somebody picking your padlock...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit,Guarded,Smooth,Eccentric,Fatalist"
+        }
+      },
+      {
+        "id": "mem_cage_04",
+        "text": "Thought I'd rot in that cage till you showed up...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled,Warmhearted,Fatalist,Earnest"
+        }
+      },
+      {
+        "id": "mem_cage_05",
+        "text": "Broke my cage open! Point me at whoever needs hitting!",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Brash,Earnest,Eccentric"
+        }
+      },
+      {
+        "id": "mem_cage_06",
+        "text": "You got me out of irons. Debt stands.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Prickly,Blunt,Eccentric,Fatalist"
+        }
+      },
+      {
+        "id": "mem_cage_07",
+        "text": "Slavers don't let go easy, and you still busted me out.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Guarded,Stoic,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_cage_08",
+        "text": "Still check my ankles sometimes... thanks for cracking that lock.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "mem_cage_09",
+        "text": "Kept scavengers from stripping me for parts in that cage.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "mem_cage_10",
+        "text": "We don't get along, sure, though you did open my cage.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "mem_cage_11",
+        "text": "You unlocked the cage. I'm with you.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Blunt,Fatalist"
+        }
+      },
+      {
+        "id": "mem_cage_12",
+        "text": "Nobody's putting either of us behind bars again.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Brash,Prickly,Earnest,Eccentric"
+        }
+      },
+      {
+        "id": "mem_cage_13",
+        "text": "Best sound I ever heard was that padlock snapping open...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit,Rattled,Smooth,Eccentric,Fatalist"
+        }
+      },
+      {
+        "id": "mem_cage_14",
+        "text": "Risked the guards just to get me out of irons.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "mem_cage_15",
+        "text": "Sitting in a cage shows quick who actually comes back for you.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Guarded,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_cage_16",
+        "text": "Open dirt beats a cage floor.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false
+        }
+      }
+    ],
+    "memory.fought_together": [
+      {
+        "id": "mem_fight_01",
+        "text": "Easy fighting alongside you, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Blunt,Fatalist"
+        }
+      },
+      {
+        "id": "mem_fight_02",
+        "text": "Hah, they didn't want any part of us two!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash,DryWit,Earnest,Eccentric,Smooth"
+        }
+      },
+      {
+        "id": "mem_fight_03",
+        "text": "Feels less sketchy fighting with you nearby...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Rattled,Earnest,Fatalist"
+        }
+      },
+      {
+        "id": "mem_fight_04",
+        "text": "You didn't flinch when they rushed us.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Prickly,Guarded,Fatalist,Eccentric,Smooth"
+        }
+      },
+      {
+        "id": "mem_fight_05",
+        "text": "Good timing in a scrap.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Guarded,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_fight_06",
+        "text": "You swing hard without taking my ear off... rare skill.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit,Prickly,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "mem_fight_07",
+        "text": "You hold up fine when things turn ugly.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "mem_fight_08",
+        "text": "You hold your own.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "mem_fight_09",
+        "text": "Don't like you much, though you can fight.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "mem_fight_10",
+        "text": "Just the two of us could clear half these roads!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash,Earnest,Eccentric",
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "mem_fight_11",
+        "text": "Saw you cover my blind side back there.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Guarded,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_fight_12",
+        "text": "Good having you in a scrap.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Blunt,Fatalist"
+        }
+      },
+      {
+        "id": "mem_fight_13",
+        "text": "Only reason I didn't bolt was seeing you stay put...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled,Fatalist"
+        }
+      },
+      {
+        "id": "mem_fight_14",
+        "text": "Think those bastards regretted picking on both of us?",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "mem_fight_15",
+        "text": "Hmph. At least you pull your share in a fight.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly,Eccentric"
+        }
+      },
+      {
+        "id": "mem_fight_16",
+        "text": "Good fighting beside you.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Earnest",
+          "warmth": "High"
+        }
+      }
+    ],
+    "memory.friendly_fire": [
+      {
+        "id": "mem_ff_01",
+        "text": "Figured out which end points at the enemy yet, {listener}?",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Prickly,DryWit,Eccentric,Smooth"
+        }
+      },
+      {
+        "id": "mem_ff_02",
+        "text": "Watch your swing before you clip my back again.",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Stoic,Guarded,Fatalist,Smooth",
+          "robot": false
+        }
+      },
+      {
+        "id": "mem_ff_03",
+        "text": "My ribs still hurt from your last wild swing...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "mem_ff_04",
+        "text": "Still got your dent in my plating.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "mem_ff_05",
+        "text": "Fights get messy, sure, just stop hitting me?",
+        "stance": "Wary",
+        "when": {
+          "voice": "Warmhearted,Rattled,Earnest,Fatalist"
+        }
+      },
+      {
+        "id": "mem_ff_06",
+        "text": "Clip me again mid-fight and I'm swinging back!",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Brash,Prickly,Earnest,Eccentric"
+        }
+      },
+      {
+        "id": "mem_ff_07",
+        "text": "Watch your spacing. Once was plenty.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Blunt,Stoic,Fatalist"
+        }
+      },
+      {
+        "id": "mem_ff_08",
+        "text": "Hard enough dodging bandits without dodging you too...",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "mem_ff_09",
+        "text": "Do try aiming away from my plating next fight.",
+        "stance": "Wary",
+        "when": {
+          "robot": true,
+          "voice": "Stoic,Guarded,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_ff_10",
+        "text": "We're fine, just swing a step left next time?",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "High",
+          "voice": "DryWit,Warmhearted,Smooth,Eccentric,Earnest"
+        }
+      },
+      {
+        "id": "mem_ff_11",
+        "text": "... Still not convinced that stray hit was an accident.",
+        "stance": "Accusing",
+        "when": {
+          "warmth": "Low",
+          "voice": "Guarded,Prickly,Fatalist,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "mem_ff_12",
+        "text": "Don't swing so wide near me.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Blunt,Fatalist"
+        }
+      },
+      {
+        "id": "mem_ff_13",
+        "text": "Still flinch whenever you wind up behind me...",
+        "stance": "Wary",
+        "when": {
+          "voice": "Rattled,Fatalist"
+        }
+      },
+      {
+        "id": "mem_ff_14",
+        "text": "Save the big swings for the idiots attacking us!",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Brash,Earnest,Eccentric"
+        }
+      },
+      {
+        "id": "mem_ff_15",
+        "text": "Do I look like a training dummy to you?",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "DryWit,Smooth,Eccentric",
+          "robot": false
+        }
+      },
+      {
+        "id": "mem_ff_16",
+        "text": "Check your swing spacing.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Stoic,Fatalist"
+        }
+      }
+    ],
+    "memory.saw_me_fall": [
+      {
+        "id": "mem_fall_01",
+        "text": "Yeah, I ate dirt once. Big deal.",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Brash,Prickly,Earnest,Eccentric",
+          "robot": false
+        }
+      },
+      {
+        "id": "mem_fall_02",
+        "text": "Not my proudest moment getting floored in front of you...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Warmhearted,Smooth,Eccentric,Earnest"
+        }
+      },
+      {
+        "id": "mem_fall_03",
+        "text": "Took a bad hit back there. Won't happen twice.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic,Blunt,Fatalist"
+        }
+      },
+      {
+        "id": "mem_fall_04",
+        "text": "... You don't have to remind me how fast I went down.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Rattled,Fatalist"
+        }
+      },
+      {
+        "id": "mem_fall_05",
+        "text": "Got knocked flat once and lived.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Guarded,Stoic,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_fall_06",
+        "text": "Still judging me off that one knockdown, {listener}?",
+        "stance": "Neutral"
+      },
+      {
+        "id": "mem_fall_07",
+        "text": "Yeah, I went down. Bolts are tighter now.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": true,
+          "voice": "Brash,Prickly,Earnest,Eccentric"
+        }
+      },
+      {
+        "id": "mem_fall_08",
+        "text": "Wipe that smirk off, anyone could've caught that hit.",
+        "stance": "Grumbling",
+        "when": {
+          "warmth": "Low",
+          "voice": "Prickly,Brash,Eccentric,Earnest",
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "mem_fall_09",
+        "text": "Don't bring up me getting dropped.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "mem_fall_10",
+        "text": "Appreciate you not rubbing that knockdown in.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Warmhearted,DryWit,Earnest,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "mem_fall_11",
+        "text": "Went down hard. Still here.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt,Fatalist"
+        }
+      },
+      {
+        "id": "mem_fall_12",
+        "text": "Everyone eats sand sooner or later...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Smooth,Eccentric",
+          "robot": false
+        }
+      },
+      {
+        "id": "mem_fall_13",
+        "text": "Even old plating buckles when three of 'em swing at once.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "mem_fall_14",
+        "text": "Next time I'm staying on my feet!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash,Earnest,Eccentric",
+          "robot": false
+        }
+      },
+      {
+        "id": "mem_fall_15",
+        "text": "Nobody's flooring me next scrap!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash,Earnest,Eccentric"
+        }
+      },
+      {
+        "id": "mem_fall_16",
+        "text": "Figured out what caught me off guard back there.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded,Fatalist,Smooth"
+        }
+      }
+    ],
+    "memory.witnessed_crime": [
+      {
+        "id": "mem_crime_01",
+        "text": "Haven't forgotten that stunt with {crime}. Keep it away from me.",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Stoic,Guarded,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_crime_02",
+        "text": "Don't get us shackled over {crime} again...",
+        "stance": "Wary",
+        "when": {
+          "voice": "Prickly,Rattled,Eccentric,Fatalist"
+        }
+      },
+      {
+        "id": "mem_crime_03",
+        "text": "I saw how comfortable you were with {crime}, {listener}...",
+        "stance": "Wary",
+        "when": {
+          "voice": "DryWit,Guarded,Smooth,Eccentric,Fatalist"
+        }
+      },
+      {
+        "id": "mem_crime_04",
+        "text": "Kept my mouth shut about {crime}, just quit risking us?",
+        "stance": "Wary",
+        "when": {
+          "voice": "Warmhearted,Earnest",
+          "factionRel": "allied"
+        }
+      },
+      {
+        "id": "mem_crime_05",
+        "text": "Covered for {crime} once. Don't push it.",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Blunt,Brash,Fatalist,Earnest,Eccentric"
+        }
+      },
+      {
+        "id": "mem_crime_06",
+        "text": "Are you planning on drawing heat for {crime} in every town we visit?",
+        "stance": "Wary"
+      },
+      {
+        "id": "mem_crime_07",
+        "text": "Getting pinched for {crime} right in front of me didn't help my trust.",
+        "stance": "Accusing",
+        "when": {
+          "trust": "Low"
+        }
+      },
+      {
+        "id": "mem_crime_08",
+        "text": "Didn't rat you out over {crime}, so behave.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "High",
+          "factionRel": "allied"
+        }
+      },
+      {
+        "id": "mem_crime_09",
+        "text": "Still checking my pockets after watching your little {crime} stunt...",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded,Prickly,Fatalist,Smooth,Eccentric",
+          "crime": "Stealing"
+        }
+      },
+      {
+        "id": "mem_crime_10",
+        "text": "If bounty hunters come round over {crime}, that's on you.",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Prickly,Stoic,Eccentric,Fatalist"
+        }
+      },
+      {
+        "id": "mem_crime_11",
+        "text": "Took nerve walking off clean after {crime}, I'll give you that...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Brash,Smooth,Eccentric,Earnest",
+          "warmth": "NotLow",
+          "crime": "Stealing,Jailbreak,FreeingPrisoners"
+        }
+      },
+      {
+        "id": "mem_crime_12",
+        "text": "Every guard we pass reminds me we nearly got pinched for {crime}...",
+        "stance": "Wary",
+        "when": {
+          "voice": "Rattled,Fatalist"
+        }
+      },
+      {
+        "id": "mem_crime_13",
+        "text": "Still watching you after {crime}.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Blunt,Fatalist"
+        }
+      },
+      {
+        "id": "mem_crime_14",
+        "text": "Getting wanted for {crime} ruins everybody's week.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Stoic,Fatalist"
+        }
+      },
+      {
+        "id": "mem_crime_15",
+        "text": "Was {crime} actually worth the hassle?",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "mem_crime_16",
+        "text": "Behave in {town}, alright? Don't get us flagged for {crime} again.",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "listenerRobot": false
+        }
+      }
+    ],
+    "memory.traded_together": [
+      {
+        "id": "mem_trade_01",
+        "text": "Clean count on the cats. No tricks.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Warmhearted,Fatalist,Earnest"
+        }
+      },
+      {
+        "id": "mem_trade_02",
+        "text": "Nice trading with somebody who doesn't skim the pouch...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "mem_trade_03",
+        "text": "You squeeze decent prices out of stingy shopkeepers.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly,Guarded,Eccentric,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_trade_04",
+        "text": "Split came out fair.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Blunt,Brash,Fatalist,Earnest,Eccentric"
+        }
+      },
+      {
+        "id": "mem_trade_05",
+        "text": "Fair split saves arguing.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "mem_trade_06",
+        "text": "Good eye for prices back there, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Warmhearted,Fatalist,Earnest",
+          "robot": false
+        }
+      },
+      {
+        "id": "mem_trade_07",
+        "text": "How'd you talk that trader down so quick?",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Guarded,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_trade_08",
+        "text": "Happy splitting any haul when you do the haggling!",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Brash,Earnest,Eccentric",
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "mem_trade_09",
+        "text": "Cats added up right. Rare enough.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "mem_trade_10",
+        "text": "Nobody got cheated and nobody got stabbed... good trade run.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled,Fatalist"
+        }
+      },
+      {
+        "id": "mem_trade_11",
+        "text": "Tally matched. Good dealing with you.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Blunt,Fatalist"
+        }
+      },
+      {
+        "id": "mem_trade_12",
+        "text": "Keep haggling like that and we might afford decent gear.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "mem_trade_13",
+        "text": "Checked my purse after trading with you and nothing was missing...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "mem_trade_14",
+        "text": "Hmph. At least you don't let shopkeepers rob us.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly,Eccentric"
+        }
+      },
+      {
+        "id": "mem_trade_15",
+        "text": "Square business between us.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Guarded,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_trade_16",
+        "text": "Fat purse beats an empty pack any day!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash,Earnest,Eccentric"
+        }
+      }
+    ],
+    "memory.recruited_together": [
+      {
+        "id": "mem_rec_01",
+        "text": "Long haul since we signed on together, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Stoic,Earnest,Fatalist"
+        }
+      },
+      {
+        "id": "mem_rec_02",
+        "text": "Started broke together, still walking.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "mem_rec_03",
+        "text": "Not bad for two idiots who joined up at the same time...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit,Brash,Smooth,Eccentric,Earnest"
+        }
+      },
+      {
+        "id": "mem_rec_04",
+        "text": "Signed on together, might as well see where it goes.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly,Blunt,Guarded,Eccentric,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_rec_05",
+        "text": "Remember how jumpy we were first joining up? Still here somehow!",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled,Warmhearted,Fatalist,Earnest"
+        }
+      },
+      {
+        "id": "mem_rec_06",
+        "text": "Look at our gear compared to the day we signed on!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash,Earnest,Eccentric"
+        }
+      },
+      {
+        "id": "mem_rec_07",
+        "text": "Seen worse scrapes than when we first joined.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Guarded,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_rec_08",
+        "text": "Signed on together. Still alive.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Blunt,Fatalist"
+        }
+      },
+      {
+        "id": "mem_rec_09",
+        "text": "Honestly figured neither of us would last the first week...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "mem_rec_10",
+        "text": "You get on my nerves, sure, though we came up together.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly,Eccentric",
+          "warmth": "NotLow"
+        }
+      },
+      {
+        "id": "mem_rec_11",
+        "text": "Joining the same day doesn't mean I carry your slack.",
+        "stance": "Wary",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "mem_rec_12",
+        "text": "Nice still having somebody around from day one...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled,Warmhearted,Fatalist,Earnest"
+        }
+      },
+      {
+        "id": "mem_rec_13",
+        "text": "Came a long way from rusted clubs.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Fatalist"
+        }
+      },
+      {
+        "id": "mem_rec_14",
+        "text": "We both toughened up.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Guarded,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_rec_15",
+        "text": "Best pair of drifters this squad ever hired!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash,Earnest,Eccentric",
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "mem_rec_16",
+        "text": "Who knew we'd both outlast the starting rags?",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit,Smooth,Eccentric"
+        }
+      }
+    ],
+    "memory.shared_roads": [
+      {
+        "id": "mem_road_01",
+        "text": "Walked ugly country together.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Blunt,Fatalist"
+        }
+      },
+      {
+        "id": "mem_road_02",
+        "text": "You aren't bad company on a long walk...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Prickly,Guarded,Eccentric,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_road_03",
+        "text": "Rough stretches drag less with you around.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "mem_road_04",
+        "text": "How many miserable miles have we walked together now?",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "mem_road_05",
+        "text": "Long road behind us.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Brash,Stoic,Earnest,Eccentric,Fatalist"
+        }
+      },
+      {
+        "id": "mem_road_06",
+        "text": "Didn't think I'd survive half the places we walked through...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled,Warmhearted,Fatalist,Earnest"
+        }
+      },
+      {
+        "id": "mem_road_07",
+        "text": "Same dust, same horizon...",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "mem_road_08",
+        "text": "Know your footsteps without turning round now, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "voice": "Stoic,Guarded,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_road_09",
+        "text": "Walked plenty together. Just don't crowd me.",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "mem_road_10",
+        "text": "Dust storms, gate bribes, bad roads, and we're still kicking.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Brash,Warmhearted,Earnest,Eccentric"
+        }
+      },
+      {
+        "id": "mem_road_11",
+        "text": "Long marches show quick who quits.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Fatalist"
+        }
+      },
+      {
+        "id": "mem_road_12",
+        "text": "Easy walking with you.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Blunt,Fatalist",
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "mem_road_13",
+        "text": "Steady pace beside me, no fuss.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Blunt,Fatalist",
+          "listenerRobot": true
+        }
+      },
+      {
+        "id": "mem_road_14",
+        "text": "At least I know you won't panic on a bad road.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Guarded,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_road_15",
+        "text": "Hmph. Walked worse trails with worse idiots.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly,Eccentric"
+        }
+      },
+      {
+        "id": "mem_road_16",
+        "text": "Think we'll ever walk somewhere with actual shade?",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Smooth,Eccentric"
+        }
+      }
+    ],
+    "memory.lost_mutual_friend": [
+      {
+        "id": "mem_loss_01",
+        "text": "Keep catching myself counting {dead} when we split supplies...",
+        "stance": "Somber",
+        "when": {
+          "voice": "Warmhearted,Rattled,Earnest,Fatalist"
+        }
+      },
+      {
+        "id": "mem_loss_02",
+        "text": "Neither of us forgets {dead}.",
+        "stance": "Somber",
+        "when": {
+          "voice": "Stoic,Guarded,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_loss_03",
+        "text": "... Don't really have a joke when {dead} comes up.",
+        "stance": "Somber",
+        "when": {
+          "voice": "DryWit,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "mem_loss_04",
+        "text": "Damn waste, losing {dead} like that.",
+        "stance": "Somber",
+        "when": {
+          "voice": "Prickly,Brash,Eccentric,Earnest"
+        }
+      },
+      {
+        "id": "mem_loss_05",
+        "text": "Lost {dead} out there...",
+        "stance": "Somber",
+        "when": {
+          "voice": "Blunt,Fatalist"
+        }
+      },
+      {
+        "id": "mem_loss_06",
+        "text": "Keep expecting to turn round and see {dead} walking behind us.",
+        "stance": "Somber"
+      },
+      {
+        "id": "mem_loss_07",
+        "text": "Just you and me left who saw {dead} go down.",
+        "stance": "Somber",
+        "when": {
+          "voice": "Stoic,Brash,Fatalist,Earnest,Eccentric"
+        }
+      },
+      {
+        "id": "mem_loss_08",
+        "text": "Glad somebody else here still remembers {dead}, {listener}.",
+        "stance": "Somber",
+        "when": {
+          "voice": "Warmhearted,Earnest",
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "mem_loss_09",
+        "text": "Whatever's between us, neither of us let {dead} down.",
+        "stance": "Somber",
+        "when": {
+          "warmth": "Low"
+        }
+      },
+      {
+        "id": "mem_loss_10",
+        "text": "Road hasn't felt the same since we buried {dead}...",
+        "stance": "Somber",
+        "when": {
+          "voice": "Guarded,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_loss_11",
+        "text": "Don't get yourself killed too after {dead}.",
+        "stance": "Somber",
+        "when": {
+          "voice": "Prickly,Guarded,Eccentric,Fatalist,Smooth",
+          "warmth": "High"
+        }
+      },
+      {
+        "id": "mem_loss_12",
+        "text": "Did camp always feel this quiet before {dead} died?",
+        "stance": "Somber",
+        "when": {
+          "voice": "Rattled,Fatalist"
+        }
+      },
+      {
+        "id": "mem_loss_13",
+        "text": "{dead} got us both out of bad scrapes.",
+        "stance": "Somber",
+        "when": {
+          "voice": "Blunt,Stoic,Fatalist"
+        }
+      },
+      {
+        "id": "mem_loss_14",
+        "text": "... Pour a little out for {dead} while we're inside.",
+        "stance": "Somber",
+        "when": {
+          "voice": "Brash,DryWit,Earnest,Eccentric,Smooth",
+          "robot": false,
+          "indoors": true
+        }
+      },
+      {
+        "id": "mem_loss_15",
+        "text": "My memory does not fade... I still remember {dead} clearly.",
+        "stance": "Somber",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "mem_loss_16",
+        "text": "Quiet without {dead} around, isn't it?",
+        "stance": "Somber"
+      }
+    ],
+    "memory.unresolved_exchange": [
+      {
+        "id": "mem_unres_01",
+        "text": "We weren't done talking earlier.",
+        "stance": "Accusing",
+        "when": {
+          "reply": false,
+          "voice": "Prickly,Brash,Eccentric,Earnest"
+        }
+      },
+      {
+        "id": "mem_unres_02",
+        "text": "Got cut off earlier. Let's clear it up.",
+        "stance": "Wary",
+        "when": {
+          "reply": false,
+          "voice": "Stoic,Guarded,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_unres_03",
+        "text": "So... are we pretending that argument earlier never happened?",
+        "stance": "Wary",
+        "when": {
+          "reply": false,
+          "voice": "DryWit,Blunt,Smooth,Eccentric,Fatalist"
+        }
+      },
+      {
+        "id": "mem_unres_04",
+        "text": "Can we finish clearing the air from earlier?",
+        "stance": "Wary",
+        "when": {
+          "reply": false,
+          "voice": "Warmhearted,Rattled,Earnest,Fatalist"
+        }
+      },
+      {
+        "id": "mem_unres_11",
+        "text": "Finish what you were saying before we got cut off.",
+        "stance": "Accusing",
+        "when": {
+          "reply": false,
+          "voice": "Blunt,Prickly,Fatalist,Eccentric"
+        }
+      },
+      {
+        "id": "mem_unres_12",
+        "text": "Don't think that mess earlier got you off the hook.",
+        "stance": "Accusing",
+        "when": {
+          "reply": false,
+          "voice": "Brash,Earnest,Eccentric"
+        }
+      },
+      {
+        "id": "mem_unres_13",
+        "text": "Say what you meant earlier and let's drop it.",
+        "stance": "Wary",
+        "when": {
+          "reply": false,
+          "voice": "Stoic,Guarded,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_unres_14",
+        "text": "Hate leaving things sour... can we talk it out?",
+        "stance": "Wary",
+        "when": {
+          "reply": false,
+          "voice": "Rattled,Warmhearted,Fatalist,Earnest"
+        }
+      },
+      {
+        "id": "mem_unres_15",
+        "text": "Now that nobody's interrupting, where were we?",
+        "stance": "Wary",
+        "when": {
+          "reply": false,
+          "voice": "DryWit,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "mem_unres_05",
+        "text": "Fine, spit it out.",
+        "stance": "Grumbling",
+        "when": {
+          "reply": true,
+          "voice": "Prickly,Blunt,Eccentric,Fatalist"
+        }
+      },
+      {
+        "id": "mem_unres_06",
+        "text": "Fair enough, let's clear it.",
+        "stance": "Neutral",
+        "when": {
+          "reply": true,
+          "voice": "Stoic,Warmhearted,Fatalist,Earnest"
+        }
+      },
+      {
+        "id": "mem_unres_07",
+        "text": "... Hoped you'd let that go.",
+        "stance": "Wary",
+        "when": {
+          "reply": true,
+          "voice": "Guarded,DryWit,Fatalist,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "mem_unres_08",
+        "text": "Not taking back a word of it!",
+        "stance": "Accusing",
+        "when": {
+          "reply": true,
+          "voice": "Brash,Earnest,Eccentric"
+        }
+      },
+      {
+        "id": "mem_unres_09",
+        "text": "Can we keep it quiet at least...?",
+        "stance": "Wary",
+        "when": {
+          "reply": true,
+          "voice": "Rattled,Fatalist"
+        }
+      },
+      {
+        "id": "mem_unres_16",
+        "text": "Go on then, I'm listening.",
+        "stance": "Neutral",
+        "when": {
+          "reply": true,
+          "voice": "Stoic,Warmhearted,Fatalist,Earnest",
+          "warmth": "NotLow"
+        }
+      },
+      {
+        "id": "mem_unres_17",
+        "text": "Make it quick. My mind hasn't changed.",
+        "stance": "Wary",
+        "when": {
+          "reply": true,
+          "voice": "Blunt,Guarded,Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "mem_unres_18",
+        "text": "... Sure, let's finish the argument.",
+        "stance": "Neutral",
+        "when": {
+          "reply": true,
+          "voice": "DryWit,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "mem_unres_19",
+        "text": "Still sore about earlier? Go ahead.",
+        "stance": "Grumbling",
+        "when": {
+          "reply": true,
+          "voice": "Prickly,Brash,Eccentric,Earnest",
+          "robot": false
+        }
+      },
+      {
+        "id": "mem_unres_10",
+        "text": "We still had something to hash out.",
+        "stance": "Wary",
+        "when": {
+          "reply": false
+        }
+      }
+    ]
+  }
+}

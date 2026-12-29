@@ -1,0 +1,1084 @@
+{
+  "packId": "lv_cultures_7",
+  "version": "0.6.0",
+  "pools": {
+    "culture.shek": [
+      {
+        "id": "cul_shek_01",
+        "text": "Hmph. Too much talking.",
+        "stance": "Neutral",
+        "when": {
+          "topic": "TavernChatter,AfterBattle"
+        }
+      },
+      {
+        "id": "cul_shek_02",
+        "text": "Stand straight, you slouch like a trader.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "pride": "High",
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_shek_03",
+        "text": "Better to die fighting than rot behind town walls.",
+        "stance": "Neutral",
+        "when": {
+          "topic": "TavernChatter,AfterBattle"
+        }
+      },
+      {
+        "id": "cul_shek_04",
+        "text": "Words are wind.",
+        "stance": "Neutral",
+        "when": {
+          "topic": "TavernChatter,AfterBattle"
+        }
+      },
+      {
+        "id": "cul_shek_05",
+        "text": "Kral never hid behind tricks.",
+        "stance": "Neutral",
+        "when": {
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_shek_06",
+        "text": "Leave the scar. I earned it.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "topic": "AfterBattle,PatchingUp"
+        }
+      },
+      {
+        "id": "cul_shek_07",
+        "text": "Four walls make warriors soft...",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true,
+          "robot": false,
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_shek_08",
+        "text": "Flatskins haggle over three cats like it matters...",
+        "stance": "Neutral",
+        "when": {
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_shek_09",
+        "text": "Head up in {town}. Warriors do not slink.",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true,
+          "topic": "RoadArrival"
+        }
+      },
+      {
+        "id": "cul_shek_10",
+        "text": "Hm hm hm... {enemy} actually had some spine!",
+        "stance": "Bragging",
+        "when": {
+          "robot": false,
+          "topic": "AfterBattle"
+        }
+      },
+      {
+        "id": "cul_shek_11",
+        "text": "A warrior does not die with scars on their back.",
+        "stance": "Reassuring",
+        "when": {
+          "topic": "TavernChatter,AfterBattle"
+        }
+      },
+      {
+        "id": "cul_shek_12",
+        "text": "Do you actually believe trader promises?",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_shek_13",
+        "text": "You held your ground back there, {listener}. Good.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "topic": "TavernChatter,AfterBattle"
+        }
+      },
+      {
+        "id": "cul_shek_14",
+        "text": "Vigilance. Cowards love shooting from gullies.",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false,
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_shek_15",
+        "text": "Kch... darkness favors cowards.",
+        "stance": "Wary",
+        "when": {
+          "night": true,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_shek_16",
+        "text": "Sneaking around for {crime}? Fight face to face!",
+        "stance": "Accusing",
+        "when": {
+          "topic": "CrimeReaction",
+          "crime": "Stealing,Burglary,Trespassing"
+        }
+      },
+      {
+        "id": "cul_shek_17",
+        "text": "Pathetic. {enemy} broke at the first real hit.",
+        "stance": "Bragging",
+        "when": {
+          "topic": "AfterBattle"
+        }
+      },
+      {
+        "id": "cul_shek_18",
+        "text": "Do not coddle me.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "topic": "PatchingUp"
+        }
+      },
+      {
+        "id": "cul_shek_19",
+        "text": "{town}'s traders talk too much.",
+        "stance": "Grumbling",
+        "when": {
+          "inTown": true,
+          "voice": "Prickly,Blunt,Brash",
+          "topic": "RoadArrival,TavernChatter"
+        }
+      },
+      {
+        "id": "cul_shek_20",
+        "text": "Esata's truce or Kral's way, weaklings still get crushed.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic,Guarded,Blunt",
+          "topic": "TavernChatter"
+        }
+      }
+    ],
+    "culture.hive": [
+      {
+        "id": "cul_hive_01",
+        "text": "Why do no-hives shout so much just to buy things?",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_hive_02",
+        "text": "Got a lantern, got cats, got nobody bossing me around.",
+        "stance": "Reassuring",
+        "when": {
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_hive_03",
+        "text": "Still weird having my head this quiet without the Hive...",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_hive_04",
+        "text": "Thin legs run fast.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "topic": "TavernChatter,AfterBattle"
+        }
+      },
+      {
+        "id": "cul_hive_05",
+        "text": "Why pay extra for clean meat when foul scraps eat fine?",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_hive_06",
+        "text": "Safer with you lot than Hiveless.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_hive_07",
+        "text": "No-hives throw out good parts in {town}'s junk stalls.",
+        "stance": "Reassuring",
+        "when": {
+          "inTown": true,
+          "topic": "RoadArrival,TavernChatter"
+        }
+      },
+      {
+        "id": "cul_hive_08",
+        "text": "Plain water from the sky? Beats Vain's acid...",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "weather": "Rain",
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_hive_09",
+        "text": "{enemy} swung way too slow!",
+        "stance": "Bragging",
+        "when": {
+          "topic": "AfterBattle"
+        }
+      },
+      {
+        "id": "cul_hive_10",
+        "text": "Don't wander off, stragglers get snatched out here...",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false,
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_hive_11",
+        "text": "Lot of fat purses walking round {town}...",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true,
+          "topic": "RoadArrival,TavernChatter"
+        }
+      },
+      {
+        "id": "cul_hive_12",
+        "text": "Cats buy med kits and gate bribes.",
+        "stance": "Neutral",
+        "when": {
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_hive_13",
+        "text": "Keep a lantern lit after dark.",
+        "stance": "Wary",
+        "when": {
+          "night": true,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_hive_14",
+        "text": "... Don't crowd me. Just wrap it quick, {listener}.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "topic": "PatchingUp"
+        }
+      },
+      {
+        "id": "cul_hive_15",
+        "text": "Getting pinched for {crime} is gonna ruin us in {town}!",
+        "stance": "Accusing",
+        "when": {
+          "inTown": true,
+          "topic": "CrimeReaction",
+          "factionRel": "allied"
+        }
+      },
+      {
+        "id": "cul_hive_16",
+        "text": "{enemy} went down... think they carried anything worth selling?",
+        "stance": "Neutral",
+        "when": {
+          "topic": "AfterBattle"
+        }
+      },
+      {
+        "id": "cul_hive_17",
+        "text": "No boots, no blisters. Soft-skin feet make no sense.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "DryWit,Warmhearted,Brash",
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_hive_18",
+        "text": "Survival is a drag, though you lot help...",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "topic": "TavernChatter"
+        }
+      }
+    ],
+    "culture.skeleton": [
+      {
+        "id": "cul_skel_01",
+        "text": "Great. Rocks, ruins, and more rocks...",
+        "stance": "Neutral",
+        "when": {
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_skel_02",
+        "text": "Why are humans always in such a rush?",
+        "stance": "Neutral",
+        "when": {
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_skel_03",
+        "text": "I have seen grander places than {town} turn to dust.",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_skel_04",
+        "text": "No hunger, no sleep... just another walk.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_skel_05",
+        "text": "Go easy on the repair kits. Good parts are getting scarce.",
+        "stance": "Wary",
+        "when": {
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_skel_06",
+        "text": "Different century, exact same bandits as {enemy}...",
+        "stance": "Neutral",
+        "when": {
+          "topic": "AfterBattle"
+        }
+      },
+      {
+        "id": "cul_skel_07",
+        "text": "Leave the Second Empire buried...",
+        "stance": "Somber",
+        "when": {
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_skel_08",
+        "text": "If it is broken, it can be fixed.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true,
+          "topic": "PatchingUp,AfterBattle"
+        }
+      },
+      {
+        "id": "cul_skel_09",
+        "text": "My joints seize up less when we keep walking.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true,
+          "inSettlement": false,
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_skel_10",
+        "text": "The dark makes no difference.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true,
+          "night": true,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_skel_11",
+        "text": "Watch for paladins. They do not stop to talk with Skeletons.",
+        "stance": "Wary",
+        "when": {
+          "robot": true,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_skel_12",
+        "text": "Decent company is rare in any age, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_skel_13",
+        "text": "No urge to reset my memory while this crew still walks.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true,
+          "warmth": "High",
+          "topic": "TavernChatter,AfterBattle"
+        }
+      },
+      {
+        "id": "cul_skel_14",
+        "text": "Acid rain barely registers on old plating.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true,
+          "weather": "Acid",
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_skel_15",
+        "text": "Hunted over {crime}... is this really how you spend your short lives?",
+        "stance": "Accusing",
+        "when": {
+          "topic": "CrimeReaction"
+        }
+      },
+      {
+        "id": "cul_skel_16",
+        "text": "{town} sits on older ruins, and nobody here even remembers.",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true,
+          "topic": "RoadArrival,TavernChatter"
+        }
+      },
+      {
+        "id": "cul_skel_17",
+        "text": "... Nobody ever learns anything on this continent.",
+        "stance": "Somber",
+        "when": {
+          "voice": "Stoic,DryWit,Warmhearted",
+          "topic": "TavernChatter,AfterBattle"
+        }
+      },
+      {
+        "id": "cul_skel_18",
+        "text": "Clamp that crack shut. Spare limbs are hard to find now.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true,
+          "topic": "PatchingUp"
+        }
+      },
+      {
+        "id": "cul_swamp_16",
+        "text": "Damp air pits old joints...",
+        "stance": "Neutral",
+        "when": {
+          "robot": true,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_uc_16",
+        "text": "Fresh paint never hides the rot underneath.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true,
+          "inTown": true,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_wast_15",
+        "text": "Spare the speeches and check the repair kits.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      }
+    ],
+    "culture.holynation": [
+      {
+        "id": "cul_hn_01",
+        "text": "Walk in Okran's light, and keep your hands clean.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_hn_02",
+        "text": "Honest labor keeps Narko's shadow away.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_hn_03",
+        "text": "A quiet room and a clean conscience...",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "indoors": true,
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_hn_04",
+        "text": "Do not meddle with ancient machines. They brought ruin once.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_hn_05",
+        "text": "Dawn at last. Praise Okran.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "morning": true,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_hn_06",
+        "text": "Wicked things prowl after sundown.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "night": true,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_hn_07",
+        "text": "Okran saw us safely through against {enemy}.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "topic": "AfterBattle"
+        }
+      },
+      {
+        "id": "cul_hn_08",
+        "text": "Plain bread and honest toil.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_hn_09",
+        "text": "Lowering yourself to {crime}? Have you forgotten Okran's sight?!",
+        "stance": "Accusing",
+        "when": {
+          "robot": false,
+          "topic": "CrimeReaction"
+        }
+      },
+      {
+        "id": "cul_hn_10",
+        "text": "Valley roads spoil travelers.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "inSettlement": false,
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_hn_11",
+        "text": "A steadfast comrade is Okran's mercy out here.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "warmth": "High",
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_hn_12",
+        "text": "Thank you for tending these wounds, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "topic": "PatchingUp"
+        }
+      },
+      {
+        "id": "cul_hn_13",
+        "text": "{town} has too many crooked stalls and too little prayer.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "inTown": true,
+          "voice": "Prickly,Stoic,Blunt",
+          "topic": "RoadArrival,TavernChatter"
+        }
+      },
+      {
+        "id": "cul_hn_14",
+        "text": "May the Lord of Light see these cuts heal clean.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "topic": "PatchingUp"
+        }
+      },
+      {
+        "id": "cul_hn_15",
+        "text": "{enemy} chose wickedness and paid for it.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "topic": "AfterBattle"
+        }
+      },
+      {
+        "id": "cul_hn_16",
+        "text": "Do not let {town}'s vices turn your head.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "inTown": true,
+          "topic": "RoadArrival,TavernChatter"
+        }
+      }
+    ],
+    "culture.swamp": [
+      {
+        "id": "cul_swamp_01",
+        "text": "Dry socks feel richer than noble silk after Shark...",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_swamp_02",
+        "text": "Check the weeds first, then check who's smiling at you.",
+        "stance": "Wary",
+        "when": {
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_swamp_03",
+        "text": "Grow up dodging blood spiders and you move your feet quick.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "topic": "AfterBattle,TavernChatter"
+        }
+      },
+      {
+        "id": "cul_swamp_04",
+        "text": "Bit stiff here in {town}. Miss cheap gohan and quiet back rooms.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "inTown": true,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_swamp_05",
+        "text": "Never turn your back on a grinning smuggler.",
+        "stance": "Wary",
+        "when": {
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_swamp_06",
+        "text": "Clean rain? Beats desert heat.",
+        "stance": "Reassuring",
+        "when": {
+          "weather": "Rain",
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_swamp_07",
+        "text": "Wipe your weapon down or the damp'll rust it.",
+        "stance": "Neutral",
+        "when": {
+          "topic": "TavernChatter,AfterBattle"
+        }
+      },
+      {
+        "id": "cul_swamp_08",
+        "text": "Shark had spiders and gangs, sure, still beat bowing to samurai.",
+        "stance": "Neutral",
+        "when": {
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_swamp_09",
+        "text": "Stay close once the mist rises...",
+        "stance": "Wary",
+        "when": {
+          "night": true,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_swamp_10",
+        "text": "What I wouldn't give for hot gohan and bloodrum...",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "indoors": true,
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_swamp_11",
+        "text": "Keep your purse intact in Shark and {town}'s easy.",
+        "stance": "Bragging",
+        "when": {
+          "inTown": true,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_swamp_12",
+        "text": "Decent crew, {listener}. Straighter word than half the bosses in Shark.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_swamp_13",
+        "text": "Call that a fight? {enemy} swung slower than drunk swampers.",
+        "stance": "Bragging",
+        "when": {
+          "topic": "AfterBattle"
+        }
+      },
+      {
+        "id": "cul_swamp_14",
+        "text": "Wrap that cut tight before flies and bog grit get in it.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "topic": "PatchingUp"
+        }
+      },
+      {
+        "id": "cul_swamp_15",
+        "text": "Getting spotted for {crime} in front of witnesses?! Trying to get us gutted?!",
+        "stance": "Accusing",
+        "when": {
+          "topic": "CrimeReaction",
+          "factionRel": "allied"
+        }
+      }
+    ],
+    "culture.unitedcities": [
+      {
+        "id": "cul_uc_01",
+        "text": "Cats buy anything in the Empire... till your purse runs dry.",
+        "stance": "Neutral",
+        "when": {
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_uc_02",
+        "text": "Looking broke gets you jailed back home. Watch your purse in {town}.",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_uc_03",
+        "text": "Nobles sipping sake in silk while drifters chew dust...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "inTown": true,
+          "pride": "NotHigh",
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_uc_04",
+        "text": "See a noble out hunting, walk the other way.",
+        "stance": "Wary",
+        "when": {
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_uc_05",
+        "text": "Follow the caravan ruts if you want clean water.",
+        "stance": "Neutral",
+        "when": {
+          "inSettlement": false,
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_uc_06",
+        "text": "Every Empire gate wants a tax, a bribe, or your wrists...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "inTown": true,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_uc_07",
+        "text": "Act like you've got cats in {town} and guards ask less questions.",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true,
+          "topic": "RoadArrival,TavernChatter"
+        }
+      },
+      {
+        "id": "cul_uc_08",
+        "text": "Wrap your face tight in this dust.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "weather": "Dust",
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_uc_09",
+        "text": "Pay the gate and move on.",
+        "stance": "Reassuring",
+        "when": {
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_uc_10",
+        "text": "Not bad against {enemy}. Even samurai'd think twice.",
+        "stance": "Neutral",
+        "when": {
+          "topic": "AfterBattle"
+        }
+      },
+      {
+        "id": "cul_uc_11",
+        "text": "Back home everything's for sale. Glad you aren't, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_uc_12",
+        "text": "Patch up quick before manhunters smell easy slaves!",
+        "stance": "Wary",
+        "when": {
+          "topic": "AfterBattle,PatchingUp"
+        }
+      },
+      {
+        "id": "cul_uc_13",
+        "text": "Caught for {crime} without bribe money? Enjoy the slave camps.",
+        "stance": "Accusing",
+        "when": {
+          "topic": "CrimeReaction"
+        }
+      },
+      {
+        "id": "cul_uc_14",
+        "text": "Watch soft sand... skimmers bury right beside the road.",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false,
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_uc_15",
+        "text": "Bet {town}'s rich quarter drinks fine sake while the alleys starve.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "inTown": true,
+          "pride": "NotHigh",
+          "topic": "RoadArrival,TavernChatter"
+        }
+      }
+    ],
+    "culture.neutral": [
+      {
+        "id": "cul_wast_01",
+        "text": "Dry boots and spare med kits beat any lord's banner.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_wast_02",
+        "text": "Nobody out here cares who you used to be.",
+        "stance": "Neutral",
+        "when": {
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_wast_03",
+        "text": "Supplies in the pack, med kits handy...",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_wast_04",
+        "text": "Every rusted ruin out here used to be somebody's empire.",
+        "stance": "Neutral",
+        "when": {
+          "inSettlement": false,
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_wast_05",
+        "text": "Know when to fight or bolt.",
+        "stance": "Neutral",
+        "when": {
+          "topic": "TavernChatter,AfterBattle"
+        }
+      },
+      {
+        "id": "cul_wast_06",
+        "text": "No Phoenix, no nobles, no Queen... suits me fine.",
+        "stance": "Reassuring",
+        "when": {
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_wast_07",
+        "text": "Dust gets into everything...",
+        "stance": "Neutral",
+        "when": {
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_wast_08",
+        "text": "Stay out of low gullies, and don't trust polite strangers.",
+        "stance": "Neutral",
+        "when": {
+          "topic": "TavernChatter,RoadArrival"
+        }
+      },
+      {
+        "id": "cul_wast_09",
+        "text": "Dust at noon, wind all night, still beats wearing chains.",
+        "stance": "Neutral",
+        "when": {
+          "inSettlement": false,
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_wast_10",
+        "text": "Easy walking with people who don't panic, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "topic": "TavernChatter"
+        }
+      },
+      {
+        "id": "cul_wast_11",
+        "text": "{enemy} figured drifters were easy pickings.",
+        "stance": "Neutral",
+        "when": {
+          "topic": "AfterBattle"
+        }
+      },
+      {
+        "id": "cul_wast_12",
+        "text": "Resupply in {town} and leave before somebody invents a tax.",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true,
+          "topic": "RoadArrival,TavernChatter"
+        }
+      },
+      {
+        "id": "cul_wast_13",
+        "text": "Good thing we patch our own... nobody else is coming.",
+        "stance": "Neutral",
+        "when": {
+          "topic": "PatchingUp"
+        }
+      },
+      {
+        "id": "cul_wast_14",
+        "text": "Getting flagged for {crime} in {town}? Way to burn a safe stop.",
+        "stance": "Accusing",
+        "when": {
+          "inTown": true,
+          "topic": "CrimeReaction",
+          "factionRel": "allied"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+name: Feature request or note
+description: Suggest a change or jot down an idea for one of Jame's Kenshi mods.
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Mod
+      description: Which mod is this about?
+      options:
+        - Fiefdom
+        - Living Voices
+        - Body Sliders
+        - Unintrusive Character Titles
+        - Dynamic Names
+        - Age of Industry
+        - Building Variety
+        - Amputations
+        - Execution
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Describe the feature, adjustment, or note.
+    validations:
+      required: true

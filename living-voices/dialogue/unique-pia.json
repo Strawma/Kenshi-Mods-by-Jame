@@ -1,0 +1,1370 @@
+{
+  "packId": "lv_unique_pia",
+  "version": "0.9.0",
+  "properStarts": [
+    "Flotsam",
+    "I",
+    "Inquisitor",
+    "Inquisitors",
+    "Moll",
+    "Naevia",
+    "Okran",
+    "Okranite",
+    "Okranites",
+    "Paladin",
+    "Paladins",
+    "Pia",
+    "Rebirth"
+  ],
+  "characterSets": [
+    {
+      "id": "pia",
+      "recordIds": [
+        "50280-Dialogue.mod"
+      ],
+      "names": [
+        "Pia"
+      ],
+      "exclusive": false
+    }
+  ],
+  "pools": {
+    "character.pia.tavern.open": [
+      {
+        "id": "uniq_pia_tav_o_01",
+        "text": "Daily bread and open road... honestly, that's plenty.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_tav_o_02",
+        "text": "Haven't poked my own eye out with my sword yet.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_tav_o_03",
+        "text": "Leaving the Holy Nation still feels unreal sometimes...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_tav_o_04",
+        "text": "Wait, people in {town} can just walk around without prayer papers?",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_tav_o_05",
+        "text": "Sitting still too long makes my legs restless...",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_tav_o_06",
+        "text": "Wide open country feels huge after hiding in forest cabins.",
+        "stance": "Reassuring",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_tav_o_07",
+        "text": "I'm still clumsy with a sword, though nobody outruns me.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_tav_o_08",
+        "text": "Need a message run past guards? I'm fast.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_tav_o_09",
+        "text": "A dry roof and no priests yelling at women. Thank Okran.",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_tav_o_10",
+        "text": "Paladin armor glints white from miles off if you squint, {listener}...",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_tav_o_11",
+        "text": "Can people really just bribe guards in places like {town}?",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_tav_o_12",
+        "text": "Mercy, Okran, it's dark out here...",
+        "stance": "Wary",
+        "when": {
+          "night": true,
+          "inSettlement": false
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_tav_o_13",
+        "text": "Dust stings your eyes, hides runners from paladins though.",
+        "stance": "Neutral",
+        "when": {
+          "weather": "Dust"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_tav_o_14",
+        "text": "I hope Naevia'd be proud seeing me out here.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.pia.tavern.reply": [
+      {
+        "id": "uniq_pia_tav_r_01",
+        "text": "You can count on me.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_tav_r_02",
+        "text": "Long as Holy Nation patrols stay clear, sounds good.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_tav_r_03",
+        "text": "Veteran Flotsam scouts say the exact same thing.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_tav_r_04",
+        "text": "Indoors is nice, open trails feel safer though...",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_tav_r_05",
+        "text": "If they spot us, want me drawing their chase wide?",
+        "stance": "Reassuring",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_tav_r_06",
+        "text": "Oh... sorry, didn't mean to upset you.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Accusing"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_tav_r_07",
+        "text": "Did you spot white armor out there?",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false,
+          "prevStance": "Wary"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_tav_r_08",
+        "text": "Then we kill what's left of 'em and make it simple.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_tav_r_09",
+        "text": "Glad to have steady company watching the trail.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_tav_r_10",
+        "text": "Keep your pack strapped tight in case we need to bolt...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_tav_r_11",
+        "text": "Sore legs still beat Rebirth chains.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Grumbling,Somber"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_tav_r_12",
+        "text": "Sure you can run fast enough to back that up?",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Bragging"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.pia.road.open": [
+      {
+        "id": "uniq_pia_rd_o_01",
+        "text": "We reached {town} already? Barely broke a sweat.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_rd_o_02",
+        "text": "Check {town}'s banners first, Okranite flags mean run.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_rd_o_03",
+        "text": "Thank Okran we made {town} safe.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_rd_o_04",
+        "text": "Do shops in {town} sell fresh bread to women without an escort?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_rd_o_05",
+        "text": "Open sky beats palisade walls.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_rd_o_06",
+        "text": "Want me jogging ahead to check the road?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_rd_o_07",
+        "text": "My legs could go another three miles easy, {listener}.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_rd_o_08",
+        "text": "No dust clouds following our tracks.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_rd_o_09",
+        "text": "Keep your packs strapped neat in case we run before dawn...",
+        "stance": "Wary",
+        "when": {
+          "night": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_rd_o_10",
+        "text": "Flotsam runners always check for two ways out.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_rd_o_11",
+        "text": "Anyone need water?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_rd_o_12",
+        "text": "Clean wind and dry boots.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.pia.road.reply": [
+      {
+        "id": "uniq_pia_rd_r_01",
+        "text": "Right beside you.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_rd_r_02",
+        "text": "Checking the hills for white armor...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary,Accusing"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_rd_r_03",
+        "text": "Toss the urgent med kits in my bag so I can run 'em fast.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_rd_r_04",
+        "text": "Rest a bit, rough dirt wears anyone down.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Grumbling,Somber"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_rd_r_05",
+        "text": "Nobody's catching us today.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Bragging,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_rd_r_06",
+        "text": "Two ways out from here, looks safe.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.pia.afterbattle.open": [
+      {
+        "id": "uniq_pia_ab_o_01",
+        "text": "Did you see that, Naevia?! I didn't run!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_pia_ab_o_02",
+        "text": "Mercy, Okran... {enemy} went down.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_ab_o_03",
+        "text": "People back home said I'd never make a fighter...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_ab_o_04",
+        "text": "Everyone's legs still alright?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_ab_o_05",
+        "text": "{enemy} swung too slow to pin me down.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_ab_o_06",
+        "text": "Let's bandage quick before {enemy} can draw more company...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_ab_o_07",
+        "text": "My heart's pounding... we really beat {enemy}?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_ab_o_08",
+        "text": "Check {enemy} and let's get off the main track.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_ab_o_09",
+        "text": "I didn't even drop my sword once!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_ab_o_10",
+        "text": "You were amazing out there, {listener}.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_ab_o_11",
+        "text": "Thank Okran... everyone still breathing?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_ab_o_12",
+        "text": "Stood my ground with friends instead of running.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.pia.afterbattle.reply": [
+      {
+        "id": "uniq_pia_ab_r_01",
+        "text": "Still in one piece...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_ab_r_02",
+        "text": "Caught a cut, both legs still run fine though.",
+        "stance": "Reassuring",
+        "when": {
+          "wounded": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_ab_r_03",
+        "text": "Jogging up the hill to look around while you check {enemy}.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary,Accusing"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_ab_r_04",
+        "text": "Thank Okran we held together.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_ab_r_05",
+        "text": "{enemy} couldn't catch us at all.",
+        "stance": "Bragging",
+        "when": {
+          "prevStance": "Bragging"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_ab_r_06",
+        "text": "Who needs bandages first?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_ab_r_07",
+        "text": "Sit down a minute while we wrap cuts.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Grumbling,Somber"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_ab_r_08",
+        "text": "Ready to move whenever everyone's patched.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.pia.patching.open": [
+      {
+        "id": "uniq_pia_pat_o_01",
+        "text": "Ow... my ankle's still whole, isn't it?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_pat_o_02",
+        "text": "Mercy, Okran, that stings...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_pat_o_03",
+        "text": "Thanks, a scout isn't much good on one leg.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_pat_o_04",
+        "text": "Wrap it snug enough to sprint if paladins show up...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_pat_o_05",
+        "text": "Way gentler than when I bandage myself.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_pat_o_06",
+        "text": "Hurts, though I'm glad I didn't bolt.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_pat_o_07",
+        "text": "Save the rest of the med kit for the heavy fighters.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_pat_o_08",
+        "text": "Keep looking down the trail while wrapping this...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_pat_o_09",
+        "text": "Holds fine when I step on it. Phew.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_pat_o_10",
+        "text": "Thank you, {listener}.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.pia.patching.reply": [
+      {
+        "id": "uniq_pia_pat_r_01",
+        "text": "Concentrate, Pia... hold still, wrapping the bandage now.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_pat_r_02",
+        "text": "Oh... sparks aren't supposed to fly out of you, are they?",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_pat_r_03",
+        "text": "Mercy, that's so much blood... don't move!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_pat_r_04",
+        "text": "I've never fixed metal limbs before, hold still...",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_pat_r_05",
+        "text": "Phew, didn't poke you too bad with the needle.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_pat_r_06",
+        "text": "Think that plate's clamped tight again...",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_pat_r_07",
+        "text": "Don't pass out on me, please...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_pia_pat_r_08",
+        "text": "Tied the bandage light so you can still run.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_pat_r_09",
+        "text": "Lean on my shoulder if standing makes you dizzy.",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_pia_pat_r_10",
+        "text": "Did that fix it?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.pia.grief.open": [
+      {
+        "id": "uniq_pia_grf_o_01",
+        "text": "Losing {dead} feels like losing Naevia all over again...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_grf_o_02",
+        "text": "{dead} stood up for us right to the end...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_grf_o_03",
+        "text": "Ran as fast as I could and still didn't reach {dead} in time.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_grf_o_04",
+        "text": "Mercy, Okran... {dead} made rough roads feel safe.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_grf_o_05",
+        "text": "I won't forget {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_grf_o_06",
+        "text": "Rest in peace, {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.pia.grief.reply": [
+      {
+        "id": "uniq_pia_grf_r_01",
+        "text": "I know how much losing family hurts... poor {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_grf_r_02",
+        "text": "{dead} died protecting friends.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_grf_r_03",
+        "text": "Stay right beside me, I can't lose you after {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_grf_r_04",
+        "text": "Staying free and alive is how we honor {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_grf_r_05",
+        "text": "Can we bury {dead} somewhere quiet first?",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_grf_r_06",
+        "text": "Okran keep {dead} safe...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.pia.crime.open": [
+      {
+        "id": "uniq_pia_crm_o_01",
+        "text": "Rebirth taught us what chains are worth! Drop 'em!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Enslaving"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_crm_o_02",
+        "text": "Open every cage! I'll keep an eye out for guards!",
+        "stance": "Reassuring",
+        "when": {
+          "crime": "FreeingPrisoners"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_crm_o_03",
+        "text": "Put them down! You can't just snatch people!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Kidnapping"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_crm_o_04",
+        "text": "If {town}'s guards yell about {crime}, be ready to sprint...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_crm_o_05",
+        "text": "Hey, don't bring guards down on us over {crime}!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_crm_o_06",
+        "text": "Stealing off regular stalls feels wrong...",
+        "stance": "Grumbling",
+        "when": {
+          "crime": "Stealing",
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_pia_crm_o_07",
+        "text": "Mercy, the guards just yelled about {crime}!",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_crm_o_08",
+        "text": "Are we gonna get locked up for {crime}?",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.pia.crime.reply": [
+      {
+        "id": "uniq_pia_crm_r_01",
+        "text": "Run on my heels, heavy guards can't catch us over {crime}!",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_crm_r_02",
+        "text": "Come on, move quick before they pin {crime} on us...",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_crm_r_03",
+        "text": "Please don't call the guards over {crime}, I'm leaving right now!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_crm_r_04",
+        "text": "I can lead the guards wide if they chase me for {crime}...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_crm_r_05",
+        "text": "Walk fast past the gate...",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_crm_r_06",
+        "text": "Duck out of sight before they load crossbows!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.pia.combat.taunt": [
+      {
+        "id": "uniq_pia_taunt_01",
+        "text": "This one's for Naevia!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_taunt_02",
+        "text": "Too slow!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_taunt_03",
+        "text": "{enemy} swung at empty air!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_taunt_04",
+        "text": "Nobody chains free women here!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_taunt_05",
+        "text": "I'm not running away!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_taunt_06",
+        "text": "{enemy} can't catch a Flotsam scout!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_taunt_07",
+        "text": "For the sisters of Flotsam!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_taunt_08",
+        "text": "Stay away from my friends!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_taunt_09",
+        "text": "{enemy} can't keep up!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_taunt_10",
+        "text": "Mercy, Okran, give me strength!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_taunt_11",
+        "text": "Back off!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_taunt_12",
+        "text": "Did you see that, Naevia?!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.pia.combat.ally_down": [
+      {
+        "id": "uniq_pia_ad_01",
+        "text": "{subject}'s down, running right over!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_ad_02",
+        "text": "Get off {subject}!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_ad_03",
+        "text": "{subject} lost a limb, bandages right now!",
+        "stance": "Wary",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": false
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_ad_04",
+        "text": "{subject} went down, cover 'em for repairs!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_ad_05",
+        "text": "Keep 'em busy while I grab {subject}!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_ad_06",
+        "text": "Wake up, {subject}... please wake up!",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_ad_07",
+        "text": "Nobody puts {subject} in chains!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_ad_08",
+        "text": "Pulling {subject} clear!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_ad_09",
+        "text": "Don't die on me, {subject}... please!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_ad_10",
+        "text": "Cover {subject}!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.pia.intro.give": [
+      {
+        "id": "uniq_pia_int_g_01",
+        "text": "I'm Pia, Flotsam scout.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_int_g_02",
+        "text": "Name's Pia... fast legs, if you need someone watching for paladins.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_int_g_03",
+        "text": "I'm Pia.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_int_g_04",
+        "text": "Call me Pia, used to run messages in the northern woods.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_int_g_05",
+        "text": "Long as you aren't Holy Nation, nice to meet you. I'm Pia.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_int_g_06",
+        "text": "Pia. Just glad to walk open roads.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.pia.intro.reply": [
+      {
+        "id": "uniq_pia_int_r_01",
+        "text": "Nice meeting you, {listener}, mind the paladin roads.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_int_r_02",
+        "text": "Safe travels out there.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_int_r_03",
+        "text": "Glad to meet someone friendly.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_int_r_04",
+        "text": "Give white armor a wide berth if you head north.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_int_r_05",
+        "text": "Okran keep your road clear.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_int_r_06",
+        "text": "I'll remember your face.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.pia.any": [
+      {
+        "id": "uniq_pia_any_01",
+        "text": "Still feels strange walking in the open without hiding...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_any_02",
+        "text": "White armor shines from miles away.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_any_03",
+        "text": "Daily bread and good company.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_any_04",
+        "text": "Boots laced tight.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_any_05",
+        "text": "Everything out here is so different from home...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_pia_any_06",
+        "text": "Quiet wind.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.pia.mask_strain.compliance": [
+      {
+        "id": "uniq_pia_msc_01",
+        "text": "I heard you... don't yell like a priest.",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "maskStrain": true
+        }
+      },
+      {
+        "id": "uniq_pia_msc_02",
+        "text": "I'm trying my best.",
+        "stance": "Somber",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "maskStrain": true
+        }
+      }
+    ],
+    "character.pia.mask_strain.defiance": [
+      {
+        "id": "uniq_pia_msd_01",
+        "text": "Quit talking down to me, I didn't flee home to get bullied!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "defianceReady": true
+        }
+      },
+      {
+        "id": "uniq_pia_msd_02",
+        "text": "Save that high-and-mighty barking for someone who kneels!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "defianceReady": true
+        }
+      }
+    ],
+    "character.pia.silence.reply": [
+      {
+        "id": "uniq_pia_sil_01",
+        "text": "...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_pia_sil_02",
+        "text": "Um...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.pia.memory.snapped_at_ally": [
+      {
+        "id": "uniq_pia_snp_01",
+        "text": "Sorry I snapped earlier, thought I saw paladins...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_pia_snp_02",
+        "text": "Forgive me barking back there.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ],
+    "character.pia.stress": [
+      {
+        "id": "uniq_pia_str_01",
+        "text": "Concentrate, Pia... stay close...",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_pia_str_02",
+        "text": "Mercy, Okran, keep us moving...",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "underStress": true
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+# Body Sliders: English ¦ Russian ¦ French ¦ Spanish ¦ Simplified Chinese. Written into locale/<code>/LC_MESSAGES/body_sliders.po by
+# the translation writer: po.py write src/locale/strings.txt body_sliders src/locale
+Body Sliders ¦ Ползунки тела ¦ Curseurs corporels ¦ Controles corporales ¦ 体型滑块
+The character's base body shape, shown live in the preview. ¦ Базовая форма тела персонажа, видна сразу в предпросмотре. ¦ La silhouette de base du personnage, visible en direct dans l'aperçu. ¦ La forma corporal base del personaje, visible en directo en la vista previa. ¦ 角色的基础体型，在预览中实时显示。
+Body Sliders (In-World) ¦ Ползунки тела (в мире) ¦ Curseurs corporels (en jeu) ¦ Controles corporales (en el mundo) ¦ 体型滑块（游戏世界中）
+Applied live in the world (not shown in editor preview yet). ¦ Применяется в игровом мире (в предпросмотре редактора пока не видно). ¦ Appliqué en jeu (pas encore visible dans l'aperçu de l'éditeur). ¦ Se aplica en el mundo (aún no se ve en la vista previa del editor). ¦ 在游戏世界中生效（编辑器预览中暂不显示）。
+Body Preset ¦ Тип фигуры ¦ Silhouette prédéfinie ¦ Figura predefinida ¦ 体型预设
+Custom / Sliders ¦ Своя / ползунки ¦ Personnalisée / curseurs ¦ Personalizada / controles ¦ 自定义 / 滑块
+Use the individual sliders below. ¦ Используйте отдельные ползунки ниже. ¦ Utilisez les curseurs individuels ci-dessous. ¦ Usa los controles individuales de abajo. ¦ 使用下方的各个滑块。
+Slim ¦ Стройная ¦ Mince ¦ Delgada ¦ 苗条
+Leaner torso, limbs, and jaw. ¦ Более худые торс, конечности и челюсть. ¦ Torse, membres et mâchoire plus fins. ¦ Torso, extremidades y mandíbula más delgados. ¦ 躯干、四肢和下颌更瘦。
+Stout ¦ Плотная ¦ Trapue ¦ Robusta ¦ 壮实
+A rounder midsection and gentle fullness. ¦ Более округлая середина торса и лёгкая полнота. ¦ Un milieu du torse plus rond et des formes douces. ¦ Torso medio más redondeado y algo de volumen. ¦ 躯干中部更圆润，略显丰满。
+Portly ¦ Полная ¦ Corpulente ¦ Rolliza ¦ 富态
+A fuller midsection, heavier chest, fuller limbs. ¦ Полнее середина торса, массивнее грудь, полнее конечности. ¦ Milieu du torse plus plein, poitrine plus lourde, membres plus pleins. ¦ Torso medio más lleno, pecho más pesado, extremidades más llenas. ¦ 躯干中部更饱满，胸部更厚实，四肢更粗。
+Corpulent ¦ Тучная ¦ Massive ¦ Corpulenta ¦ 肥硕
+A heavy midsection and full body. ¦ Массивная середина торса и полное тело. ¦ Un milieu du torse lourd et un corps plein. ¦ Torso medio pesado y cuerpo lleno. ¦ 躯干中部厚重，全身丰满。
+Pear ¦ Груша ¦ Poire ¦ Pera ¦ 梨形
+Heavier lower midsection, hips, rear, and thighs. ¦ Тяжелее низ торса, бёдра, ягодицы и ляжки. ¦ Bas du torse, hanches, fessier et cuisses plus lourds. ¦ Torso bajo, caderas, glúteos y muslos más pesados. ¦ 躯干下部、髋部、臀部和大腿更厚重。
+Burly ¦ Крепкая ¦ Costaude ¦ Fornida ¦ 魁梧
+Broad shoulders, thick arms, heavy chest and midsection. ¦ Широкие плечи, толстые руки, массивные грудь и середина торса. ¦ Épaules larges, bras épais, poitrine et milieu du torse lourds. ¦ Hombros anchos, brazos gruesos, pecho y torso medio pesados. ¦ 宽肩、粗臂，胸部和躯干中部厚重。
+Midsection ¦ Середина торса ¦ Milieu du torse ¦ Torso medio ¦ 躯干中部
+Lower Midsection ¦ Низ торса ¦ Bas du torse ¦ Torso bajo ¦ 躯干下部
+Upper Midsection ¦ Верх торса ¦ Haut du torse ¦ Torso alto ¦ 躯干上部
+Chest / Bust ¦ Грудь ¦ Poitrine ¦ Pecho / busto ¦ 胸部
+Shoulders ¦ Плечи ¦ Épaules ¦ Hombros ¦ 肩部
+Rear / Seat ¦ Ягодицы ¦ Fessier ¦ Glúteos ¦ 臀部
+Waist / Hips ¦ Талия / бока ¦ Taille / hanches ¦ Cintura / caderas ¦ 腰部 / 髋部
+Thighs ¦ Бёдра ¦ Cuisses ¦ Muslos ¦ 大腿
+Calves ¦ Икры ¦ Mollets ¦ Pantorrillas ¦ 小腿
+Upper Arms ¦ Верх рук ¦ Haut des bras ¦ Brazos ¦ 上臂
+Forearms ¦ Предплечья ¦ Avant-bras ¦ Antebrazos ¦ 前臂
+Neck ¦ Шея ¦ Cou ¦ Cuello ¦ 颈部
+Jaw / Cheeks ¦ Челюсть / щёки ¦ Mâchoire / joues ¦ Mandíbula / mejillas ¦ 下颌 / 脸颊
+Hands & Feet ¦ Кисти и ступни ¦ Mains et pieds ¦ Manos y pies ¦ 手脚
+Muscle Overrides ¦ Переопределение мышц ¦ Remplacement musculaire ¦ Anulación muscular ¦ 肌肉覆盖
+Override how skills and strength change muscle lines and bulk. ¦ Переопределяет влияние навыков и силы на рельеф и массу мышц. ¦ Remplace l'effet des compétences et de la force sur la définition et le volume musculaires. ¦ Anula cómo las habilidades y la fuerza cambian la definición y el volumen muscular. ¦ 覆盖技能和力量对肌肉线条与肌肉体格的影响。
+Muscle Definition ¦ Рельеф мышц ¦ Définition musculaire ¦ Definición muscular ¦ 肌肉线条
+Definition Level ¦ Уровень рельефа ¦ Niveau de définition ¦ Nivel de definición ¦ 线条程度
+Muscle Bulk ¦ Масса мышц ¦ Volume musculaire ¦ Volumen muscular ¦ 肌肉体格
+Bulk Level ¦ Уровень массы ¦ Niveau de volume ¦ Nivel de volumen ¦ 体格程度
+From Skills ¦ От навыков ¦ Selon les compétences ¦ Según habilidades ¦ 跟随技能
+Off ¦ Выкл. ¦ Désactivé ¦ Desactivado ¦ 关闭
+Custom ¦ Своё ¦ Personnalisé ¦ Personalizado ¦ 自定义
+Normal Kenshi behavior: increases with Athletics, Swimming, Dexterity, and Martial Arts. ¦ Обычное поведение Kenshi: растёт с атлетикой, плаванием, ловкостью и боевыми искусствами. ¦ Comportement normal de Kenshi : augmente avec l'athlétisme, la natation, la dextérité et les arts martiaux. ¦ Comportamiento normal de Kenshi: aumenta con atletismo, natación, destreza y artes marciales. ¦ 遵循剑士原版机制：随田径、游泳、敏捷和武术提升而增加。
+Turns off skill-driven muscle definition completely. ¦ Полностью отключает рост рельефа мышц от навыков. ¦ Désactive complètement la définition musculaire liée aux compétences. ¦ Desactiva por completo la definición muscular basada en habilidades. ¦ 完全关闭由技能带来的肌肉线条增长。
+Locks muscle definition at the slider value below, regardless of skills. ¦ Фиксирует рельеф мышц на значении ползунка ниже, независимо от навыков. ¦ Fixe la définition musculaire à la valeur du curseur ci-dessous, quelles que soient les compétences. ¦ Fija la definición muscular al valor del control de abajo, sin importar las habilidades. ¦ 将肌肉线条锁定为下方滑块的数值，不受技能影响。
+Normal Kenshi behavior: widens the body with Strength, Weapon Smithing, and Armour Smithing. ¦ Обычное поведение Kenshi: расширяет тело с ростом силы, оружейного и бронного дела. ¦ Comportement normal de Kenshi : élargit le corps avec la force, la forge d'armes et la forge d'armures. ¦ Comportamiento normal de Kenshi: ensancha el cuerpo con la fuerza, la forja de armas y la forja de armaduras. ¦ 遵循剑士原版机制：随力量、武器锻造和护甲锻造提升而变壮。
+Turns off skill-driven muscle bulk completely (neutral build). ¦ Полностью отключает рост мышечной массы от навыков (нейтральное телосложение). ¦ Désactive complètement le volume musculaire lié aux compétences (corpulence neutre). ¦ Desactiva por completo el volumen muscular basado en habilidades (complexión neutra). ¦ 完全关闭由技能带来的肌肉体格增长（中性体格）。
+Locks muscle bulk at the slider value below, regardless of skills. ¦ Фиксирует мышечную массу на значении ползунка ниже, независимо от навыков. ¦ Fixe le volume musculaire à la valeur du curseur ci-dessous, quelles que soient les compétences. ¦ Fija el volumen muscular al valor del control de abajo, sin importar las habilidades. ¦ 将肌肉体格锁定为下方滑块的数值，不受技能影响。

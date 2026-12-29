@@ -1,0 +1,1367 @@
+{
+  "packId": "lv_unique_cat",
+  "version": "0.9.0",
+  "properStarts": [
+    "Cat",
+    "Chubbs",
+    "Empire",
+    "I",
+    "United"
+  ],
+  "characterSets": [
+    {
+      "id": "cat",
+      "recordIds": [
+        "45493-Dialogue.mod"
+      ],
+      "names": [
+        "Cat"
+      ],
+      "exclusive": false
+    }
+  ],
+  "pools": {
+    "character.cat.tavern.open": [
+      {
+        "id": "uniq_cat_tav_o_01",
+        "text": "Yosh! Roof overhead, drinks flowing, who's buying?",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_tav_o_02",
+        "text": "Never wear your best date shirt on bandit roads, {listener}, trust me...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_tav_o_03",
+        "text": "What's everybody drinking, eh?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_tav_o_04",
+        "text": "Strutting through {town} looking this good oughta be illegal!",
+        "stance": "Reassuring",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_tav_o_05",
+        "text": "Hngh... still shaking off one hell of a hangover...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_tav_o_06",
+        "text": "Open road, zero cages, looking sharp!",
+        "stance": "Reassuring",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_tav_o_07",
+        "text": "Face still looks handsome, right? No weird bruises?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_tav_o_08",
+        "text": "Dusty rags really kill my style out here...",
+        "stance": "Neutral",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_tav_o_09",
+        "text": "Now this is more like it!",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_tav_o_10",
+        "text": "Think bandits hide behind those rocks? Keep 'em off my face...",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_tav_o_11",
+        "text": "Think anybody in {town} is throwing a party?",
+        "stance": "Reassuring",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_tav_o_12",
+        "text": "Cold night air beats Dust King's stinking tower any day.",
+        "stance": "Reassuring",
+        "when": {
+          "night": true,
+          "inSettlement": false
+        },
+        "specificity": 2,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_tav_o_13",
+        "text": "Number one medic and brawler right here!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_tav_o_14",
+        "text": "Still owe you big for popping that cage lock.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.cat.tavern.reply": [
+      {
+        "id": "uniq_cat_tav_r_01",
+        "text": "Yosh! Couldn't have said it better!",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_tav_r_02",
+        "text": "Ohhh yeah, now we're talking!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_tav_r_03",
+        "text": "Just keep sharp things away from the face and I'm golden.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_tav_r_04",
+        "text": "Another round cures half what ails you, right?",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_tav_r_05",
+        "text": "Whoa, cool it, we're pals here...",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Accusing"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_tav_r_06",
+        "text": "Hey, beats sitting in a bandit cage!",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Grumbling"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_tav_r_07",
+        "text": "Crossbows? Yeesh, let somebody uglier walk in front...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_tav_r_08",
+        "text": "Listen to you brag, almost sounds like me!",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Bragging"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_tav_r_09",
+        "text": "Long as nobody bleeds on my boots out here...",
+        "stance": "Neutral",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_tav_r_10",
+        "text": "Rough talk... need a drink?",
+        "stance": "Somber",
+        "when": {
+          "prevStance": "Somber"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_tav_r_11",
+        "text": "Something creepy out there?",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_tav_r_12",
+        "text": "Boom! That's the plan!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.cat.road.open": [
+      {
+        "id": "uniq_cat_rd_o_01",
+        "text": "Made it to {town}, how about a celebration, eh?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_rd_o_02",
+        "text": "Let's grab med kits in {town}, blood makes me queasy enough...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_rd_o_03",
+        "text": "Watch everyone in {town} turn heads when we walk in!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_rd_o_04",
+        "text": "Stick close in {town}, {listener}, kidnapper gangs give me the creeps...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_rd_o_05",
+        "text": "Didn't even break a sweat on that run!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_rd_o_06",
+        "text": "Fresh air and open sky!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_rd_o_07",
+        "text": "Hate narrow canyons... bandits jump out of nowhere.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_rd_o_08",
+        "text": "Can we stop? My head's pounding...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_rd_o_09",
+        "text": "Quiet night, zero padlocks rattling.",
+        "stance": "Reassuring",
+        "when": {
+          "night": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_rd_o_10",
+        "text": "Put me in the middle so nothing scratches the face, alright?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_rd_o_11",
+        "text": "Boom, who's the man?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_rd_o_12",
+        "text": "Nice breeze out here.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.cat.road.reply": [
+      {
+        "id": "uniq_cat_rd_r_01",
+        "text": "Right behind you!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_rd_r_02",
+        "text": "Keeping my head down for crossbows...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary,Accusing"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_rd_r_03",
+        "text": "Med kit's strapped right here.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_rd_r_04",
+        "text": "Take five, sore legs beat Dust King cage bars.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Grumbling,Somber"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_rd_r_05",
+        "text": "Yosh! Yell for Cat if anyone gets nicked!",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Bragging,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_rd_r_06",
+        "text": "Good spot to rest?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.cat.afterbattle.open": [
+      {
+        "id": "uniq_cat_ab_o_01",
+        "text": "Sweet victory over {enemy}, celebration time!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_ab_o_02",
+        "text": "Look at {enemy} flat on the ground!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_ab_o_03",
+        "text": "Yeesh, so much blood, don't look down...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_ab_o_04",
+        "text": "Tell me {enemy} didn't mess up my face!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_ab_o_05",
+        "text": "Make sure {enemy} can't get up while I grab the meds...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_ab_o_06",
+        "text": "Number one med in town coming through!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_ab_o_07",
+        "text": "Thought {enemy} might ruin my good looks...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_ab_o_08",
+        "text": "Grab any med kits off {enemy}, would you?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_ab_o_09",
+        "text": "Nice block against {enemy} back there, {listener}!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_ab_o_10",
+        "text": "{enemy} picked the wrong crew to mug!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_ab_o_11",
+        "text": "Ugh, looking at all this blood makes me wanna throw up...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_ab_o_12",
+        "text": "Hngh... feels worse than a hangover...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.cat.afterbattle.reply": [
+      {
+        "id": "uniq_cat_ab_r_01",
+        "text": "Yosh! Face still pretty and I'm still breathing!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_ab_r_02",
+        "text": "I hate blood... 'specially my own blood...",
+        "stance": "Grumbling",
+        "when": {
+          "wounded": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_ab_r_03",
+        "text": "Keep an eye out while I wrap people up.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary,Accusing"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_ab_r_04",
+        "text": "Boom! Saved me half a med kit!",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Bragging,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_ab_r_05",
+        "text": "{enemy} went down hard!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_ab_r_06",
+        "text": "Check {enemy} for bandages, I'm running low...",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Grumbling,Somber"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_ab_r_07",
+        "text": "Bandages are on, thank god.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_ab_r_08",
+        "text": "Give me a minute before we walk...",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.cat.patching.open": [
+      {
+        "id": "uniq_cat_pat_o_01",
+        "text": "Ow! I hate blood... 'specially my own blood, {listener}!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_pat_o_02",
+        "text": "So much blood... I think I'm gonna throw up...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_pat_o_03",
+        "text": "Careful! Tell me that won't leave an ugly scar!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_pat_o_04",
+        "text": "Yeesh, don't tell me how deep it is, just wrap it...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_pat_o_05",
+        "text": "Easy with the bandage!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_pat_o_06",
+        "text": "At least they missed the face...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_pat_o_07",
+        "text": "Is the bleeding stopping yet?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_pat_o_08",
+        "text": "Keep looking behind you while tying that...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_pat_o_09",
+        "text": "Okay, dizziness is fading. You're the best.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_pat_o_10",
+        "text": "Good as new, eh?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.cat.patching.reply": [
+      {
+        "id": "uniq_cat_pat_r_01",
+        "text": "Number one med in town, hold still!",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_pat_r_02",
+        "text": "Metal limbs don't make me queasy at least!",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_pat_r_03",
+        "text": "We gotta amputate... haha, cool it, I'm kidding!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_pat_r_04",
+        "text": "Clamping that plate tight, way less gross than stitching!",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_pat_r_05",
+        "text": "Wrapped tight, try not to bleed on me!",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_pat_r_06",
+        "text": "Pin's tight again, good as new!",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_pat_r_07",
+        "text": "Now that's a wound... hold still while I bandage it...",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_pat_r_08",
+        "text": "Breathe slow, don't puke on the medic.",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_cat_pat_r_09",
+        "text": "Sit a second before jumping up.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_pat_r_10",
+        "text": "Boom, all bandaged up!",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "listenerRobot": false
+        }
+      }
+    ],
+    "character.cat.grief.open": [
+      {
+        "id": "uniq_cat_grf_o_01",
+        "text": "Damn it... {dead} is gone, and I couldn't even patch 'em back together...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_grf_o_02",
+        "text": "Ran over as fast as I could and still lost {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_grf_o_03",
+        "text": "Don't feel much like celebrating with {dead} gone.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_grf_o_04",
+        "text": "{dead} took hits up front so the rest of us walked away.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_grf_o_05",
+        "text": "Damn it... gonna miss {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_grf_o_06",
+        "text": "See you on the other side, {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.cat.grief.reply": [
+      {
+        "id": "uniq_cat_grf_r_01",
+        "text": "Used every med kit I had... sorry about {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_grf_r_02",
+        "text": "{dead} went down swinging for us.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_grf_r_03",
+        "text": "Don't run out past me, I can't lose you after {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_grf_r_04",
+        "text": "Yeah... this road sucks without {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_grf_r_05",
+        "text": "Let's bury {dead} out under open sky.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_grf_r_06",
+        "text": "Rest easy, {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.cat.crime.open": [
+      {
+        "id": "uniq_cat_crm_o_01",
+        "text": "Put 'em down, kidnapper scum!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Kidnapping"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_crm_o_02",
+        "text": "Slaver chains?! Drop 'em right now!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Enslaving"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_crm_o_03",
+        "text": "Pop every cage lock! Nobody rots behind bars!",
+        "stance": "Reassuring",
+        "when": {
+          "crime": "FreeingPrisoners"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_crm_o_04",
+        "text": "Yosh, bust that padlock open!",
+        "stance": "Reassuring",
+        "when": {
+          "crime": "Jailbreak"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_crm_o_05",
+        "text": "Uh, getting pinched in {town} for {crime} puts me back in a cage...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_crm_o_06",
+        "text": "Oi, don't get us thrown back in a cage over {crime}!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_crm_o_07",
+        "text": "Are you trying to get us locked up for {crime}?",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_crm_o_08",
+        "text": "Guards are yelling about {crime}, let's bail!",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.cat.crime.reply": [
+      {
+        "id": "uniq_cat_crm_r_01",
+        "text": "Move quick, I'm not doing cage time over {crime}!",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_crm_r_02",
+        "text": "Duck down the alley before {town}'s guards pin {crime} on me...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_crm_r_03",
+        "text": "Whoa, chill out, nobody got hurt over {crime}! I'm leaving!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile",
+          "crime": "Stealing,Trespassing,Smuggling"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_crm_r_04",
+        "text": "Jail keys jingling over {crime} gives me the shakes...",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_crm_r_05",
+        "text": "Act cool and keep walking...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_crm_r_06",
+        "text": "Too pretty for prison cages!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.cat.combat.taunt": [
+      {
+        "id": "uniq_cat_taunt_01",
+        "text": "Not the face! Watch the face!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_taunt_02",
+        "text": "Yosh! Who wants some?!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_taunt_03",
+        "text": "{enemy} won't lock Cat up!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_cat_taunt_04",
+        "text": "Too pretty to die out here! Hit somebody uglier!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_taunt_05",
+        "text": "Boom! Guess {enemy} wanted a beating!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_taunt_06",
+        "text": "Keep your filthy hands off me!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_taunt_07",
+        "text": "Who's the man?! I'm the man!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_taunt_08",
+        "text": "{enemy} picked the wrong party!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_taunt_09",
+        "text": "Yeesh, watch where you swing that thing!",
+        "stance": "Wary",
+        "when": {
+          "wounded": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_taunt_10",
+        "text": "Ohhh yeah, round two!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_taunt_11",
+        "text": "Stay down!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_taunt_12",
+        "text": "Not the face!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.cat.combat.ally_down": [
+      {
+        "id": "uniq_cat_ad_01",
+        "text": "{subject}'s down! Cover me!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_ad_02",
+        "text": "Get off {subject}! Medic coming through!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_ad_03",
+        "text": "{subject} lost a limb! Oh god, so much blood, hold on!",
+        "stance": "Wary",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": false
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_ad_04",
+        "text": "{subject} went down, grab a repair kit!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_ad_05",
+        "text": "Block 'em while I drag {subject} back!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_ad_06",
+        "text": "Hang on, {subject}, bringing bandages!",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_ad_07",
+        "text": "Nobody grabs {subject}!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_ad_08",
+        "text": "Pulling {subject} clear!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_ad_09",
+        "text": "Stopping {subject}'s bleeding, keep 'em off me!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_ad_10",
+        "text": "Wake up, {subject}!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.cat.intro.give": [
+      {
+        "id": "uniq_cat_int_g_01",
+        "text": "Yosh! Name's Cat, number one med in town!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_int_g_02",
+        "text": "I'm Cat. Good looks, fast bandages, terrible taste in shortcuts.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_int_g_03",
+        "text": "Cat here.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_int_g_04",
+        "text": "Call me Cat... and no, I don't have rich relatives to ransom.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_cat_int_g_05",
+        "text": "Hey there, I'm Cat! Where's the nearest bar?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_int_g_06",
+        "text": "I'm Cat. Just glad to be out in the sun.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.cat.intro.reply": [
+      {
+        "id": "uniq_cat_int_r_01",
+        "text": "Nice meeting you! Watch out for Dust Bandits.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_int_r_02",
+        "text": "Take it easy out there!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_int_r_03",
+        "text": "Know any decent bars nearby?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_int_r_04",
+        "text": "Stay away from bandit towers, trust me.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_int_r_05",
+        "text": "Safe travels, {listener}!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_int_r_06",
+        "text": "Always pack spare meds.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.cat.any": [
+      {
+        "id": "uniq_cat_any_01",
+        "text": "Open sky beats cage bars every time.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_any_02",
+        "text": "Hngh... I wanna go back to sleep...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_any_03",
+        "text": "Meds packed right on top.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_any_04",
+        "text": "Wonder if that girl ever forgave me for missing our date...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_cat_any_05",
+        "text": "Hope nothing bleeds on me today.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_cat_any_06",
+        "text": "Yosh, keep moving.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.cat.mask_strain.compliance": [
+      {
+        "id": "uniq_cat_msc_01",
+        "text": "Alright, quit barking like the Dust King...",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "maskStrain": true
+        }
+      },
+      {
+        "id": "uniq_cat_msc_02",
+        "text": "I heard you, chill out.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "maskStrain": true
+        }
+      }
+    ],
+    "character.cat.mask_strain.defiance": [
+      {
+        "id": "uniq_cat_msd_01",
+        "text": "I didn't walk out of a cage to be your whipping boy!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "defianceReady": true
+        }
+      },
+      {
+        "id": "uniq_cat_msd_02",
+        "text": "Quit talking down to me like a bandit boss!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "defianceReady": true
+        }
+      }
+    ],
+    "character.cat.silence.reply": [
+      {
+        "id": "uniq_cat_sil_01",
+        "text": "...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_cat_sil_02",
+        "text": "Yeesh...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.cat.memory.snapped_at_ally": [
+      {
+        "id": "uniq_cat_snp_01",
+        "text": "Sorry I snapped earlier, hangover had me cranky...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_cat_snp_02",
+        "text": "My bad barking back there, we cool?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.cat.stress": [
+      {
+        "id": "uniq_cat_str_01",
+        "text": "Yeesh, ugly spot... keep 'em away from the face!",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_cat_str_02",
+        "text": "Still beats iron bars, right...?",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "underStress": true
+        }
+      }
+    ]
+  }
+}

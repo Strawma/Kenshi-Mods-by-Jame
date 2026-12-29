@@ -1,0 +1,1606 @@
+{
+  "packId": "lv_unique_crab_queen",
+  "version": "0.9.0",
+  "properStarts": [
+    "Barnabus",
+    "Crab",
+    "Crabinator",
+    "Crabs",
+    "Elder",
+    "Empire",
+    "Finals",
+    "Gigantus",
+    "Heft",
+    "I",
+    "Mr",
+    "Mystery",
+    "Pits",
+    "Quarter-Finals",
+    "Reaver",
+    "Reavers",
+    "Round",
+    "Savant",
+    "Southern",
+    "The",
+    "Titus",
+    "Tournament",
+    "Valamon"
+  ],
+  "characterSets": [
+    {
+      "id": "crab_queen",
+      "recordIds": [
+        "62827-rebirth.mod"
+      ],
+      "names": [
+        "Crab Queen",
+        "The Crab Queen"
+      ],
+      "exclusive": true
+    }
+  ],
+  "pools": {
+    "character.crab_queen.tavern.open": [
+      {
+        "id": "uniq_crab_queen_tav_o_01",
+        "text": "Respect the crabs, and the crabs respect you right back.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_tav_o_02",
+        "text": "Not a single crab in {town}... how do crabless people live like this?",
+        "stance": "Grumbling",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_tav_o_03",
+        "text": "If anybody at this bar jokes about crab pie, I'm flipping tables!",
+        "stance": "Accusing",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_tav_o_04",
+        "text": "Crab Armour shrugs off acid rain just like a real shell.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_tav_o_05",
+        "text": "Survive the Crab Tournament and you've always got friends in Crab Town.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_tav_o_06",
+        "text": "Wonder if Mystery Crab and Mr Gigantus miss me back home...",
+        "stance": "Neutral",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_tav_o_07",
+        "text": "Heft put a bounty on me, and nobody even sketched my helmet right.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_crab_queen_tav_o_08",
+        "text": "Valamon, Elder, Savant... The Pits are full of awful neighbors.",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_tav_o_09",
+        "text": "Wide doorways matter indoors, big crabs hate narrow stairs.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_tav_o_10",
+        "text": "Acid rain feels just like home in The Pits...",
+        "stance": "Reassuring",
+        "when": {
+          "weather": "Acid"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_tav_o_11",
+        "text": "Why don't smiths in {town} paint their plate crab-red?",
+        "stance": "Grumbling",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_tav_o_12",
+        "text": "Quiet night out here... wish Barnabus was clicking beside us.",
+        "stance": "Reassuring",
+        "when": {
+          "night": true,
+          "inSettlement": false
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_tav_o_13",
+        "text": "Sandstorms barely tickle inside Crab Armour.",
+        "stance": "Bragging",
+        "when": {
+          "weather": "Dust"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_tav_o_14",
+        "text": "You've got real crab-lover spirit, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.crab_queen.tavern.reply": [
+      {
+        "id": "uniq_crab_queen_tav_r_01",
+        "text": "Spoken like someone leaving the crabless ways behind.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_tav_r_02",
+        "text": "Crabs understand loyalty better than Empire lords, drop the tone.",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Accusing"
+        }
+      },
+      {
+        "id": "uniq_crab_queen_tav_r_03",
+        "text": "Keep it quiet at this table, crabless ears don't get it...",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_tav_r_04",
+        "text": "Titus and The Crabinator would click their pinchers at that.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_tav_r_05",
+        "text": "Check those boulders, ambushers hide where big shells snag.",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_tav_r_06",
+        "text": "Town walls never feel half as cozy as heavy Crab Armour.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "prevStance": "Wary,Grumbling"
+        }
+      },
+      {
+        "id": "uniq_crab_queen_tav_r_07",
+        "text": "We crabbed stick by people like you.",
+        "stance": "Reassuring",
+        "when": {
+          "respect": "High"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_tav_r_08",
+        "text": "Sideways step, solid shell, clean pinch.",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Bragging"
+        }
+      },
+      {
+        "id": "uniq_crab_queen_tav_r_09",
+        "text": "Keep eyes out across this dry scrub...",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_tav_r_10",
+        "text": "Quit fretting and buckle your shell snug.",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Grumbling"
+        }
+      },
+      {
+        "id": "uniq_crab_queen_tav_r_11",
+        "text": "Pinchers up?",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_tav_r_12",
+        "text": "Keep your shell oiled.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crab_queen.road.open": [
+      {
+        "id": "uniq_crab_queen_rd_o_01",
+        "text": "Let's show {town} what proper Crab Armour looks like.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_rd_o_02",
+        "text": "Check {town}'s food stalls... if anyone boils crab, they're awful people!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_rd_o_03",
+        "text": "Visors low entering {town}, {listener}, Empire clerks hate Crab Raiders.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_crab_queen_rd_o_04",
+        "text": "Reached {town} uncracked.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_rd_o_05",
+        "text": "Wide enough for two giant crabs.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_rd_o_06",
+        "text": "Nothing bites through Crab boots.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_rd_o_07",
+        "text": "Any wild crabs in those puddles?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_rd_o_08",
+        "text": "First lookout's mine.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_rd_o_09",
+        "text": "Listen for Reaver patrols or Savant's creeps in the dark...",
+        "stance": "Wary",
+        "when": {
+          "night": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_crab_queen_rd_o_10",
+        "text": "Have we checked our rivets and med kits?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_rd_o_11",
+        "text": "Poor crabless country out here, not a pincher in sight...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_rd_o_12",
+        "text": "Good flat spot to rest.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crab_queen.road.reply": [
+      {
+        "id": "uniq_crab_queen_rd_r_01",
+        "text": "Clanking right beside you.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_rd_r_02",
+        "text": "Watching the rocks for Reavers...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_rd_r_03",
+        "text": "Crab Armour weighs a ton already, toss me an extra bag.",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Truth",
+        "when": {
+          "prevStance": "Grumbling"
+        }
+      },
+      {
+        "id": "uniq_crab_queen_rd_r_04",
+        "text": "Nice flat ground where nobody gets wedged.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_rd_r_05",
+        "text": "Ready to move out?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_rd_r_06",
+        "text": "Heavy shells up front.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crab_queen.afterbattle.open": [
+      {
+        "id": "uniq_crab_queen_ab_o_01",
+        "text": "{enemy} cracked faster than Round One challengers!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_ab_o_02",
+        "text": "{enemy} upset the crab balance and paid for it.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_ab_o_03",
+        "text": "Even without The Crabinator here, {enemy} couldn't dent my shell.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_ab_o_04",
+        "text": "Check everyone under their helmets.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_ab_o_05",
+        "text": "Crabless thugs like {enemy} wouldn't survive Quarter-Finals.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_ab_o_06",
+        "text": "You'd take top prize in the Crab Tournament fighting like that against {enemy}, {listener}!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_crab_queen_ab_o_07",
+        "text": "Keep eyes out while bandaging, stragglers from {enemy} might nip back.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_ab_o_08",
+        "text": "All that noise, and {enemy} barely scratched my red paint...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_crab_queen_ab_o_09",
+        "text": "Grab med kits and rations off {enemy}.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_ab_o_10",
+        "text": "Did you see my Crab Helmet bounce every swing {enemy} threw?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_ab_o_11",
+        "text": "Check {enemy} on the ground so nobody grabs an ankle.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_ab_o_12",
+        "text": "Win for the crabbed.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crab_queen.afterbattle.reply": [
+      {
+        "id": "uniq_crab_queen_ab_r_01",
+        "text": "Tournament Finals form out there!",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Bragging"
+        }
+      },
+      {
+        "id": "uniq_crab_queen_ab_r_02",
+        "text": "Dented my shell a bit... nothing serious.",
+        "stance": "Reassuring",
+        "when": {
+          "wounded": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_ab_r_03",
+        "text": "Watching the boulders while you check {enemy}.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_ab_r_04",
+        "text": "Clean pincher move broke {enemy} wide open.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_ab_r_05",
+        "text": "{enemy} learned what Pits plate hits like.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_ab_r_06",
+        "text": "Bandage up snug and move on.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_ab_r_07",
+        "text": "Crab Town would cheer that one.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_ab_r_08",
+        "text": "Ready for the next round?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crab_queen.patching.open": [
+      {
+        "id": "uniq_crab_queen_pat_o_01",
+        "text": "Unbuckle the shell plate gently, lucky cut slipped under...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_pat_o_02",
+        "text": "Good thing Crab Armour stopped the worst of it.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_pat_o_03",
+        "text": "Steady hands, thank you.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_pat_o_04",
+        "text": "Wrap it flat so my breastplate buckles back down without pinching.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_pat_o_05",
+        "text": "Keep eyes out while my Crab Helmet's off...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_pat_o_06",
+        "text": "Check our hurt friends and crabs next.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_pat_o_07",
+        "text": "Even Mr Gigantus needed bandages after Finals once.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_pat_o_08",
+        "text": "Snug wrap, time to buckle the shell back on.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_pat_o_09",
+        "text": "Thanks a bunch, {listener}, feels fine now.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_pat_o_10",
+        "text": "Shell's back on.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crab_queen.patching.reply": [
+      {
+        "id": "uniq_crab_queen_pat_r_01",
+        "text": "Hold still, crab trainers bandage deep pinches every week.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_pat_r_02",
+        "text": "Fixing your metal shell tight... skeletons are basically honorary crabs.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_crab_queen_pat_r_03",
+        "text": "Stay with me, tying that bleed shut!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_pat_r_04",
+        "text": "Bolting your cracked plate solid as a crab carapace.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_pat_r_05",
+        "text": "Next stop, we get you proper Crab Armour.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_pat_r_06",
+        "text": "Joint sealed rust-tight.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_pat_r_07",
+        "text": "We never leave crab-friends down in the dirt.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_pat_r_08",
+        "text": "Bandage tucked snug under your plates.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_pat_r_09",
+        "text": "Catch your breath before lifting heavy gear.",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Gain",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_crab_queen_pat_r_10",
+        "text": "Ready for the next round?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crab_queen.grief.open": [
+      {
+        "id": "uniq_crab_queen_grf_o_01",
+        "text": "Losing {dead} hurts... loyal as an old war crab.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_grf_o_02",
+        "text": "Thickest Crab Armour in the world doesn't make losing {dead} hurt less.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_grf_o_03",
+        "text": "{dead} respected the crabs and stood by us.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_grf_o_04",
+        "text": "Crab Town lowers its claws for {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_grf_o_05",
+        "text": "Whoever killed {dead} is getting eaten by crabs!",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_grf_o_06",
+        "text": "Rest by quiet water, {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.crab_queen.grief.reply": [
+      {
+        "id": "uniq_crab_queen_grf_r_01",
+        "text": "Stick shells together when somebody falls... poor {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_grf_r_02",
+        "text": "{dead} earned Crab Champion standing with me.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_grf_r_03",
+        "text": "Keep your shell up, can't lose you after {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_grf_r_04",
+        "text": "We'll look after everyone {dead} cared about.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_grf_r_05",
+        "text": "Lay {dead} facing the coast breeze.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_grf_r_06",
+        "text": "Won't forget {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.crab_queen.crime.open": [
+      {
+        "id": "uniq_crab_queen_crm_o_01",
+        "text": "Slaver shackles?! Valamon's crabless trash, smash them!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Enslaving"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_crab_queen_crm_o_02",
+        "text": "Opening cages? Good, watch the gate crossbows...",
+        "stance": "Reassuring",
+        "when": {
+          "crime": "FreeingPrisoners"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_crab_queen_crm_o_03",
+        "text": "Careful lifting things in {town}, those harpoon turrets sting.",
+        "stance": "Wary",
+        "when": {
+          "crime": "Stealing",
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 3,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_crm_o_04",
+        "text": "Hands off our rations or get pinched in half!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Stealing",
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_crm_o_05",
+        "text": "Crab Armour sprints slow if {crime} brings {town}'s guards...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_crm_o_06",
+        "text": "Keep crabless stunts like {crime} away from our crabs!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_crm_o_07",
+        "text": "Empire hunters don't need fresh bounties on us for {crime}.",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_crab_queen_crm_o_08",
+        "text": "Guards coming hot over {crime}, heavy shells up front.",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.crab_queen.crime.reply": [
+      {
+        "id": "uniq_crab_queen_crm_r_01",
+        "text": "Walk out {town}'s side gate, Crab Armour shrugs off bolts over {crime}.",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_crm_r_02",
+        "text": "The crabless hoard stuff they don't even feed crabs, hardly {crime}...",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied",
+          "crime": "Stealing"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_crm_r_03",
+        "text": "I'm the Crab Queen, I don't answer to crabless clerks over {crime}!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_crm_r_04",
+        "text": "Crabless towns make such a fuss over {crime}... let's scuttle!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_crm_r_05",
+        "text": "Stick close clearing the gate.",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_crm_r_06",
+        "text": "Back toward crab country.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.crab_queen.combat.taunt": [
+      {
+        "id": "uniq_crab_queen_taunt_01",
+        "text": "CRAB TOURNAMENT! CRAB TOURNAMENT!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_taunt_02",
+        "text": "Crabless fools! Sic 'em!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_taunt_03",
+        "text": "{enemy} bounced right off Crab Armour!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_taunt_04",
+        "text": "For Crab Town!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_taunt_05",
+        "text": "Did {enemy} talk about eating crabs?! Die!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_taunt_06",
+        "text": "The Crabinator hits softer than me!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_taunt_07",
+        "text": "{enemy} wouldn't last one round!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_taunt_08",
+        "text": "I hope you get eaten by crabs!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_taunt_09",
+        "text": "Try cracking Pits plate!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_taunt_10",
+        "text": "{enemy} crumbled under the pinchers!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_taunt_11",
+        "text": "Crab Queen coming through!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_crab_queen_taunt_12",
+        "text": "Respect the crabs!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crab_queen.combat.ally_down": [
+      {
+        "id": "uniq_crab_queen_ad_01",
+        "text": "Heavy shells around {subject}, quick!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_ad_02",
+        "text": "Off {subject}, crabless jerks!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_ad_03",
+        "text": "{subject} lost a limb, bandages fast! People don't regrow claws!",
+        "stance": "Wary",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": false
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_ad_04",
+        "text": "Repair kit on {subject}'s shell!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_ad_05",
+        "text": "Guard {subject}!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_ad_06",
+        "text": "Bandages on {subject}, I'll block!",
+        "stance": "Bragging",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_ad_07",
+        "text": "Touch {subject} again and get pinched in half!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_ad_08",
+        "text": "Pull {subject} behind my plate!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_ad_09",
+        "text": "Stop {subject}'s bleeding under that plate!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_ad_10",
+        "text": "Hang in there, {subject}!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.crab_queen.intro.give": [
+      {
+        "id": "uniq_crab_queen_int_g_01",
+        "text": "I'm the Crab Queen... tell me honestly, how do you feel about crabs?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_int_g_02",
+        "text": "A traveller of the crabless ways, I see. I'm the Crab Queen.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_int_g_03",
+        "text": "Crab Queen of Crab Town. Respect the crabs, and they'll respect you.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_int_g_04",
+        "text": "Love crabs and we're friends... eat crabs and I hope crabs eat you!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_crab_queen_int_g_05",
+        "text": "I'm the Crab Queen, admiring the shell?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_int_g_06",
+        "text": "Crab Queen.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ],
+    "character.crab_queen.intro.reply": [
+      {
+        "id": "uniq_crab_queen_int_r_01",
+        "text": "Good answer. Stick by the crabs.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_int_r_02",
+        "text": "Get yourself a Crab Helmet before walking acid rain.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_int_r_03",
+        "text": "Build an outpost near The Pits sometime, we'll bring the Crab Tournament!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_int_r_04",
+        "text": "Watch out for Valamon and Savant down south, {listener}...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_int_r_05",
+        "text": "Keep your shell uncracked.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_int_r_06",
+        "text": "Pinchers up.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crab_queen.any": [
+      {
+        "id": "uniq_crab_queen_any_01",
+        "text": "Respect the crabs, and they'll respect you.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_any_02",
+        "text": "Still the best acid-proof helmet on the continent.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_any_03",
+        "text": "Hope someone fed Mystery Crab and Barnabus on time...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_any_04",
+        "text": "Awful lot of crabless people out here.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_any_05",
+        "text": "Red-painted shell beats dull Empire tin any day.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_any_06",
+        "text": "Do you think crabs dream about tournaments?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crab_queen.mask_strain.compliance": [
+      {
+        "id": "uniq_crab_queen_msc_01",
+        "text": "Very crabless manners...",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "maskStrain": true
+        }
+      },
+      {
+        "id": "uniq_crab_queen_msc_02",
+        "text": "We crabbed are open-minded, though you're pushing it.",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "maskStrain": true
+        }
+      },
+      {
+        "id": "uniq_crab_queen_msc_03",
+        "text": "Even Titus gets spoken to nicer than this.",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "maskStrain": true
+        }
+      }
+    ],
+    "character.crab_queen.mask_strain.defiance": [
+      {
+        "id": "uniq_crab_queen_msd_01",
+        "text": "I run Crab Town, I don't take barking from crabless hotheads!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "defianceReady": true
+        }
+      },
+      {
+        "id": "uniq_crab_queen_msd_02",
+        "text": "Drop that ugly tone before we pinch back.",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "defianceReady": true
+        }
+      },
+      {
+        "id": "uniq_crab_queen_msd_03",
+        "text": "Talk to me like that again and I hope crabs eat you!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "defianceReady": true
+        }
+      }
+    ],
+    "character.crab_queen.silence.reply": [
+      {
+        "id": "uniq_crab_queen_sil_01",
+        "text": "Hmph.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_crab_queen_sil_02",
+        "text": "...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_crab_queen_sil_03",
+        "text": "... Hm.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.crab_queen.memory.snapped_at_ally": [
+      {
+        "id": "uniq_crab_queen_snp_01",
+        "text": "Sorry I pinched at you earlier, hot inside this helmet...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_snp_02",
+        "text": "Friends don't snap claws at friends, sorry back there.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_snp_03",
+        "text": "Even Mr Gigantus pinches by accident when startled.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.crab_queen.stress": [
+      {
+        "id": "uniq_crab_queen_str_01",
+        "text": "Buckle shells tight, thick carapace weathers anything.",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_crab_queen_str_02",
+        "text": "Sideways footwork and hard swings!",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_crab_queen_str_03",
+        "text": "Stand steady like The Crabinator in Finals...",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_crab_queen_str_04",
+        "text": "Stick together, nobody cracks us while shells touch.",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "underStress": true
+        }
+      }
+    ],
+    "character.crab_queen.scar.active.starvation_scarred": [
+      {
+        "id": "uniq_crab_queen_sas_01",
+        "text": "Empty ration bags give starving people awful ideas about eating crabs!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_sas_02",
+        "text": "Got enough chewsticks left so nobody eyes the crabs?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crab_queen.scar.weathered.starvation_scarred": [
+      {
+        "id": "uniq_crab_queen_sws_01",
+        "text": "Packs stocked with dried fish and chewsticks... never crab meat.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_sws_02",
+        "text": "Lean seasons in The Pits taught us to pack extra rations.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crab_queen.scar.active.betrayal_hardened": [
+      {
+        "id": "uniq_crab_queen_sab_01",
+        "text": "Crabless strangers smile polite, then joke about boiling crabs...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_crab_queen_sab_02",
+        "text": "Valamon and Savant broke every truce, so my shell stays on indoors.",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "indoors": true
+        }
+      }
+    ],
+    "character.crab_queen.scar.weathered.betrayal_hardened": [
+      {
+        "id": "uniq_crab_queen_swb_01",
+        "text": "Hard scraps proved you're true crab-friend material.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_swb_02",
+        "text": "Loyal to the crabs, loyal for life.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ],
+    "character.crab_queen.scar.active.battle_tested": [
+      {
+        "id": "uniq_crab_queen_sat_01",
+        "text": "Rougher than Tournament Finals... check your shell plates.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crab_queen_sat_02",
+        "text": "Bandage any cuts under the plates before round two.",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "robot": false
+        }
+      }
+    ],
+    "character.crab_queen.scar.weathered.battle_tested": [
+      {
+        "id": "uniq_crab_queen_swt_01",
+        "text": "Living between Reavers, Southern Hivers, and Savant cures flinching.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_crab_queen_swt_02",
+        "text": "Heavy shell, zero panic.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crab_queen.scar.active.mercy_touched": [
+      {
+        "id": "uniq_crab_queen_sam_01",
+        "text": "Patching me up despite Heft's bounty? Real friend.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_sam_02",
+        "text": "Never forget who picks a cracked shell out of the dirt...",
+        "stance": "Somber",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "robot": false
+        }
+      }
+    ],
+    "character.crab_queen.scar.weathered.mercy_touched": [
+      {
+        "id": "uniq_crab_queen_swm_01",
+        "text": "Good hearts inside thick Crab Armour.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crab_queen_swm_02",
+        "text": "You fixed me up once, so nobody gets left behind.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ],
+    "character.crab_queen.scar.active.limb_lost": [
+      {
+        "id": "uniq_crab_queen_sal_01",
+        "text": "Crabs regrow lost claws... guess I'll need a metal pincher instead!",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "uniq_crab_queen_sal_02",
+        "text": "Balancing heavy Crab Armour one limb short takes practice...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crab_queen.scar.weathered.limb_lost": [
+      {
+        "id": "uniq_crab_queen_swl_01",
+        "text": "Iron prosthetic clicks almost like real crab shell!",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "prosthetic": true
+        }
+      },
+      {
+        "id": "uniq_crab_queen_swl_02",
+        "text": "Chipped shell, meaner pinch.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1643 @@
+{
+  "packId": "lv_unique_bard",
+  "version": "0.9.0",
+  "properStarts": [
+    "Bard",
+    "Harmothoe",
+    "I",
+    "Rebirth",
+    "Stack",
+    "Waystation",
+    "World"
+  ],
+  "characterSets": [
+    {
+      "id": "bard",
+      "recordIds": [
+        "41325-Dialogue.mod"
+      ],
+      "names": [
+        "Bard"
+      ],
+      "exclusive": true
+    }
+  ],
+  "pools": {
+    "character.bard.tavern.open": [
+      {
+        "id": "uniq_bard_tav_o_01",
+        "text": "Ahem... *hack* Bugman, bugman, took a club to the noggin... uh, floggin'...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_tav_o_02",
+        "text": "Think anybody in {town} throws rocks when people sing?",
+        "stance": "Bragging",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_tav_o_03",
+        "text": "My mug's looking awful empty over here...",
+        "stance": "Bragging",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_bard_tav_o_04",
+        "text": "Ahem... A fly went up my nose, and... something about crows... ow, quit throwing rocks!",
+        "stance": "Neutral",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_tav_o_05",
+        "text": "Why that look, {listener}? I haven't even started singing yet.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_tav_o_06",
+        "text": "Three thousand cats was a pretty reasonable bar tab, honestly.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_tav_o_07",
+        "text": "Ahem... *hack* Harmothoe took a rusty nail right to the... uh, pail...?",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_tav_o_08",
+        "text": "Got a terrible dry throat coming on... only grog fixes it.",
+        "stance": "Grumbling",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_bard_tav_o_09",
+        "text": "Stick with me, I'll make you sound ten feet tall in bars.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow"
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_bard_tav_o_10",
+        "text": "Quiet night... hey, put that rock down.",
+        "stance": "Neutral",
+        "when": {
+          "night": true,
+          "inSettlement": false
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_tav_o_11",
+        "text": "Too early to be awake, let alone walking...",
+        "stance": "Reassuring",
+        "when": {
+          "morning": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_tav_o_12",
+        "text": "Bet the bars in {town} don't know my face yet.",
+        "stance": "Bragging",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_tav_o_13",
+        "text": "Got sand in my teeth... *hack*",
+        "stance": "Grumbling",
+        "when": {
+          "weather": "Dust"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_tav_o_14",
+        "text": "Long boring dirt road...",
+        "stance": "Bragging",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.bard.tavern.reply": [
+      {
+        "id": "uniq_bard_tav_r_01",
+        "text": "What rhymes with 'miserable'?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_tav_r_02",
+        "text": "Sure, whatever keeps us out of trouble.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_tav_r_03",
+        "text": "Everyone's a critic...",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Accusing"
+        }
+      },
+      {
+        "id": "uniq_bard_tav_r_04",
+        "text": "Alright, alright, no singing. Just humming.",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Grumbling"
+        }
+      },
+      {
+        "id": "uniq_bard_tav_r_05",
+        "text": "I'll remember that next time someone buys me a drink.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_tav_r_06",
+        "text": "Makes sense to me.",
+        "stance": "Reassuring",
+        "when": {
+          "respect": "High"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_tav_r_07",
+        "text": "Just don't sneak out and leave me with the bar tab again.",
+        "stance": "Bragging",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_bard_tav_r_08",
+        "text": "Keeping my voice down, don't worry...",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_tav_r_09",
+        "text": "Yeah... nothing funny to sing about that.",
+        "stance": "Somber",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Somber"
+        }
+      },
+      {
+        "id": "uniq_bard_tav_r_10",
+        "text": "Hah, keep talking like that and nobody'll believe it.",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Bragging"
+        }
+      },
+      {
+        "id": "uniq_bard_tav_r_11",
+        "text": "Fair enough.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_tav_r_12",
+        "text": "Think we're eating soon?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.bard.road.open": [
+      {
+        "id": "uniq_bard_rd_o_01",
+        "text": "There's {town}... wonder if they extend bar credit?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_bard_rd_o_02",
+        "text": "Made it to {town}. Nobody here's thrown a mug at me yet.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_rd_o_03",
+        "text": "Lights of {town} up ahead, thank god...",
+        "stance": "Reassuring",
+        "when": {
+          "night": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_rd_o_04",
+        "text": "Keep your head down at {town}'s gate if we're wanted.",
+        "stance": "Wary",
+        "when": {
+          "wanted": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_rd_o_05",
+        "text": "Ahem... *hack* Ten miles of sand in my boots, and... uh... tree roots...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_rd_o_06",
+        "text": "Can we sit down? My ankles are killing me.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_bard_rd_o_07",
+        "text": "Look around first before dropping packs.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_rd_o_08",
+        "text": "Stomach's growling... can't even think of a rhyme for hungry.",
+        "stance": "Grumbling",
+        "when": {
+          "hungry": true
+        },
+        "specificity": 1,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_bard_rd_o_09",
+        "text": "Let's get these cuts bandaged before moving again.",
+        "stance": "Reassuring",
+        "when": {
+          "wounded": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_rd_o_10",
+        "text": "Easy walking alongside you, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_rd_o_11",
+        "text": "Still in one piece, somehow.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_rd_o_12",
+        "text": "Easy with the bags.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.bard.road.reply": [
+      {
+        "id": "uniq_bard_rd_r_01",
+        "text": "Right behind you.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_bard_rd_r_02",
+        "text": "Not a peep out of me past the guards...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_rd_r_03",
+        "text": "Out of breath already.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_rd_r_04",
+        "text": "Checking the rocks ahead...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_rd_r_05",
+        "text": "Good walking with you.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_rd_r_06",
+        "text": "Quit groaning and pass the water.",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Grumbling,Accusing"
+        }
+      }
+    ],
+    "character.bard.afterbattle.open": [
+      {
+        "id": "uniq_bard_ab_o_01",
+        "text": "Guess {enemy} should've picked an easier target.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_ab_o_02",
+        "text": "Want a victory song about {enemy}? Ugh... sudden terrible sore throat...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_bard_ab_o_03",
+        "text": "'Bout time {enemy} stayed down.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_ab_o_04",
+        "text": "Everyone still breathing?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_ab_o_05",
+        "text": "Kick the weapons clear of {enemy} before somebody gets back up.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_ab_o_06",
+        "text": "Hey, I actually landed a clean hit on {enemy}!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_ab_o_07",
+        "text": "Think {enemy} brought friends nearby?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_ab_o_08",
+        "text": "Nice swing back there, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "respect": "High"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_ab_o_09",
+        "text": "Check {enemy} for cats and med kits.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_bard_ab_o_10",
+        "text": "Phew... missed my throat by an inch.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_ab_o_11",
+        "text": "What did {enemy} think was gonna happen?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_ab_o_12",
+        "text": "Patch up first, brag later.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.bard.afterbattle.reply": [
+      {
+        "id": "uniq_bard_ab_r_01",
+        "text": "Another day, another near-death experience.",
+        "stance": "Bragging",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_ab_r_02",
+        "text": "Keeping an eye out in case {enemy} might crawl back...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_ab_r_03",
+        "text": "Still alive, huh?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_ab_r_04",
+        "text": "Maybe {enemy} carried enough cats for a drink.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_ab_r_05",
+        "text": "Grabbing the gear off {enemy} now.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_ab_r_06",
+        "text": "Good fighting beside you.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_ab_r_07",
+        "text": "By the time I tell this at a Waystation, you'll have fought twenty of 'em.",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Bragging"
+        }
+      },
+      {
+        "id": "uniq_bard_ab_r_08",
+        "text": "Let's wrap those cuts quick.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_ab_r_09",
+        "text": "Sore ribs beat lying in the dirt.",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Grumbling,Accusing"
+        }
+      },
+      {
+        "id": "uniq_bard_ab_r_10",
+        "text": "Messy scrap with {enemy}, everyone's upright though...",
+        "stance": "Somber",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Somber"
+        }
+      }
+    ],
+    "character.bard.patching.open": [
+      {
+        "id": "uniq_bard_pat_o_01",
+        "text": "Ow, watch the collarbone!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_bard_pat_o_02",
+        "text": "Damn, that smarts... wrap it tight.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_pat_o_03",
+        "text": "Easy on the bandage, {listener}...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_pat_o_04",
+        "text": "Ain't paid enough for getting stabbed.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_pat_o_05",
+        "text": "Glad they missed my neck.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_pat_o_06",
+        "text": "Steady hands, thanks.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_bard_pat_o_07",
+        "text": "Just a scratch, no big deal.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_pat_o_08",
+        "text": "Ow! Not so rough!",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_pat_o_09",
+        "text": "Owe you a drink for that.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_pat_o_10",
+        "text": "That'll hold it together...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.bard.patching.reply": [
+      {
+        "id": "uniq_bard_pat_r_01",
+        "text": "Hold still, wrapping the bandage now.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_pat_r_02",
+        "text": "Clamping that dented plate shut.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_pat_r_03",
+        "text": "Stop squirming, trying to stop that bleeding...",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_pat_r_04",
+        "text": "Sealing your oil line.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_pat_r_05",
+        "text": "Don't go dying on me now.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_pat_r_06",
+        "text": "See? I'm good for more than running up bar tabs.",
+        "stance": "Bragging",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_bard_pat_r_07",
+        "text": "Bolts are snug again.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_pat_r_08",
+        "text": "Breathe easy, almost wrapped.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_pat_r_09",
+        "text": "Ah, you'll live.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_pat_r_10",
+        "text": "Good as new... ish.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.bard.grief.open": [
+      {
+        "id": "uniq_bard_grf_o_01",
+        "text": "Don't have a single word in me right now... goodbye, {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_grf_o_02",
+        "text": "Still doesn't feel real that {dead}'s gone.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_grf_o_03",
+        "text": "Quiet's better than any stupid song for {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_grf_o_04",
+        "text": "I'll make sure people remember {dead}'s name.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_grf_o_05",
+        "text": "Road feels awful empty without {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_grf_o_06",
+        "text": "{dead} got us out of worse scrapes than this.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.bard.grief.reply": [
+      {
+        "id": "uniq_bard_grf_r_01",
+        "text": "No jokes from me... losing {dead} hurts.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_grf_r_02",
+        "text": "Nobody here's forgetting {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_grf_r_03",
+        "text": "Rough losing {dead}... come on, let's keep moving.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_grf_r_04",
+        "text": "{dead} deserved better than this dump of a world.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_grf_r_05",
+        "text": "Stay close, we can't lose anyone else after {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_grf_r_06",
+        "text": "Yeah... rest easy, {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.bard.crime.open": [
+      {
+        "id": "uniq_bard_crm_o_01",
+        "text": "Put that down before the guards crack our skulls.",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Stealing"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_crm_o_02",
+        "text": "Put the weapon away, idiot, are you trying to get us killed?",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Violence"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_crm_o_03",
+        "text": "Get back out here before somebody locks us in!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Trespassing"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_crm_o_04",
+        "text": "Slaver shackles? Filthy bastards.",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Enslaving"
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_bard_crm_o_05",
+        "text": "Uh, that's {crime} right out in the open...",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_crm_o_06",
+        "text": "Are you trying to bring {town}'s guards down on us for {crime}?",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_crm_o_07",
+        "text": "Hey, don't drag my audience into {crime}!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_crm_o_08",
+        "text": "Wanted posters never get my nose right, why risk {crime}?",
+        "stance": "Grumbling",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.bard.crime.reply": [
+      {
+        "id": "uniq_bard_crm_r_01",
+        "text": "Down the side alley before the guards show up over {crime}...",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_crm_r_02",
+        "text": "Honest misunderstanding, wasn't me!",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "factionRel": "neutral,hostile"
+        }
+      },
+      {
+        "id": "uniq_bard_crm_r_03",
+        "text": "Keep your voice down, {town}'s jail cells don't serve drinks...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_bard_crm_r_04",
+        "text": "No need calling the guards over {crime}, I was just leaving.",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_crm_r_05",
+        "text": "Act normal and walk toward the gate...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_crm_r_06",
+        "text": "Not rotting in a cage for {crime}, move!",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.bard.combat.taunt": [
+      {
+        "id": "uniq_bard_taunt_01",
+        "text": "No throwing rocks at the bard!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_taunt_02",
+        "text": "Drunk bar patrons hit harder than {enemy}!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_taunt_03",
+        "text": "Sloppy swing!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_taunt_04",
+        "text": "{enemy} picked the wrong drifters!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_taunt_05",
+        "text": "Stay down!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_taunt_06",
+        "text": "Did {enemy} trip on their own boots?!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_taunt_07",
+        "text": "Come 'ere!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_taunt_08",
+        "text": "Drop it and run!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_taunt_09",
+        "text": "{enemy} swung way too slow!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_taunt_10",
+        "text": "Watch the face!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_bard_taunt_11",
+        "text": "Round two!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_taunt_12",
+        "text": "You're done!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.bard.combat.ally_down": [
+      {
+        "id": "uniq_bard_ad_01",
+        "text": "{subject}'s down! Get over here!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_ad_02",
+        "text": "Get away from {subject}, bastards!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_ad_03",
+        "text": "{subject} lost a limb, stop that bleeding!",
+        "stance": "Wary",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": false
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_ad_04",
+        "text": "{subject} lost a limb, cover 'em!",
+        "stance": "Wary",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": true
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_ad_05",
+        "text": "Keep 'em off {subject}!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_ad_06",
+        "text": "Bandages to {subject}, quick!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_ad_07",
+        "text": "Repair kit on {subject}, hurry!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_ad_08",
+        "text": "Cover {subject} till we patch 'em up!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_ad_09",
+        "text": "{subject} hit the dirt, pull 'em back!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_ad_10",
+        "text": "Nobody finishes {subject}!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.bard.intro.give": [
+      {
+        "id": "uniq_bard_int_g_01",
+        "text": "They call me Bard. Know half the songs out here, forget the rest.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_int_g_02",
+        "text": "I'm Bard, sword for hire and occasional pub singer.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_int_g_03",
+        "text": "Call me Bard.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_bard_int_g_04",
+        "text": "Bard. Don't worry, my throat's too dry to sing right now.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_int_g_05",
+        "text": "Name's Bard... you buying the next round?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_int_g_06",
+        "text": "I'm Bard. Easy roads to you.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.bard.intro.reply": [
+      {
+        "id": "uniq_bard_int_r_01",
+        "text": "Call me Bard... testing rhymes for your name already.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_int_r_02",
+        "text": "Hope your luck beats mine at dice.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_int_r_03",
+        "text": "Nice meeting someone who doesn't owe me money.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_int_r_04",
+        "text": "Mind the bandits two hills back, {listener}.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_int_r_05",
+        "text": "Any decent bars back the way you came?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_int_r_06",
+        "text": "Safe travels.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.bard.any": [
+      {
+        "id": "uniq_bard_any_01",
+        "text": "Ahem... *hack* She soared above the... uh, mumble mumble...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_any_02",
+        "text": "Wonder if Stack's barkeeps forgot my tab yet?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_any_03",
+        "text": "Dust in my throat again...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_any_04",
+        "text": "Admit it, you missed my singing.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_any_05",
+        "text": "Quiet road...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_any_06",
+        "text": "What I'd give for a mug of rum...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.bard.mask_strain.compliance": [
+      {
+        "id": "uniq_bard_msc_01",
+        "text": "Alright, I'll shut up, no need to throw rocks...",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "maskStrain": true
+        }
+      },
+      {
+        "id": "uniq_bard_msc_02",
+        "text": "Heard you loud and clear.",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "maskStrain": true
+        }
+      },
+      {
+        "id": "uniq_bard_msc_03",
+        "text": "Ease off, I'm moving.",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Truth",
+        "when": {
+          "maskStrain": true
+        }
+      }
+    ],
+    "character.bard.mask_strain.defiance": [
+      {
+        "id": "uniq_bard_msd_01",
+        "text": "Talk to hired thugs like that, not me!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "defianceReady": true
+        }
+      },
+      {
+        "id": "uniq_bard_msd_02",
+        "text": "You paid off my bar tab, you didn't buy a slave!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "defianceReady": true
+        }
+      },
+      {
+        "id": "uniq_bard_msd_03",
+        "text": "Save the barking for bandits!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "defianceReady": true
+        }
+      }
+    ],
+    "character.bard.silence.reply": [
+      {
+        "id": "uniq_bard_sil_01",
+        "text": "Ahem...",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "uniq_bard_sil_02",
+        "text": "...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_bard_sil_03",
+        "text": "*Hack*...",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "robot": false
+        }
+      }
+    ],
+    "character.bard.memory.snapped_at_ally": [
+      {
+        "id": "uniq_bard_snp_01",
+        "text": "Sorry I snapped earlier, dry throat had me foul.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_snp_02",
+        "text": "My bad barking back there.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_snp_03",
+        "text": "Didn't mean to bite your head off earlier.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ],
+    "character.bard.stress": [
+      {
+        "id": "uniq_bard_str_01",
+        "text": "Ahem... *hack* Singing keeps my knees from shaking...",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_bard_str_02",
+        "text": "Awful place to die out here...",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_bard_str_03",
+        "text": "Even Harmothoe got out of Rebirth alive, keep moving.",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_bard_str_04",
+        "text": "If {lex:a:beast} eats me, tell World's End I fought ten of 'em...",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Truth",
+        "when": {
+          "underStress": true
+        }
+      }
+    ],
+    "character.bard.scar.active.starvation_scarred": [
+      {
+        "id": "uniq_bard_sas_01",
+        "text": "Ahem... hungry, hungry, stomach's empty... uh, plenty...",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "uniq_bard_sas_02",
+        "text": "Check the ration bag before turning in.",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "indoors": true
+        }
+      }
+    ],
+    "character.bard.scar.weathered.starvation_scarred": [
+      {
+        "id": "uniq_bard_sws_01",
+        "text": "Take the bigger half, I've walked hungry before.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_sws_02",
+        "text": "Even dry chewsticks taste good once you've starved.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.bard.scar.active.betrayal_hardened": [
+      {
+        "id": "uniq_bard_sab_01",
+        "text": "Plenty of bar regulars clapped and then picked my pockets...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_bard_sab_02",
+        "text": "Don't trust big smiles from strangers.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Truth"
+      }
+    ],
+    "character.bard.scar.weathered.betrayal_hardened": [
+      {
+        "id": "uniq_bard_swb_01",
+        "text": "Met enough liars in bars to know you're solid.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_swb_02",
+        "text": "Hang around taverns long enough and you spot con men quick.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Truth"
+      }
+    ],
+    "character.bard.scar.active.battle_tested": [
+      {
+        "id": "uniq_bard_sat_01",
+        "text": "Check everybody's bandages before we sit down...",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "uniq_bard_sat_02",
+        "text": "Missed my throat by a hair back there...",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "robot": false
+        }
+      }
+    ],
+    "character.bard.scar.weathered.battle_tested": [
+      {
+        "id": "uniq_bard_swt_01",
+        "text": "Steady hands pouring grog or swinging iron.",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "indoors": true
+        }
+      },
+      {
+        "id": "uniq_bard_swt_02",
+        "text": "Been through enough scraps now that weapons out barely faze me.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Truth"
+      }
+    ],
+    "character.bard.scar.active.mercy_touched": [
+      {
+        "id": "uniq_bard_sam_01",
+        "text": "Hauled me out of the dirt without charging a cat...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_sam_02",
+        "text": "Hard staying cynical after friends patch you up.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ],
+    "character.bard.scar.weathered.mercy_touched": [
+      {
+        "id": "uniq_bard_swm_01",
+        "text": "You picked me up once, so I don't leave hurt friends behind.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_bard_swm_02",
+        "text": "Looking after each other beats every tall tale.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ],
+    "character.bard.scar.active.limb_lost": [
+      {
+        "id": "uniq_bard_sal_01",
+        "text": "Losing a limb really throws off your stride...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_bard_sal_02",
+        "text": "Still figuring out my balance with a piece missing.",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "robot": false
+        }
+      }
+    ],
+    "character.bard.scar.weathered.limb_lost": [
+      {
+        "id": "uniq_bard_swl_01",
+        "text": "Missing a limb earns free sympathy drinks, at least.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_bard_swl_02",
+        "text": "Walk's crooked, voice still works fine though.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ]
+  }
+}

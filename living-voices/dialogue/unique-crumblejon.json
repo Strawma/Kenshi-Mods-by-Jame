@@ -1,0 +1,1667 @@
+{
+  "packId": "lv_unique_crumblejon",
+  "version": "0.9.0",
+  "properStarts": [
+    "Crumblejon",
+    "Empire",
+    "Heng",
+    "I",
+    "Luquin",
+    "Mongrel",
+    "Okran",
+    "Samurai",
+    "Shek",
+    "Skeleton",
+    "Skeletons"
+  ],
+  "characterSets": [
+    {
+      "id": "crumblejon",
+      "recordIds": [
+        "2733-gamedata.base"
+      ],
+      "names": [
+        "Crumblejon"
+      ],
+      "exclusive": true
+    }
+  ],
+  "pools": {
+    "character.crumblejon.tavern.open": [
+      {
+        "id": "uniq_crumblejon_tav_o_01",
+        "text": "Reach forty-five and you feel pains you never knew existed...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_tav_o_02",
+        "text": "A bench at last, my back is killing me...",
+        "stance": "Grumbling",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_tav_o_03",
+        "text": "Guess that's what I get for not wearing my straw hat.",
+        "stance": "Grumbling",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_tav_o_04",
+        "text": "Worked for nobles once, so places like {town} never fool me.",
+        "stance": "Bragging",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_tav_o_05",
+        "text": "Quit hovering. I'm forty-five, not dead.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_tav_o_06",
+        "text": "Decent bench and dry boots, beats foggy Mongrel...",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_tav_o_07",
+        "text": "Can we rest soon? My hip's locking up.",
+        "stance": "Grumbling",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_tav_o_08",
+        "text": "They used to call me the White Ripper, you know.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_tav_o_09",
+        "text": "What are you staring at?",
+        "stance": "Accusing",
+        "when": {
+          "pride": "NotLow"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_tav_o_10",
+        "text": "You've got a good head on you, {listener}, for a youngster.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow",
+          "respect": "High",
+          "listenerRobot": false
+        },
+        "specificity": 3,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_tav_o_11",
+        "text": "Cold night air goes straight into my lower back...",
+        "stance": "Grumbling",
+        "when": {
+          "night": true,
+          "inSettlement": false
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_tav_o_12",
+        "text": "Takes ten minutes every morning just to straighten my spine...",
+        "stance": "Grumbling",
+        "when": {
+          "morning": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_tav_o_13",
+        "text": "Acid rain?! Mind my beard, dammit!",
+        "stance": "Wary",
+        "when": {
+          "weather": "Acid"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_tav_o_14",
+        "text": "A quiet drink and nobody pestering me.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.crumblejon.tavern.reply": [
+      {
+        "id": "uniq_crumblejon_tav_r_01",
+        "text": "Bah. I heard you.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_tav_r_02",
+        "text": "Quit barking at me.",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Accusing"
+        }
+      },
+      {
+        "id": "uniq_crumblejon_tav_r_03",
+        "text": "Sensible enough, I suppose.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Reassuring,Neutral"
+        }
+      },
+      {
+        "id": "uniq_crumblejon_tav_r_04",
+        "text": "Think you're sore now? Wait till you hit forty-five.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Grumbling",
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_crumblejon_tav_r_05",
+        "text": "Easy bragging before your joints start popping.",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Bragging"
+        }
+      },
+      {
+        "id": "uniq_crumblejon_tav_r_06",
+        "text": "Just let me sit on this bench five minutes...",
+        "stance": "Grumbling",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_tav_r_07",
+        "text": "One good eye's still plenty to spot trouble out here.",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_tav_r_08",
+        "text": "Not bad.",
+        "stance": "Reassuring",
+        "when": {
+          "respect": "High"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_tav_r_09",
+        "text": "Rough country, though it still beats noble service...",
+        "stance": "Somber",
+        "when": {
+          "inSettlement": false,
+          "prevStance": "Somber"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_tav_r_10",
+        "text": "Leave my hip out of it, I'm walking fine.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Reassuring,Wary"
+        }
+      },
+      {
+        "id": "uniq_crumblejon_tav_r_11",
+        "text": "Long as nobody pesters me the whole way.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_tav_r_12",
+        "text": "Fair enough.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crumblejon.road.open": [
+      {
+        "id": "uniq_crumblejon_rd_o_01",
+        "text": "Mind the gate guards up ahead at {town}.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_rd_o_02",
+        "text": "We made {town}, can we sit down now?",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_rd_o_03",
+        "text": "Sloppy posture on {town}'s guards. Embarrassing.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_rd_o_04",
+        "text": "Keep your hands visible at {town}'s gate after dark...",
+        "stance": "Wary",
+        "when": {
+          "night": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_rd_o_05",
+        "text": "Drop the packs before my spine snaps.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_rd_o_06",
+        "text": "Not bad pace for crumbling bones, eh?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_rd_o_07",
+        "text": "Check around the rocks before anybody sits down.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_rd_o_08",
+        "text": "Stomach's growling, though I'm too stringy to eat anyway...",
+        "stance": "Grumbling",
+        "when": {
+          "hungry": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_rd_o_09",
+        "text": "Patch the cuts first before stiffness sets in.",
+        "stance": "Wary",
+        "when": {
+          "wounded": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_rd_o_10",
+        "text": "Blazing sun makes me miss my old straw hat...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_rd_o_11",
+        "text": "Good steady pace, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_rd_o_12",
+        "text": "Can we rest now? My back is killing me.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crumblejon.road.reply": [
+      {
+        "id": "uniq_crumblejon_rd_r_01",
+        "text": "Check gear first, groan second.",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_rd_r_02",
+        "text": "Eyes sharp past the gates...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_rd_r_03",
+        "text": "Marched worse roads than this in samurai armor.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_rd_r_04",
+        "text": "Quiet and steady.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_rd_r_05",
+        "text": "Decent marching with you.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_rd_r_06",
+        "text": "Quit groaning and let me sit down.",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Grumbling,Accusing"
+        }
+      }
+    ],
+    "character.crumblejon.afterbattle.open": [
+      {
+        "id": "uniq_crumblejon_ab_o_01",
+        "text": "Twenty years back, {enemy} wouldn't have grazed me!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_ab_o_02",
+        "text": "Never underestimate an old man, eh? Ask {enemy}.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_ab_o_03",
+        "text": "Keep an eye on {enemy}, half of 'em play dead.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_ab_o_04",
+        "text": "My hip... mind the hip!",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_ab_o_05",
+        "text": "White Ripper's still got it, doesn't he? Ask {enemy}.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_ab_o_06",
+        "text": "Kick the weapons away from {enemy} first.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_ab_o_07",
+        "text": "Leave me be, check the youngsters first.",
+        "stance": "Reassuring",
+        "when": {
+          "wounded": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_ab_o_08",
+        "text": "Sloppy footwork from {enemy}.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_ab_o_09",
+        "text": "Is my beard alright?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_crumblejon_ab_o_10",
+        "text": "Clean footwork back there, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "respect": "High"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_ab_o_11",
+        "text": "Too sinewy for {enemy} to kill anyway...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_ab_o_12",
+        "text": "Check {enemy} for med kits before my back locks up.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crumblejon.afterbattle.reply": [
+      {
+        "id": "uniq_crumblejon_ab_r_01",
+        "text": "Still standing, barely...",
+        "stance": "Bragging",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_ab_r_02",
+        "text": "First one that twitches gets flattened.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_ab_r_03",
+        "text": "My ex-wife'd kill me if I died out here...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_ab_r_04",
+        "text": "Rusted junk on {enemy}, mostly.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_ab_r_05",
+        "text": "Clearing their weapons out of reach now.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_ab_r_06",
+        "text": "Solid work out there.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_ab_r_07",
+        "text": "Yeah, yeah, everything hurts...",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Gain",
+        "when": {
+          "prevStance": "Grumbling,Accusing"
+        }
+      },
+      {
+        "id": "uniq_crumblejon_ab_r_08",
+        "text": "All quiet? Break out the med kits.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_ab_r_09",
+        "text": "Save the bragging till everyone's bandaged.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Bragging"
+        }
+      },
+      {
+        "id": "uniq_crumblejon_ab_r_10",
+        "text": "Ugly scrap, at least we all walked away...",
+        "stance": "Somber",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Somber"
+        }
+      }
+    ],
+    "character.crumblejon.patching.open": [
+      {
+        "id": "uniq_crumblejon_pat_o_01",
+        "text": "Back in my day we didn't use med kits... alright, yeah, we did.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_pat_o_02",
+        "text": "Wrap it tight and quit fussing...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_pat_o_03",
+        "text": "I'm too old for this madness...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_pat_o_04",
+        "text": "Mind the beard while you're wrapping that!",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_pat_o_05",
+        "text": "Pull it snug, {listener}.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_pat_o_06",
+        "text": "Honestly, my lower back hurts worse than the cut...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_pat_o_07",
+        "text": "Steady hands.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_pat_o_08",
+        "text": "Think a scratch like that stops me?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_pat_o_09",
+        "text": "Hurry it up so nobody says I'm slowing us down.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_pat_o_10",
+        "text": "Done? Hand me my sword.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crumblejon.patching.reply": [
+      {
+        "id": "uniq_crumblejon_pat_r_01",
+        "text": "Quit squirming, I've tied bandages longer than you've walked!",
+        "stance": "Grumbling",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_pat_r_02",
+        "text": "Clamping that plate down, lucky metal doesn't ache...",
+        "stance": "Neutral",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_pat_r_03",
+        "text": "Hold still.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_pat_r_04",
+        "text": "Tightening that bolt, wish my hip fixed this easy...",
+        "stance": "Neutral",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_pat_r_05",
+        "text": "Dropped your elbow there, that's why you're bleeding.",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_pat_r_06",
+        "text": "Hold still, not losing youngsters while I'm standing.",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_crumblejon_pat_r_07",
+        "text": "Bandage is tight. Easy on the heroics.",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_pat_r_08",
+        "text": "Oil line's sealed.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_pat_r_09",
+        "text": "Up slow.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_pat_r_10",
+        "text": "Feel steadier now?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crumblejon.grief.open": [
+      {
+        "id": "uniq_crumblejon_grf_o_01",
+        "text": "Worst part of surviving is outliving kids like {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_grf_o_02",
+        "text": "Should've been my worn-out bones, not {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_crumblejon_grf_o_03",
+        "text": "{dead} had more spine than any Heng noble I ever guarded.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_grf_o_04",
+        "text": "Thought I was used to losing comrades before {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_grf_o_05",
+        "text": "Feels wrong moving on without {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_grf_o_06",
+        "text": "Rest easy, {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.crumblejon.grief.reply": [
+      {
+        "id": "uniq_crumblejon_grf_r_01",
+        "text": "You never get used to losing folk like {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_grf_r_02",
+        "text": "{dead} held firm to the last.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_grf_r_03",
+        "text": "Stay close next fight. Done losing people after {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_grf_r_04",
+        "text": "Standing here won't bring {dead} back...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_grf_r_05",
+        "text": "Hurts worse than an old wound, losing {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_grf_r_06",
+        "text": "Let's keep walking for {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.crumblejon.crime.open": [
+      {
+        "id": "uniq_crumblejon_crm_o_01",
+        "text": "Put that down! Are you trying to get us pinched?",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Stealing"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_crm_o_02",
+        "text": "Put the weapon away before the guards swarm us!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Violence"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_crm_o_03",
+        "text": "Get back out here before a turret bolt takes my other eye!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Trespassing"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_crm_o_04",
+        "text": "Saw enough slaver chains under the nobles to turn my gut.",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Enslaving"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_crumblejon_crm_o_05",
+        "text": "Why risk prison cages over {crime}?",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_crumblejon_crm_o_06",
+        "text": "Are you trying to get us locked up for {crime}?",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_crm_o_07",
+        "text": "Guards in {town} crack skulls over {crime}.",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_crm_o_08",
+        "text": "Don't drag me into {crime}!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.crumblejon.crime.reply": [
+      {
+        "id": "uniq_crumblejon_crm_r_01",
+        "text": "My back can't outrun guards over {crime}, walk faster...",
+        "stance": "Grumbling",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_crm_r_02",
+        "text": "Keep your voice down and keep moving.",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_crm_r_03",
+        "text": "I'm not rotting in {town}'s cages for {crime}...",
+        "stance": "Grumbling",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_crm_r_04",
+        "text": "Back off, whelp! You're not clapping irons on me for {crime}!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_crm_r_05",
+        "text": "Don't swing on the guards unless they swing first.",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_crm_r_06",
+        "text": "Nobody saw a thing...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crumblejon.combat.taunt": [
+      {
+        "id": "uniq_crumblejon_taunt_01",
+        "text": "Never underestimate an old man!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_taunt_02",
+        "text": "White Ripper's still standing!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_taunt_03",
+        "text": "Was fighting ninjas long before {enemy} crawled out!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_taunt_04",
+        "text": "If I go down, save my beard!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_taunt_05",
+        "text": "You call that footwork?!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_taunt_06",
+        "text": "{enemy} picked a fight with the wrong ronin!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_taunt_07",
+        "text": "Mind the hip! Mind the beard!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_taunt_08",
+        "text": "Come test me, whelp!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_taunt_09",
+        "text": "Did {enemy} think stooped shoulders meant an easy mark?!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_taunt_10",
+        "text": "Drop your weapon and limp home!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_taunt_11",
+        "text": "One good eye's plenty for swings that slow!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_taunt_12",
+        "text": "{enemy} can't even break an old man's guard!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crumblejon.combat.ally_down": [
+      {
+        "id": "uniq_crumblejon_ad_01",
+        "text": "{subject}'s down! Get over here!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_ad_02",
+        "text": "Back off {subject}, gutter trash!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_ad_03",
+        "text": "{subject} lost a limb, stop that bleeding!",
+        "stance": "Wary",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": false
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_ad_04",
+        "text": "{subject} lost a limb! Keep 'em clear!",
+        "stance": "Wary",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": true
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_ad_05",
+        "text": "Got {subject} covered, bring bandages!",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_ad_06",
+        "text": "Repair kit on {subject}, quick!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_ad_07",
+        "text": "Nobody finishes {subject} while I'm upright!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_ad_08",
+        "text": "Don't leave {subject} in the dirt!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_ad_09",
+        "text": "{subject} went down, pull 'em back!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_ad_10",
+        "text": "Get through me before you touch {subject}!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.crumblejon.intro.give": [
+      {
+        "id": "uniq_crumblejon_int_g_01",
+        "text": "Crumblejon. Named for the crumbling bones.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_int_g_02",
+        "text": "I'm Crumblejon, don't pester me and we'll get along.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_int_g_03",
+        "text": "Crumblejon, ex-samurai, one good eye...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_int_g_04",
+        "text": "Name's Crumblejon. What do you want?",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_int_g_05",
+        "text": "Used to work for nobles, learned better. I'm Crumblejon.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_int_g_06",
+        "text": "Call me Crumblejon.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crumblejon.intro.reply": [
+      {
+        "id": "uniq_crumblejon_int_r_01",
+        "text": "Manners are rare these days. I'm Crumblejon.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_crumblejon_int_r_02",
+        "text": "Mind yourself out there.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_int_r_03",
+        "text": "Fair travels.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_int_r_04",
+        "text": "Keep your questions short.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_int_r_05",
+        "text": "Decent meeting someone sensible.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_int_r_06",
+        "text": "Crumblejon.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crumblejon.any": [
+      {
+        "id": "uniq_crumblejon_any_01",
+        "text": "... My spine just popped.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_any_02",
+        "text": "Sleeping on rocks again?",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_any_03",
+        "text": "Nobles are fickle as fish, remember that.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_any_04",
+        "text": "Forty-five hits harder than a heavy club.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_any_05",
+        "text": "Where'd I leave my straw hat...?",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_any_06",
+        "text": "Still tougher than half you youngsters.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crumblejon.mask_strain.compliance": [
+      {
+        "id": "uniq_crumblejon_msc_01",
+        "text": "My back hurts just listening to you bark...",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "maskStrain": true
+        }
+      },
+      {
+        "id": "uniq_crumblejon_msc_02",
+        "text": "I heard you, don't talk like a Heng noble.",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "maskStrain": true
+        }
+      },
+      {
+        "id": "uniq_crumblejon_msc_03",
+        "text": "Fine.",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Truth",
+        "when": {
+          "maskStrain": true
+        }
+      }
+    ],
+    "character.crumblejon.mask_strain.defiance": [
+      {
+        "id": "uniq_crumblejon_msd_01",
+        "text": "Quit talking down to me like a green officer!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "defianceReady": true
+        }
+      },
+      {
+        "id": "uniq_crumblejon_msd_02",
+        "text": "Try working for a noble before using that tone on me!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "defianceReady": true
+        }
+      },
+      {
+        "id": "uniq_crumblejon_msd_03",
+        "text": "I threw away samurai armor to quit taking orders like that!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "defianceReady": true
+        }
+      }
+    ],
+    "character.crumblejon.silence.reply": [
+      {
+        "id": "uniq_crumblejon_sil_01",
+        "text": "Hmph.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "uniq_crumblejon_sil_02",
+        "text": "...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_crumblejon_sil_03",
+        "text": "Hnnngh...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crumblejon.memory.snapped_at_ally": [
+      {
+        "id": "uniq_crumblejon_snp_01",
+        "text": "Back locked up earlier, didn't mean to snap.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "uniq_crumblejon_snp_02",
+        "text": "Sorry I barked earlier.",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "uniq_crumblejon_snp_03",
+        "text": "Grumpy habit. You did fine.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ],
+    "character.crumblejon.stress": [
+      {
+        "id": "uniq_crumblejon_str_01",
+        "text": "Back's aching, sun's in my good eye, and trouble's coming...",
+        "stance": "Grumbling",
+        "specificity": 2,
+        "domain": "Survival",
+        "when": {
+          "underStress": true,
+          "robot": false
+        }
+      },
+      {
+        "id": "uniq_crumblejon_str_02",
+        "text": "Don't coddle me, I can still swing!",
+        "stance": "Accusing",
+        "specificity": 2,
+        "domain": "Honor",
+        "when": {
+          "underStress": true,
+          "robot": false
+        }
+      },
+      {
+        "id": "uniq_crumblejon_str_03",
+        "text": "Keep your heads or we're all dead.",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_crumblejon_str_04",
+        "text": "Too stubborn to die in a ditch...",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "underStress": true
+        }
+      }
+    ],
+    "character.crumblejon.scar.active.starvation_scarred": [
+      {
+        "id": "uniq_crumblejon_sas_01",
+        "text": "Mongrel lean days taught me how fast hunger saps your swing.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_crumblejon_sas_02",
+        "text": "Have we got enough rations left?",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "robot": false
+        }
+      }
+    ],
+    "character.crumblejon.scar.weathered.starvation_scarred": [
+      {
+        "id": "uniq_crumblejon_sws_01",
+        "text": "Eat your share.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_sws_02",
+        "text": "Outlived lean years before by stretching dry rations.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crumblejon.scar.active.betrayal_hardened": [
+      {
+        "id": "uniq_crumblejon_sab_01",
+        "text": "Watched Heng nobles stab their own men in the back...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_crumblejon_sab_02",
+        "text": "Never trust smooth talkers.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crumblejon.scar.weathered.betrayal_hardened": [
+      {
+        "id": "uniq_crumblejon_swb_01",
+        "text": "Nobles soured me on bosses, though you're alright.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_crumblejon_swb_02",
+        "text": "One good eye's plenty to spot a liar.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Truth",
+        "when": {
+          "robot": false
+        }
+      }
+    ],
+    "character.crumblejon.scar.active.battle_tested": [
+      {
+        "id": "uniq_crumblejon_sat_01",
+        "text": "Back popped twice in that scrap, drills still held though...",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "uniq_crumblejon_sat_02",
+        "text": "Always make sure downed raiders stay down.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crumblejon.scar.weathered.battle_tested": [
+      {
+        "id": "uniq_crumblejon_swt_01",
+        "text": "Fought ninjas before half you lot were born.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_crumblejon_swt_02",
+        "text": "Stooped shoulders fool bandits right until the sword lands.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.crumblejon.scar.active.mercy_touched": [
+      {
+        "id": "uniq_crumblejon_sam_01",
+        "text": "Obliged for hauling me out back there...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_crumblejon_sam_02",
+        "text": "Figured a washed-up samurai dies alone. Guess not.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.crumblejon.scar.weathered.mercy_touched": [
+      {
+        "id": "uniq_crumblejon_swm_01",
+        "text": "You patched me up, so I've got your back.",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_crumblejon_swm_02",
+        "text": "Good having people worth guarding again.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ],
+    "character.crumblejon.scar.active.limb_lost": [
+      {
+        "id": "uniq_crumblejon_sal_01",
+        "text": "First an eye, then my back, now a whole limb...?",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "uniq_crumblejon_sal_02",
+        "text": "Missing one limb won't retire me!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.crumblejon.scar.weathered.limb_lost": [
+      {
+        "id": "uniq_crumblejon_swl_01",
+        "text": "This metal limb aches way less than the original bone did.",
+        "stance": "Reassuring",
+        "specificity": 2,
+        "domain": "Survival",
+        "when": {
+          "prosthetic": true,
+          "robot": false
+        }
+      },
+      {
+        "id": "uniq_crumblejon_swl_02",
+        "text": "Takes more than losing a part to put me out to pasture.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ]
+  }
+}

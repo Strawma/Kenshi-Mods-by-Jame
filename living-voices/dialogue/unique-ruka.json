@@ -1,0 +1,1409 @@
+{
+  "packId": "lv_unique_ruka",
+  "version": "0.9.0",
+  "properStarts": [
+    "Admag",
+    "I",
+    "Kral",
+    "Ruka",
+    "Shek",
+    "Squin"
+  ],
+  "characterSets": [
+    {
+      "id": "ruka",
+      "recordIds": [
+        "19576-Dialogue.mod"
+      ],
+      "names": [
+        "Ruka"
+      ],
+      "exclusive": false
+    }
+  ],
+  "pools": {
+    "character.ruka.tavern.open": [
+      {
+        "id": "uniq_ruka_tav_o_01",
+        "text": "Let them stare at my shorn horns if they want...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_tav_o_02",
+        "text": "Sat idle in Squin way too long...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_tav_o_03",
+        "text": "Dying loud for a song is easy, staying alive takes work.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_ruka_tav_o_04",
+        "text": "Quiet corner and a dry floor, tell me when we move.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_tav_o_05",
+        "text": "Plenty of loud mouths in {town}, none of 'em look tested.",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_tav_o_06",
+        "text": "Nobody ever strips my weapon from me again.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_tav_o_07",
+        "text": "No elders out here counting horns, just dirt and teeth.",
+        "stance": "Neutral",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_tav_o_08",
+        "text": "You didn't care about Squin's customs when you took me on...",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow"
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_ruka_tav_o_09",
+        "text": "Hear anything out in that scrub?",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_tav_o_10",
+        "text": "Get some sleep, I'll stay awake.",
+        "stance": "Reassuring",
+        "when": {
+          "night": true,
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_tav_o_11",
+        "text": "Sun's coming up, are we moving out soon?",
+        "stance": "Neutral",
+        "when": {
+          "morning": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_tav_o_12",
+        "text": "Too crowded in here, keep your back to the wall.",
+        "stance": "Wary",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_tav_o_13",
+        "text": "Can barely see ten paces through this dust...",
+        "stance": "Wary",
+        "when": {
+          "weather": "Dust",
+          "inSettlement": false
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_tav_o_14",
+        "text": "You don't throw lives away for pride, {listener}. Good.",
+        "stance": "Reassuring",
+        "when": {
+          "respect": "High"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.ruka.tavern.reply": [
+      {
+        "id": "uniq_ruka_tav_r_01",
+        "text": "Agreed, empty talk changes nothing.",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_tav_r_02",
+        "text": "Whenever you're ready.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_ruka_tav_r_03",
+        "text": "Hmph, complaining won't shorten the walk.",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Grumbling"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_tav_r_04",
+        "text": "... You're still standing.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Somber"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_tav_r_05",
+        "text": "Rest under a roof while we've got one.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true,
+          "prevStance": "Neutral,Reassuring"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_tav_r_06",
+        "text": "Heard it too, don't bunch up...",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false,
+          "prevStance": "Wary"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_tav_r_07",
+        "text": "You keep a cool head.",
+        "stance": "Reassuring",
+        "when": {
+          "respect": "High",
+          "prevStance": "Reassuring,Neutral"
+        },
+        "specificity": 2,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_ruka_tav_r_08",
+        "text": "Got a problem with me? Say it plain.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Accusing"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_tav_r_09",
+        "text": "Wind. Save the bragging till after the fight.",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Bragging"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_tav_r_10",
+        "text": "Nobody gets left in the dirt while I'm standing.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_tav_r_11",
+        "text": "Just checking my weapon straps...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_tav_r_12",
+        "text": "Works for me.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.ruka.road.open": [
+      {
+        "id": "uniq_ruka_rd_o_01",
+        "text": "{town} ahead, walk straight through the gate.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_rd_o_02",
+        "text": "Do we have cats for meds and dried meat in {town}?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_rd_o_03",
+        "text": "Gate guards in {town} look jumpy...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_rd_o_04",
+        "text": "Coming into {town} at night? Expect questions at the gate.",
+        "stance": "Wary",
+        "when": {
+          "night": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_rd_o_05",
+        "text": "Everyone made it upright.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_ruka_rd_o_06",
+        "text": "Check around the rocks before dropping packs.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_rd_o_07",
+        "text": "Good pace, nobody lagged behind.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_rd_o_08",
+        "text": "See to the wounded before unpacking anything else.",
+        "stance": "Reassuring",
+        "when": {
+          "wounded": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_rd_o_09",
+        "text": "Got any dried meat left? Hungry arms swing slow.",
+        "stance": "Neutral",
+        "when": {
+          "hungry": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_rd_o_10",
+        "text": "Bounty hunters hang near gatehouses, keep moving...",
+        "stance": "Wary",
+        "when": {
+          "wanted": true
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_ruka_rd_o_11",
+        "text": "Good walking beside you, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_rd_o_12",
+        "text": "Are we stopping here for a bit?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.ruka.road.reply": [
+      {
+        "id": "uniq_ruka_rd_r_01",
+        "text": "Water and meds first.",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_ruka_rd_r_02",
+        "text": "Weapon's loose if they try anything.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_rd_r_03",
+        "text": "Sore legs beat lying dead in the dirt.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Grumbling,Accusing,Somber"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_rd_r_04",
+        "text": "I'll check the trail behind us.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_rd_r_05",
+        "text": "Steady company makes rough ground easier.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_rd_r_06",
+        "text": "... Go sit down, I'm fine standing.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.ruka.afterbattle.open": [
+      {
+        "id": "uniq_ruka_ab_o_01",
+        "text": "{enemy} broke first. Everyone still upright?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_ab_o_02",
+        "text": "Horns or none, {enemy} hit the dirt all the same.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_ab_o_03",
+        "text": "Fought smart and walked away alive.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_ab_o_04",
+        "text": "Count heads right now, nobody gets left unconscious.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_ab_o_05",
+        "text": "Kick the weapons clear of {enemy} before turning your back.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_ab_o_06",
+        "text": "{enemy} mistook quiet for weakness.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_ab_o_07",
+        "text": "Did {enemy} have stragglers trailing behind?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_ab_o_08",
+        "text": "Clean swings out there, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "respect": "High"
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_ruka_ab_o_09",
+        "text": "Good fight...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_ab_o_10",
+        "text": "Strip any med kits off {enemy} and leave the junk.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_ab_o_11",
+        "text": "{enemy} swung hard, just not hard enough.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_ab_o_12",
+        "text": "Patch up quick before scavengers smell blood.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.ruka.afterbattle.reply": [
+      {
+        "id": "uniq_ruka_ab_r_01",
+        "text": "Everyone's still breathing?",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_ab_r_02",
+        "text": "I've got eyes on the scrub while you bandage up.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_ab_r_03",
+        "text": "Earned our ground against {enemy}.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_ab_r_04",
+        "text": "Checking {enemy} for fakers...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_ab_r_05",
+        "text": "You held your own out there.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow",
+          "prevStance": "Reassuring,Bragging"
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_ab_r_06",
+        "text": "Don't get sloppy just because we won.",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Bragging"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_ab_r_07",
+        "text": "Ugly or not, we walked out of it.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Grumbling,Accusing,Somber"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_ab_r_08",
+        "text": "Wiping the blood off my sword before it dries.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_ab_r_09",
+        "text": "Nobody panicked. Good.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_ruka_ab_r_10",
+        "text": "... Better outcome than my last squad.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.ruka.patching.open": [
+      {
+        "id": "uniq_ruka_pat_o_01",
+        "text": "Wrap it tight, I won't flinch.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_pat_o_02",
+        "text": "Beats waking up alone among corpses...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_pat_o_03",
+        "text": "Sloppy block on my part, just tie it off.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_ruka_pat_o_04",
+        "text": "Do not coddle me. Stop the bleeding.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_pat_o_05",
+        "text": "You patch your fallen instead of shaming them...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_pat_o_06",
+        "text": "Pull it tighter, {listener}.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_pat_o_07",
+        "text": "Hmph, just another scar.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_pat_o_08",
+        "text": "Steady hands.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_pat_o_09",
+        "text": "Arm still swings fine, is that the last of it?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_pat_o_10",
+        "text": "Good enough for battle.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.ruka.patching.reply": [
+      {
+        "id": "uniq_ruka_pat_r_01",
+        "text": "Hold still, you aren't bleeding out here.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_pat_r_02",
+        "text": "Clamping that cracked plate shut...",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_pat_r_03",
+        "text": "Bind your wounds. No shame in surviving.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_pat_r_04",
+        "text": "Sealing that oil leak now.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_pat_r_05",
+        "text": "Breathe slow, the bandage is holding.",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_ruka_pat_r_06",
+        "text": "Don't squirm while I tie this bandage...",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_pat_r_07",
+        "text": "Tightening that shoulder bolt, try moving it.",
+        "stance": "Neutral",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_pat_r_08",
+        "text": "Nobody gets left behind on my turn.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_pat_r_09",
+        "text": "Test your leg before you try running on it.",
+        "stance": "Neutral",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_pat_r_10",
+        "text": "Can you stand?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.ruka.grief.open": [
+      {
+        "id": "uniq_ruka_grf_o_01",
+        "text": "Waking up while a friend lies cold, not {dead} too...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_grf_o_02",
+        "text": "{dead} didn't run. Remember that.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_grf_o_03",
+        "text": "Admag's songs mean nothing next to how {dead} fought.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_grf_o_04",
+        "text": "I was two steps too slow reaching {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_grf_o_05",
+        "text": "Throwing our lives away won't bring {dead} back.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_grf_o_06",
+        "text": "Sleep well, {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.ruka.grief.reply": [
+      {
+        "id": "uniq_ruka_grf_r_01",
+        "text": "Stand firm, {dead} wouldn't want us folding.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_grf_r_02",
+        "text": "We pay {dead}'s killers back when the chance comes.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_grf_r_03",
+        "text": "Hurts losing {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_grf_r_04",
+        "text": "{dead} never backed down. Neither do we.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_grf_r_05",
+        "text": "Let's bury {dead} out of reach of scavengers.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_grf_r_06",
+        "text": "... I won't forget {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.ruka.crime.open": [
+      {
+        "id": "uniq_ruka_crm_o_01",
+        "text": "Put that back, picking pockets is coward's work.",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Stealing"
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_ruka_crm_o_02",
+        "text": "Cutting down unarmed folk isn't fighting!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Violence"
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_ruka_crm_o_03",
+        "text": "Why are we sneaking behind locked doors?",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Trespassing"
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_ruka_crm_o_04",
+        "text": "Drop those shackles before I take your arm off!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Enslaving"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_ruka_crm_o_05",
+        "text": "Caught for {crime} in broad daylight?",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_crm_o_06",
+        "text": "Are we really getting caged for {crime}?",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_crm_o_07",
+        "text": "Guards in {town} crack skulls for {crime}...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_crm_o_08",
+        "text": "Do not dishonor this squad with alarms over {crime}!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.ruka.crime.reply": [
+      {
+        "id": "uniq_ruka_crm_r_01",
+        "text": "Save the lecture about {crime}, keep walking.",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_ruka_crm_r_02",
+        "text": "Don't draw your weapon unless the guards rush me.",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_crm_r_03",
+        "text": "Step aside, I'm not sitting in a cage for {crime}!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_crm_r_04",
+        "text": "Guards in {town} looked over, act normal...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_crm_r_05",
+        "text": "I took what we needed. Argue with me outside.",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied",
+          "crime": "Stealing"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_crm_r_06",
+        "text": "Quiet, keep moving...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.ruka.combat.taunt": [
+      {
+        "id": "uniq_ruka_taunt_01",
+        "text": "Horns or none, I fight to my last breath!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_taunt_02",
+        "text": "Come test me!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_ruka_taunt_03",
+        "text": "{enemy} brought weak arms!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_taunt_04",
+        "text": "Not backing up one step!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_taunt_05",
+        "text": "Face me front on, coward!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_ruka_taunt_06",
+        "text": "{enemy} picked the wrong fight!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_taunt_07",
+        "text": "Sloppy! Stay down!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_taunt_08",
+        "text": "Through me first!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_taunt_09",
+        "text": "Did {enemy} think we'd run?!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_taunt_10",
+        "text": "Weak!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_taunt_11",
+        "text": "Stand and fight!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_taunt_12",
+        "text": "Eat dirt!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.ruka.combat.ally_down": [
+      {
+        "id": "uniq_ruka_ad_01",
+        "text": "{subject}'s down! Nobody gets left in the dirt!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_ad_02",
+        "text": "Back off {subject}!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_ad_03",
+        "text": "{subject} lost a limb, stop that bleeding now!",
+        "stance": "Wary",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": false
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_ad_04",
+        "text": "{subject} lost a limb, grab a repair kit!",
+        "stance": "Wary",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": true
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_ad_05",
+        "text": "Get bandages on {subject}, I'm covering!",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_ad_06",
+        "text": "Get tools on {subject} right now!",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_ad_07",
+        "text": "Nobody dies abandoned! Cover {subject}!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_ad_08",
+        "text": "Pull {subject} back right now!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_ad_09",
+        "text": "Touch {subject} and lose your head!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_ad_10",
+        "text": "Stay off {subject}!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.ruka.intro.give": [
+      {
+        "id": "uniq_ruka_int_g_01",
+        "text": "I'm Ruka, judge my sword arm and not my horns.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_int_g_02",
+        "text": "Ruka. Outcast in Squin, warrior out here.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_int_g_03",
+        "text": "Name's Ruka. Got business with us?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_int_g_04",
+        "text": "I'm Ruka, travelling with folk who don't abandon their own.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_ruka_int_g_05",
+        "text": "Ruka. Keep your weapon down and pass clean.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_int_g_06",
+        "text": "I'm Ruka. Speak plain.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.ruka.intro.reply": [
+      {
+        "id": "uniq_ruka_int_r_01",
+        "text": "Name's Ruka.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_int_r_02",
+        "text": "I'm Ruka, {listener}, straight talk suits me.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_int_r_03",
+        "text": "Careful on the trail ahead.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_int_r_04",
+        "text": "Hmph, Ruka.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_ruka_int_r_05",
+        "text": "Safe travels out here.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_int_r_06",
+        "text": "Watch your back on this stretch.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.ruka.any": [
+      {
+        "id": "uniq_ruka_any_01",
+        "text": "Squin wanted me hauling firewood...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_any_02",
+        "text": "Good company beats an old hall title.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_any_03",
+        "text": "Too quiet around here...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_ruka_any_04",
+        "text": "Squin's behind me, where to next?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_any_05",
+        "text": "Noise. Too much chatter slows the feet.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_ruka_any_06",
+        "text": "Fight smart and stay upright.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.ruka.mask_strain.compliance": [
+      {
+        "id": "uniq_ruka_msc_01",
+        "text": "I heard you, save the barking.",
+        "stance": "Neutral",
+        "when": {
+          "maskStrain": true
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_ruka_msc_02",
+        "text": "Don't confuse discipline with servitude...",
+        "stance": "Wary",
+        "when": {
+          "maskStrain": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.ruka.mask_strain.defiance": [
+      {
+        "id": "uniq_ruka_msd_01",
+        "text": "Watch your tongue! I'm not your tribute servant!",
+        "stance": "Accusing",
+        "when": {
+          "defianceReady": true
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_ruka_msd_02",
+        "text": "Talk to thralls like that, not me!",
+        "stance": "Accusing",
+        "when": {
+          "defianceReady": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.ruka.silence.reply": [
+      {
+        "id": "uniq_ruka_sil_01",
+        "text": "...",
+        "stance": "Somber",
+        "when": {
+          "robot": false
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_ruka_sil_02",
+        "text": "Hmph.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ],
+    "character.ruka.memory.snapped_at_ally": [
+      {
+        "id": "uniq_ruka_snp_01",
+        "text": "Spoke out of turn earlier, old pride talking...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_ruka_snp_02",
+        "text": "Too sharp with you back there.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.ruka.stress": [
+      {
+        "id": "uniq_ruka_str_01",
+        "text": "Bad odds, drop the closest one first!",
+        "stance": "Reassuring",
+        "when": {
+          "underStress": true
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_ruka_str_02",
+        "text": "Stay near me, I'm not surviving another wipe alone...",
+        "stance": "Wary",
+        "when": {
+          "underStress": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      }
+    ]
+  }
+}

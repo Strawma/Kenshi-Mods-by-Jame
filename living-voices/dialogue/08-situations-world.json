@@ -1,0 +1,1890 @@
+{
+  "packId": "lv_situations_world",
+  "version": "0.6.0",
+  "pools": {
+    "situation.weather.dust": [
+      {
+        "id": "wx_dust_01",
+        "text": "Pull a rag up! This wind strips skin raw!",
+        "stance": "Wary",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "wx_dust_02",
+        "text": "Can't see ten paces ahead...",
+        "stance": "Wary"
+      },
+      {
+        "id": "wx_dust_03",
+        "text": "Sand in my eyes, sand in my teeth, sand down my shirt...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "Prickly,DryWit,Rattled"
+        }
+      },
+      {
+        "id": "wx_dust_04",
+        "text": "Lovely breeze, like walking into a belt sander.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit",
+          "robot": false
+        }
+      },
+      {
+        "id": "wx_dust_05",
+        "text": "Keep moving, dust storms hide ambushes.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "wx_dust_06",
+        "text": "Sand is caking my joints. Stay close.",
+        "stance": "Wary",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "wx_dust_07",
+        "text": "At least I do not have lungs for this dust to choke.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "wx_dust_08",
+        "text": "Stay within arm's reach so nobody wanders off.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Stoic"
+        }
+      },
+      {
+        "id": "wx_dust_09",
+        "text": "Chewing dry dirt every step...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "wx_dust_10",
+        "text": "Bit of blowing sand isn't stopping us!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash"
+        }
+      }
+    ],
+    "situation.weather.acid": [
+      {
+        "id": "wx_acid_01",
+        "text": "Acid rain! Get under cover!",
+        "stance": "Wary",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "wx_acid_02",
+        "text": "Ow, it's burning right through my coat!",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Rattled,Prickly"
+        }
+      },
+      {
+        "id": "wx_acid_03",
+        "text": "Nothing quite like rain actively trying to dissolve you...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "wx_acid_04",
+        "text": "Hoods down and keep moving.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "wx_acid_05",
+        "text": "Acid does not bother me, though the rest of you need cover.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "wx_acid_06",
+        "text": "Sky is spitting acid again... good day to be metal.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true,
+          "voice": "DryWit,Brash"
+        }
+      },
+      {
+        "id": "wx_acid_07",
+        "text": "Anyone without a dustcoat is gonna blister fast.",
+        "stance": "Wary",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "wx_acid_08",
+        "text": "Is there an overhang anywhere near here?",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Warmhearted,Blunt"
+        }
+      },
+      {
+        "id": "wx_acid_09",
+        "text": "Sizzling right on my sleeves... miserable place.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "Prickly,Brash"
+        }
+      },
+      {
+        "id": "wx_acid_10",
+        "text": "Acid drizzle barely marks old plating.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true,
+          "voice": "Stoic,Blunt"
+        }
+      }
+    ],
+    "situation.weather.burning": [
+      {
+        "id": "wx_burn_01",
+        "text": "Get to shade before the sky cooks us!",
+        "stance": "Wary",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "wx_burn_02",
+        "text": "Those beams burn straight through armor! Move!",
+        "stance": "Wary"
+      },
+      {
+        "id": "wx_burn_03",
+        "text": "What kind of awful place rains fire out of clear sky...?",
+        "stance": "Wary",
+        "when": {
+          "voice": "Stoic,Guarded,Rattled"
+        }
+      },
+      {
+        "id": "wx_burn_04",
+        "text": "Ah, fire beams from heaven... lovely spot for a hike.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "wx_burn_05",
+        "text": "Even my plating is overheating out here.",
+        "stance": "Wary",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "wx_burn_06",
+        "text": "Run between rock shadows!",
+        "stance": "Wary",
+        "when": {
+          "voice": "Blunt,Brash,Prickly"
+        }
+      },
+      {
+        "id": "wx_burn_07",
+        "text": "Stick to the shade and don't freeze up.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "wx_burn_08",
+        "text": "Old sky weapons still firing blind after all these ages...",
+        "stance": "Wary",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "wx_burn_09",
+        "text": "Why didn't we wait for dark to cross Venge?!",
+        "stance": "Wary",
+        "when": {
+          "voice": "Rattled,Guarded"
+        }
+      },
+      {
+        "id": "wx_burn_10",
+        "text": "Keep sprinting, dodge the glare!",
+        "stance": "Wary",
+        "when": {
+          "voice": "Brash,Stoic"
+        }
+      }
+    ],
+    "situation.weather.gas": [
+      {
+        "id": "wx_gas_01",
+        "text": "Poison gas! Move upwind!",
+        "stance": "Wary",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "wx_gas_02",
+        "text": "Can't breathe in this cloud, move!",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Rattled,Prickly"
+        }
+      },
+      {
+        "id": "wx_gas_03",
+        "text": "Keep your mouth covered in that haze.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "wx_gas_04",
+        "text": "Poison fumes... convenient not needing lungs.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "wx_gas_05",
+        "text": "Dense gas pocket ahead. Stay behind me.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "wx_gas_06",
+        "text": "Smells like rotten eggs and bad decisions...",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "wx_gas_07",
+        "text": "Get out of this dip before someone passes out!",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Warmhearted,Blunt,Brash"
+        }
+      },
+      {
+        "id": "wx_gas_08",
+        "text": "Gas pools low, climb higher.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded,Stoic"
+        }
+      },
+      {
+        "id": "wx_gas_09",
+        "text": "*Cough*... can we get out of these fumes?",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Rattled"
+        }
+      }
+    ],
+    "situation.weather.rain": [
+      {
+        "id": "wx_rain_01",
+        "text": "Soaked through... least it isn't acid.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "wx_rain_02",
+        "text": "Rain keeps the dust down.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "wx_rain_03",
+        "text": "Wet leather weighs a ton... oil your weapons later.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "wx_rain_04",
+        "text": "Brilliant, now we're wet as well as broke.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "DryWit,Prickly"
+        }
+      },
+      {
+        "id": "wx_rain_05",
+        "text": "Clean rain actually feels nice after all that dust.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "wx_rain_06",
+        "text": "Rain tapping on metal... peaceful enough.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "wx_rain_07",
+        "text": "Careful on wet slopes, easy to twist an ankle.",
+        "stance": "Wary",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "wx_rain_08",
+        "text": "Bit of water never killed anyone!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash,Blunt"
+        }
+      }
+    ],
+    "situation.activity.building": [
+      {
+        "id": "act_bld_01",
+        "text": "Set that post straight or the wall caves in.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "act_bld_02",
+        "text": "Haul plates, tighten bolts, repeat...",
+        "stance": "Neutral"
+      },
+      {
+        "id": "act_bld_03",
+        "text": "Walls of our own and no tax man at the door.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Brash"
+        }
+      },
+      {
+        "id": "act_bld_04",
+        "text": "Mind your thumbs with that hammer, med kits aren't free.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit",
+          "robot": false
+        }
+      },
+      {
+        "id": "act_bld_05",
+        "text": "Pass over another stack of building materials?",
+        "stance": "Neutral"
+      },
+      {
+        "id": "act_bld_06",
+        "text": "Tighten the gate bolts properly before bandits test 'em.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Guarded,Stoic"
+        }
+      },
+      {
+        "id": "act_bld_07",
+        "text": "My arms feel like lead hauling iron plates...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "Prickly,Rattled"
+        }
+      },
+      {
+        "id": "act_bld_08",
+        "text": "Pass the heavy beams here. My arms do not tire.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "act_bld_09",
+        "text": "Starting to look like an actual outpost.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "act_bld_10",
+        "text": "Is someone watching the road? Building always brings raiders...",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded,Rattled"
+        }
+      }
+    ],
+    "situation.activity.crafting": [
+      {
+        "id": "act_crf_01",
+        "text": "Steady on the anvil.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic,Warmhearted"
+        }
+      },
+      {
+        "id": "act_crf_02",
+        "text": "Takes hours turning scrap plates into decent armor.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "act_crf_03",
+        "text": "Rush a weld and it snaps first fight.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "act_crf_04",
+        "text": "Wait till you feel the balance on this one!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "act_crf_05",
+        "text": "Sparks, sweat, and sore wrists... still beats mining.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "DryWit,Prickly"
+        }
+      },
+      {
+        "id": "act_crf_06",
+        "text": "Steady hands make clean smithing.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "act_crf_07",
+        "text": "That's another piece finished.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "act_crf_08",
+        "text": "Where'd everybody leave the iron plates?",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Guarded,Stoic"
+        }
+      },
+      {
+        "id": "act_crf_09",
+        "text": "Cheap weapons get their own owners killed.",
+        "stance": "Neutral"
+      }
+    ],
+    "situation.activity.farming": [
+      {
+        "id": "act_frm_01",
+        "text": "Still amazed anything green grows in this dirt...",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "act_frm_02",
+        "text": "Keep the water barrels full.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic,Warmhearted"
+        }
+      },
+      {
+        "id": "act_frm_03",
+        "text": "Survived ten bandit ambushes just to pull weeds...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Brash"
+        }
+      },
+      {
+        "id": "act_frm_04",
+        "text": "My knees are killing me, though it beats starving.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "act_frm_05",
+        "text": "I have no need for crops, though you lot starve fast without them.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "act_frm_06",
+        "text": "Crops are coming in thick.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "act_frm_07",
+        "text": "Are those river raptors heading for our fields?!",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded,Rattled"
+        }
+      },
+      {
+        "id": "act_frm_08",
+        "text": "Haul water, cut crops, fill the bins.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "act_frm_09",
+        "text": "Growing our own grub beats paying town markups.",
+        "stance": "Reassuring"
+      }
+    ],
+    "situation.activity.mining": [
+      {
+        "id": "act_min_01",
+        "text": "Ore isn't walking out of the rock by itself.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "act_min_02",
+        "text": "Decent iron vein here.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Warmhearted"
+        }
+      },
+      {
+        "id": "act_min_03",
+        "text": "My back's screaming from swinging this pick...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "Prickly,Rattled"
+        }
+      },
+      {
+        "id": "act_min_04",
+        "text": "Living the dream, hitting big rocks with a smaller metal bit...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "act_min_05",
+        "text": "Leave the pickaxe to me. I do not get tired.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "act_min_06",
+        "text": "Keep an eye out, pick clatter carries for miles.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded"
+        }
+      },
+      {
+        "id": "act_min_07",
+        "text": "Swinging a pick builds a mean arm!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "act_min_08",
+        "text": "Break the rock and load the ore.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "act_min_09",
+        "text": "Copper pays steadier than gambling on ruins.",
+        "stance": "Neutral"
+      }
+    ],
+    "situation.activity.researching": [
+      {
+        "id": "act_res_01",
+        "text": "Half these ancient notes are torn down the middle...",
+        "stance": "Neutral"
+      },
+      {
+        "id": "act_res_02",
+        "text": "Keep it down a minute while I read these diagrams?",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic,Prickly,Guarded"
+        }
+      },
+      {
+        "id": "act_res_03",
+        "text": "Mad what the old world knew how to build...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,DryWit"
+        }
+      },
+      {
+        "id": "act_res_04",
+        "text": "Think I figured out how this schematic fits together.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "act_res_05",
+        "text": "These old drawings look familiar... could not tell you why.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "act_res_06",
+        "text": "Using my head instead of a sword for once.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "DryWit,Stoic"
+        }
+      },
+      {
+        "id": "act_res_07",
+        "text": "Squinting at faded ink is giving me a headache...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "Prickly,Brash"
+        }
+      },
+      {
+        "id": "act_res_08",
+        "text": "Numbers check out. We can build this.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "act_res_09",
+        "text": "Don't lose those engineering books after what they cost us.",
+        "stance": "Wary",
+        "when": {
+          "robot": false
+        }
+      }
+    ],
+    "situation.activity.hauling": [
+      {
+        "id": "act_haul_01",
+        "text": "Boxes in, boxes out...",
+        "stance": "Neutral"
+      },
+      {
+        "id": "act_haul_02",
+        "text": "Swear this stack gets heavier every trip.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "act_haul_03",
+        "text": "Point me where the crates go.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "act_haul_04",
+        "text": "Coming through, move!",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Brash,Blunt,Prickly"
+        }
+      },
+      {
+        "id": "act_haul_05",
+        "text": "Empty bins lose fights before they start.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "act_haul_06",
+        "text": "Nobody brags about hauling crates, yet somebody's gotta do it.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,DryWit"
+        }
+      },
+      {
+        "id": "act_haul_07",
+        "text": "Who dumped raw ore in the wrong bin again?",
+        "stance": "Neutral"
+      },
+      {
+        "id": "act_haul_08",
+        "text": "Mind the ramp with your arms full!",
+        "stance": "Wary",
+        "when": {
+          "voice": "Rattled,Guarded"
+        }
+      },
+      {
+        "id": "act_haul_09",
+        "text": "Drop this load, grab the next.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt"
+        }
+      }
+    ],
+    "situation.activity.prospecting": [
+      {
+        "id": "act_pro_01",
+        "text": "Checking the dirt for ore and water.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "act_pro_02",
+        "text": "Any real copper under here, or just dead rock?",
+        "stance": "Neutral"
+      },
+      {
+        "id": "act_pro_03",
+        "text": "Check water before building anywhere out here.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "act_pro_04",
+        "text": "Iron and groundwater in one spot... wouldn't that be nice?",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,DryWit"
+        }
+      },
+      {
+        "id": "act_pro_05",
+        "text": "Decent ore trace here. Try upslope.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "act_pro_06",
+        "text": "Staring at dirt clods... thrilling work.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Prickly"
+        }
+      },
+      {
+        "id": "act_pro_07",
+        "text": "Keep looking round while I test the rock, alright?",
+        "stance": "Wary",
+        "when": {
+          "voice": "Rattled,Guarded"
+        }
+      },
+      {
+        "id": "act_pro_08",
+        "text": "Strike good copper here and we're set!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "act_pro_09",
+        "text": "Checking the cliff base for iron.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "act_pro_10",
+        "text": "Water's deep here, stone's decent though.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "act_pro_11",
+        "text": "Mark that vein before we wander off.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "act_pro_12",
+        "text": "Nothing'll grow here, plenty of iron though.",
+        "stance": "Neutral"
+      }
+    ],
+    "situation.activity.resting": [
+      {
+        "id": "act_rst_01",
+        "text": "Off my feet at last...",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "act_rst_02",
+        "text": "Give the bruises five minutes to quit throbbing.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "voice": "Stoic,Warmhearted"
+        }
+      },
+      {
+        "id": "act_rst_03",
+        "text": "Unless the gate's burning down, leave me be...",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "DryWit,Prickly"
+        }
+      },
+      {
+        "id": "act_rst_04",
+        "text": "Letting the joints cool down.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "act_rst_05",
+        "text": "Resting with one eye open...",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded,Rattled"
+        }
+      },
+      {
+        "id": "act_rst_06",
+        "text": "Quick breather, then back up.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt,Brash"
+        }
+      },
+      {
+        "id": "act_rst_07",
+        "text": "Sleep fixes what bandages only hold together.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "act_rst_08",
+        "text": "Nothing clears joint wear like a proper repair bed.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "act_rst_09",
+        "text": "Can you lot stop clattering near my bed?!",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "act_rst_10",
+        "text": "Someone's watching the gate while we're down for repairs and rest, right?",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Rattled"
+        }
+      },
+      {
+        "id": "act_rst_11",
+        "text": "Saving strength for the next walk.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "act_rst_12",
+        "text": "Ten minutes flat and I'm good as new!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash"
+        }
+      }
+    ],
+    "situation.activity.looting": [
+      {
+        "id": "act_loot_01",
+        "text": "Check their pockets before we move.",
+        "stance": "Neutral"
+      },
+      {
+        "id": "act_loot_02",
+        "text": "Grab med kits, bolts, and cats first.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic,Guarded,Blunt"
+        }
+      },
+      {
+        "id": "act_loot_03",
+        "text": "They won't miss their gear face-down in the sand.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly,Brash"
+        }
+      },
+      {
+        "id": "act_loot_04",
+        "text": "Hate stripping bodies, though we need the meds...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Warmhearted,Rattled"
+        }
+      },
+      {
+        "id": "act_loot_05",
+        "text": "Let's see what they so generously donated.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "act_loot_06",
+        "text": "Take their weapons first in case one wakes up.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded,Stoic"
+        }
+      },
+      {
+        "id": "act_loot_07",
+        "text": "Leave the rusted clubs, grab what actually sells!",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Brash,Prickly"
+        }
+      },
+      {
+        "id": "act_loot_08",
+        "text": "Did the big one carry anything decent?",
+        "stance": "Neutral"
+      },
+      {
+        "id": "act_loot_09",
+        "text": "Loot quick before blood smell brings animals.",
+        "stance": "Wary",
+        "when": {
+          "robot": false
+        }
+      }
+    ],
+    "situation.activity.treating": [
+      {
+        "id": "act_trt_01",
+        "text": "Cover me while I get this wrapped.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "act_trt_02",
+        "text": "Hold still, tying this tight.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Warmhearted"
+        }
+      },
+      {
+        "id": "act_trt_03",
+        "text": "Half my life out here is spent patching people up...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Prickly"
+        }
+      },
+      {
+        "id": "act_trt_04",
+        "text": "Quick wrap and we move.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt,Brash"
+        }
+      },
+      {
+        "id": "act_trt_05",
+        "text": "Keep an eye out while I get this patched up.",
+        "stance": "Reassuring"
+      },
+      {
+        "id": "act_trt_06",
+        "text": "Quit crowding me while I'm working!",
+        "stance": "Wary",
+        "when": {
+          "voice": "Prickly,Rattled"
+        }
+      },
+      {
+        "id": "act_trt_07",
+        "text": "Make sure nobody sneaks up while I've got the med kit out.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Guarded,Stoic"
+        }
+      },
+      {
+        "id": "act_trt_08",
+        "text": "Cover my back till this repair's done.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded,Stoic"
+        }
+      },
+      {
+        "id": "act_trt_09",
+        "text": "We've still got kits left, nobody stays hurt.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "act_trt_10",
+        "text": "Almost done closing this up.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Warmhearted"
+        }
+      },
+      {
+        "id": "act_trt_11",
+        "text": "Ugly patch job, though it'll hold...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Blunt"
+        }
+      },
+      {
+        "id": "act_trt_12",
+        "text": "Patched up! Give 'em a second to stand!",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Brash,Rattled"
+        }
+      }
+    ],
+    "situation.body.hungry": [
+      {
+        "id": "bod_hng_01",
+        "text": "Stomach's twisting... when do we eat?",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "bod_hng_02",
+        "text": "Can't swing straight on an empty gut.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "Stoic,Blunt,Brash"
+        }
+      },
+      {
+        "id": "bod_hng_03",
+        "text": "I'd trade my boots for one stale dustwich right now...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "DryWit,Warmhearted"
+        }
+      },
+      {
+        "id": "bod_hng_04",
+        "text": "Getting lightheaded... anyone got spare chewsticks?",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Rattled,Warmhearted"
+        }
+      },
+      {
+        "id": "bod_hng_05",
+        "text": "Starving flat in the middle of nowhere.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "bod_hng_06",
+        "text": "Need rations soon before we drop.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Guarded,Stoic"
+        }
+      },
+      {
+        "id": "bod_hng_07",
+        "text": "Even dried gristle flaps sound good right now...",
+        "stance": "Neutral",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "bod_hng_08",
+        "text": "Food bag's empty.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Blunt,Stoic"
+        }
+      }
+    ],
+    "situation.body.bleeding": [
+      {
+        "id": "bod_bld_01",
+        "text": "Still bleeding here... anyone got a med kit?",
+        "stance": "Wary",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "bod_bld_02",
+        "text": "It's soaking right through the bandage!",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Rattled,Warmhearted"
+        }
+      },
+      {
+        "id": "bod_bld_03",
+        "text": "Leaving a blood trail behind us... not great.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "DryWit,Guarded"
+        }
+      },
+      {
+        "id": "bod_bld_04",
+        "text": "Just a leak. Tie it tighter.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "Stoic,Brash,Blunt"
+        }
+      },
+      {
+        "id": "bod_bld_05",
+        "text": "Bloody cut won't close...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "bod_bld_06",
+        "text": "Tie this off before every predator out here smells blood.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Guarded,Stoic"
+        }
+      },
+      {
+        "id": "bod_bld_07",
+        "text": "Getting dizzy... med kit, quick.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Rattled,Blunt"
+        }
+      },
+      {
+        "id": "bod_bld_08",
+        "text": "Had worse scratches! Slap a bandage on it!",
+        "stance": "Bragging",
+        "when": {
+          "robot": false,
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "bod_bld_09",
+        "text": "Can someone check this wrap? Still bleeding under my coat.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "bod_bld_10",
+        "text": "Stop the bleeding before my grip goes.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Stoic,Blunt"
+        }
+      }
+    ],
+    "situation.body.missing_limb": [
+      {
+        "id": "bod_mlmb_01",
+        "text": "Balance is all off... need a robotics shop soon.",
+        "stance": "Grumbling"
+      },
+      {
+        "id": "bod_mlmb_02",
+        "text": "Down a limb and still standing!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash,Stoic"
+        }
+      },
+      {
+        "id": "bod_mlmb_03",
+        "text": "Swear I can still feel the limb aching...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "Prickly,Rattled"
+        }
+      },
+      {
+        "id": "bod_mlmb_04",
+        "text": "Turns out having all four limbs was pretty handy...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "bod_mlmb_05",
+        "text": "Still keeping up, missing limb or not.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Stoic"
+        }
+      },
+      {
+        "id": "bod_mlmb_06",
+        "text": "Need a replacement limb before the next real fight.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded,Blunt"
+        }
+      },
+      {
+        "id": "bod_mlmb_07",
+        "text": "Socket is sealed. Need a replacement limb in town.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "bod_mlmb_08",
+        "text": "Still weird looking down where a whole limb used to be...",
+        "stance": "Wary",
+        "when": {
+          "voice": "Rattled,Prickly"
+        }
+      },
+      {
+        "id": "bod_mlmb_09",
+        "text": "One limb lighter just makes me faster!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash,DryWit"
+        }
+      },
+      {
+        "id": "bod_mlmb_10",
+        "text": "Any limb sellers in the next town?",
+        "stance": "Neutral"
+      }
+    ],
+    "situation.body.prosthetic": [
+      {
+        "id": "bod_pros_01",
+        "text": "Metal limb hits harder than bone ever did!",
+        "stance": "Bragging",
+        "when": {
+          "robot": false,
+          "voice": "Brash,DryWit"
+        }
+      },
+      {
+        "id": "bod_pros_02",
+        "text": "Drop of oil in the hinge and it moves clean.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "bod_pros_03",
+        "text": "Cold metal socket... you get used to it.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "bod_pros_04",
+        "text": "Best hide this prosthetic if paladins are around.",
+        "stance": "Wary",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "bod_pros_05",
+        "text": "Part metal now, still walking.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "Warmhearted,DryWit"
+        }
+      },
+      {
+        "id": "bod_pros_06",
+        "text": "Clanks on rock and hits like a hammer!",
+        "stance": "Bragging",
+        "when": {
+          "robot": false,
+          "voice": "Brash,Prickly"
+        }
+      },
+      {
+        "id": "bod_pros_07",
+        "text": "Harness chafes on long walks...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "Prickly,Stoic"
+        }
+      },
+      {
+        "id": "bod_pros_08",
+        "text": "Still jumps me hearing my own joint whirr...",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "bod_pros_09",
+        "text": "Gotta pack a repair kit alongside meds now.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "Guarded,Blunt"
+        }
+      }
+    ],
+    "situation.body.carrying": [
+      {
+        "id": "bod_car_01",
+        "text": "Got 'em on my shoulder. Cover me.",
+        "stance": "Wary"
+      },
+      {
+        "id": "bod_car_02",
+        "text": "Steady step. Not dropping 'em.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Warmhearted"
+        }
+      },
+      {
+        "id": "bod_car_03",
+        "text": "Hauling a body for miles... living the dream.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Brash"
+        }
+      },
+      {
+        "id": "bod_car_04",
+        "text": "My back's killing me, walk faster!",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "Prickly,Rattled"
+        }
+      },
+      {
+        "id": "bod_car_05",
+        "text": "Load is balanced. Keep moving.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "bod_car_06",
+        "text": "Shoulder's full, clear the way.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "Blunt,Guarded"
+        }
+      },
+      {
+        "id": "bod_car_07",
+        "text": "Can't block well carrying somebody, stay close!",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded,Rattled"
+        }
+      },
+      {
+        "id": "bod_car_08",
+        "text": "Could carry two of 'em and still outrun you lot!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "bod_car_09",
+        "text": "Getting 'em out of the dirt. Stay near me.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Stoic"
+        }
+      },
+      {
+        "id": "bod_car_10",
+        "text": "Why is everybody twice as heavy unconscious?",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Prickly,DryWit"
+        }
+      },
+      {
+        "id": "bod_car_11",
+        "text": "Hands full here. Watch my blind side.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Blunt,Stoic"
+        }
+      },
+      {
+        "id": "bod_car_12",
+        "text": "Got them across my shoulder. Lead on.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      }
+    ],
+    "situation.body.swimming": [
+      {
+        "id": "bod_swm_01",
+        "text": "Freezing! Hope my med kits stay dry...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "bod_swm_02",
+        "text": "Swimming in full gear... whose bright idea was this route?",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "DryWit,Prickly"
+        }
+      },
+      {
+        "id": "bod_swm_03",
+        "text": "Cross quick, you're a sitting duck in water.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "bod_swm_04",
+        "text": "Water slows my joints down, keep moving.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "bod_swm_05",
+        "text": "Heavy metal in deep water... give me a minute to haul across.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true,
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "bod_swm_06",
+        "text": "Far bank's right there, keep kicking!",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "voice": "Warmhearted,Brash"
+        }
+      },
+      {
+        "id": "bod_swm_07",
+        "text": "Hate dark water... what just brushed my leg?!",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "bod_swm_08",
+        "text": "Check the bank before climbing out.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded,Stoic"
+        }
+      },
+      {
+        "id": "bod_swm_09",
+        "text": "Kick hard and haul out.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "voice": "Blunt,Brash"
+        }
+      }
+    ],
+    "situation.body.sneaking": [
+      {
+        "id": "bod_snk_01",
+        "text": "Keep it down and stay low.",
+        "stance": "Wary"
+      },
+      {
+        "id": "bod_snk_02",
+        "text": "Shh... check where the guards are facing.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Stoic,Blunt,Guarded"
+        }
+      },
+      {
+        "id": "bod_snk_03",
+        "text": "Stop your gear clinking!",
+        "stance": "Wary",
+        "when": {
+          "voice": "Rattled,Prickly"
+        }
+      },
+      {
+        "id": "bod_snk_04",
+        "text": "Creeping around in the dark like proper upstanding citizens...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "bod_snk_05",
+        "text": "Stick to the shadows and we slip right past.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Stoic"
+        }
+      },
+      {
+        "id": "bod_snk_06",
+        "text": "Sneaking's boring, though it beats fighting thirty guards.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "bod_snk_07",
+        "text": "Keeping joint noise down.",
+        "stance": "Wary",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "bod_snk_08",
+        "text": "Freeze if a lantern swings this way.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded,Stoic"
+        }
+      },
+      {
+        "id": "bod_snk_09",
+        "text": "Mind loose gravel underfoot.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded,Blunt"
+        }
+      }
+    ],
+    "situation.status.wanted": [
+      {
+        "id": "st_wnt_01",
+        "text": "Keep hoods low, bounty's still fresh...",
+        "stance": "Wary"
+      },
+      {
+        "id": "st_wnt_02",
+        "text": "Gate guards check faces. Don't stare back.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "st_wnt_03",
+        "text": "My head's actually worth real cats now... flattering.",
+        "stance": "Bragging",
+        "when": {
+          "robot": false,
+          "voice": "DryWit,Brash"
+        }
+      },
+      {
+        "id": "st_wnt_04",
+        "text": "Do those guards have my wanted poster...?",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "st_wnt_05",
+        "text": "Let bounty hunters try collecting on me!",
+        "stance": "Bragging",
+        "when": {
+          "robot": false,
+          "voice": "Brash,Prickly"
+        }
+      },
+      {
+        "id": "st_wnt_06",
+        "text": "Skip the main gates till this bounty cools off.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Warmhearted,Blunt"
+        }
+      },
+      {
+        "id": "st_wnt_07",
+        "text": "My markings are on the guard lists. Walk wide.",
+        "stance": "Wary",
+        "when": {
+          "robot": true
+        }
+      },
+      {
+        "id": "st_wnt_08",
+        "text": "Bounty hunters want to test old metal? Let 'em try!",
+        "stance": "Bragging",
+        "when": {
+          "robot": true,
+          "voice": "Brash,Prickly"
+        }
+      },
+      {
+        "id": "st_wnt_09",
+        "text": "Act normal in {town}, my bounty's still up...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "robot": false
+        }
+      }
+    ],
+    "situation.status.ex_slave": [
+      {
+        "id": "st_exsl_01",
+        "text": "Walking without ankle chains never gets old.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false
+        }
+      },
+      {
+        "id": "st_exsl_02",
+        "text": "Next slaver reaching for me loses the hand.",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Brash,Prickly,Guarded"
+        }
+      },
+      {
+        "id": "st_exsl_03",
+        "text": "Watch for slavers... they never quit hunting runaways.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded,Rattled,Stoic"
+        }
+      },
+      {
+        "id": "st_exsl_04",
+        "text": "Still feels strange sometimes, nobody owning where we walk...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "st_exsl_05",
+        "text": "Got out of cages alive. Everything after's bonus.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Blunt"
+        }
+      },
+      {
+        "id": "st_exsl_06",
+        "text": "You got your brand covered, right?",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Guarded,Rattled"
+        }
+      },
+      {
+        "id": "st_exsl_07",
+        "text": "Can't walk past a slave cage without wanting to smash the lock...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "Prickly,Stoic,Brash"
+        }
+      },
+      {
+        "id": "st_exsl_08",
+        "text": "Nobody puts shackles on us again.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Blunt,Brash"
+        }
+      },
+      {
+        "id": "st_exsl_09",
+        "text": "Still jump whenever I hear chains clinking...",
+        "stance": "Wary",
+        "when": {
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "st_exsl_10",
+        "text": "I'll die in the dirt before going back in a cage.",
+        "stance": "Wary"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1649 @@
+{
+  "packId": "lv_unique_beep",
+  "version": "0.9.0",
+  "properStarts": [
+    "Agnu",
+    "BEEP",
+    "Beep",
+    "CYBER-BEEP",
+    "Cyber-Beep",
+    "Hive",
+    "Hiveless",
+    "Hiver",
+    "Hivers",
+    "I",
+    "Mongrel",
+    "Okran",
+    "Shek",
+    "Skeleton",
+    "Skeletons"
+  ],
+  "characterSets": [
+    {
+      "id": "beep",
+      "recordIds": [
+        "57390-rebirth.mod"
+      ],
+      "names": [
+        "Beep"
+      ],
+      "exclusive": true
+    }
+  ],
+  "pools": {
+    "character.beep.tavern.open": [
+      {
+        "id": "uniq_beep_tav_o_01",
+        "text": "Beep.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_tav_o_02",
+        "text": "Beep tires of running, time to stab the things that chase me.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_tav_o_03",
+        "text": "Nobody in {town} chased me off yet...",
+        "stance": "Reassuring",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_tav_o_04",
+        "text": "Why do humans trade little metal circles for food?",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_beep_tav_o_05",
+        "text": "Even strong warriors sit down sometimes, right?",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_beep_tav_o_06",
+        "text": "Look at this metal limb, Beep is also a Skeleton now!",
+        "stance": "Bragging",
+        "when": {
+          "prosthetic": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_tav_o_07",
+        "text": "Cyber Beep shines like a real Skeleton warrior now...",
+        "stance": "Reassuring",
+        "when": {
+          "prosthetic": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_tav_o_08",
+        "text": "I like walking with you, nobody calls me useless here.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_tav_o_09",
+        "text": "Since I left the Hive my mind feels different, like waking up...",
+        "stance": "Reassuring",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_tav_o_10",
+        "text": "Did something just move over there?",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_tav_o_11",
+        "text": "I don't eat much, so take the bigger piece, {listener}.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_tav_o_12",
+        "text": "Are any of these people famous swordsmen?",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_tav_o_13",
+        "text": "Sorry, I beep when it gets this dark out here...",
+        "stance": "Wary",
+        "when": {
+          "night": true,
+          "inSettlement": false
+        },
+        "specificity": 2,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_beep_tav_o_14",
+        "text": "Acid rain doesn't sting Hivers at all.",
+        "stance": "Bragging",
+        "when": {
+          "weather": "Acid"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.beep.tavern.reply": [
+      {
+        "id": "uniq_beep_tav_r_01",
+        "text": "Beep!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_tav_r_02",
+        "text": "Beep? What do you mean?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_tav_r_03",
+        "text": "I'm paying attention and learning fast...",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Reassuring,Neutral"
+        }
+      },
+      {
+        "id": "uniq_beep_tav_r_04",
+        "text": "Now Cyber Beep fears neither man nor beast!",
+        "stance": "Bragging",
+        "when": {
+          "prosthetic": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_tav_r_05",
+        "text": "Did I do something wrong?",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "prevStance": "Grumbling,Accusing"
+        }
+      },
+      {
+        "id": "uniq_beep_tav_r_06",
+        "text": "Beep thinks you look fabulous.",
+        "stance": "Reassuring",
+        "when": {
+          "respect": "High"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_tav_r_07",
+        "text": "Nothing scares me, except maybe fogmen...",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Wary"
+        }
+      },
+      {
+        "id": "uniq_beep_tav_r_08",
+        "text": "If a brawl starts in here, Beep is ready.",
+        "stance": "Bragging",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_tav_r_09",
+        "text": "Don't look so sad, I'm right here.",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "prevStance": "Somber"
+        }
+      },
+      {
+        "id": "uniq_beep_tav_r_10",
+        "text": "Beep agrees a hundred percent!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_tav_r_11",
+        "text": "My sword arm feels stronger already.",
+        "stance": "Bragging",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_tav_r_12",
+        "text": "Can you teach me how to do that too?",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "prevStance": "Bragging"
+        }
+      }
+    ],
+    "character.beep.road.open": [
+      {
+        "id": "uniq_beep_rd_o_01",
+        "text": "Think anyone in {town} has heard of Beep yet?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_rd_o_02",
+        "text": "Way less fog around {town} than back in Mongrel...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_rd_o_03",
+        "text": "Look, {town}!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_rd_o_04",
+        "text": "Stay close at {town}'s gate, guards stare at Hiveless.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_rd_o_05",
+        "text": "I kept up the whole way without falling behind.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_rd_o_06",
+        "text": "Metal legs never ache, Cyber Beep could run forever!",
+        "stance": "Bragging",
+        "when": {
+          "prosthetic": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_rd_o_07",
+        "text": "Are we stopping here, or looking for worthy opponents?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_rd_o_08",
+        "text": "Beep... made it.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_rd_o_09",
+        "text": "Nobody got eaten on the way here. That's good.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_rd_o_10",
+        "text": "I'll check behind those rocks...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_rd_o_11",
+        "text": "Dark road, though I'm listening carefully, {listener}...",
+        "stance": "Wary",
+        "when": {
+          "night": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_rd_o_12",
+        "text": "Are we taking a breather here?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ],
+    "character.beep.road.reply": [
+      {
+        "id": "uniq_beep_rd_r_01",
+        "text": "Right behind you.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_rd_r_02",
+        "text": "I'll keep an eye on the packs.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_beep_rd_r_03",
+        "text": "... Quiet, got it.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_rd_r_04",
+        "text": "Even on long trails, Cyber Beep never slows down.",
+        "stance": "Bragging",
+        "when": {
+          "prosthetic": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_rd_r_05",
+        "text": "Beep! Kept up easy.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_rd_r_06",
+        "text": "Want me to carry one of your bags?",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Grumbling,Somber"
+        }
+      }
+    ],
+    "character.beep.afterbattle.open": [
+      {
+        "id": "uniq_beep_ab_o_01",
+        "text": "Beep wins! Beep is the strongest warrior!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_ab_o_02",
+        "text": "Did you see {enemy} go down?!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_ab_o_03",
+        "text": "CYBER BEEP smashed right through {enemy}!",
+        "stance": "Bragging",
+        "when": {
+          "prosthetic": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_ab_o_04",
+        "text": "... I'm still in one piece.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_ab_o_05",
+        "text": "I didn't even run from {enemy} this time.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_ab_o_06",
+        "text": "Are you hurt? I've still got meds.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_ab_o_07",
+        "text": "Guess {enemy} shouldn't have chased us.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_ab_o_08",
+        "text": "My sword block actually worked!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_beep_ab_o_09",
+        "text": "Make sure {enemy} can't get back up behind us...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_ab_o_10",
+        "text": "My hands are shaking from warrior power, obviously...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_beep_ab_o_11",
+        "text": "Think {enemy} brought more friends, {listener}?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_beep_ab_o_12",
+        "text": "... Beep! Victory!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.beep.afterbattle.reply": [
+      {
+        "id": "uniq_beep_ab_r_01",
+        "text": "Beep! Still standing!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_ab_r_02",
+        "text": "Now Beep needs an even stronger foe.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_ab_r_03",
+        "text": "Everyone still got all their limbs?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_ab_r_04",
+        "text": "Cyber Beep barely felt a thing...",
+        "stance": "Bragging",
+        "when": {
+          "prosthetic": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_ab_r_05",
+        "text": "Keeping my eyes open in case {enemy} might come back...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_ab_r_06",
+        "text": "How do you fight that fast?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_ab_r_07",
+        "text": "Took a hit and didn't even drop my sword.",
+        "stance": "Bragging",
+        "when": {
+          "wounded": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_ab_r_08",
+        "text": "Yeah, {enemy} didn't stand a chance!",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Bragging"
+        }
+      },
+      {
+        "id": "uniq_beep_ab_r_09",
+        "text": "I can haul whatever gear they dropped.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_ab_r_10",
+        "text": "We're all alive though, doesn't that count?",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Grumbling,Somber"
+        }
+      }
+    ],
+    "character.beep.patching.open": [
+      {
+        "id": "uniq_beep_pat_o_01",
+        "text": "BEEP! Ow, that stings!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_pat_o_02",
+        "text": "Whoa, not so close, just wrap it quick...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_beep_pat_o_03",
+        "text": "Thanks, I don't have much blood to spare...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_pat_o_04",
+        "text": "Patch me up so I can get back to sword practice.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_pat_o_05",
+        "text": "Metal parts held fine, though the rest of Cyber Beep still leaks...",
+        "stance": "Reassuring",
+        "when": {
+          "prosthetic": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_pat_o_06",
+        "text": "That wasn't a whimper. That was a fierce battle beep.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_pat_o_07",
+        "text": "If it falls off, does Beep get a shiny Skeleton limb?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_pat_o_08",
+        "text": "Easy with the med kit... okay, go ahead.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_pat_o_09",
+        "text": "Beep... feels better.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_pat_o_10",
+        "text": "Thanks for not leaving me in the dirt, {listener}.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.beep.patching.reply": [
+      {
+        "id": "uniq_beep_pat_r_01",
+        "text": "Hold still, I saved my med kit for you.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_pat_r_02",
+        "text": "Tightening bolts makes Beep feel like a real Skeleton doctor!",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_pat_r_03",
+        "text": "That's a lot of blood, hold still!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_pat_r_04",
+        "text": "Tightening that plate up...",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_pat_r_05",
+        "text": "There. Beep fixed it!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_pat_r_06",
+        "text": "Hold still, Cyber Beep knows repair kits now.",
+        "stance": "Bragging",
+        "when": {
+          "prosthetic": true,
+          "listenerRobot": true
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_pat_r_07",
+        "text": "Don't pass out on me...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_beep_pat_r_08",
+        "text": "Soft-skins leak so fast, hold still...",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_pat_r_09",
+        "text": "Using the good meds on you.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_beep_pat_r_10",
+        "text": "Feel better?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.beep.grief.open": [
+      {
+        "id": "uniq_beep_grf_o_01",
+        "text": "Why isn't {dead} getting up...?",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_grf_o_02",
+        "text": "{dead} was always kind to me...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_grf_o_03",
+        "text": "I wanted to get strong enough to save everyone... sorry, {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_grf_o_04",
+        "text": "... I miss {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_grf_o_05",
+        "text": "It doesn't feel right walking on without {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_grf_o_06",
+        "text": "{dead} never treated me like a broken drone...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.beep.grief.reply": [
+      {
+        "id": "uniq_beep_grf_r_01",
+        "text": "I miss {dead} too...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_grf_r_02",
+        "text": "Stay close, we can't lose anyone else after {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_grf_r_03",
+        "text": "... {dead} was brave.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_grf_r_04",
+        "text": "Even Cyber Beep can't fix losing {dead}...",
+        "stance": "Somber",
+        "when": {
+          "prosthetic": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_grf_r_05",
+        "text": "Let's stick close together for {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_grf_r_06",
+        "text": "I won't forget {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.beep.crime.open": [
+      {
+        "id": "uniq_beep_crm_o_01",
+        "text": "Put that down before someone sees you!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Stealing"
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_beep_crm_o_02",
+        "text": "Stop swinging! Why are we fighting them?",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Violence"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_crm_o_03",
+        "text": "No shackles! Nobody puts chains on people around Beep!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Enslaving"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_beep_crm_o_04",
+        "text": "Put them down! Real warriors don't snatch people!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Kidnapping"
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_beep_crm_o_05",
+        "text": "... Isn't that {crime}?",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_crm_o_06",
+        "text": "Guards in {town} cage people for {crime}...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_beep_crm_o_07",
+        "text": "Hey! Don't get Beep blamed for {crime}!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_crm_o_08",
+        "text": "Are we gonna get locked up for {crime}?",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.beep.crime.reply": [
+      {
+        "id": "uniq_beep_crm_r_01",
+        "text": "Guards are looking, act normal!",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_crm_r_02",
+        "text": "I didn't mean to! Don't put me in a cage!",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "factionRel": "neutral,hostile"
+        }
+      },
+      {
+        "id": "uniq_beep_crm_r_03",
+        "text": "Let's walk fast before they pin {crime} on me...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_crm_r_04",
+        "text": "I didn't know that wasn't allowed...",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_crm_r_05",
+        "text": "Stay back! You're not caging Beep for {crime}!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_crm_r_06",
+        "text": "Sorry, I beep when I'm nervous...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.beep.combat.taunt": [
+      {
+        "id": "uniq_beep_taunt_01",
+        "text": "BEEP!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_taunt_02",
+        "text": "Beep is the strongest warrior!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_beep_taunt_03",
+        "text": "CYBER BEEP!",
+        "stance": "Bragging",
+        "when": {
+          "prosthetic": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_taunt_04",
+        "text": "Fear Cyber Beep! Beep is also a Skeleton!",
+        "stance": "Bragging",
+        "when": {
+          "prosthetic": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_taunt_05",
+        "text": "{enemy} won't scare Beep!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_taunt_06",
+        "text": "Leave Beep's friends alone!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_taunt_07",
+        "text": "Time to stab the things that chase me!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_taunt_08",
+        "text": "{enemy} picked the wrong Hiver!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_taunt_09",
+        "text": "I fight for me! No one else!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_taunt_10",
+        "text": "Take that! BEEP!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_taunt_11",
+        "text": "Did {enemy} think Beep would run?!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_taunt_12",
+        "text": "Worthy opponent!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ],
+    "character.beep.combat.ally_down": [
+      {
+        "id": "uniq_beep_ad_01",
+        "text": "BEEP! {subject}'s down!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_ad_02",
+        "text": "Get away from {subject}!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_ad_03",
+        "text": "No! Leave {subject} alone!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_ad_04",
+        "text": "{subject} lost a limb! Hold on, {subject}!",
+        "stance": "Reassuring",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": false
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_ad_05",
+        "text": "{subject}'s hurt bad, bring a repair kit!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_ad_06",
+        "text": "Hang on, {subject}, bringing bandages!",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_ad_07",
+        "text": "Cyber Beep is covering {subject}!",
+        "stance": "Accusing",
+        "when": {
+          "prosthetic": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_ad_08",
+        "text": "Don't let 'em drag {subject} off!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_ad_09",
+        "text": "{subject}?! NOOOOO!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_beep_ad_10",
+        "text": "Somebody grab {subject} quick!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.beep.intro.give": [
+      {
+        "id": "uniq_beep_int_g_01",
+        "text": "Hello... Beep.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_int_g_02",
+        "text": "I'm Beep, future strongest warrior.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_beep_int_g_03",
+        "text": "You're looking at Cyber Beep.",
+        "stance": "Bragging",
+        "when": {
+          "prosthetic": true
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_beep_int_g_04",
+        "text": "I'm Beep. Thanks for not throwing rocks at me.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_int_g_05",
+        "text": "The Hive kicked me out, so I'm a swordsman now.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_beep_int_g_06",
+        "text": "Hello, no-hive... Beep doesn't want trouble.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.beep.intro.reply": [
+      {
+        "id": "uniq_beep_int_r_01",
+        "text": "Nice to meet you, I'm Beep.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_int_r_02",
+        "text": "Remember the name Beep.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_int_r_03",
+        "text": "Hello, I'm Cyber Beep now.",
+        "stance": "Bragging",
+        "when": {
+          "prosthetic": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_int_r_04",
+        "text": "Glad you're friendly.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_int_r_05",
+        "text": "Beep?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_int_r_06",
+        "text": "Safe travels, {listener}.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.beep.any": [
+      {
+        "id": "uniq_beep_any_01",
+        "text": "... Beep.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_any_02",
+        "text": "Beep...?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_beep_any_03",
+        "text": "Metal limbs click when Cyber Beep walks...",
+        "stance": "Bragging",
+        "when": {
+          "prosthetic": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_any_04",
+        "text": "Glad I left Mongrel.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_any_05",
+        "text": "Are there beautiful human female ladies around here...?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_any_06",
+        "text": "Survival is strange outside the Hive...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.beep.mask_strain.compliance": [
+      {
+        "id": "uniq_beep_msc_01",
+        "text": "Okay, you don't have to yell...",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "maskStrain": true
+        }
+      },
+      {
+        "id": "uniq_beep_msc_02",
+        "text": "... I'll be quiet.",
+        "stance": "Somber",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "maskStrain": true
+        }
+      },
+      {
+        "id": "uniq_beep_msc_03",
+        "text": "Even Cyber Beep hates getting shouted at...",
+        "stance": "Neutral",
+        "specificity": 2,
+        "domain": "Autonomy",
+        "when": {
+          "maskStrain": true,
+          "prosthetic": true
+        }
+      }
+    ],
+    "character.beep.mask_strain.defiance": [
+      {
+        "id": "uniq_beep_msd_01",
+        "text": "Stop picking on me! I pull my share!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "defianceReady": true
+        }
+      },
+      {
+        "id": "uniq_beep_msd_02",
+        "text": "I'll never serve a cruel master again!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "defianceReady": true
+        }
+      },
+      {
+        "id": "uniq_beep_msd_03",
+        "text": "Beep is a warrior! Stop talking down to Beep!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "defianceReady": true
+        }
+      }
+    ],
+    "character.beep.silence.reply": [
+      {
+        "id": "uniq_beep_sil_01",
+        "text": "... Beep.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_sil_02",
+        "text": "...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_sil_03",
+        "text": "Beep...",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "prosthetic": true
+        }
+      }
+    ],
+    "character.beep.memory.snapped_at_ally": [
+      {
+        "id": "uniq_beep_snp_01",
+        "text": "Sorry I squeaked at you earlier, I got nervous.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_snp_02",
+        "text": "You're not still mad at Beep, are you?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_snp_03",
+        "text": "Sorry for snapping earlier, Cyber Beep got jumpy...",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "prosthetic": true
+        }
+      }
+    ],
+    "character.beep.stress": [
+      {
+        "id": "uniq_beep_str_01",
+        "text": "Beep... beep... nervous again...",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_beep_str_02",
+        "text": "Everything out here wants to eat us...",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_beep_str_03",
+        "text": "Stay close to Beep, too many of them!",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_beep_str_04",
+        "text": "That rattling noise is just Cyber Beep getting ready!",
+        "stance": "Bragging",
+        "specificity": 2,
+        "domain": "Autonomy",
+        "when": {
+          "underStress": true,
+          "prosthetic": true
+        }
+      }
+    ],
+    "character.beep.scar.active.starvation_scarred": [
+      {
+        "id": "uniq_beep_sas_01",
+        "text": "Mongrel scraps never went far when my stomach growled...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_beep_sas_02",
+        "text": "Did anyone check how much food we've got left?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.beep.scar.weathered.starvation_scarred": [
+      {
+        "id": "uniq_beep_sws_01",
+        "text": "Take mine if you're hungry, I barely need food.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_sws_02",
+        "text": "Went hungry plenty after leaving the Hive. I'm used to it.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ],
+    "character.beep.scar.active.betrayal_hardened": [
+      {
+        "id": "uniq_beep_sab_01",
+        "text": "People in bars play mean tricks on Hiveless...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_beep_sab_02",
+        "text": "The Hive threw me away once. Still feels weird trusting strangers.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.beep.scar.weathered.betrayal_hardened": [
+      {
+        "id": "uniq_beep_swb_01",
+        "text": "Lot of liars out there, not you though.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_swb_02",
+        "text": "I can tell when no-hives are trying to scam me now.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Truth"
+      }
+    ],
+    "character.beep.scar.active.battle_tested": [
+      {
+        "id": "uniq_beep_sat_01",
+        "text": "Getting hit with real swords hurts way worse than I expected...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_beep_sat_02",
+        "text": "My hands won't stop twitching after that fight...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Truth"
+      }
+    ],
+    "character.beep.scar.weathered.battle_tested": [
+      {
+        "id": "uniq_beep_swt_01",
+        "text": "Beep tires of running. Let them come.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_beep_swt_02",
+        "text": "I don't flinch when weapons come out anymore.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.beep.scar.active.mercy_touched": [
+      {
+        "id": "uniq_beep_sam_01",
+        "text": "Broken drones get tossed out in the Hive, yet you patched me up...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_sam_02",
+        "text": "I keep a spare med kit now, just like you did for me.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ],
+    "character.beep.scar.weathered.mercy_touched": [
+      {
+        "id": "uniq_beep_swm_01",
+        "text": "You didn't leave Beep in the dirt. I won't leave you either.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_beep_swm_02",
+        "text": "Strong warriors pick their friends back up.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ],
+    "character.beep.scar.active.limb_lost": [
+      {
+        "id": "uniq_beep_sal_01",
+        "text": "Wait, if it's gone, can Beep become a Skeleton warrior now?!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_beep_sal_02",
+        "text": "Hard keeping my balance with a piece missing...",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "missingLimb": true
+        }
+      }
+    ],
+    "character.beep.scar.weathered.limb_lost": [
+      {
+        "id": "uniq_beep_swl_01",
+        "text": "Losing that weak limb made me Cyber Beep!",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "prosthetic": true
+        }
+      },
+      {
+        "id": "uniq_beep_swl_02",
+        "text": "Missing an old part won't slow Beep down.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ]
+  }
+}

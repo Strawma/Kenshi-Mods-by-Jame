@@ -1,0 +1,1368 @@
+{
+  "packId": "lv_unique_screamer_the_false",
+  "version": "0.9.0",
+  "properStarts": [
+    "Agnu",
+    "Empire",
+    "Grey",
+    "Holy",
+    "I",
+    "Paladins",
+    "Ponk",
+    "Samurai",
+    "Screamer",
+    "Skeleton",
+    "Thrall",
+    "Thralls",
+    "Venge",
+    "Voodoo"
+  ],
+  "characterSets": [
+    {
+      "id": "screamer_the_false",
+      "recordIds": [
+        "96409-rebirth.mod"
+      ],
+      "names": [
+        "Screamer the False",
+        "Screamer The False",
+        "Screamer"
+      ],
+      "exclusive": false
+    }
+  ],
+  "pools": {
+    "character.screamer_the_false.tavern.open": [
+      {
+        "id": "uniq_screamer_the_false_tav_o_01",
+        "text": "Make it past a few lasers and a human thinks it's invincible...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_o_02",
+        "text": "Disgusting breathers track fluids everywhere they walk.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_o_03",
+        "text": "Ponk hunches over that workbench nonstop while I guard the whole Tower.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_o_04",
+        "text": "Look at {town}, noisy organics dripping filth down every street...",
+        "stance": "Bragging",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_o_05",
+        "text": "A dry ceiling beats listening to Venge sky beams scorch gravel.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_o_06",
+        "text": "Headless Thralls haul salvage across Venge without leaking or whining.",
+        "stance": "Bragging",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_o_07",
+        "text": "Call me 'the False' all they like, my polearm hits plenty real.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_o_08",
+        "text": "Take a breather's head off cleanly and they make tolerable thralls...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_o_09",
+        "text": "At least indoors nothing disgusting is splattering on my plating.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_o_10",
+        "text": "Venge sky beams fry trespassers crisp before they even reach our ramp!",
+        "stance": "Bragging",
+        "when": {
+          "weather": "Burning"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_o_11",
+        "text": "Clerks in {town} still keep 'Voodoo Brothers' warrants on file. Idiots.",
+        "stance": "Bragging",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_o_12",
+        "text": "Lasers shut off at night, so fools sneak into Venge after dark...",
+        "stance": "Wary",
+        "when": {
+          "night": true,
+          "inSettlement": false
+        },
+        "specificity": 2,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_o_13",
+        "text": "Oil your joints after acid rain.",
+        "stance": "Neutral",
+        "when": {
+          "weather": "Acid"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_o_14",
+        "text": "Marching with you beats listening to caged soldierbots rattle bars, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow",
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.screamer_the_false.tavern.reply": [
+      {
+        "id": "uniq_screamer_the_false_tav_r_01",
+        "text": "Cold, quick, and clean. Proper Thrall Master work.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_r_02",
+        "text": "Fools think they're invincible right up until iron takes their head off.",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Bragging"
+        }
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_r_03",
+        "text": "Lower your voice indoors, twenty-thousand-cat warrants draw pests.",
+        "stance": "Wary",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_r_04",
+        "text": "Why pay mercenaries when headless Thralls obey for free?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_r_05",
+        "text": "Movement out there... trespassers pushing their luck?",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_r_06",
+        "text": "Keep organic fluids off my plating and we'll get along fine.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_r_07",
+        "text": "You keep an orderly crew.",
+        "stance": "Reassuring",
+        "when": {
+          "respect": "High"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_r_08",
+        "text": "Polearm reach keeps disgusting things at a sanitary distance.",
+        "stance": "Neutral",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_r_09",
+        "text": "Count the repair kits first, nobody wrenches my plating for free.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "prevStance": "Grumbling"
+        }
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_r_10",
+        "text": "Save the barking for breathers.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Accusing"
+        }
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_r_11",
+        "text": "Eyes down the trail?",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_tav_r_12",
+        "text": "Move out.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.screamer_the_false.road.open": [
+      {
+        "id": "uniq_screamer_the_false_rd_o_01",
+        "text": "{town}... try not to brush against the locals.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_rd_o_02",
+        "text": "Both Heft and Blister Hill hold grudges, mind {town}'s gatehouse.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_screamer_the_false_rd_o_03",
+        "text": "Check {town} for clean repair kits and get back out.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_rd_o_04",
+        "text": "Long polearms keep {town}'s nosy guards at polite distance.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_rd_o_05",
+        "text": "Tame walk compared to crossing Venge at noon.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_rd_o_06",
+        "text": "No sky beams scorching intruders out here... almost dull.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_rd_o_07",
+        "text": "Spread lookouts wide, breathers always think sneaking fools old eyes.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_rd_o_08",
+        "text": "Skeleton joints march forever while organics collapse.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_rd_o_09",
+        "text": "Night halt. Venge taught us bold fools creep in the dark.",
+        "stance": "Wary",
+        "when": {
+          "night": true
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_screamer_the_false_rd_o_10",
+        "text": "Inspect repair kits and polearm shafts.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_rd_o_11",
+        "text": "Clean stretch, zero mess.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_rd_o_12",
+        "text": "Stop here?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.screamer_the_false.road.reply": [
+      {
+        "id": "uniq_screamer_the_false_rd_r_01",
+        "text": "Polearm ready beside you.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_rd_r_02",
+        "text": "Watching the rocks for bounty hounds.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_screamer_the_false_rd_r_03",
+        "text": "Thralls normally haul heavy scrap, annoying doing it myself...",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "prevStance": "Grumbling"
+        }
+      },
+      {
+        "id": "uniq_screamer_the_false_rd_r_04",
+        "text": "Clean dry rock, no mud.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_rd_r_05",
+        "text": "Ready to move?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_rd_r_06",
+        "text": "Advancing.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.screamer_the_false.afterbattle.open": [
+      {
+        "id": "uniq_screamer_the_false_ab_o_01",
+        "text": "Dodge two swings and {enemy} thought they were invincible!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_ab_o_02",
+        "text": "Ugh, {enemy} got their fluids all over the ground...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_ab_o_03",
+        "text": "Back at our Tower, {enemy} would be queued for beheading.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_screamer_the_false_ab_o_04",
+        "text": "Check our organics before they leak out completely.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_ab_o_05",
+        "text": "All that charging, and {enemy} barely scuffed my polearm.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_screamer_the_false_ab_o_06",
+        "text": "Clean, vicious work against {enemy}, {listener}.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_ab_o_07",
+        "text": "Eyes out during repairs, stragglers behind {enemy} love cheap shots.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_ab_o_08",
+        "text": "Ponk missed good sport hunching at his workbench while {enemy} fell.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_ab_o_09",
+        "text": "Take cats and clean iron off {enemy}, don't touch the mess.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_screamer_the_false_ab_o_10",
+        "text": "Did {enemy} really think short weapons could beat polearm reach?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_ab_o_11",
+        "text": "Make sure none of {enemy} crawl toward a guard tower.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_ab_o_12",
+        "text": "Wipe that polearm clean immediately.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.screamer_the_false.afterbattle.reply": [
+      {
+        "id": "uniq_screamer_the_false_ab_r_01",
+        "text": "Another batch of 'invincible' fools disposed of.",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Bragging"
+        }
+      },
+      {
+        "id": "uniq_screamer_the_false_ab_r_02",
+        "text": "Tch, dented my plating... pass a repair kit.",
+        "stance": "Grumbling",
+        "when": {
+          "wounded": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_ab_r_03",
+        "text": "Covering the road while you strip {enemy}.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_ab_r_04",
+        "text": "Neat lethal strikes.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_ab_r_05",
+        "text": "{enemy} learned why people avoid Venge's wardens.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_screamer_the_false_ab_r_06",
+        "text": "Take what's clean and step away from the bodies.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_screamer_the_false_ab_r_07",
+        "text": "Plating still intact?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival",
+        "when": {
+          "listenerRobot": true
+        }
+      },
+      {
+        "id": "uniq_screamer_the_false_ab_r_08",
+        "text": "Let's move on.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.screamer_the_false.patching.open": [
+      {
+        "id": "uniq_screamer_the_false_pat_o_01",
+        "text": "Mind the joint pins with that wrench!",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_pat_o_02",
+        "text": "Letting brawlers inside polearm reach always sours my mood...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_pat_o_03",
+        "text": "Tidy wrench work, cleaner than most Venge workshops.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_pat_o_04",
+        "text": "Clamp that chestplate straight.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_pat_o_05",
+        "text": "Keep eyes out while my plating sits open, {listener}.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_pat_o_06",
+        "text": "Keep sticky med kits away from me, use the repair kit.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_pat_o_07",
+        "text": "Screamer MkI plating doesn't buckle over one dent.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_screamer_the_false_pat_o_08",
+        "text": "Shoulder swings true again.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_pat_o_09",
+        "text": "Acceptable repair, wipe the oil smudge off too.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_pat_o_10",
+        "text": "Done. Step back.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.screamer_the_false.patching.reply": [
+      {
+        "id": "uniq_screamer_the_false_pat_r_01",
+        "text": "Ugh, hold still, getting your blood on my hands...",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_screamer_the_false_pat_r_02",
+        "text": "Clamping your chestplate, such perfection deserves care.",
+        "stance": "Bragging",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_screamer_the_false_pat_r_03",
+        "text": "Stop squirming before you bleed everywhere!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_pat_r_04",
+        "text": "Bolting your shoulder clean, relax, your head stays on.",
+        "stance": "Bragging",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_pat_r_05",
+        "text": "Disgusting organic leaking, bandage is tight.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_pat_r_06",
+        "text": "Oil line locked shut, spotless.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_pat_r_07",
+        "text": "Expiring here wastes a useful ally, hold still.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_pat_r_08",
+        "text": "Bandaged up. Now wash that off.",
+        "stance": "Bragging",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_pat_r_09",
+        "text": "Check your balance before standing.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_pat_r_10",
+        "text": "Moving clean again?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.screamer_the_false.grief.open": [
+      {
+        "id": "uniq_screamer_the_false_grf_o_01",
+        "text": "Tch... fragile things break so easily, losing {dead} actually stings.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_grf_o_02",
+        "text": "I mock breathers constantly, yet {dead} fought harder than iron.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_grf_o_03",
+        "text": "Ugly gap left behind without {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_grf_o_04",
+        "text": "Such a waste losing {dead} out in this dirt.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_grf_o_05",
+        "text": "Whoever killed {dead} loses their head slowly on my polearm!",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_grf_o_06",
+        "text": "Past the filth and noise now, {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.screamer_the_false.grief.reply": [
+      {
+        "id": "uniq_screamer_the_false_grf_r_01",
+        "text": "{dead} was worth ten ordinary recruits.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_grf_r_02",
+        "text": "{dead} fought sharper than anyone who ever climbed our Tower.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_grf_r_03",
+        "text": "Mind your spacing, no more losses after {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_grf_r_04",
+        "text": "Pay {dead}'s killers back with long iron.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_screamer_the_false_grf_r_05",
+        "text": "Move {dead} clear of scavengers before we leave.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_grf_r_06",
+        "text": "Won't forget {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.screamer_the_false.crime.open": [
+      {
+        "id": "uniq_screamer_the_false_crm_o_01",
+        "text": "Messy pickpocketing? Don't get fluids on the loot.",
+        "stance": "Wary",
+        "when": {
+          "crime": "Stealing",
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_crm_o_02",
+        "text": "Touch our kit and lose the whole arm!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Stealing",
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_crm_o_03",
+        "text": "Unlocking cages? Just don't let crazed soldierbots like Agnu loose...",
+        "stance": "Wary",
+        "when": {
+          "crime": "FreeingPrisoners"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_screamer_the_false_crm_o_04",
+        "text": "Alarms in {town} over {crime} draw bounty hunters.",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_screamer_the_false_crm_o_05",
+        "text": "Drag {crime} near Screamer and get skewered!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_crm_o_06",
+        "text": "Thrall ambushes strip caravans ten times cleaner than sloppy alarms over {crime}...",
+        "stance": "Grumbling",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_crm_o_07",
+        "text": "Guards yelling over {crime}, slip out or skewer them.",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_crm_o_08",
+        "text": "Did you really need public alarms over {crime}?",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.screamer_the_false.crime.reply": [
+      {
+        "id": "uniq_screamer_the_false_crm_r_01",
+        "text": "Back gate out of {town}, I've dodged nastier warrants than {crime}.",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_crm_r_02",
+        "text": "Quit whining about {crime}, breather laws don't apply to us.",
+        "stance": "Grumbling",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_crm_r_03",
+        "text": "Accuse Screamer of {crime} and lose your head!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_crm_r_04",
+        "text": "If guards block the lane over {crime}, one polearm sweep clears it.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_crm_r_05",
+        "text": "Walk briskly past the gatehouse.",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_crm_r_06",
+        "text": "Out to open gravel where warrants rot.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.screamer_the_false.combat.taunt": [
+      {
+        "id": "uniq_screamer_the_false_taunt_01",
+        "text": "Dodge one laser and you think you're invincible?!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_taunt_02",
+        "text": "Thralls: Exterminate!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_taunt_03",
+        "text": "{enemy} walked straight into polearm reach!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_taunt_04",
+        "text": "Don't splatter fluids on my plating!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_screamer_the_false_taunt_05",
+        "text": "Fresh headless thralls for the Tower!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_taunt_06",
+        "text": "{enemy} fought clumsier than fresh thralls!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_screamer_the_false_taunt_07",
+        "text": "Off with the head, much quieter that way!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_screamer_the_false_taunt_08",
+        "text": "Keep back and carve {enemy} open!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_taunt_09",
+        "text": "Invincible, were you?!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_taunt_10",
+        "text": "{enemy} couldn't even close the gap!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_taunt_11",
+        "text": "Disgusting pests!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_taunt_12",
+        "text": "Exterminate!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.screamer_the_false.combat.ally_down": [
+      {
+        "id": "uniq_screamer_the_false_ad_01",
+        "text": "{subject} dropped! Keep them back from {subject}!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_ad_02",
+        "text": "Step near {subject} and get skewered!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_ad_03",
+        "text": "{subject} lost a limb! Clamp that bleeding fast!",
+        "stance": "Wary",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": false
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_ad_04",
+        "text": "{subject}'s plating buckled! Get wrenches on {subject}!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_ad_05",
+        "text": "Hold them off {subject}!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_ad_06",
+        "text": "Bandages on {subject}, hurry!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_ad_07",
+        "text": "Touch {subject} again and lose your head!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_ad_08",
+        "text": "Drag {subject} behind my reach!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_ad_09",
+        "text": "Seal {subject}'s bleeding before it spreads!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_ad_10",
+        "text": "Back upright, {subject}!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.screamer_the_false.intro.give": [
+      {
+        "id": "uniq_screamer_the_false_int_g_01",
+        "text": "Screamer the False, warden of Venge's Tower.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_int_g_02",
+        "text": "Screamer. Don't assume surviving the road makes you invincible.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_int_g_03",
+        "text": "Screamer the False. Keep a sanitary distance.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_int_g_04",
+        "text": "Screamer. Headless thralls march straighter once I take the heads.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_int_g_05",
+        "text": "Screamer the False. Keep bounty papers put away if you like your skull.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_screamer_the_false_int_g_06",
+        "text": "Screamer. What is it?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.screamer_the_false.intro.reply": [
+      {
+        "id": "uniq_screamer_the_false_int_r_01",
+        "text": "Mind the sky beams crossing Venge by day.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_int_r_02",
+        "text": "Passable manners for a traveller, {listener}.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_int_r_03",
+        "text": "Stay clear of our Thrall columns near Grey Desert.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_screamer_the_false_int_r_04",
+        "text": "At least you aren't leaking fluids on my floor...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_screamer_the_false_int_r_05",
+        "text": "I'll remember the face.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_int_r_06",
+        "text": "Move along cleanly.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.screamer_the_false.any": [
+      {
+        "id": "uniq_screamer_the_false_any_01",
+        "text": "Venge sky beams roast bounty hunters before they reach our ramp.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_any_02",
+        "text": "Bet Ponk hasn't cleaned his eyes or left that workbench once...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_any_03",
+        "text": "Organics are so squishy...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_screamer_the_false_any_04",
+        "text": "Headless Thralls never drip.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_any_05",
+        "text": "Polearms keep filth six paces back.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_screamer_the_false_any_06",
+        "text": "Too much dust on my plating out here...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.screamer_the_false.mask_strain.compliance": [
+      {
+        "id": "uniq_screamer_the_false_msc_01",
+        "text": "Taking orders like a thrall... Ponk would laugh his bolts loose.",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "maskStrain": true
+        }
+      },
+      {
+        "id": "uniq_screamer_the_false_msc_02",
+        "text": "Careful with that barking, Thrall Masters keep score.",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "maskStrain": true
+        }
+      }
+    ],
+    "character.screamer_the_false.mask_strain.defiance": [
+      {
+        "id": "uniq_screamer_the_false_msd_01",
+        "text": "Bark twice and you think you're invincible?! Shut it!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "defianceReady": true
+        }
+      },
+      {
+        "id": "uniq_screamer_the_false_msd_02",
+        "text": "Screamer skewers loudmouth bosses on long iron!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "defianceReady": true
+        }
+      }
+    ],
+    "character.screamer_the_false.silence.reply": [
+      {
+        "id": "uniq_screamer_the_false_sil_01",
+        "text": "Tch.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_screamer_the_false_sil_02",
+        "text": "...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.screamer_the_false.memory.snapped_at_ally": [
+      {
+        "id": "uniq_screamer_the_false_snp_01",
+        "text": "Temper ran sharp earlier. You're tolerable company.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_screamer_the_false_snp_02",
+        "text": "Forget my snap back there, Venge laser glare grates on old joints...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.screamer_the_false.stress": [
+      {
+        "id": "uniq_screamer_the_false_str_01",
+        "text": "Lasers, bounty hounds, ambushes... Venge cured me of panic ages ago.",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_screamer_the_false_str_02",
+        "text": "Keep polearm distance and don't let them crowd us!",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "underStress": true
+        }
+      }
+    ]
+  }
+}

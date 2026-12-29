@@ -1,0 +1,1382 @@
+{
+  "packId": "lv_unique_high_inquisitor_valtena",
+  "version": "0.9.0",
+  "properStarts": [
+    "Bast",
+    "Blister",
+    "Deadlands",
+    "Empire",
+    "High",
+    "Hill",
+    "Holy",
+    "I",
+    "Inquisition",
+    "Inquisitor",
+    "Light",
+    "Lord",
+    "Narko",
+    "Nation",
+    "Okran",
+    "Paladin",
+    "Paladins",
+    "Phoenix",
+    "Seta",
+    "Shield",
+    "Skimsands",
+    "Tengu",
+    "United",
+    "Valtena"
+  ],
+  "characterSets": [
+    {
+      "id": "high_inquisitor_valtena",
+      "recordIds": [
+        "59165-Dialogue.mod"
+      ],
+      "names": [
+        "High Inquisitor Valtena",
+        "Inquisitor Valtena",
+        "Valtena"
+      ],
+      "exclusive": false
+    }
+  ],
+  "pools": {
+    "character.high_inquisitor_valtena.tavern.open": [
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_o_01",
+        "text": "Okran's Shield locks the eastern pass shut.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_o_02",
+        "text": "Ruined Bast stands as our permanent warning to Empire slavers.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_o_03",
+        "text": "Seta holds Stack while my paladins bleed the east.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_o_04",
+        "text": "Look at {town}'s narrow gate, clumsy defense...",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_o_05",
+        "text": "Rest briefly under a roof, soft living rots soldiers.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_o_06",
+        "text": "Across Bast and Skimsands, attrition breaks the Empire.",
+        "stance": "Neutral",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_o_07",
+        "text": "Let Heft's boy-Emperor mangle my name; his dead samurai know it.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_o_08",
+        "text": "Iron demons south in the Deadlands, samurai east... zero rest.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_o_09",
+        "text": "Quiet planning indoors beats loud tavern boasting.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_o_10",
+        "text": "Eyes east, samurai and cannibals prowl Bast's edge.",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_o_11",
+        "text": "Does {town}'s gatehouse even post night sentries?",
+        "stance": "Neutral",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_o_12",
+        "text": "Night marches require strict silence and doubled sentries.",
+        "stance": "Wary",
+        "when": {
+          "night": true,
+          "inSettlement": false
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_o_13",
+        "text": "Skimsands dust blinds careless columns, stay close.",
+        "stance": "Wary",
+        "when": {
+          "weather": "Dust"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_o_14",
+        "text": "Steady obedience under fire earns trust here, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.high_inquisitor_valtena.tavern.reply": [
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_r_01",
+        "text": "Sound military sense.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_r_02",
+        "text": "Faith gives the cause; high walls hold the pass.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_r_03",
+        "text": "Lower your voice indoors, Empire spies track troop moves...",
+        "stance": "Wary",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_r_04",
+        "text": "Hold the choke points and let fools spend themselves charging.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_r_05",
+        "text": "Scouts probing that high ground?",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_r_06",
+        "text": "Empire cats hire drifters, never men willing to die for Okran...",
+        "stance": "Bragging",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "prevStance": "Bragging"
+        }
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_r_07",
+        "text": "Your steadiness earns real respect.",
+        "stance": "Reassuring",
+        "when": {
+          "respect": "High"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_r_08",
+        "text": "Leave zero blind spots toward the Deadlands...",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_r_09",
+        "text": "Rations and med kits counted?",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Grumbling"
+        }
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_r_10",
+        "text": "Save your heat for the enemy...",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Accusing"
+        }
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_r_11",
+        "text": "Pass clear ahead?",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_tav_r_12",
+        "text": "Advance in order.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.high_inquisitor_valtena.road.open": [
+      {
+        "id": "uniq_high_inquisitor_valtena_rd_o_01",
+        "text": "Approaching {town}... note the crossbow angles first.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_rd_o_02",
+        "text": "Gates clear at {town}?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_rd_o_03",
+        "text": "Restock med kits in {town} and skip the taverns.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_rd_o_04",
+        "text": "Reached {town} intact. Good.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_rd_o_05",
+        "text": "Skimsands marches taught our paladins endurance...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_rd_o_06",
+        "text": "Take high rock before halting, low dips become graves...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_rd_o_07",
+        "text": "Deadlands iron demons creep north whenever sentries doze...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_rd_o_08",
+        "text": "I take first sentry shift, rest in halves.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_rd_o_09",
+        "text": "Dark camp, kill the stray fires and listen.",
+        "stance": "Wary",
+        "when": {
+          "night": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_rd_o_10",
+        "text": "Every sword edge and buckle checked?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_rd_o_11",
+        "text": "Frontier discipline holds everywhere.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_rd_o_12",
+        "text": "Halt here?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.high_inquisitor_valtena.road.reply": [
+      {
+        "id": "uniq_high_inquisitor_valtena_rd_r_01",
+        "text": "Holding pace beside you.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_rd_r_02",
+        "text": "Checking the pass for Empire scouts...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_rd_r_03",
+        "text": "Spread heavy loads across fit shoulders.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Grumbling"
+        }
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_rd_r_04",
+        "text": "Defensible rock.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_rd_r_05",
+        "text": "Ready to rotate shifts and move?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_rd_r_06",
+        "text": "Steady.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.high_inquisitor_valtena.afterbattle.open": [
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_o_01",
+        "text": "{enemy} broke against Holy Nation discipline.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_o_02",
+        "text": "Just like Bast's forts, {enemy} folded under heavy pressure.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_o_03",
+        "text": "Count our wounded now, careless officers bleed troops dry.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_o_04",
+        "text": "{enemy} tested our perimeter and paid in full.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_o_05",
+        "text": "Post sentries before opening med kits, {enemy} may have reserves.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_o_06",
+        "text": "Clean, decisive work against {enemy}, {listener}.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_o_07",
+        "text": "Take bandages and sound weapons off {enemy}, leave trinkets.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_o_08",
+        "text": "Okran's Shield holds because every clash ends this cleanly.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_o_09",
+        "text": "Make sure none of {enemy} rise behind our medics...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_o_10",
+        "text": "Discipline kept us whole start to finish.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_o_11",
+        "text": "Faith paired with cold tactics.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_o_12",
+        "text": "All wounded tended?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.high_inquisitor_valtena.afterbattle.reply": [
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_r_01",
+        "text": "Clean victory, zero wasted motion.",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Bragging"
+        }
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_r_02",
+        "text": "Shallow cut, we fight through worse in Bast...",
+        "stance": "Neutral",
+        "when": {
+          "wounded": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_r_03",
+        "text": "Covering the high ground until paladins clear {enemy} off the field.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_r_04",
+        "text": "Steady strikes out there.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_r_05",
+        "text": "{enemy} couldn't crack paladin plate.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_r_06",
+        "text": "Finish bandaging so our column stays mobile.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_r_07",
+        "text": "Ground secured.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ab_r_08",
+        "text": "Move out?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.high_inquisitor_valtena.patching.open": [
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_o_01",
+        "text": "Bind it tight under the pauldron, {listener}.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_o_02",
+        "text": "Clean bandage work, proper field medicine.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_o_03",
+        "text": "Better my chestplate took that hit than a young sentinel.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_o_04",
+        "text": "Tie the bandage firm enough for another clash.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_o_05",
+        "text": "Keep sentries facing east while my armor's unbuckled.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_o_06",
+        "text": "Tend the front fighters next once bleeding stops.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_o_07",
+        "text": "Every year holding Bast leaves another mark...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_o_08",
+        "text": "Ration spare med kits across long marches.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_o_09",
+        "text": "Bandage secure. Pass my Paladin's Cross.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_o_10",
+        "text": "Thank you.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.high_inquisitor_valtena.patching.reply": [
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_r_01",
+        "text": "Hold still, frontier officers learn fast bandaging.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_r_02",
+        "text": "Clamping cursed iron shut only for battle need...",
+        "stance": "Grumbling",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_r_03",
+        "text": "Steady your breathing, closing that cut!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_r_04",
+        "text": "Bolting that dark metal housing under grim truce.",
+        "stance": "Grumbling",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_r_05",
+        "text": "Okran needs living defenders on the wall.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_r_06",
+        "text": "Pinching that plating shut till campaign's end.",
+        "stance": "Grumbling",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_r_07",
+        "text": "Trained soldiers cost years to raise, live on.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_r_08",
+        "text": "Clean field bandage.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_r_09",
+        "text": "Check your footing before rejoining the column.",
+        "stance": "Neutral",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_pat_r_10",
+        "text": "Fit to fight again?",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.high_inquisitor_valtena.grief.open": [
+      {
+        "id": "uniq_high_inquisitor_valtena_grf_o_01",
+        "text": "Hard gap left behind... {dead} stood with unbroken honor.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_grf_o_02",
+        "text": "Years burning Bast never make losing {dead} light...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_grf_o_03",
+        "text": "May Okran grant {dead} peace beyond eastern sand.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_grf_o_04",
+        "text": "{dead} carried out every order without faltering.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_grf_o_05",
+        "text": "We repay {dead} by yielding zero ground.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_grf_o_06",
+        "text": "Rest in the Light, {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.high_inquisitor_valtena.grief.reply": [
+      {
+        "id": "uniq_high_inquisitor_valtena_grf_r_01",
+        "text": "Harden grief into discipline for {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_grf_r_02",
+        "text": "{dead} would have done Okran's Shield proud.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_grf_r_03",
+        "text": "Mind your guard spacing, no losses after {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_grf_r_04",
+        "text": "Winning this campaign honors {dead} plainer than speeches.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_grf_r_05",
+        "text": "Bury {dead} cleanly before breaking camp.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_grf_r_06",
+        "text": "Duty remembered, {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.high_inquisitor_valtena.crime.open": [
+      {
+        "id": "uniq_high_inquisitor_valtena_crm_o_01",
+        "text": "Theft destroys military discipline, drop it at once!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Stealing"
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_crm_o_02",
+        "text": "Trafficking Empire narcotics? Burn that filth!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Smuggling"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_crm_o_03",
+        "text": "Releasing condemned heretics?! Unacceptable!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "FreeingPrisoners",
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_crm_o_04",
+        "text": "Provoking {town}'s guards over {crime} gets us pinned.",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_crm_o_05",
+        "text": "Halt! Answer to High Inquisitor Valtena for {crime}!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_crm_o_06",
+        "text": "Breaking discipline over {crime} endangers the column.",
+        "stance": "Grumbling",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_crm_o_07",
+        "text": "Alarms sounding over {crime}, weapons ready.",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_crm_o_08",
+        "text": "Stooping to {crime} like Empire rabble?",
+        "stance": "Grumbling",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.high_inquisitor_valtena.crime.reply": [
+      {
+        "id": "uniq_high_inquisitor_valtena_crm_r_01",
+        "text": "Withdraw from {town} cleanly before {crime} traps us in alleys.",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_crm_r_02",
+        "text": "Quiet about {crime}, war necessity outranks town clerks.",
+        "stance": "Grumbling",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_crm_r_03",
+        "text": "Stand down! Challenge Valtena over {crime} and meet holy iron!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_crm_r_04",
+        "text": "Weapons ready if local guards press us over {crime}...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_crm_r_05",
+        "text": "Keep steady pace past the gatehouse.",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_crm_r_06",
+        "text": "Eyes on the crossbows, not my hands.",
+        "stance": "Grumbling",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.high_inquisitor_valtena.combat.taunt": [
+      {
+        "id": "uniq_high_inquisitor_valtena_taunt_01",
+        "text": "Okran's Shield breaks every eastern tide!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_taunt_02",
+        "text": "Remember ruined Bast and tremble!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_taunt_03",
+        "text": "{enemy} charged straight into Holy Nation iron!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_taunt_04",
+        "text": "Empire mercenaries and iron demons shatter alike!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_taunt_05",
+        "text": "Crush their advance!",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_taunt_06",
+        "text": "{enemy} lacked both discipline and faith!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_taunt_07",
+        "text": "For Phoenix and the eastern frontier!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_taunt_08",
+        "text": "Zero ground yielded! Cut them down!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_taunt_09",
+        "text": "{enemy} walked straight into our kill zone!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_taunt_10",
+        "text": "Smite the darkened!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_taunt_11",
+        "text": "Agents of Narko, fall!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_taunt_12",
+        "text": "Okran's Shield holds!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.high_inquisitor_valtena.combat.ally_down": [
+      {
+        "id": "uniq_high_inquisitor_valtena_ad_01",
+        "text": "{subject} fell! Shield {subject} at once!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ad_02",
+        "text": "Step off {subject} and face Valtena!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ad_03",
+        "text": "{subject} lost a limb! Bind {subject} behind the paladins!",
+        "stance": "Wary",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": false
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ad_04",
+        "text": "{subject} collapsed! Hold them back!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ad_05",
+        "text": "Don't let them reach {subject}!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ad_06",
+        "text": "Get a med kit on {subject}!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ad_07",
+        "text": "Cross swords with me before touching {subject}!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ad_08",
+        "text": "Draw {subject} behind the paladins!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ad_09",
+        "text": "Stop {subject}'s bleeding swiftly!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_ad_10",
+        "text": "Hold fast in the Light, {subject}!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.high_inquisitor_valtena.intro.give": [
+      {
+        "id": "uniq_high_inquisitor_valtena_int_g_01",
+        "text": "High Inquisitor Valtena, commander of Okran's Shield.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_int_g_02",
+        "text": "Valtena. Holding the eastern gate against Empire rot and iron demons.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_int_g_03",
+        "text": "Valtena of the Inquisition. Speak concisely.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_int_g_04",
+        "text": "High Inquisitor Valtena. Bast's ashes mark my border.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_int_g_05",
+        "text": "Valtena. Cold tactics and pure faith.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_int_g_06",
+        "text": "Inquisitor Valtena. State your business?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.high_inquisitor_valtena.intro.reply": [
+      {
+        "id": "uniq_high_inquisitor_valtena_int_r_01",
+        "text": "Shun Empire vice on eastern roads.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_int_r_02",
+        "text": "Clean bearing noted.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_int_r_03",
+        "text": "Avoid Skimsands patrols unless armed for war.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_int_r_04",
+        "text": "And stay out of the Deadlands south of my fort...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_int_r_05",
+        "text": "Keep discipline out there.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_int_r_06",
+        "text": "Proceed, {listener}.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.high_inquisitor_valtena.any": [
+      {
+        "id": "uniq_high_inquisitor_valtena_any_01",
+        "text": "Okran's Shield locks the east so Blister Hill sleeps quiet.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_any_02",
+        "text": "Bast remains our sternest lesson to Heft.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_any_03",
+        "text": "Deadlands iron demons south, samurai east...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_any_04",
+        "text": "Zeal wins a charge; discipline wins a war.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_any_05",
+        "text": "All Heft's bounty cats won't buy one inch of Okran's Shield.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_any_06",
+        "text": "Eyes on the high passes.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.high_inquisitor_valtena.mask_strain.compliance": [
+      {
+        "id": "uniq_high_inquisitor_valtena_msc_01",
+        "text": "Mind your tone, restraint is not weakness...",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "maskStrain": true
+        }
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_msc_02",
+        "text": "I heard you. Okran's Shield stood on cool heads.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "maskStrain": true
+        }
+      }
+    ],
+    "character.high_inquisitor_valtena.mask_strain.defiance": [
+      {
+        "id": "uniq_high_inquisitor_valtena_msd_01",
+        "text": "Enough barking! I won't waste troops on hot temper!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "defianceReady": true
+        }
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_msd_02",
+        "text": "Columns crumble under loudmouths like you. Silence!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Truth",
+        "when": {
+          "defianceReady": true
+        }
+      }
+    ],
+    "character.high_inquisitor_valtena.silence.reply": [
+      {
+        "id": "uniq_high_inquisitor_valtena_sil_01",
+        "text": "Hmph.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_sil_02",
+        "text": "...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ],
+    "character.high_inquisitor_valtena.memory.snapped_at_ally": [
+      {
+        "id": "uniq_high_inquisitor_valtena_snp_01",
+        "text": "Barked at you like a raw Bast conscript earlier.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_snp_02",
+        "text": "Set aside my sharpness earlier, you held steady.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.high_inquisitor_valtena.stress": [
+      {
+        "id": "uniq_high_inquisitor_valtena_str_01",
+        "text": "Eastern wars turn on cold endurance, hold steady...",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_high_inquisitor_valtena_str_02",
+        "text": "Save your strength and punish their rush.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "underStress": true
+        }
+      }
+    ]
+  }
+}

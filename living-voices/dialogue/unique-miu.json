@@ -1,0 +1,1382 @@
+{
+  "packId": "lv_unique_miu",
+  "version": "0.9.0",
+  "properStarts": [
+    "Doglet",
+    "Empire",
+    "Hamut",
+    "I",
+    "Miu",
+    "Narko",
+    "Ned",
+    "Okran",
+    "Okranites",
+    "Shark",
+    "Swamp"
+  ],
+  "characterSets": [
+    {
+      "id": "miu",
+      "recordIds": [
+        "49182-Dialogue.mod"
+      ],
+      "names": [
+        "Miu"
+      ],
+      "exclusive": false
+    }
+  ],
+  "pools": {
+    "character.miu.tavern.open": [
+      {
+        "id": "uniq_miu_tav_o_01",
+        "text": "Dry bench, cup of sake, nobody swinging at me. Heaven.",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_tav_o_02",
+        "text": "Sometimes I still miss quiet mornings over a wheat field...",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_tav_o_03",
+        "text": "See anything in that tall grass?",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_tav_o_04",
+        "text": "Honest crop rows beat road brawling any day.",
+        "stance": "Reassuring",
+        "when": {
+          "activity": "Farming"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_tav_o_05",
+        "text": "Think this soil could grow wheat with enough water?",
+        "stance": "Neutral",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_tav_o_06",
+        "text": "Too many slaver eyes in town streets, keep your head low...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_tav_o_07",
+        "text": "Sick of being a human punch bag out here...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_tav_o_08",
+        "text": "Did something move in the brush, or am I just jumpy?",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_tav_o_09",
+        "text": "Glad you're awake with me, {listener}, cold nights drag on.",
+        "stance": "Reassuring",
+        "when": {
+          "night": true,
+          "warmth": "High",
+          "listenerRobot": false
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_tav_o_10",
+        "text": "What I wouldn't give for a hot bath and a nap...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_tav_o_11",
+        "text": "Nobody in {town} checking necks for old brands, at least.",
+        "stance": "Reassuring",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_tav_o_12",
+        "text": "Rain on wet mud sounds way too much like spider legs...",
+        "stance": "Wary",
+        "when": {
+          "weather": "Rain",
+          "inSettlement": false
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_tav_o_13",
+        "text": "Beats pouring drinks for drunk swampers at the Dancing Skeleton.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_tav_o_14",
+        "text": "Free air and decent company, can't complain much.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.miu.tavern.reply": [
+      {
+        "id": "uniq_miu_tav_r_01",
+        "text": "Makes plain sense to me.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_miu_tav_r_02",
+        "text": "Beats drinking sake alone in Shark.",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_tav_r_03",
+        "text": "Keep it down in here, manhunters buy bar gossip cheap...",
+        "stance": "Wary",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_tav_r_04",
+        "text": "If we ever settle down somewhere, leave the crops to me.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_tav_r_05",
+        "text": "Please don't joke about spiders out here...",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false,
+          "prevStance": "Wary"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_tav_r_06",
+        "text": "Tell me about it, my feet are killing me too.",
+        "stance": "Grumbling",
+        "when": {
+          "prevStance": "Grumbling"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_tav_r_07",
+        "text": "Dry bread with friends beats slave gruel every time.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_tav_r_08",
+        "text": "Some things you can't drink away... you just look after who's left.",
+        "stance": "Somber",
+        "when": {
+          "prevStance": "Somber"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_tav_r_09",
+        "text": "Easy, save that temper for slavers.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Accusing"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_tav_r_10",
+        "text": "Need help hauling or bandaging?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_tav_r_11",
+        "text": "Keep my old slave brand covered in towns and we'll be fine.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_tav_r_12",
+        "text": "Sure about that?",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Bragging"
+        },
+        "specificity": 1,
+        "domain": "Truth"
+      }
+    ],
+    "character.miu.road.open": [
+      {
+        "id": "uniq_miu_rd_o_01",
+        "text": "Any slaver caravans around {town}?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_rd_o_02",
+        "text": "Real walls at {town}... maybe I can actually get a nap.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_rd_o_03",
+        "text": "Stick together in {town}, {listener}, escaped slaves can't be sloppy.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_rd_o_04",
+        "text": "Think any bar in {town} pours decent sake?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_rd_o_05",
+        "text": "Dry dirt underfoot beats swamp mud by a mile.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_rd_o_06",
+        "text": "Check the low ditches before we drop our bags.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_rd_o_07",
+        "text": "Not built for sprinting, kept up alright though.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_rd_o_08",
+        "text": "Kick the weeds first before rolling out camp beds...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_rd_o_09",
+        "text": "Keep the fire small so manhunters don't spot us.",
+        "stance": "Wary",
+        "when": {
+          "night": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_rd_o_10",
+        "text": "You could grow decent greenfruit along this stretch.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_rd_o_11",
+        "text": "Another mile walked unchained.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_rd_o_12",
+        "text": "Can we catch our breath a minute?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.miu.road.reply": [
+      {
+        "id": "uniq_miu_rd_r_01",
+        "text": "Right behind you.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_rd_r_02",
+        "text": "Dry ground and clear sightlines, suits me fine.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_rd_r_03",
+        "text": "Keeping my eyes open for manhunters...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary,Accusing"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_rd_r_04",
+        "text": "Could use a nap myself.",
+        "stance": "Grumbling",
+        "when": {
+          "prevStance": "Grumbling,Somber"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_rd_r_05",
+        "text": "Sore heels still beat ankle chains.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Bragging,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_rd_r_06",
+        "text": "Where do you want the bags stacked?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.miu.afterbattle.open": [
+      {
+        "id": "uniq_miu_ab_o_01",
+        "text": "Ugh... sick of being a human punch bag.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_ab_o_02",
+        "text": "{enemy} went down. Nobody's clapping irons on us today.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_ab_o_03",
+        "text": "Thank god we fought {enemy} and not spiders...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_ab_o_04",
+        "text": "I'm a farmer, how am I still standing?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_ab_o_05",
+        "text": "Let's patch up quick before scavengers smell blood.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_ab_o_06",
+        "text": "Could really use some sake for these bruises...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_ab_o_07",
+        "text": "{enemy} picked on the wrong runaways.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_ab_o_08",
+        "text": "Who needs bandages first?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_ab_o_09",
+        "text": "Hey, my swing actually landed!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_ab_o_10",
+        "text": "Let's wrap up and move before {enemy} can get back up.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_ab_o_11",
+        "text": "You alright, {listener}?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_ab_o_12",
+        "text": "I'd die before going back in cages, and {enemy} found out.",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.miu.afterbattle.reply": [
+      {
+        "id": "uniq_miu_ab_r_01",
+        "text": "Breathing easier now...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_ab_r_02",
+        "text": "Let's bandage up and get off this spot.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_ab_r_03",
+        "text": "Keeping lookout while you check {enemy}.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary,Accusing"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_ab_r_04",
+        "text": "Thanks for holding the front.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_ab_r_05",
+        "text": "Bruised all over, still beats a slave camp though...",
+        "stance": "Grumbling",
+        "when": {
+          "wounded": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_ab_r_06",
+        "text": "Good win, let's not push our luck staying here.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Bragging"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_ab_r_07",
+        "text": "Everything aches, at least we're all upright.",
+        "stance": "Somber",
+        "when": {
+          "prevStance": "Grumbling,Somber"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_ab_r_08",
+        "text": "Help me check the wounded first.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.miu.patching.open": [
+      {
+        "id": "uniq_miu_pat_o_01",
+        "text": "Ow, easy...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_pat_o_02",
+        "text": "Fingers crossed it don't scar the moneymaker.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_pat_o_03",
+        "text": "Any sake left for the pain?",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_pat_o_04",
+        "text": "Don't know how many more beatings I've got in me...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_pat_o_05",
+        "text": "Gentle hands, thanks.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_pat_o_06",
+        "text": "Smarts like hell, beats an overseer's cane though.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_pat_o_07",
+        "text": "Save the extra meds if someone else is bleeding worse.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_pat_o_08",
+        "text": "Keep an ear out behind you while wrapping this, {listener}.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_pat_o_09",
+        "text": "I'll sleep it off.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_pat_o_10",
+        "text": "Appreciate it.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.miu.patching.reply": [
+      {
+        "id": "uniq_miu_pat_r_01",
+        "text": "Hold still, it looks worse than it is.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_pat_r_02",
+        "text": "Easy with this repair kit, same as fixing a farm plow.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_pat_r_03",
+        "text": "Hold on, I'm stopping the bleeding right now!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_pat_r_04",
+        "text": "Clamping that joint snug...",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_pat_r_05",
+        "text": "Breathe... bandage is holding.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_pat_r_06",
+        "text": "Oil leak's sealed.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_pat_r_07",
+        "text": "Not losing another friend while I've got bandages left.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_pat_r_08",
+        "text": "Almost done wrapping.",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_miu_pat_r_09",
+        "text": "Sit a minute and catch your breath.",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_miu_pat_r_10",
+        "text": "Feel okay to walk?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.miu.grief.open": [
+      {
+        "id": "uniq_miu_grf_o_01",
+        "text": "First Ned in the swamps, and now {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_grf_o_02",
+        "text": "{dead} kept us safe out here. It isn't fair.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_grf_o_03",
+        "text": "Hate leaving {dead} out in this dirt...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_grf_o_04",
+        "text": "This rotten place always takes the good ones like {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_grf_o_05",
+        "text": "If I ever plant a field again, I won't forget {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_grf_o_06",
+        "text": "Rest easy, {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.miu.grief.reply": [
+      {
+        "id": "uniq_miu_grf_r_01",
+        "text": "Hurts right down to the bone...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_grf_r_02",
+        "text": "Don't try drowning {dead} in a bottle like I did.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_grf_r_03",
+        "text": "Stay close to me, I can't lose you after {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_grf_r_04",
+        "text": "{dead} fought to keep us free. Let's look after who's left.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_grf_r_05",
+        "text": "Let's get {dead} out of reach of scavengers.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_grf_r_06",
+        "text": "I'm sorry about {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.miu.crime.open": [
+      {
+        "id": "uniq_miu_crm_o_01",
+        "text": "Slavers, scum of the earth! Drop those shackles!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Enslaving"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_crm_o_02",
+        "text": "Put them down, snatching people is slaver filth!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Kidnapping"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_crm_o_03",
+        "text": "Good, pop every lock! Nobody belongs in a cage.",
+        "stance": "Reassuring",
+        "when": {
+          "crime": "FreeingPrisoners"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_crm_o_04",
+        "text": "Getting pinched for {crime} puts us straight in chains...",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_crm_o_05",
+        "text": "Do you know what {town}'s guards do to runaways caught for {crime}?!",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_crm_o_06",
+        "text": "Don't draw slavers onto us over {crime}!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_crm_o_07",
+        "text": "Leave those crops be, farmers broke their backs growing that.",
+        "stance": "Accusing",
+        "when": {
+          "crime": "CropTheft"
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_miu_crm_o_08",
+        "text": "Manhunters come running whenever guards yell about {crime}...",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.miu.crime.reply": [
+      {
+        "id": "uniq_miu_crm_r_01",
+        "text": "Duck down the back lane, I'm not wearing chains for {crime}!",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_crm_r_02",
+        "text": "Keep your head down, the guards just looked over...",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_crm_r_03",
+        "text": "Move quick before they catch us over {crime}!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_crm_r_04",
+        "text": "Please don't call the guards over {crime}, I can't go back in chains!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_crm_r_05",
+        "text": "My heart's pounding, let's just get out of sight...",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_crm_r_06",
+        "text": "Didn't escape slave mines just to get locked up now.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.miu.combat.taunt": [
+      {
+        "id": "uniq_miu_taunt_01",
+        "text": "You're not putting shackles on me again!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_taunt_02",
+        "text": "Back off!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_taunt_03",
+        "text": "Rot in the dirt, scum!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_taunt_04",
+        "text": "{enemy} won't drag a single one of us off!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_taunt_05",
+        "text": "Hands off!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_taunt_06",
+        "text": "Think a farmer can't swing back?!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_taunt_07",
+        "text": "{enemy} picked the wrong runaway!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_taunt_08",
+        "text": "Stay away from us!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_taunt_09",
+        "text": "Fingers crossed this don't scar!",
+        "stance": "Accusing",
+        "when": {
+          "wounded": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_taunt_10",
+        "text": "You're not taking another friend from me!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_taunt_11",
+        "text": "This one's for Ned!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_taunt_12",
+        "text": "{enemy} bled like anyone else!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.miu.combat.ally_down": [
+      {
+        "id": "uniq_miu_ad_01",
+        "text": "No, {subject}'s down! Don't let 'em take {subject}!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_ad_02",
+        "text": "Get away from {subject}, bastards!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_ad_03",
+        "text": "{subject} lost a limb, bandages right now!",
+        "stance": "Wary",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": false
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_ad_04",
+        "text": "{subject} went down, cover 'em!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_ad_05",
+        "text": "Nobody drags {subject} off!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_ad_06",
+        "text": "Hang on, {subject}, bringing bandages!",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_ad_07",
+        "text": "Cover {subject}, I'm not losing another friend!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_ad_08",
+        "text": "Pull {subject} back!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_ad_09",
+        "text": "Keep 'em off {subject}!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_ad_10",
+        "text": "Stay with us, {subject}!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.miu.intro.give": [
+      {
+        "id": "uniq_miu_int_g_01",
+        "text": "I'm Miu. Ex-farmer, and staying well clear of spiders.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_int_g_02",
+        "text": "Miu. Long as you aren't a slaver, we're fine.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_int_g_03",
+        "text": "Name's Miu, left Shark looking for dry ground.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_int_g_04",
+        "text": "I'm Miu.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_int_g_05",
+        "text": "You don't look like a manhunter, at least. I'm Miu.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_miu_int_g_06",
+        "text": "Call me Miu.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.miu.intro.reply": [
+      {
+        "id": "uniq_miu_int_r_01",
+        "text": "Glad you aren't slaver trash. I'm Miu.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_int_r_02",
+        "text": "Mind the tall swamp grass if you head south.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_int_r_03",
+        "text": "Good meeting decent folk out here, {listener}.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_int_r_04",
+        "text": "Steer wide of Empire stone camps.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_int_r_05",
+        "text": "Hope your road stays dry.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_int_r_06",
+        "text": "Safe travels.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.miu.any": [
+      {
+        "id": "uniq_miu_any_01",
+        "text": "Quiet greenfruit rows beat road fighting any day.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_any_02",
+        "text": "Manhunters never knock polite...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_any_03",
+        "text": "Still unchained and breathing.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_miu_any_04",
+        "text": "Wonder if my old dog Doglet ever found someone to feed him...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_any_05",
+        "text": "Beats pouring sake in Shark, doesn't it?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_any_06",
+        "text": "How far till dry ground?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.miu.mask_strain.compliance": [
+      {
+        "id": "uniq_miu_msc_01",
+        "text": "I heard you, quit barking like an overseer...",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "maskStrain": true
+        }
+      },
+      {
+        "id": "uniq_miu_msc_02",
+        "text": "Save that mean tongue for slavers.",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "maskStrain": true
+        }
+      }
+    ],
+    "character.miu.mask_strain.defiance": [
+      {
+        "id": "uniq_miu_msd_01",
+        "text": "I broke out of chains once, I don't take overseer talk!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "defianceReady": true
+        }
+      },
+      {
+        "id": "uniq_miu_msd_02",
+        "text": "Talk to me like property again and carry your own pack!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "defianceReady": true
+        }
+      }
+    ],
+    "character.miu.silence.reply": [
+      {
+        "id": "uniq_miu_sil_01",
+        "text": "...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_miu_sil_02",
+        "text": "*Sigh*",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.miu.memory.snapped_at_ally": [
+      {
+        "id": "uniq_miu_snp_01",
+        "text": "Sorry I jumped down your throat earlier...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_miu_snp_02",
+        "text": "Bad memories got loose on me back there, sorry.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.miu.stress": [
+      {
+        "id": "uniq_miu_str_01",
+        "text": "Tell me nothing's crawling in that grass...",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_miu_str_02",
+        "text": "Heart's hammering, just stick close together...",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "underStress": true
+        }
+      }
+    ]
+  }
+}

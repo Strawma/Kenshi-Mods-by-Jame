@@ -1,0 +1,1608 @@
+{
+  "packId": "lv_unique_sadneil",
+  "version": "0.9.0",
+  "properStarts": [
+    "Black",
+    "Deadlands",
+    "Empire",
+    "I",
+    "Narko",
+    "Okran",
+    "Sadneil",
+    "Second",
+    "Shek",
+    "Skeleton",
+    "Skeletons"
+  ],
+  "characterSets": [
+    {
+      "id": "sadneil",
+      "recordIds": [
+        "55590-Dialogue.mod"
+      ],
+      "names": [
+        "Sadneil"
+      ],
+      "exclusive": true
+    }
+  ],
+  "pools": {
+    "character.sadneil.tavern.open": [
+      {
+        "id": "uniq_sadneil_tav_o_01",
+        "text": "*Sigh* I hate my life.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_tav_o_02",
+        "text": "Giving in to peer pressure was a terrible mistake...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_tav_o_03",
+        "text": "Everyone in {town} bustles about as if any of this matters.",
+        "stance": "Somber",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_tav_o_04",
+        "text": "A dark corner under a dry roof, almost bearable...",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_tav_o_05",
+        "text": "Humans build another town, repeat the same mistakes, and act shocked.",
+        "stance": "Somber",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_tav_o_06",
+        "text": "*Sigh* You know what I miss?... Silence.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_tav_o_07",
+        "text": "Dead trees, rocks, and even more rocks...",
+        "stance": "Grumbling",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_tav_o_08",
+        "text": "At least empty dirt doesn't try to make small talk.",
+        "stance": "Somber",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_tav_o_09",
+        "text": "Nobody's bothering me at this bench, for once.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_tav_o_10",
+        "text": "Still putting up with me, {listener}?",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "NotLow"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_tav_o_11",
+        "text": "Pitch dark out here, ideal weather for an ambush...",
+        "stance": "Wary",
+        "when": {
+          "night": true,
+          "inSettlement": false
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_tav_o_12",
+        "text": "Another bright morning lighting up a ruined world. Joy.",
+        "stance": "Grumbling",
+        "when": {
+          "morning": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_tav_o_13",
+        "text": "Acid rain reminds me of home, minus the peace and quiet.",
+        "stance": "Neutral",
+        "when": {
+          "weather": "Acid"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_tav_o_14",
+        "text": "Why did I ever leave Black Desert City...?",
+        "stance": "Grumbling",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.sadneil.tavern.reply": [
+      {
+        "id": "uniq_sadneil_tav_r_01",
+        "text": "... Whatever.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_tav_r_02",
+        "text": "I'd argue with you, if I cared enough.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_tav_r_03",
+        "text": "How long do you expect that optimism to last?",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Bragging,Reassuring"
+        }
+      },
+      {
+        "id": "uniq_sadneil_tav_r_04",
+        "text": "Yes, everything's dreadful. Tell me something new.",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Grumbling"
+        }
+      },
+      {
+        "id": "uniq_sadneil_tav_r_05",
+        "text": "Spare me the temper, I'm gloomy enough already.",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Accusing"
+        }
+      },
+      {
+        "id": "uniq_sadneil_tav_r_06",
+        "text": "Two dead empires tend to leave a rather grim mess.",
+        "stance": "Somber",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Somber"
+        }
+      },
+      {
+        "id": "uniq_sadneil_tav_r_07",
+        "text": "At least indoors nobody's throwing rocks at my head.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_tav_r_08",
+        "text": "Out here, trouble doesn't even bother waiting its turn...",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_tav_r_09",
+        "text": "You talk sense occasionally. Unsettling.",
+        "stance": "Neutral",
+        "when": {
+          "respect": "High"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_tav_r_10",
+        "text": "... You're slightly less intolerable than most organics.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High",
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_tav_r_11",
+        "text": "Winning is overrated.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Bragging"
+        }
+      },
+      {
+        "id": "uniq_sadneil_tav_r_12",
+        "text": "I had hopes once too. Wouldn't recommend them.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.sadneil.road.open": [
+      {
+        "id": "uniq_sadneil_rd_o_01",
+        "text": "Oh look, {town}. Same misery, different walls.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_rd_o_02",
+        "text": "How long before someone in {town} tries to tax or mug us?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_sadneil_rd_o_03",
+        "text": "Arriving at {town} after dark, guards always love that...",
+        "stance": "Wary",
+        "when": {
+          "night": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_rd_o_04",
+        "text": "Do see if {town} stocks proper repair kits.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_rd_o_05",
+        "text": "We arrived intact. Don't worry, it won't last.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_rd_o_06",
+        "text": "Are we stopping, or trudging somewhere even worse?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_rd_o_07",
+        "text": "All that walking just to stand in different dirt...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_rd_o_08",
+        "text": "Quiet spots rarely stay quiet out here.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_sadneil_rd_o_09",
+        "text": "Nobody died on the march? Suspicious.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_rd_o_10",
+        "text": "We're wanted too, because life wasn't tedious enough...",
+        "stance": "Wary",
+        "when": {
+          "wanted": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_rd_o_11",
+        "text": "Dust in every joint.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_rd_o_12",
+        "text": "Not the worst march I've endured, {listener}...",
+        "stance": "Neutral",
+        "when": {
+          "warmth": "NotLow"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.sadneil.road.reply": [
+      {
+        "id": "uniq_sadneil_rd_r_01",
+        "text": "Drop the packs, then.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_rd_r_02",
+        "text": "Too weary for sudden moves anyway...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_rd_r_03",
+        "text": "A brief pause before the next disaster.",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_sadneil_rd_r_04",
+        "text": "Complaining louder won't shorten the road.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Grumbling,Accusing"
+        }
+      },
+      {
+        "id": "uniq_sadneil_rd_r_05",
+        "text": "Still upright. Joy.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "High"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_rd_r_06",
+        "text": "You call this safe ground?",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Truth"
+      }
+    ],
+    "character.sadneil.afterbattle.open": [
+      {
+        "id": "uniq_sadneil_ab_o_01",
+        "text": "What exactly did {enemy} think they were accomplishing?",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_ab_o_02",
+        "text": "Oh look, we survived {enemy}. Joy.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_ab_o_03",
+        "text": "Dinged my chassis.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_ab_o_04",
+        "text": "Senseless organic violence from {enemy}, as usual...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_ab_o_05",
+        "text": "Check who's still standing before picking over {enemy}.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_ab_o_06",
+        "text": "Kick the weapons clear of {enemy}, would you?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_ab_o_07",
+        "text": "All that shouting from {enemy}, only to lie in the dirt...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_ab_o_08",
+        "text": "That's going to take a lot of repair kits...",
+        "stance": "Grumbling",
+        "when": {
+          "wounded": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_ab_o_09",
+        "text": "Shall we move before more idiots follow {enemy}?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_ab_o_10",
+        "text": "Cleanly handled, {listener}.",
+        "stance": "Neutral",
+        "when": {
+          "respect": "High"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_ab_o_11",
+        "text": "I doubt {enemy} carried anything worth the dents.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_ab_o_12",
+        "text": "Winning is overrated.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.sadneil.afterbattle.reply": [
+      {
+        "id": "uniq_sadneil_ab_r_01",
+        "text": "Thrilling, truly. Pass a repair kit.",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Neutral,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_ab_r_02",
+        "text": "Trouble usually travels in packs...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_ab_r_03",
+        "text": "At least none of us are lying in the dirt.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_ab_r_04",
+        "text": "Hardly a fortune on {enemy} to cover the wear.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "prevStance": "Bragging"
+        }
+      },
+      {
+        "id": "uniq_sadneil_ab_r_05",
+        "text": "Disarming {enemy} now, since heroics are tedious...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_ab_r_06",
+        "text": "We're upright, aren't we?",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "prevStance": "Grumbling,Accusing"
+        }
+      },
+      {
+        "id": "uniq_sadneil_ab_r_07",
+        "text": "Glad you're still in one piece.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_ab_r_08",
+        "text": "Dreadful business. Let's move on.",
+        "stance": "Somber",
+        "specificity": 1,
+        "domain": "Gain",
+        "when": {
+          "prevStance": "Somber"
+        }
+      }
+    ],
+    "character.sadneil.patching.open": [
+      {
+        "id": "uniq_sadneil_pat_o_01",
+        "text": "I really should've stayed in my bar...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_pat_o_02",
+        "text": "Clamp that oil line if you don't mind.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_pat_o_03",
+        "text": "Every dent adds up over the centuries, you know.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_pat_o_04",
+        "text": "Careful with that joint, it's older than these towns.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_pat_o_05",
+        "text": "Wasting a good repair kit on me, {listener}?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_pat_o_06",
+        "text": "Well, the leaking stopped.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_pat_o_07",
+        "text": "Just patch it enough to walk.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_pat_o_08",
+        "text": "Sometimes I think we were built far too durable...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_pat_o_09",
+        "text": "Tighten that bolt and let's get this over with.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_pat_o_10",
+        "text": "Thank you, ready for the next bad idea...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.sadneil.patching.reply": [
+      {
+        "id": "uniq_sadneil_pat_r_01",
+        "text": "Tell me if this bandage hurts... Or don't. Because I don't care.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_pat_r_02",
+        "text": "Clamping that plate shut.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_pat_r_03",
+        "text": "You're bleeding everywhere, how dreadfully fragile...",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_pat_r_04",
+        "text": "Sealing your oil line for another dreary century...",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_pat_r_05",
+        "text": "Do try ducking next time.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_sadneil_pat_r_06",
+        "text": "Fixing you up, since walking alone is even duller.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow"
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_pat_r_07",
+        "text": "Sewing up humans like old potato sacks, hold still...",
+        "stance": "Neutral",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_pat_r_08",
+        "text": "Joint's locked solid again.",
+        "stance": "Neutral",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_pat_r_09",
+        "text": "If it's broken, it can be fixed. Don't fidget.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_pat_r_10",
+        "text": "Try staying intact for ten minutes, would you?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.sadneil.grief.open": [
+      {
+        "id": "uniq_sadneil_grf_o_01",
+        "text": "Outliving people like {dead} is why I stayed in the Deadlands...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_grf_o_02",
+        "text": "Live long enough and you lose everyone, even {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_grf_o_03",
+        "text": "Skeletons are always crying, they say... {dead} earned it.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_grf_o_04",
+        "text": "I expected the worst, yet losing {dead} still stings.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_grf_o_05",
+        "text": "Awful quiet without {dead}, and not the good kind of quiet...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_grf_o_06",
+        "text": "{dead} deserved better than ending up out here.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.sadneil.grief.reply": [
+      {
+        "id": "uniq_sadneil_grf_r_01",
+        "text": "I've no comforting speeches, losing {dead} is plain awful.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_grf_r_02",
+        "text": "I'll remember {dead} long after these towns turn to dust.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_grf_r_03",
+        "text": "Do be careful, I'm tired of outliving people after {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_grf_r_04",
+        "text": "{dead} had more sense than most of this continent.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_grf_r_05",
+        "text": "Standing over {dead} won't help...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_grf_r_06",
+        "text": "Bleaker already without {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.sadneil.crime.open": [
+      {
+        "id": "uniq_sadneil_crm_o_01",
+        "text": "Put that down before the guards dismantle us over theft.",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Stealing"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_crm_o_02",
+        "text": "Haven't we seen enough senseless clubbing?",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Violence"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_crm_o_03",
+        "text": "Step back outside before someone shoots a harpoon through me.",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Trespassing"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_crm_o_04",
+        "text": "Shackles? Humanity really hasn't improved one bit.",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Enslaving"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_sadneil_crm_o_05",
+        "text": "Right in front of witnesses, over {crime}?",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_crm_o_06",
+        "text": "Are we trying to get arrested for {crime} now?",
+        "stance": "Grumbling",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_crm_o_07",
+        "text": "Guards in {town} don't take kindly to {crime}...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_crm_o_08",
+        "text": "You're remarkably clumsy if you call that {crime}.",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.sadneil.crime.reply": [
+      {
+        "id": "uniq_sadneil_crm_r_01",
+        "text": "Now the guards are yelling about {crime}, keep walking...",
+        "stance": "Grumbling",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_crm_r_02",
+        "text": "First peer pressure, now wanted for {crime}. *Sigh*",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_crm_r_03",
+        "text": "Lower your voice and walk toward {town}'s gate.",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_crm_r_04",
+        "text": "I barely cared enough to bother with {crime}, so quit glaring.",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_sadneil_crm_r_05",
+        "text": "Let's not pick a fight with the guards on top of it...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_crm_r_06",
+        "text": "Just keep walking.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.sadneil.combat.taunt": [
+      {
+        "id": "uniq_sadneil_taunt_01",
+        "text": "*Sigh* Let's get this over with.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_taunt_02",
+        "text": "Mugging a Skeleton? Brilliant plan.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_sadneil_taunt_03",
+        "text": "Did {enemy} honestly have nothing better to do?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_taunt_04",
+        "text": "Do stay down.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_taunt_05",
+        "text": "{enemy} picked a remarkably dull way to die.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_sadneil_taunt_06",
+        "text": "Horned, bug-eyed, or original flavor, you're all the same...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_taunt_07",
+        "text": "{enemy} really shouldn't have bothered.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_taunt_08",
+        "text": "You could have just walked past.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_taunt_09",
+        "text": "This is why humans are dying out.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_taunt_10",
+        "text": "{enemy} miscalculated badly.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_taunt_11",
+        "text": "Lie down already.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_taunt_12",
+        "text": "How tiresome.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.sadneil.combat.ally_down": [
+      {
+        "id": "uniq_sadneil_ad_01",
+        "text": "... {subject} is down.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_ad_02",
+        "text": "Cover {subject}, quickly!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_ad_03",
+        "text": "{subject} lost a limb, stop the bleeding!",
+        "stance": "Wary",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": false
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_ad_04",
+        "text": "{subject} lost a limb, keep them back!",
+        "stance": "Wary",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": true
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_ad_05",
+        "text": "Step away from {subject}. Hit me instead.",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_ad_06",
+        "text": "Bandages on {subject} before they bleed out!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_ad_07",
+        "text": "Get a repair kit to {subject}!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_ad_08",
+        "text": "Get back from {subject}!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_ad_09",
+        "text": "Somebody pull {subject} clear!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_ad_10",
+        "text": "Leave {subject} alone, you vultures.",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.sadneil.intro.give": [
+      {
+        "id": "uniq_sadneil_int_g_01",
+        "text": "I'm Sadneil, don't expect cheerful company.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_int_g_02",
+        "text": "I'm Sadneil... talked into leaving Black Desert City, regrettably.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_int_g_03",
+        "text": "Sadneil.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_int_g_04",
+        "text": "Call me Sadneil, if we must exchange names.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_int_g_05",
+        "text": "Refreshing not to be swung at on sight. I'm Sadneil.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_int_g_06",
+        "text": "Sadneil. Do keep it brief.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.sadneil.intro.reply": [
+      {
+        "id": "uniq_sadneil_int_r_01",
+        "text": "My condolences on traveling out here. I'm Sadneil.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_int_r_02",
+        "text": "I'm Sadneil.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_int_r_03",
+        "text": "Mind the acid rain if you head east.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_int_r_04",
+        "text": "May your luck prove less dismal than mine.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_int_r_05",
+        "text": "A polite stranger? How unusual, {listener}.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_int_r_06",
+        "text": "Charmed, I'm sure.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.sadneil.any": [
+      {
+        "id": "uniq_sadneil_any_01",
+        "text": "Another mile closer to needing a repair bed...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_any_02",
+        "text": "Peer pressure dragged me all the way out here...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_any_03",
+        "text": "Everything rusts eventually.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_any_04",
+        "text": "Quiet stretch. Give it five minutes.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_any_05",
+        "text": "*Sigh*",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_any_06",
+        "text": "Why do we keep walking...?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.sadneil.mask_strain.compliance": [
+      {
+        "id": "uniq_sadneil_msc_01",
+        "text": "Drag me out here just to snap at me...",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "maskStrain": true
+        }
+      },
+      {
+        "id": "uniq_sadneil_msc_02",
+        "text": "I heard you. Arguing isn't worth the effort.",
+        "stance": "Somber",
+        "specificity": 1,
+        "domain": "Truth",
+        "when": {
+          "maskStrain": true
+        }
+      },
+      {
+        "id": "uniq_sadneil_msc_03",
+        "text": "Spare me the shouting.",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "maskStrain": true
+        }
+      }
+    ],
+    "character.sadneil.mask_strain.defiance": [
+      {
+        "id": "uniq_sadneil_msd_01",
+        "text": "Even my spineless compliance has a limit.",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "defianceReady": true
+        }
+      },
+      {
+        "id": "uniq_sadneil_msd_02",
+        "text": "I outlived two empires. I needn't take barking from you.",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "defianceReady": true
+        }
+      },
+      {
+        "id": "uniq_sadneil_msd_03",
+        "text": "Find someone slower-witted to bully.",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Autonomy",
+        "when": {
+          "defianceReady": true
+        }
+      }
+    ],
+    "character.sadneil.silence.reply": [
+      {
+        "id": "uniq_sadneil_sil_01",
+        "text": "*Sigh*",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_sadneil_sil_02",
+        "text": "...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_sadneil_sil_03",
+        "text": "... *Sigh*",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.sadneil.memory.snapped_at_ally": [
+      {
+        "id": "uniq_sadneil_snp_01",
+        "text": "Apologies for earlier. Bad century.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_snp_02",
+        "text": "Shouldn't have snapped at you, you're tolerable enough...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_snp_03",
+        "text": "Sorry about my tone back there.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Truth"
+      }
+    ],
+    "character.sadneil.stress": [
+      {
+        "id": "uniq_sadneil_str_01",
+        "text": "Leaving the Deadlands was definitely a mistake...",
+        "stance": "Somber",
+        "specificity": 1,
+        "domain": "Survival",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_sadneil_str_02",
+        "text": "Terrible odds and worse company, just as predicted.",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Truth",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_sadneil_str_03",
+        "text": "Stay close anyway.",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "underStress": true
+        }
+      },
+      {
+        "id": "uniq_sadneil_str_04",
+        "text": "If we die here, I shan't even say I told you so.",
+        "stance": "Neutral",
+        "specificity": 1,
+        "domain": "Truth",
+        "when": {
+          "underStress": true
+        }
+      }
+    ],
+    "character.sadneil.scar.active.starvation_scarred": [
+      {
+        "id": "uniq_sadneil_sas_01",
+        "text": "Watching organics starve is extraordinarily grim...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_sas_02",
+        "text": "Did anyone check the ration packs?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.sadneil.scar.weathered.starvation_scarred": [
+      {
+        "id": "uniq_sadneil_sws_01",
+        "text": "I haul spare rations now so none of you keel over.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_sws_02",
+        "text": "Starving companions make awful conversation.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.sadneil.scar.active.betrayal_hardened": [
+      {
+        "id": "uniq_sadneil_sab_01",
+        "text": "Betrayed again? Hardly surprising, just dreary.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_sadneil_sab_02",
+        "text": "Never trust anyone smiling out here.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Truth"
+      }
+    ],
+    "character.sadneil.scar.weathered.betrayal_hardened": [
+      {
+        "id": "uniq_sadneil_swb_01",
+        "text": "Expecting the worst spares me disappointment...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_swb_02",
+        "text": "Liars come and go. Dependable company is rare.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.sadneil.scar.active.battle_tested": [
+      {
+        "id": "uniq_sadneil_sat_01",
+        "text": "More dents on old plating...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_sadneil_sat_02",
+        "text": "Have we got enough repair kits left?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.sadneil.scar.weathered.battle_tested": [
+      {
+        "id": "uniq_sadneil_swt_01",
+        "text": "Centuries of brawls burn out any panic, leaving only boredom.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_swt_02",
+        "text": "Weapons out again? Just another miserable afternoon.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.sadneil.scar.active.mercy_touched": [
+      {
+        "id": "uniq_sadneil_sam_01",
+        "text": "Spending pricey repair kits on me was oddly decent of you...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_sam_02",
+        "text": "Most scavengers strip downed Skeletons for parts.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Truth"
+      }
+    ],
+    "character.sadneil.scar.weathered.mercy_touched": [
+      {
+        "id": "uniq_sadneil_swm_01",
+        "text": "You bothered fixing me up, so I'll return the favor.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_sadneil_swm_02",
+        "text": "Occasional decency makes another century almost tolerable.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Honor"
+      }
+    ],
+    "character.sadneil.scar.active.limb_lost": [
+      {
+        "id": "uniq_sadneil_sal_01",
+        "text": "Missing a limb now. How fitting.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_sal_02",
+        "text": "Walking lopsided is thoroughly irritating...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.sadneil.scar.weathered.limb_lost": [
+      {
+        "id": "uniq_sadneil_swl_01",
+        "text": "Replacement bolts are holding well enough.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_sadneil_swl_02",
+        "text": "Lost a piece, kept walking. Story of my life.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Autonomy"
+      }
+    ]
+  }
+}

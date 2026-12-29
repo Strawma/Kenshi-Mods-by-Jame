@@ -1,0 +1,3145 @@
+{
+  "packId": "lv_expansion_bonds_romance",
+  "version": "0.10.0",
+  "properStarts": [],
+  "pools": {
+    "bond.friend": [
+      {
+        "id": "x20_bfrd_01",
+        "text": "Moved the heavy plates to my bag.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x20_bfrd_02",
+        "text": "You don't chew loud... miracle.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "x20_bfrd_03",
+        "text": "Hand that torn strap here.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x20_bfrd_04",
+        "text": "Pulled the tarp wider for us.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_bfrd_05",
+        "text": "Rest easier with you on lookout.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "voice": "Guarded",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_bfrd_06",
+        "text": "Gully noises fade when we talk...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_bfrd_07",
+        "text": "You split chores without whining.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x20_bfrd_08",
+        "text": "Stick near me if bandits jump us!",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x20_bfrd_09",
+        "text": "Glad you're here, honestly.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x20_bfrd_10",
+        "text": "Awful dirt out here... glad the company's decent.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Fatalist",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_bfrd_11",
+        "text": "Dry food's tolerable with good talk.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x20_bfrd_12",
+        "text": "Matching steps without trying, huh?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "x20_bfrd_13",
+        "text": "Toss me your dull weapon.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "x20_bfrd_14",
+        "text": "Good timing on that joke.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x20_bfrd_15",
+        "text": "You're alright, {listener}...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Prickly,Guarded"
+        }
+      },
+      {
+        "id": "x20_bfrd_16",
+        "text": "Saved half a dustwich. Want some?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x20_bfrd_17",
+        "text": "Ugly sky... glad you're here.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled,Fatalist"
+        }
+      },
+      {
+        "id": "x20_bfrd_18",
+        "text": "Got another bad bar story?",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Brash,DryWit",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_bfrd_19",
+        "text": "Fixed that loose pin on your rig.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Guarded,Stoic"
+        }
+      },
+      {
+        "id": "x20_bfrd_20",
+        "text": "No hovering, no bragging. Rare.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Prickly,Blunt"
+        }
+      },
+      {
+        "id": "x20_bfrd_21",
+        "text": "Dust's easier around someone who laughs.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Smooth,Eccentric",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_bfrd_22",
+        "text": "Straps biting in, {listener}? Swap?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "voice": "Earnest,Warmhearted,Rattled",
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "x20_bfrd_23",
+        "text": "Rough roads weed out fake friends.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Fatalist,Stoic,Guarded"
+        }
+      },
+      {
+        "id": "x20_bfrd_24",
+        "text": "First shade past those rocks is ours!",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Brash,Earnest",
+          "indoors": false,
+          "night": false
+        }
+      },
+      {
+        "id": "x20_bfrd_25",
+        "text": "Twenty miles, not annoyed yet...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Prickly"
+        }
+      },
+      {
+        "id": "x20_bfrd_26",
+        "text": "Glad you signed on with us.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Eccentric,Warmhearted"
+        }
+      },
+      {
+        "id": "x20_bfrd_27",
+        "text": "Saved clean oil for your gear.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true,
+          "voice": "Stoic,Blunt,Guarded"
+        }
+      },
+      {
+        "id": "x20_bfrd_28",
+        "text": "Easy company, {listener}.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true,
+          "voice": "DryWit,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "x20_bfrd_29",
+        "text": "Bought extra grog and hot gohan!",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true,
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Warmhearted,Brash,Smooth",
+          "inTown": true
+        }
+      },
+      {
+        "id": "x20_bfrd_30",
+        "text": "Dry floor, roof, good company.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true,
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Stoic,DryWit,Prickly,Blunt"
+        }
+      }
+    ],
+    "bond.close_friend": [
+      {
+        "id": "x20_bcf_01",
+        "text": "Quit thanking me. Sand buries you, I dig you out.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x20_bcf_02",
+        "text": "Survived too many dumb plans together to split up now...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "x20_bcf_03",
+        "text": "Stubborn, loud, and still who I want beside me.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x20_bcf_04",
+        "text": "Something eating at you? Dump half of it on me.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "x20_bcf_05",
+        "text": "Only person out here who can walk behind me without me flinching.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Guarded"
+        }
+      },
+      {
+        "id": "x20_bcf_06",
+        "text": "Only kept my nerve back there 'cause you held...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x20_bcf_07",
+        "text": "You tell me plain when I'm an idiot, and stay anyway.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x20_bcf_08",
+        "text": "Let the whole region try us! Like our odds!",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x20_bcf_09",
+        "text": "Didn't expect to make a friend for life in this dump.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x20_bcf_10",
+        "text": "Everything rusts out here except us, apparently...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "x20_bcf_11",
+        "text": "Nice not having to put on an act around somebody.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x20_bcf_12",
+        "text": "Hit one of us and the other swings back twice.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "x20_bcf_13",
+        "text": "You catch my blind corners before I even turn.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "x20_bcf_14",
+        "text": "Get killed acting heroic and I'll drag you back just to yell.",
+        "stance": "Wary",
+        "when": {
+          "voice": "DryWit,Prickly"
+        }
+      },
+      {
+        "id": "x20_bcf_15",
+        "text": "Good knowing somebody actually cares if I make camp.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x20_bcf_16",
+        "text": "Point at the trouble, {listener}, you don't walk in solo.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Blunt,Brash"
+        }
+      },
+      {
+        "id": "x20_bcf_17",
+        "text": "Food's thin and wind's foul... sitting by you helps.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Rattled,Warmhearted"
+        }
+      },
+      {
+        "id": "x20_bcf_18",
+        "text": "You know too many embarrassing stories for me to let you die.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Fatalist,DryWit"
+        }
+      },
+      {
+        "id": "x20_bcf_19",
+        "text": "Never have to watch my mouth around you.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Smooth,Guarded"
+        }
+      },
+      {
+        "id": "x20_bcf_20",
+        "text": "Every ugly scrap we crawled out of settled it already.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Prickly,Stoic,Blunt"
+        }
+      },
+      {
+        "id": "x20_bcf_21",
+        "text": "Too stubborn to quit on each other now...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Eccentric,Fatalist"
+        }
+      },
+      {
+        "id": "x20_bcf_22",
+        "text": "Name one tighter pair out here, go on!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash,Earnest"
+        }
+      },
+      {
+        "id": "x20_bcf_23",
+        "text": "Notice neither of us sleeps deep unless the other's up?",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Guarded,Rattled"
+        }
+      },
+      {
+        "id": "x20_bcf_24",
+        "text": "Seen me broke and foul-tempered, {listener}, and stayed anyway.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x20_bcf_25",
+        "text": "Fixed your worn rig strap earlier. Watch yourself.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Warmhearted"
+        }
+      },
+      {
+        "id": "x20_bcf_26",
+        "text": "Hiding a bruise from me? I know all your tells.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Prickly,Brash"
+        }
+      },
+      {
+        "id": "x20_bcf_27",
+        "text": "Going broke turns most crews nasty. Made us tighter.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Earnest,Smooth,Eccentric"
+        }
+      },
+      {
+        "id": "x20_bcf_28",
+        "text": "Rotten country, {listener}... one real friend makes it livable.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Blunt,Fatalist,Rattled"
+        }
+      },
+      {
+        "id": "x20_bcf_29",
+        "text": "Skeletons forget whole centuries... won't forget walking with you.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true,
+          "voice": "Stoic,Guarded,Fatalist"
+        }
+      },
+      {
+        "id": "x20_bcf_30",
+        "text": "Few people I trust while I'm opened up for repairs. You're one.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true,
+          "voice": "DryWit,Blunt,Eccentric"
+        }
+      }
+    ],
+    "bond.trusted_comrade": [
+      {
+        "id": "x20_btc_01",
+        "text": "Zero chatter, zero missed cues in a fight.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x20_btc_02",
+        "text": "Barely trade ten words a week, and work runs cleaner for it.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "x20_btc_03",
+        "text": "Skip the bonding talk. You swing straight, we're good.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x20_btc_04",
+        "text": "Not big talkers, sure, still respect how you help tired crew.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "x20_btc_05",
+        "text": "You call a path clear, I don't check it twice.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Guarded"
+        }
+      },
+      {
+        "id": "x20_btc_06",
+        "text": "Ambushes scare me less knowing you don't fold...",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x20_btc_07",
+        "text": "You say a gap's covered, it stays shut.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x20_btc_08",
+        "text": "All business, huh? Fine, you fight like a pro!",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x20_btc_09",
+        "text": "Steady under fire every time. Respect.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x20_btc_10",
+        "text": "Small talk doesn't stop bolts. Solid backup does.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "x20_btc_11",
+        "text": "Cool head, clean work.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x20_btc_12",
+        "text": "Hardly talk all afternoon, never trip each other in a scrap.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "x20_btc_13",
+        "text": "Left spare bolts and bandages by your bag.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "x20_btc_14",
+        "text": "Loudmouths fold when blood spills. You just do your job.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Guarded,Prickly"
+        }
+      },
+      {
+        "id": "x20_btc_15",
+        "text": "Nice walking with somebody who doesn't fear five minutes of quiet...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Fatalist"
+        }
+      },
+      {
+        "id": "x20_btc_16",
+        "text": "One nod mid-brawl and you're already covering it.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Smooth,Stoic"
+        }
+      },
+      {
+        "id": "x20_btc_17",
+        "text": "Not close off shift, {listener}, still trust my life to you.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x20_btc_18",
+        "text": "Point at the choke point and we clear it.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Brash,Blunt"
+        }
+      },
+      {
+        "id": "x20_btc_19",
+        "text": "Seeing you check corners calm keeps the rest of us steady.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled,Guarded"
+        }
+      },
+      {
+        "id": "x20_btc_20",
+        "text": "Don't need campfire stories to spot a pro.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly,Smooth"
+        }
+      },
+      {
+        "id": "x20_btc_21",
+        "text": "Gear you fix stays fixed when it counts.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Earnest,Stoic"
+        }
+      },
+      {
+        "id": "x20_btc_22",
+        "text": "Never make a fuss, you just get it done.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Fatalist,Eccentric"
+        }
+      },
+      {
+        "id": "x20_btc_23",
+        "text": "Not exactly warm and chatty, are we? Still glad you're here.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Brash"
+        }
+      },
+      {
+        "id": "x20_btc_24",
+        "text": "Rear's yours, {listener}. No reminders needed.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Guarded,Blunt,Stoic"
+        }
+      },
+      {
+        "id": "x20_btc_25",
+        "text": "Calm hands beat friendly chatter out here.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Rattled,Smooth"
+        }
+      },
+      {
+        "id": "x20_btc_26",
+        "text": "Judge people when things go bad. You never came up short.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Prickly,Fatalist"
+        }
+      },
+      {
+        "id": "x20_btc_27",
+        "text": "Sharp eyes, zero excuses.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Stoic,Blunt,Earnest"
+        }
+      },
+      {
+        "id": "x20_btc_28",
+        "text": "No wasted words, no flinching.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true,
+          "voice": "Stoic,Blunt,Guarded"
+        }
+      },
+      {
+        "id": "x20_btc_29",
+        "text": "Most drifters talk twice as much as they look, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": true,
+          "voice": "DryWit,Smooth,Fatalist"
+        }
+      },
+      {
+        "id": "x20_btc_30",
+        "text": "Angles covered, zero fuss. Good partner.",
+        "stance": "Neutral",
+        "when": {
+          "robot": true,
+          "voice": "Prickly,Earnest,Eccentric"
+        }
+      }
+    ],
+    "bond.friendly_rival": [
+      {
+        "id": "x20_bfr_01",
+        "text": "Two blocks faster than me last scrap. Enjoy it.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x20_bfr_02",
+        "text": "Ten cats says you blink first on the next climb.",
+        "stance": "Bragging",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "DryWit",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_bfr_03",
+        "text": "Decent footwork... taking top count next fight, though.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x20_bfr_04",
+        "text": "Fair win! Loser cleans both packs at camp, deal?",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "x20_bfr_05",
+        "text": "Spotted those tracks half a second before me. Next one's mine.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Guarded",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_bfr_06",
+        "text": "Trying to beat your count makes me forget to panic!",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x20_bfr_07",
+        "text": "You're up by one. Next fight evens it.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x20_bfr_08",
+        "text": "Five cats says I drop two raiders before you drop one!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x20_bfr_09",
+        "text": "Chasing your count keeps me sharp.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x20_bfr_10",
+        "text": "Keeping score out here is stupid... beating you still feels good.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "x20_bfr_11",
+        "text": "Flashy swing earlier, {listener}. Topping it next fight.",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x20_bfr_12",
+        "text": "Two people racing climb faster than one.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "x20_bfr_13",
+        "text": "Wipe that smug grin off, top count's mine next round!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Brash,DryWit"
+        }
+      },
+      {
+        "id": "x20_bfr_14",
+        "text": "Whoever spots water last hauls the heavy sack.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "x20_bfr_15",
+        "text": "Annoying how few openings you leave in practice...",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Prickly,Guarded"
+        }
+      },
+      {
+        "id": "x20_bfr_16",
+        "text": "Trading bets with you makes ugly miles go quick.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Smooth"
+        }
+      },
+      {
+        "id": "x20_bfr_17",
+        "text": "Dead tied! Next scrap settles it!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Earnest,Brash"
+        }
+      },
+      {
+        "id": "x20_bfr_18",
+        "text": "Still tied... stubborn beats smart in both of us.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Fatalist"
+        }
+      },
+      {
+        "id": "x20_bfr_19",
+        "text": "Legs were dead till you grinned and sped up.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Rattled,Warmhearted"
+        }
+      },
+      {
+        "id": "x20_bfr_20",
+        "text": "Take your three cats... double or nothing next stretch?",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Smooth,Prickly"
+        }
+      },
+      {
+        "id": "x20_bfr_21",
+        "text": "Nice recovery when you slipped earlier.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Guarded,Stoic,Blunt"
+        }
+      },
+      {
+        "id": "x20_bfr_22",
+        "text": "Adding another notch... care to guess who's ahead?",
+        "stance": "Bragging",
+        "when": {
+          "voice": "Eccentric,DryWit"
+        }
+      },
+      {
+        "id": "x20_bfr_23",
+        "text": "Fix your gear up, {listener}, no fun beating you at half strength!",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Brash,Prickly"
+        }
+      },
+      {
+        "id": "x20_bfr_24",
+        "text": "Clean contest, zero bad blood.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Earnest,Stoic"
+        }
+      },
+      {
+        "id": "x20_bfr_25",
+        "text": "Turning miserable ground into a bet helps.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Fatalist,Smooth"
+        }
+      },
+      {
+        "id": "x20_bfr_26",
+        "text": "Your draw beat mine by a hair. Practicing later.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Rattled,Blunt,Guarded"
+        }
+      },
+      {
+        "id": "x20_bfr_27",
+        "text": "Little competition keeps everyone on their toes.",
+        "stance": "Reassuring",
+        "when": {
+          "voice": "Warmhearted,Eccentric"
+        }
+      },
+      {
+        "id": "x20_bfr_28",
+        "text": "Admit it, {listener}, you only sprinted 'cause I caught up!",
+        "stance": "Bragging",
+        "when": {
+          "voice": "DryWit,Brash,Smooth",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_bfr_29",
+        "text": "Two takedowns ahead of you. Try catching up.",
+        "stance": "Bragging",
+        "when": {
+          "robot": true,
+          "voice": "Stoic,DryWit,Blunt"
+        }
+      },
+      {
+        "id": "x20_bfr_30",
+        "text": "Five cats and joint oil says I drop mine quicker.",
+        "stance": "Bragging",
+        "when": {
+          "robot": true,
+          "voice": "Brash,Smooth,Eccentric"
+        }
+      }
+    ],
+    "bond.bitter_rival": [
+      {
+        "id": "x20_bbr_01",
+        "text": "Solid fighting. Keep your opinions away from me, though.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x20_bbr_02",
+        "text": "Shame someone handy in a brawl is unbearable at camp...",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "x20_bbr_03",
+        "text": "Don't read warmth into a nod. You still grate on me.",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x20_bbr_04",
+        "text": "Give you credit in a fight, even if talk stays cold.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "x20_bbr_05",
+        "text": "Good ambush instincts. Still don't want to share a fire.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded"
+        }
+      },
+      {
+        "id": "x20_bbr_06",
+        "text": "Hate trading glares with you... glad you hold a gap, though.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x20_bbr_07",
+        "text": "Can't stand you off shift. Keep swinging straight in fights.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x20_bbr_08",
+        "text": "Don't get smug over one kill, I'm passing your count!",
+        "stance": "Wary",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x20_bbr_09",
+        "text": "Argue over everything, sure... respect how you fight.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x20_bbr_10",
+        "text": "Sour fighter beats a friendly coward, I guess...",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "x20_bbr_11",
+        "text": "Clean block earlier, {listener}. Manners still need work.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x20_bbr_12",
+        "text": "Frosty at camp, sharp in a brawl.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "x20_bbr_13",
+        "text": "Pulling double just so I never owe you a rescue.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Prickly,Blunt"
+        }
+      },
+      {
+        "id": "x20_bbr_14",
+        "text": "Good fight calls. Six paces apart after.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "x20_bbr_15",
+        "text": "Can't stand each other, respect the work. Good enough.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x20_bbr_16",
+        "text": "Drop the smirk, matching your count without lectures!",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Brash,Prickly"
+        }
+      },
+      {
+        "id": "x20_bbr_17",
+        "text": "Cold respect beats fake smiles anyway.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Fatalist,Stoic"
+        }
+      },
+      {
+        "id": "x20_bbr_18",
+        "text": "Wish things weren't cold, {listener}... you fight hard, though.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Warmhearted,Earnest,Rattled"
+        }
+      },
+      {
+        "id": "x20_bbr_19",
+        "text": "You don't panic outnumbered. All we need in common.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Guarded,Blunt"
+        }
+      },
+      {
+        "id": "x20_bbr_20",
+        "text": "Hate saying it, so listen quick: your route call was right.",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Prickly,DryWit"
+        }
+      },
+      {
+        "id": "x20_bbr_21",
+        "text": "Think that sets the bar? Watch me beat it!",
+        "stance": "Wary",
+        "when": {
+          "voice": "Brash,Earnest"
+        }
+      },
+      {
+        "id": "x20_bbr_22",
+        "text": "Icy truce between real fighters works fine.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Smooth,Fatalist"
+        }
+      },
+      {
+        "id": "x20_bbr_23",
+        "text": "Keep an eye on your temper at camp... glad you tear raiders up.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Rattled,Guarded"
+        }
+      },
+      {
+        "id": "x20_bbr_24",
+        "text": "Separate corners at camp, same target in a scrap.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Eccentric,Prickly"
+        }
+      },
+      {
+        "id": "x20_bbr_25",
+        "text": "Can't stand you, honestly, though I can't fault your swing.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt,Stoic,DryWit"
+        }
+      },
+      {
+        "id": "x20_bbr_26",
+        "text": "Skip the camp bickering and let fights settle it?",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Warmhearted,Smooth"
+        }
+      },
+      {
+        "id": "x20_bbr_27",
+        "text": "Not falling one step behind you, {listener}.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Brash,Blunt,Fatalist"
+        }
+      },
+      {
+        "id": "x20_bbr_28",
+        "text": "Rub each other raw talking, never cheat a fight.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Earnest,Guarded,Eccentric"
+        }
+      },
+      {
+        "id": "x20_bbr_29",
+        "text": "Good swordwork. Terrible company.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": true,
+          "voice": "Stoic,DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x20_bbr_30",
+        "text": "Matching every kill so I owe you nothing.",
+        "stance": "Wary",
+        "when": {
+          "robot": true,
+          "voice": "Prickly,Guarded,Blunt"
+        }
+      }
+    ],
+    "bond.disliked": [
+      {
+        "id": "x20_bdsl_01",
+        "text": "Say your piece, then walk off.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x20_bdsl_02",
+        "text": "Whole desert and you crowd me?",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "DryWit",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_bdsl_03",
+        "text": "Back off my elbow.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x20_bdsl_04",
+        "text": "Wide distance works better...",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "x20_bdsl_05",
+        "text": "Quit kicking dust near my bag.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded"
+        }
+      },
+      {
+        "id": "x20_bdsl_06",
+        "text": "Every word out of you grates...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x20_bdsl_07",
+        "text": "Short answers only.",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x20_bdsl_08",
+        "text": "Go pester somebody else!",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x20_bdsl_09",
+        "text": "We don't click. Separate chores.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x20_bdsl_10",
+        "text": "Heat above and you beside...",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Fatalist",
+          "indoors": false,
+          "night": false
+        }
+      },
+      {
+        "id": "x20_bdsl_11",
+        "text": "Ten paces apart works, {listener}.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x20_bdsl_12",
+        "text": "Gravel in a buckle every mile...",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "x20_bdsl_13",
+        "text": "Is that crate even yours?",
+        "stance": "Wary",
+        "when": {
+          "voice": "Prickly,Blunt"
+        }
+      },
+      {
+        "id": "x20_bdsl_14",
+        "text": "Give the count and move on.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "x20_bdsl_15",
+        "text": "Why pick my patch of shade?",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "DryWit,Fatalist",
+          "indoors": false,
+          "night": false
+        }
+      },
+      {
+        "id": "x20_bdsl_16",
+        "text": "Roll your eyes at me again!",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Brash,Prickly"
+        }
+      },
+      {
+        "id": "x20_bdsl_17",
+        "text": "Sit ten paces off, alright?",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Warmhearted,Earnest,Rattled"
+        }
+      },
+      {
+        "id": "x20_bdsl_18",
+        "text": "Try silence more often.",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Smooth,DryWit"
+        }
+      },
+      {
+        "id": "x20_bdsl_19",
+        "text": "Quit pacing behind my spot.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Guarded,Rattled"
+        }
+      },
+      {
+        "id": "x20_bdsl_20",
+        "text": "Same crew doesn't mean chatting.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Blunt,Stoic,Fatalist"
+        }
+      },
+      {
+        "id": "x20_bdsl_21",
+        "text": "Tin scraping rusty iron...",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Prickly,Eccentric"
+        }
+      },
+      {
+        "id": "x20_bdsl_22",
+        "text": "Did I ask for advice, {listener}?",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Brash,DryWit"
+        }
+      },
+      {
+        "id": "x20_bdsl_23",
+        "text": "Past chores, leave me alone.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Earnest,Stoic"
+        }
+      },
+      {
+        "id": "x20_bdsl_24",
+        "text": "Keep your junk on your side.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Smooth,Guarded"
+        }
+      },
+      {
+        "id": "x20_bdsl_25",
+        "text": "Bad enough without your voice...",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Rattled,Fatalist"
+        }
+      },
+      {
+        "id": "x20_bdsl_26",
+        "text": "Polite quiet suits us, {listener}.",
+        "stance": "Neutral",
+        "when": {
+          "voice": "Warmhearted,Smooth,DryWit"
+        }
+      },
+      {
+        "id": "x20_bdsl_27",
+        "text": "Chew quieter.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Blunt,Prickly,Brash"
+        }
+      },
+      {
+        "id": "x20_bdsl_28",
+        "text": "Stay on your side of the trail.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Eccentric,Guarded"
+        }
+      },
+      {
+        "id": "x20_bdsl_29",
+        "text": "Stand further off.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": true,
+          "voice": "Stoic,DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x20_bdsl_30",
+        "text": "Get damp bags off my plating.",
+        "stance": "Wary",
+        "when": {
+          "robot": true,
+          "voice": "Prickly,Guarded,Blunt"
+        }
+      }
+    ],
+    "bond.bitter_enemy": [
+      {
+        "id": "x20_bbe_01",
+        "text": "Squad rules keep weapons away. Don't push it.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x20_bbe_02",
+        "text": "Some nerve strolling past me like nothing happened.",
+        "stance": "Accusing",
+        "when": {
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "x20_bbe_03",
+        "text": "Hands off your belt passing my gear.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x20_bbe_04",
+        "text": "Took a lot to kill all my goodwill. You managed.",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "x20_bbe_05",
+        "text": "Never stand behind me. Walk where I see your hands.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Guarded"
+        }
+      },
+      {
+        "id": "x20_bbe_06",
+        "text": "Get away from my post!",
+        "stance": "Wary",
+        "when": {
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x20_bbe_07",
+        "text": "Talk only mid-fight, then back off.",
+        "stance": "Accusing",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x20_bbe_08",
+        "text": "Thank squad rules you're still upright, and walk wide!",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x20_bbe_09",
+        "text": "Nothing you say buys trust back.",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x20_bbe_10",
+        "text": "Desert buries one of us or the job ends. Keep clear till then.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "x20_bbe_11",
+        "text": "Skip the polite act, {listener}. Hands visible.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x20_bbe_12",
+        "text": "Don't mistake quiet for forgiving... walk wide around me.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Eccentric",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_bbe_13",
+        "text": "Touch my food or bag once and squad rules won't save you.",
+        "stance": "Accusing",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Prickly,Blunt"
+        }
+      },
+      {
+        "id": "x20_bbe_14",
+        "text": "Track your steps closer than raiders. Remember that.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "x20_bbe_15",
+        "text": "Miracle we haven't drawn on each other yet... don't test it.",
+        "stance": "Wary",
+        "when": {
+          "voice": "DryWit,Fatalist"
+        }
+      },
+      {
+        "id": "x20_bbe_16",
+        "text": "Save that innocent look for rookies who don't know you!",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Brash,Prickly"
+        }
+      },
+      {
+        "id": "x20_bbe_17",
+        "text": "Makes me sick sharing colors with a backstabber.",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x20_bbe_18",
+        "text": "Six paces back. Zero favors.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Guarded,Blunt"
+        }
+      },
+      {
+        "id": "x20_bbe_19",
+        "text": "Same job, nothing more. Keep your knives tucked.",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Smooth,DryWit"
+        }
+      },
+      {
+        "id": "x20_bbe_20",
+        "text": "Sleep with one eye open while you're in camp...",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "voice": "Rattled,Guarded"
+        }
+      },
+      {
+        "id": "x20_bbe_21",
+        "text": "Time doesn't wash out a double-cross. Step back.",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Stoic,Fatalist"
+        }
+      },
+      {
+        "id": "x20_bbe_22",
+        "text": "Stuck in one crew or not, don't expect a truce.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Eccentric,Prickly"
+        }
+      },
+      {
+        "id": "x20_bbe_23",
+        "text": "Don't say my name unless bandits break in, {listener}.",
+        "stance": "Accusing",
+        "when": {
+          "voice": "Blunt,Brash"
+        }
+      },
+      {
+        "id": "x20_bbe_24",
+        "text": "Fighting for the rest of the crew. You and me aren't square.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Earnest,Stoic,Guarded"
+        }
+      },
+      {
+        "id": "x20_bbe_25",
+        "text": "Counting miles till this job ends. Stay clear.",
+        "stance": "Grumbling",
+        "when": {
+          "voice": "Smooth,Fatalist"
+        }
+      },
+      {
+        "id": "x20_bbe_26",
+        "text": "Save fake favors for somebody gullible.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Rattled,Warmhearted"
+        }
+      },
+      {
+        "id": "x20_bbe_27",
+        "text": "Haven't forgotten one rotten stunt you pulled, {listener}.",
+        "stance": "Accusing",
+        "when": {
+          "voice": "DryWit,Prickly,Brash"
+        }
+      },
+      {
+        "id": "x20_bbe_28",
+        "text": "Truce or not, watch your step.",
+        "stance": "Wary",
+        "when": {
+          "voice": "Blunt,Fatalist,Eccentric"
+        }
+      },
+      {
+        "id": "x20_bbe_29",
+        "text": "Humans forget double-crosses after a few years. I don't.",
+        "stance": "Accusing",
+        "when": {
+          "robot": true,
+          "voice": "Stoic,Guarded,Fatalist"
+        }
+      },
+      {
+        "id": "x20_bbe_30",
+        "text": "Squad rules keep my weapon put away. Hands where I see 'em.",
+        "stance": "Wary",
+        "when": {
+          "robot": true,
+          "voice": "Prickly,Blunt,DryWit"
+        }
+      }
+    ],
+    "romance.courting": [
+      {
+        "id": "x20_rcrt_01",
+        "text": "Left an unbroken ration tin by your bag. Eat.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x20_rcrt_02",
+        "text": "Pure coincidence I keep picking the rock next to yours...",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "x20_rcrt_03",
+        "text": "Patched your worn strap. Don't make a thing out of it.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x20_rcrt_04",
+        "text": "Warmed a cup of water before the chill hit. Want it?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Warmhearted",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_rcrt_05",
+        "text": "Keep picking spots where I can see you... obvious, huh?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Guarded"
+        }
+      },
+      {
+        "id": "x20_rcrt_06",
+        "text": "Practiced three calm ways to ask for company, forgot all three...",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x20_rcrt_07",
+        "text": "Like how you handle yourself. Walk next stretch with me?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x20_rcrt_08",
+        "text": "Nobody else claimed sitting next to you at camp, right?!",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x20_rcrt_09",
+        "text": "Miles feel shorter when you look back...",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x20_rcrt_10",
+        "text": "Getting attached here is dumb, right...?",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "x20_rcrt_11",
+        "text": "Five minutes with you beats half these towns.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x20_rcrt_12",
+        "text": "Keep drifting to your side of the fire, huh?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Eccentric",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_rcrt_13",
+        "text": "Cleared rocks off that flat spot, want to sit?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Stoic,Blunt",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_rcrt_14",
+        "text": "Smug 'cause I saved you the whole chewstick?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "DryWit,Prickly"
+        }
+      },
+      {
+        "id": "x20_rcrt_15",
+        "text": "Get a quiet camp later, sit and talk?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x20_rcrt_16",
+        "text": "Fighting bandits takes less nerve than asking to sit by you...",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Guarded,Rattled"
+        }
+      },
+      {
+        "id": "x20_rcrt_17",
+        "text": "Hard not staring after how you handled that trail.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Brash,Smooth"
+        }
+      },
+      {
+        "id": "x20_rcrt_18",
+        "text": "Starting to actually look forward to dusty camp stops...",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Fatalist,DryWit"
+        }
+      },
+      {
+        "id": "x20_rcrt_19",
+        "text": "Glad you didn't walk with the rear group, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Prickly,Guarded"
+        }
+      },
+      {
+        "id": "x20_rcrt_20",
+        "text": "Saved two meat strips... take one and sit a minute?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Earnest,Rattled"
+        }
+      },
+      {
+        "id": "x20_rcrt_21",
+        "text": "Wiped the dust off your spare gear while doing mine.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Stoic,Warmhearted"
+        }
+      },
+      {
+        "id": "x20_rcrt_22",
+        "text": "Saved a spot by the lantern if you want company.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Smooth,Eccentric",
+          "hours": "18-22"
+        }
+      },
+      {
+        "id": "x20_rcrt_23",
+        "text": "Not subtle, {listener}: want the next shift beside you.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Blunt,Brash"
+        }
+      },
+      {
+        "id": "x20_rcrt_24",
+        "text": "Keep sharing shade with me and people'll talk...",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "DryWit,Warmhearted"
+        }
+      },
+      {
+        "id": "x20_rcrt_25",
+        "text": "Rare finding somebody decent out here. Not standing shy.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Fatalist,Eccentric"
+        }
+      },
+      {
+        "id": "x20_rcrt_26",
+        "text": "Quiet corner away from the street, split hot gohan with me?",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true,
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Smooth,Warmhearted,Earnest",
+          "inTown": true
+        }
+      }
+    ],
+    "romance.partners": [
+      {
+        "id": "x20_rprt_01",
+        "text": "Stay where I can see you out here, alright?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Stoic",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_rprt_02",
+        "text": "Gravel, heat, and bandits... you really spoil me.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "DryWit",
+          "indoors": false,
+          "night": false
+        }
+      },
+      {
+        "id": "x20_rprt_03",
+        "text": "Hold still, brushing sand out of your collar.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Prickly",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_rprt_04",
+        "text": "Sit close while water heats. Takes the ache right out.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Warmhearted",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_rprt_05",
+        "text": "Always check escape routes for two now.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Guarded"
+        }
+      },
+      {
+        "id": "x20_rprt_06",
+        "text": "Spotting you whole mid-fight keeps my hands steady...",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x20_rprt_07",
+        "text": "No fancy speeches. Just glad you're mine.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x20_rprt_08",
+        "text": "Let 'em stare at camp, I got lucky and know it!",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x20_rprt_09",
+        "text": "Rough miles weigh half as much beside you.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "warmth": "High",
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x20_rprt_10",
+        "text": "Miserable walk... easier with you beside me, though.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Fatalist",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_rprt_11",
+        "text": "Broke and dusty, {listener}, still wouldn't trade places with a noble.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x20_rprt_12",
+        "text": "Don't get killed. Too tired to break in a new partner.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "x20_rprt_13",
+        "text": "Drop your pack by my camp bed when we stop.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Stoic,Guarded",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_rprt_14",
+        "text": "Dodging ambushes and haggling over junk... some romance, huh?",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x20_rprt_15",
+        "text": "Don't rush three guys without me, we split dumb risks!",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Prickly,Brash"
+        }
+      },
+      {
+        "id": "x20_rprt_16",
+        "text": "Put my spare wrap over your bag for when night gets cold.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "warmth": "High",
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x20_rprt_17",
+        "text": "Nobody gets comfort free out here. Glad we found ours.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Blunt,Fatalist"
+        }
+      },
+      {
+        "id": "x20_rprt_18",
+        "text": "Tap my arm at camp so I know you aren't hurt?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Rattled,Warmhearted"
+        }
+      },
+      {
+        "id": "x20_rprt_19",
+        "text": "Walk past the lantern light with me once camp settles?",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Smooth,Eccentric",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_rprt_20",
+        "text": "Roll your eyes all you want, you still grinned when I showed off!",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Brash,DryWit"
+        }
+      },
+      {
+        "id": "x20_rprt_21",
+        "text": "Checked your armor straps twice.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Guarded,Stoic,Blunt"
+        }
+      },
+      {
+        "id": "x20_rprt_22",
+        "text": "Any ugly town ahead feels manageable walking in with you.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Earnest,Fatalist"
+        }
+      },
+      {
+        "id": "x20_rprt_23",
+        "text": "Roof overhead and off shift for once... come sit close.",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true,
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Warmhearted,Smooth,DryWit"
+        }
+      },
+      {
+        "id": "x20_rprt_24",
+        "text": "Still mad over earlier, so buckle that strap. Not burying you.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "warmth": "Low",
+          "voice": "Stoic,Blunt,Guarded,Prickly"
+        }
+      },
+      {
+        "id": "x20_rprt_25",
+        "text": "We aren't done arguing, {listener}, so don't get hit first.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "warmth": "Low",
+          "voice": "DryWit,Smooth,Brash,Fatalist"
+        }
+      },
+      {
+        "id": "x20_rprt_26",
+        "text": "Earlier still stings... stay safe beside me till we talk.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "warmth": "Low",
+          "voice": "Warmhearted,Earnest,Rattled,Eccentric"
+        }
+      }
+    ],
+    "romance.spouses": [
+      {
+        "id": "x20_rsps_01",
+        "text": "Know your footsteps in pitch dark without looking.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x20_rsps_02",
+        "text": "Still hogging the dry half of the tarp, huh?",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "DryWit",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_rsps_03",
+        "text": "Only person alive allowed in my pack pouches, and I married you.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x20_rsps_04",
+        "text": "Stitched your frayed coat seam while we rested.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "x20_rsps_05",
+        "text": "Married means I check crossings twice as hard.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Guarded"
+        }
+      },
+      {
+        "id": "x20_rsps_06",
+        "text": "Long as you're whole beside me, I'm fine...",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x20_rsps_07",
+        "text": "One purse, one fire, one road. Best deal I made.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x20_rsps_08",
+        "text": "Still bragging you're mine at every trade post!",
+        "stance": "Bragging",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x20_rsps_09",
+        "text": "Every rough year out here proves I married right.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "warmth": "High",
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x20_rsps_10",
+        "text": "Ruins everywhere, and two stubborn spouses still splitting one camp bed...",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "x20_rsps_11",
+        "text": "Road marriage drops all bluff quick. Glad it's you.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Smooth",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_rsps_12",
+        "text": "Fitted close enough wind doesn't get between us.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "x20_rsps_13",
+        "text": "Shoulder hurting again? Hand the heavy sack here.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "x20_rsps_14",
+        "text": "Finishing sentences and watching blind spots... practically domestic.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x20_rsps_15",
+        "text": "Anyone looking crooked at my spouse learns fast.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Prickly,Guarded"
+        }
+      },
+      {
+        "id": "x20_rsps_16",
+        "text": "If we ever quit fighting for good, {listener}, I'm settling down with you.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "warmth": "High",
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x20_rsps_17",
+        "text": "Admit marrying me beats a boring town life!",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Brash,DryWit"
+        }
+      },
+      {
+        "id": "x20_rsps_18",
+        "text": "Cold wind bites less under one tarp...",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Rattled,Fatalist",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_rsps_19",
+        "text": "Save the fake fine nod for the squad. I know when you're beat.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Guarded,Stoic"
+        }
+      },
+      {
+        "id": "x20_rsps_20",
+        "text": "Dusty miles haven't worn my fondness thin yet.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Smooth,Warmhearted"
+        }
+      },
+      {
+        "id": "x20_rsps_21",
+        "text": "Eat something right now. Spouse's right to nag.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Blunt,Prickly,Brash"
+        }
+      },
+      {
+        "id": "x20_rsps_22",
+        "text": "Both packs worn smooth in the exact same spots.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Eccentric,Fatalist"
+        }
+      },
+      {
+        "id": "x20_rsps_23",
+        "text": "Hot food under a real roof with my spouse. Let wind howl.",
+        "stance": "Reassuring",
+        "when": {
+          "indoors": true,
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Stoic,Warmhearted,Earnest,Smooth"
+        }
+      },
+      {
+        "id": "x20_rsps_24",
+        "text": "Eat your food and give me ten paces to cool off.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "warmth": "Low",
+          "voice": "Stoic,Blunt,Guarded,Prickly"
+        }
+      },
+      {
+        "id": "x20_rsps_25",
+        "text": "Only a spouse knows just which nerve to pinch, {listener}...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "warmth": "Low",
+          "voice": "DryWit,Smooth,Brash,Fatalist"
+        }
+      },
+      {
+        "id": "x20_rsps_26",
+        "text": "Hate walking tense like this... stay close till we cool off.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "warmth": "Low",
+          "voice": "Warmhearted,Earnest,Rattled,Eccentric"
+        }
+      }
+    ],
+    "romance.ex_amicable": [
+      {
+        "id": "x20_rexa_01",
+        "text": "Work smoother as squadmates than sweethearts. Good call.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x20_rexa_02",
+        "text": "Proof two exes don't have to split loot at sword-point.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "x20_rexa_03",
+        "text": "Drove each other nuts courting. Solid trail partner, though.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x20_rexa_04",
+        "text": "Glad you're still walking with us, honestly.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "x20_rexa_05",
+        "text": "Still remember you hoard whetstones and hate cold food.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Guarded"
+        }
+      },
+      {
+        "id": "x20_rexa_06",
+        "text": "Glad we stayed friends... losing backup hurts worse.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x20_rexa_07",
+        "text": "Tried it, didn't fit, stayed friends. Zero weirdness.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x20_rexa_08",
+        "text": "Awful couple, great fight pair!",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x20_rexa_09",
+        "text": "Didn't work out, sure, still glad you've got my back.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x20_rexa_10",
+        "text": "Most breakups rot ugly. Ours turned out alright...",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "x20_rexa_11",
+        "text": "All the old jokes without the arguments, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x20_rexa_12",
+        "text": "Sparks burned down, still good company by the fire.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Eccentric"
+        }
+      },
+      {
+        "id": "x20_rexa_13",
+        "text": "At least I don't have to pretend your camp habits are cute now.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "DryWit,Prickly"
+        }
+      },
+      {
+        "id": "x20_rexa_14",
+        "text": "Relax, we broke up, I'm not leaving you to bleed out.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Stoic,Blunt"
+        }
+      },
+      {
+        "id": "x20_rexa_15",
+        "text": "Hope whoever catches your eye next treats you decent.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Warmhearted,Smooth"
+        }
+      },
+      {
+        "id": "x20_rexa_16",
+        "text": "Still spot that limp when you hide a sore ankle.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Guarded,Stoic"
+        }
+      },
+      {
+        "id": "x20_rexa_17",
+        "text": "Argue half as much now that we aren't courting, huh?",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Brash,DryWit"
+        }
+      },
+      {
+        "id": "x20_rexa_18",
+        "text": "No hard feelings keeps the whole camp quieter.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Earnest,Warmhearted"
+        }
+      },
+      {
+        "id": "x20_rexa_19",
+        "text": "Nice having one thing end clean out here...",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Rattled,Fatalist"
+        }
+      },
+      {
+        "id": "x20_rexa_20",
+        "text": "No tiptoeing. Pass the med kit and keep walking.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Prickly,Blunt"
+        }
+      },
+      {
+        "id": "x20_rexa_21",
+        "text": "Kept the jokes, dropped the fights. Better deal.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Smooth,DryWit"
+        }
+      },
+      {
+        "id": "x20_rexa_22",
+        "text": "Crossed paths, split clean, still walking parallel.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Eccentric,Fatalist"
+        }
+      },
+      {
+        "id": "x20_rexa_23",
+        "text": "Breakup didn't wipe out trust. Got your back.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Guarded,Earnest"
+        }
+      },
+      {
+        "id": "x20_rexa_24",
+        "text": "Still rooting for you out here, {listener}!",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Brash,Warmhearted"
+        }
+      },
+      {
+        "id": "x20_rexa_25",
+        "text": "Clean breakups are rarer than clean water.",
+        "stance": "Reassuring",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Stoic,Smooth"
+        }
+      },
+      {
+        "id": "x20_rexa_26",
+        "text": "Knowing all your old flaws makes fighting beside you easy.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Rattled,Prickly,DryWit"
+        }
+      }
+    ],
+    "romance.ex_bitter": [
+      {
+        "id": "x20_rexb_01",
+        "text": "Squad talk only around me.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Stoic"
+        }
+      },
+      {
+        "id": "x20_rexb_02",
+        "text": "Same squad doesn't make us warm.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "DryWit"
+        }
+      },
+      {
+        "id": "x20_rexb_03",
+        "text": "Leave my bag alone.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Prickly"
+        }
+      },
+      {
+        "id": "x20_rexb_04",
+        "text": "Keep polite distance.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Warmhearted"
+        }
+      },
+      {
+        "id": "x20_rexb_05",
+        "text": "Stay out of my blind spots.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Guarded"
+        }
+      },
+      {
+        "id": "x20_rexb_06",
+        "text": "Finish the shift and step off...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Rattled"
+        }
+      },
+      {
+        "id": "x20_rexb_07",
+        "text": "Stick strictly to work.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Blunt"
+        }
+      },
+      {
+        "id": "x20_rexb_08",
+        "text": "Think I still care? Hardly!",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Brash"
+        }
+      },
+      {
+        "id": "x20_rexb_09",
+        "text": "Save casual chat for someone else.",
+        "stance": "Accusing",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Earnest"
+        }
+      },
+      {
+        "id": "x20_rexb_10",
+        "text": "Stay at your own post...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Fatalist"
+        }
+      },
+      {
+        "id": "x20_rexb_11",
+        "text": "A nod isn't an invite, {listener}.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Smooth"
+        }
+      },
+      {
+        "id": "x20_rexb_12",
+        "text": "Tie your tarp elsewhere.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Eccentric",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_rexb_13",
+        "text": "Don't act cozy around the crew.",
+        "stance": "Accusing",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Prickly,Blunt"
+        }
+      },
+      {
+        "id": "x20_rexb_14",
+        "text": "Crew backup only, nothing else.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Stoic,Guarded"
+        }
+      },
+      {
+        "id": "x20_rexb_15",
+        "text": "Shifts run fine once we quit faking...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "DryWit,Smooth"
+        }
+      },
+      {
+        "id": "x20_rexb_16",
+        "text": "Leave old history buried.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Warmhearted,Earnest"
+        }
+      },
+      {
+        "id": "x20_rexb_17",
+        "text": "Take the downwind fire!",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Brash,Prickly",
+          "indoors": false
+        }
+      },
+      {
+        "id": "x20_rexb_18",
+        "text": "Wrecked it in calm weather...",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Fatalist,DryWit"
+        }
+      },
+      {
+        "id": "x20_rexb_19",
+        "text": "Wide space suits us.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Rattled,Guarded"
+        }
+      },
+      {
+        "id": "x20_rexb_20",
+        "text": "Pass bolts, call tracks, walk on.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Blunt,Stoic"
+        }
+      },
+      {
+        "id": "x20_rexb_21",
+        "text": "My taste in company improved...",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Smooth,Prickly"
+        }
+      },
+      {
+        "id": "x20_rexb_22",
+        "text": "Keep to the far end of camp.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Earnest,Fatalist"
+        }
+      },
+      {
+        "id": "x20_rexb_23",
+        "text": "Walk your own side.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Eccentric,Guarded"
+        }
+      },
+      {
+        "id": "x20_rexb_24",
+        "text": "Why are you hovering, {listener}?",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Brash,Blunt"
+        }
+      },
+      {
+        "id": "x20_rexb_25",
+        "text": "Just want my corner quiet.",
+        "stance": "Wary",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "Warmhearted,Rattled"
+        }
+      },
+      {
+        "id": "x20_rexb_26",
+        "text": "Focus on the road and don't talk.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false,
+          "listenerRobot": false,
+          "voice": "DryWit,Stoic,Fatalist"
+        }
+      }
+    ]
+  }
+}

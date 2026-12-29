@@ -1,0 +1,1932 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr_FR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Thrifty"
+msgstr "Économe"
+
+msgid "Greedy"
+msgstr "Avide"
+
+msgid "Loyal"
+msgstr "Loyal"
+
+msgid "Fickle"
+msgstr "Inconstant"
+
+msgid "Spendthrift"
+msgstr "Dépensier"
+
+msgid "Jack of all trades"
+msgstr "Touche-à-tout"
+
+msgid "Workhorse"
+msgstr "Bourreau de travail"
+
+msgid "Idler"
+msgstr "Fainéant"
+
+msgid "Hardy"
+msgstr "Robuste"
+
+msgid "Heavy sleeper"
+msgstr "Gros dormeur"
+
+msgid "Well liked"
+msgstr "Apprécié"
+
+msgid "Troublemaker"
+msgstr "Fauteur de troubles"
+
+msgid "Recruiter"
+msgstr "Recruteur"
+
+msgid "Light-fingered"
+msgstr "Chapardeur"
+
+msgid "Corrupt"
+msgstr "Corrompu"
+
+msgid "Upright"
+msgstr "Intègre"
+
+msgid "Gossip"
+msgstr "Commère"
+
+msgid "Snitch"
+msgstr "Mouchard"
+
+msgid "Paranoid"
+msgstr "Paranoïaque"
+
+msgid "Shrewd"
+msgstr "Rusé"
+
+msgid "Soft-hearted"
+msgstr "Au cœur tendre"
+
+msgid "Silver tongue"
+msgstr "Beau parleur"
+
+msgid "Strict"
+msgstr "Strict"
+
+msgid "Zealous"
+msgstr "Zélé"
+
+msgid "Organized"
+msgstr "Organisé"
+
+msgid "Stalwart"
+msgstr "Inébranlable"
+
+msgid "Cautious"
+msgstr "Prudent"
+
+msgid "Sharp-eyed"
+msgstr "Œil vif"
+
+msgid "Gullible"
+msgstr "Crédule"
+
+msgid "Loner"
+msgstr "Solitaire"
+
+msgid "Fast friend"
+msgstr "Ami rapide"
+
+msgid "Cliquish"
+msgstr "Esprit de clan"
+
+msgid "Grudge-holder"
+msgstr "Rancunier"
+
+msgid "Forgiving"
+msgstr "Indulgent"
+
+msgid "Peacemaker"
+msgstr "Pacificateur"
+
+msgid "Deferential"
+msgstr "Déférent"
+
+msgid "Cynical"
+msgstr "Cynique"
+
+msgid "Protective"
+msgstr "Protecteur"
+
+msgid "Watches coin and supplies closely, speaks sparingly about spending, and respects practical deeds."
+msgstr "Surveille de près l'argent et les vivres, parle peu de dépenses et respecte les actes concrets."
+
+msgid "Pushes for bigger shares, complains about lean spoils, and loses trust quickly when stiffed."
+msgstr "Réclame de plus grosses parts, se plaint des maigres butins et perd vite confiance quand on le lèse."
+
+msgid "Earned warmth and trust hold steady over long quiet stretches, and stands by allies in speech."
+msgstr "La chaleur et la confiance gagnées tiennent bon pendant les longues accalmies, et défend ses alliés en paroles."
+
+msgid "Bonds drift back toward neutral faster and spirits sour quickly after rough stretches."
+msgstr "Les liens reviennent plus vite à la neutralité et le moral s'aigrit vite après les passes difficiles."
+
+msgid "Lively around taverns and trade, quick to talk about buying rounds and enjoying hard-earned coin."
+msgstr "Animé dans les tavernes et le commerce, prompt à parler de tournées et de profiter de l'argent durement gagné."
+
+msgid "Practical and adaptable, quick with hands-on remarks on the road and at camp."
+msgstr "Pratique et adaptable, prompt aux remarques concrètes sur la route et au camp."
+
+msgid "Shrugs off weariness longer than most, respects hard workers, and grumbles about slackers."
+msgstr "Résiste à la fatigue plus longtemps que la plupart, respecte les travailleurs et râle contre les tire-au-flanc."
+
+msgid "Grows weary sooner and jokes or grumbles about long marches and heavy chores."
+msgstr "Se fatigue plus tôt et plaisante ou râle sur les longues marches et les corvées."
+
+msgid "Slow to show weariness or complain about wounds, brushing off injuries when patched up."
+msgstr "Lent à montrer sa fatigue ou à se plaindre de ses blessures, qu'il balaie quand on le soigne."
+
+msgid "Groggy in early chatter and slow to warm up to dawn starts."
+msgstr "Vaseux dans les conversations matinales et lent à se mettre en route à l'aube."
+
+msgid "Easy to get along with; others gain extra warmth toward them during everyday chatter."
+msgstr "Facile à vivre ; les autres se prennent plus vite d'affection pour lui dans les conversations ordinaires."
+
+msgid "Stirs sharper teasing and higher tension in tavern talk, nudging rivals further apart."
+msgstr "Attise les moqueries et la tension dans les discussions de taverne, et éloigne encore les rivaux."
+
+msgid "Gives newcomers a warm welcome and builds quick initial rapport when new companions join."
+msgstr "Accueille chaleureusement les nouveaux venus et noue vite le contact avec les nouveaux compagnons."
+
+msgid "Sticky fingers and an eye for unguarded pockets; stays hidden unless caught or exposed."
+msgstr "Doigts collants et œil pour les poches sans surveillance ; reste caché sauf s'il est pris ou dénoncé."
+
+msgid "Sees every rule as negotiable and shrugs off witnessing minor crimes without losing respect."
+msgstr "Voit chaque règle comme négociable et ignore les petits délits dont il est témoin sans perdre de respect."
+
+msgid "Strict judge of character who loses trust and respect sharply toward anyone caught committing a crime."
+msgstr "Juge sévère qui perd nettement confiance et respect envers quiconque est pris à commettre un crime."
+
+msgid "Talks often, spreads ripples of distrust after witnessed trouble, and uncovers hidden traits around them sooner."
+msgstr "Parle beaucoup, répand la méfiance après un incident et découvre plus tôt les traits cachés de son entourage."
+
+msgid "Drops trust sharply on witnessed crimes and brings them up quickly out of self-preservation."
+msgstr "Perd nettement confiance face aux crimes dont il est témoin et les dénonce vite pour se protéger."
+
+msgid "Discounts casual warmth heavily, builds trust very slowly, and keeps a suspicious tone around strangers."
+msgstr "Accorde peu de poids à la chaleur ordinaire, accorde sa confiance très lentement et se méfie des inconnus."
+
+msgid "Measures deeds and margins over flattery, weighing every bargain and risk carefully."
+msgstr "Préfère les actes et les marges à la flatterie, et pèse soigneusement chaque marché et chaque risque."
+
+msgid "Gentle when patching up or grieving, and forms deep warmth and respect for anyone who helps an ally."
+msgstr "Doux quand il soigne ou fait son deuil, et éprouve une profonde affection et du respect pour qui aide un allié."
+
+msgid "Smooth talker whose casual chatter carries extra warmth and takes the sting out of tense moments."
+msgstr "Beau parleur dont les bavardages apportent plus de chaleur et désamorcent les moments tendus."
+
+msgid "Stern and rule-minded in speech, expecting discipline after fights and holding little patience for slackers."
+msgstr "Sévère et attaché aux règles, exige de la discipline après les combats et a peu de patience pour les tire-au-flanc."
+
+msgid "Fierce and uncompromising in battle and crime reactions, respecting grit and scorning hesitation."
+msgstr "Féroce et intransigeant au combat et face aux crimes, respecte le cran et méprise l'hésitation."
+
+msgid "Steady, methodical speaker who keeps track of gear, routes, and reliable companions."
+msgstr "Orateur posé et méthodique qui garde l'œil sur l'équipement, les itinéraires et les compagnons fiables."
+
+msgid "Resists rattled nerves after heavy fights and knockouts, steadying allies when things turn rough."
+msgstr "Garde ses nerfs après les rudes combats et les mises à terre, et rassure ses alliés quand ça tourne mal."
+
+msgid "Stays rattled longer after close calls and urges companions to check the flanks and patch up early."
+msgstr "Reste ébranlé plus longtemps après les frayeurs et presse ses compagnons de surveiller les flancs et de se soigner tôt."
+
+msgid "Observant on the road and quick to spot trouble or suspicious movement nearby."
+msgstr "Observateur sur la route et prompt à repérer un danger ou un mouvement suspect."
+
+msgid "Takes friendly talk at face value, warms up easily from chatter, and rarely suspects foul play."
+msgstr "Prend les paroles amicales au pied de la lettre, s'attache facilement et soupçonne rarement un coup tordu."
+
+msgid "Prefers solitude, initiates chatter rarely, warms up very slowly, and keeps replies brief."
+msgstr "Préfère la solitude, engage rarement la conversation, s'attache très lentement et répond brièvement."
+
+msgid "Warms up quickly to new faces, starts friendly chatter often, and bonds rapidly with companions."
+msgstr "S'attache vite aux nouvelles têtes, lance souvent la conversation et se lie rapidement à ses compagnons."
+
+msgid "Builds deep bonds with their inner circle while staying cool and slow to warm up toward outsiders."
+msgstr "Tisse des liens profonds avec ses proches mais reste froid et lent à s'ouvrir aux étrangers."
+
+msgid "Hostility fades very slowly, avoidance lasts much longer, and old slights keep resurfacing in dialogue."
+msgstr "L'hostilité s'estompe très lentement, l'évitement dure bien plus et les vieux affronts reviennent dans les conversations."
+
+msgid "Bad blood softens faster over time, helpful deeds clear hostility quickly, and avoidance cools fast."
+msgstr "La rancune s'adoucit plus vite, les bons gestes dissipent vite l'hostilité et l'évitement retombe rapidement."
+
+msgid "Softens tense exchanges when nearby and gradually cools down hostility between rivals in earshot."
+msgstr "Apaise les échanges tendus à proximité et calme peu à peu l'hostilité entre rivaux à portée de voix."
+
+msgid "Gains respect faster toward capable fighters, medics, and leaders, and speaks with open deference."
+msgstr "Respecte plus vite les combattants capables, les soigneurs et les chefs, et parle avec une déférence affichée."
+
+msgid "Shrugs off casual pleasantries and only shifts trust or respect through costly deeds, though once earned it holds."
+msgstr "Ignore les politesses et ne change de confiance ou de respect que par des actes coûteux, mais une fois gagnés, ils tiennent."
+
+msgid "Takes harm or slights against close friends personally and pushes back sharply against whoever wronged them."
+msgstr "Prend personnellement les torts faits à ses proches et riposte vivement contre le coupable."
+
+msgid "Honorable"
+msgstr "Honorable"
+
+msgid "Traitorous"
+msgstr "Traître"
+
+msgid "Smart"
+msgstr "Intelligent"
+
+msgid "Dumb"
+msgstr "Bête"
+
+msgid "Brave"
+msgstr "Brave"
+
+msgid "Fearful"
+msgstr "Craintif"
+
+msgid "Kind"
+msgstr "Gentil"
+
+msgid "Cruel"
+msgstr "Cruel"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Maniacal"
+msgstr "Maniaque"
+
+msgid "Plain"
+msgstr "Simple"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Roll Kenshi's base personality naturally from the character or faction."
+msgstr "Tirer la personnalité de base de Kenshi naturellement selon le personnage ou la faction."
+
+msgid "Principled and duty-minded; favors Stoic and Warmhearted voices."
+msgstr "Intègre et dévoué au devoir ; favorise les voix Stoïque et Chaleureux."
+
+msgid "Self-serving and opportunistic; favors Guarded, Smooth, and Dry Wit voices."
+msgstr "Intéressé et opportuniste ; favorise les voix Réservé, Beau parleur et Pince-sans-rire."
+
+msgid "Analytical and observant; favors Dry Wit, Guarded, and Smooth voices."
+msgstr "Analytique et observateur ; favorise les voix Pince-sans-rire, Réservé et Beau parleur."
+
+msgid "Simple and straightforward; favors Blunt, Warmhearted, and Brash voices."
+msgstr "Simple et direct ; favorise les voix Franc, Chaleureux et Effronté."
+
+msgid "Fearless in a fight; favors Brash and Stoic voices."
+msgstr "Intrépide au combat ; favorise les voix Effronté et Stoïque."
+
+msgid "Cautious and jumpy; favors Rattled, Guarded, and Fatalist voices."
+msgstr "Prudent et nerveux ; favorise les voix Ébranlé, Réservé et Fataliste."
+
+msgid "Warm / Kind"
+msgstr "Chaleureux / Gentil"
+
+msgid "Compassionate and open; favors Warmhearted, Earnest, and Dry Wit voices."
+msgstr "Compatissant et ouvert ; favorise les voix Chaleureux, Sincère et Pince-sans-rire."
+
+msgid "Cold / Cruel"
+msgstr "Froid / Cruel"
+
+msgid "Harsh and unsympathetic; favors Prickly, Blunt, and Brash voices."
+msgstr "Dur et insensible ; favorise les voix Piquant, Franc et Effronté."
+
+msgid "Everyday wasteland temperament; favors Dry Wit, Warmhearted, and Stoic voices."
+msgstr "Tempérament ordinaire des terres désolées ; favorise les voix Pince-sans-rire, Chaleureux et Stoïque."
+
+msgid "Unhinged and unpredictable; favors Brash, Eccentric, and Prickly voices."
+msgstr "Déséquilibré et imprévisible ; favorise les voix Effronté, Excentrique et Piquant."
+
+msgid "Detect speech culture automatically from race and faction."
+msgstr "Détecter la culture de parole automatiquement selon la race et la faction."
+
+msgid "Wasteland"
+msgstr "Terres désolées"
+
+msgid "General wasteland sayings with no regional accent."
+msgstr "Dictons ordinaires des terres désolées, sans accent régional."
+
+msgid "Shek"
+msgstr "Shek"
+
+msgid "Shek warrior idioms and honour-focused phrasing."
+msgstr "Expressions guerrières shek centrées sur l'honneur."
+
+msgid "Hive"
+msgstr "Ruche"
+
+msgid "Hiver speech patterns and hive-born idioms."
+msgstr "Façons de parler des Hivers et expressions nées de la ruche."
+
+msgid "Skeleton"
+msgstr "Squelette"
+
+msgid "Long-lived Skeleton perspective and old-world sayings."
+msgstr "Regard des Squelettes millénaires et dictons de l'ancien monde."
+
+msgid "Holy Nation"
+msgstr "Nation Sainte"
+
+msgid "Okranite phrasing and Holy Nation expressions."
+msgstr "Tournures okranites et expressions de la Nation Sainte."
+
+msgid "Swamp"
+msgstr "Marais"
+
+msgid "Swamper slang and gang-town expressions."
+msgstr "Argot des marais et expressions des villes de gangs."
+
+msgid "United Cities"
+msgstr "Cités-Unies"
+
+msgid "Empire and Traders Guild expressions."
+msgstr "Expressions de l'Empire et de la Guilde des marchands."
+
+msgid "Roll vocabulary register naturally from culture, voice, and traits."
+msgstr "Tirer le registre de vocabulaire naturellement selon la culture, la voix et les traits."
+
+msgid "Everyday wasteland vocabulary."
+msgstr "Vocabulaire ordinaire des terres désolées."
+
+msgid "Street"
+msgstr "De la rue"
+
+msgid "Rough, clipped drifter and gutter slang."
+msgstr "Argot rude et haché des vagabonds et des bas-fonds."
+
+msgid "Formal"
+msgstr "Soutenu"
+
+msgid "Measured, educated, noble or official phrasing."
+msgstr "Tournures mesurées, instruites, nobles ou officielles."
+
+msgid "Mercenary"
+msgstr "Mercenaire"
+
+msgid "Hardened soldier and caravan-guard jargon."
+msgstr "Jargon de soldats aguerris et de gardes de caravane."
+
+msgid "Old-World"
+msgstr "Ancien monde"
+
+msgid "Archaic, solemn, ancient phrasing."
+msgstr "Tournures archaïques, solennelles et anciennes."
+
+msgid "Roll stress-coping style naturally from personality and traits."
+msgstr "Tirer la façon de gérer le stress naturellement selon la personnalité et les traits."
+
+msgid "Aggressive"
+msgstr "Agressif"
+
+msgid "Snaps and escalates under wounds, hunger, or crisis."
+msgstr "S'emporte et envenime les choses sous les blessures, la faim ou la crise."
+
+msgid "Withdrawn"
+msgstr "Renfermé"
+
+msgid "Clams up and falls into pointed silence under pressure."
+msgstr "Se ferme et tombe dans un silence appuyé sous la pression."
+
+msgid "Appeasing"
+msgstr "Conciliant"
+
+msgid "Hedges, smooths tensions, and tries to de-escalate."
+msgstr "Tergiverse, apaise les tensions et cherche la désescalade."
+
+msgid "Deflective"
+msgstr "Esquiveur"
+
+msgid "Uses dry gallows humor and understatement to dodge pressure."
+msgstr "Esquive la pression par l'humour noir et l'euphémisme."
+
+msgid "Infer rank from squad leadership, unique status, or Fiefdom roles."
+msgstr "Déduire le rang du commandement de l'escouade, du statut unique ou des rôles Fiefdom."
+
+msgid "Slave"
+msgstr "Esclave"
+
+msgid "Subordinate slave rank."
+msgstr "Rang d'esclave subordonné."
+
+msgid "Recruit"
+msgstr "Recrue"
+
+msgid "Junior member."
+msgstr "Membre subalterne."
+
+msgid "Member"
+msgstr "Membre"
+
+msgid "Full squad member."
+msgstr "Membre à part entière de l'escouade."
+
+msgid "Officer"
+msgstr "Officier"
+
+msgid "Squad officer."
+msgstr "Officier de l'escouade."
+
+msgid "Commander"
+msgstr "Commandant"
+
+msgid "Top leader."
+msgstr "Chef suprême."
+
+msgid "Living Voices"
+msgstr "Living Voices"
+
+msgid "Base Personality"
+msgstr "Personnalité de base"
+
+msgid "Speech Culture"
+msgstr "Culture de parole"
+
+msgid "Vocabulary"
+msgstr "Vocabulaire"
+
+msgid "Stress Style"
+msgstr "Gestion du stress"
+
+msgid "Rank"
+msgstr "Rang"
+
+msgid "Custom Personality Axes"
+msgstr "Axes de personnalité personnalisés"
+
+msgid "Warmth"
+msgstr "Chaleur"
+
+msgid "Boldness"
+msgstr "Audace"
+
+msgid "Pride"
+msgstr "Fierté"
+
+msgid "Cadence"
+msgstr "Cadence"
+
+msgid "Custom Traits"
+msgstr "Traits personnalisés"
+
+msgid "Voice"
+msgstr "Voix"
+
+msgid "Roll a voice naturally from base personality and culture."
+msgstr "Tirer une voix naturellement selon la personnalité de base et la culture."
+
+msgid "None"
+msgstr "Aucun"
+
+msgid "Leave this trait slot empty."
+msgstr "Laisser cet emplacement de trait vide."
+
+msgid "Never speaks Living Voices dialogue lines."
+msgstr "Ne prononce jamais de répliques Living Voices."
+
+msgid "Axis centre: Warmth {1}, Boldness {2}, Pride {3}, Cadence {4}."
+msgstr "Centre des axes : chaleur {1}, audace {2}, fierté {3}, cadence {4}."
+
+msgid "Not available for Skeletons"
+msgstr "Indisponible pour les Squelettes"
+
+msgid "Already picked in another slot"
+msgstr "Déjà choisi dans un autre emplacement"
+
+msgid "Clashes with {1}"
+msgstr "Incompatible avec {1}"
+
+msgid "Trait {1}"
+msgstr "Trait {1}"
+
+msgid "Steady"
+msgstr "Serein"
+
+msgid "Weary"
+msgstr "Las"
+
+msgid "Rattled"
+msgstr "Ébranlé"
+
+msgid "Wounded"
+msgstr "Blessé"
+
+msgid "Grim"
+msgstr "Sombre"
+
+msgid "Buoyant"
+msgstr "Enjoué"
+
+msgid "Starvation-scarred"
+msgstr "Marqué par la faim"
+
+msgid "Betrayal-hardened"
+msgstr "Endurci par la trahison"
+
+msgid "Battle-tested"
+msgstr "Aguerri"
+
+msgid "Mercy-touched"
+msgstr "Touché par la clémence"
+
+msgid "Limb-scarred"
+msgstr "Marqué par un membre perdu"
+
+msgid "Patched me up"
+msgstr "M'a soigné"
+
+msgid "Carried me out of danger"
+msgstr "M'a sorti du danger"
+
+msgid "Got me into a bed"
+msgstr "M'a mis au lit"
+
+msgid "Freed me from a cage"
+msgstr "M'a libéré d'une cage"
+
+msgid "Fought side by side"
+msgstr "Combattu côte à côte"
+
+msgid "Hit me in a fight"
+msgstr "M'a frappé en combat"
+
+msgid "Saw me go down"
+msgstr "M'a vu tomber"
+
+msgid "Caught committing a crime"
+msgstr "Pris en flagrant délit"
+
+msgid "Traded together"
+msgstr "Commercé ensemble"
+
+msgid "Joined up together"
+msgstr "Engagés ensemble"
+
+msgid "Walked the same roads"
+msgstr "Parcouru les mêmes routes"
+
+msgid "Shared a hard loss"
+msgstr "Partagé une lourde perte"
+
+msgid "Unfinished argument"
+msgstr "Dispute inachevée"
+
+msgid "Grew bolder"
+msgstr "S'est enhardi"
+
+msgid "Grew harder"
+msgstr "S'est endurci"
+
+msgid "Warmed up"
+msgstr "S'est adouci"
+
+msgid "Was humbled"
+msgstr "A été remis à sa place"
+
+msgid "Snapped at them in anger"
+msgstr "S'est emporté contre eux"
+
+msgid "Cold"
+msgstr "Froid"
+
+msgid "Warm"
+msgstr "Chaleureux"
+
+msgid "Neutral"
+msgstr "Neutre"
+
+msgid "Suspicious"
+msgstr "Méfiant"
+
+msgid "Trusting"
+msgstr "Confiant"
+
+msgid "Contempt"
+msgstr "Mépris"
+
+msgid "Reverent"
+msgstr "Révérencieux"
+
+msgid "Survival"
+msgstr "Survie"
+
+msgid "Honor"
+msgstr "Honneur"
+
+msgid "Gain"
+msgstr "Profit"
+
+msgid "Loyalty"
+msgstr "Loyauté"
+
+msgid "Truth"
+msgstr "Vérité"
+
+msgid "Autonomy"
+msgstr "Autonomie"
+
+msgid "PatchingUp"
+msgstr "Soins"
+
+msgid "AfterBattle"
+msgstr "Après combat"
+
+msgid "RoadArrival"
+msgstr "Arrivée"
+
+msgid "TavernChatter"
+msgstr "Bavardage"
+
+msgid "Grief"
+msgstr "Deuil"
+
+msgid "CrimeReaction"
+msgstr "Crime"
+
+msgid "CombatTaunt"
+msgstr "Provocation"
+
+msgid "AllyDown"
+msgstr "Allié à terre"
+
+msgid "{1} (weathered)"
+msgstr "{1} (estompé)"
+
+msgid "[grace]"
+msgstr "[indulgence]"
+
+msgid "Stoic"
+msgstr "Stoïque"
+
+msgid "Dry Wit"
+msgstr "Pince-sans-rire"
+
+msgid "Prickly"
+msgstr "Piquant"
+
+msgid "Warmhearted"
+msgstr "Chaleureux"
+
+msgid "Guarded"
+msgstr "Réservé"
+
+msgid "Blunt"
+msgstr "Franc"
+
+msgid "Brash"
+msgstr "Effronté"
+
+msgid "Literally Silent"
+msgstr "Littéralement muet"
+
+msgid "Earnest"
+msgstr "Sincère"
+
+msgid "Fatalist"
+msgstr "Fataliste"
+
+msgid "Smooth"
+msgstr "Beau parleur"
+
+msgid "Eccentric"
+msgstr "Excentrique"
+
+msgid "Ambient chatter enabled"
+msgstr "Bavardages spontanés"
+
+msgid "Allow squadmates to start idle tavern and wilderness conversations on their own."
+msgstr "Permettre aux membres de l'escouade de lancer d'eux-mêmes des conversations en taverne et en pleine nature."
+
+msgid "Ambient chatter interval (sec)"
+msgstr "Intervalle des bavardages (s)"
+
+msgid "Average game seconds between organic ambient conversations; each gap is random, from half to one and a half times this (higher = quieter travel; at 3x speed, 120s is about 40 real seconds)."
+msgstr "Secondes de jeu en moyenne entre deux conversations spontanées ; chaque écart est aléatoire, de la moitié à une fois et demie cette valeur (plus = voyage plus calme ; en vitesse 3x, 120 s font environ 40 secondes réelles)."
+
+msgid "Combat barks enabled"
+msgstr "Cris de combat"
+
+msgid "Allow mid-combat enemy taunts and ally-down callouts."
+msgstr "Autoriser en plein combat les provocations et les cris quand un allié tombe."
+
+msgid "Combat bark cooldown (sec)"
+msgstr "Délai entre cris de combat (s)"
+
+msgid "Minimum game seconds between mid-combat barks across the squad."
+msgstr "Secondes de jeu minimales entre deux cris de combat pour toute l'escouade."
+
+msgid "Personality growth"
+msgstr "Évolution de la personnalité"
+
+msgid "Let lived events slowly move a squadmate's personality: fights survived make them bolder, beatings humble them, losing friends hardens them, kindness thaws them."
+msgstr "Laisser le vécu faire évoluer lentement la personnalité : les combats survécus enhardissent, les raclées rendent humble, perdre des amis endurcit, la gentillesse adoucit."
+
+msgid "Unknown"
+msgstr "Inconnu"
+
+msgid "Unknown voice"
+msgstr "Voix inconnue"
+
+msgid "Unknown personality"
+msgstr "Personnalité inconnue"
+
+msgid "Warmth {1}, Boldness {2}, Pride {3}, Cadence {4}. Right-click -> Personality & bonds to inspect."
+msgstr "Chaleur {1}, audace {2}, fierté {3}, cadence {4}. Clic droit -> Personnalité et liens pour examiner."
+
+msgid "Uncovered through dialogue exchanges. Right-click -> Personality & bonds to inspect or reveal."
+msgstr "Se découvre au fil des conversations. Clic droit -> Personnalité et liens pour examiner ou révéler."
+
+msgid "Personality"
+msgstr "Personnalité"
+
+msgid "Kenshi's own personality for this character, uncovered through conversation."
+msgstr "La personnalité propre à Kenshi pour ce personnage, découverte en conversation."
+
+msgid "Hidden until uncovered through dialogue exchanges (or revealed in Personality & bonds)."
+msgstr "Caché jusqu'à être découvert en conversation (ou révélé dans Personnalité et liens)."
+
+msgid "Living Voices - Update Saved Characters?"
+msgstr "Living Voices : mettre à jour les personnages sauvegardés ?"
+
+msgid "{1} non-speaking character (Fogmen, Fishmen, or Hive Queens) will be silenced."
+msgid_plural "{1} non-speaking characters (Fogmen, Fishmen, or Hive Queens) will be silenced."
+msgstr[0] "{1} personnage muet (Fogmen, hommes-poissons ou reines de ruche) sera réduit au silence."
+msgstr[1] "{1} personnages muets (Fogmen, hommes-poissons ou reines de ruche) seront réduits au silence."
+
+msgid "{1}, and {2} more"
+msgstr "{1}, et {2} de plus"
+
+msgid "{1} unique character has updated in-character presets ({2})."
+msgid_plural "{1} unique characters have updated in-character presets ({2})."
+msgstr[0] "{1} personnage unique a des préréglages mis à jour ({2})."
+msgstr[1] "{1} personnages uniques ont des préréglages mis à jour ({2})."
+
+msgid "Previous manual voice or trait edits on these characters will be reset to match. Patch these characters now?"
+msgstr "Les modifications manuelles de voix ou de traits de ces personnages seront réinitialisées. Les mettre à jour maintenant ?"
+
+msgid "Patch characters ({1})"
+msgstr "Mettre à jour ({1})"
+
+msgid "({1} profiles, {2} bonds)"
+msgstr "({1} profils, {2} liens)"
+
+msgid "Chatter ({1})"
+msgstr "Bavardages ({1})"
+
+msgid "No profiled characters yet. Let a couple of seconds pass in game."
+msgstr "Aucun personnage profilé pour l'instant. Laissez passer quelques secondes en jeu."
+
+msgid "Mood: {1}"
+msgstr "Humeur : {1}"
+
+msgid "Warmth {1}   Boldness {2}   Pride {3}   Cadence {4}"
+msgstr "Chaleur {1}   Audace {2}   Fierté {3}   Cadence {4}"
+
+msgid "Temperament: Unknown (uncovered through dialogue exchanges)"
+msgstr "Tempérament : inconnu (se découvre au fil des conversations)"
+
+msgid "Rank: Auto ({1})"
+msgstr "Rang : auto ({1})"
+
+msgid "Rank: {1}"
+msgstr "Rang : {1}"
+
+msgid "Click to cycle this character's personal rank (Auto inherits from Squad base, then Faction base)."
+msgstr "Cliquez pour changer le rang personnel (auto hérite du rang d'escouade, puis de faction)."
+
+msgid "Faction base: {1}"
+msgstr "Base de faction : {1}"
+
+msgid "Default rank for everyone in this faction whose personal rank is Auto."
+msgstr "Rang par défaut de tous les membres de cette faction dont le rang personnel est auto."
+
+msgid "Squad ({1}): {2}"
+msgstr "Escouade ({1}) : {2}"
+
+msgid "Default rank for everyone in squad '{1}' whose personal rank is Auto (overrides Faction base)."
+msgstr "Rang par défaut de tous les membres de l'escouade « {1} » dont le rang personnel est auto (prime sur la base de faction)."
+
+msgid "Values: {1}"
+msgstr "Valeurs : {1}"
+
+msgid "Vocabulary: {1}   Stress style: {2}"
+msgstr "Vocabulaire : {1}   Stress : {2}"
+
+msgid "Formative scars: {1}"
+msgstr "Cicatrices marquantes : {1}"
+
+msgid "[Criminal]"
+msgstr "[Criminel]"
+
+msgid "[Social]"
+msgstr "[Social]"
+
+msgid "{1} trait and other personality details not yet uncovered."
+msgid_plural "{1} traits and other personality details not yet uncovered."
+msgstr[0] "{1} trait et d'autres détails de personnalité pas encore découverts."
+msgstr[1] "{1} traits et d'autres détails de personnalité pas encore découverts."
+
+msgid "Some personality details not yet uncovered through conversation."
+msgstr "Certains détails de personnalité ne sont pas encore découverts en conversation."
+
+msgid "Directional Bonds ({1})"
+msgstr "Liens orientés ({1})"
+
+msgid "No personal bonds recorded yet."
+msgstr "Aucun lien personnel pour l'instant."
+
+msgid "Fighting side by side, bandaging, carrying, trading or traveling together builds them."
+msgstr "Combattre côte à côte, soigner, porter, commercer ou voyager ensemble les crée."
+
+msgid "(calls \"{1}\")"
+msgstr "(l'appelle « {1} »)"
+
+msgid "Memories: {1}"
+msgstr "Souvenirs : {1}"
+
+msgid "No dynamic lines spoken yet. Press a topic button on the Profile tab."
+msgstr "Aucune réplique dite pour l'instant. Appuyez sur un bouton de sujet dans l'onglet Profil."
+
+msgid "Keep existing profiles"
+msgstr "Garder les profils"
+
+msgid "Profile & Bonds"
+msgstr "Profil et liens"
+
+msgid "Close"
+msgstr "Fermer"
+
+msgid "Reveal all (debug)"
+msgstr "Tout révéler (débogage)"
+
+msgid "Banter"
+msgstr "Bavardage"
+
+msgid "Patching Up"
+msgstr "Soins"
+
+msgid "After Battle"
+msgstr "Après combat"
+
+msgid "Road Arrival"
+msgstr "Arrivée"
+
+msgid "Crime"
+msgstr "Crime"
+
+msgid "Personality & bonds"
+msgstr "Personnalité et liens"
+
+msgid "Romance enabled (opt-in)"
+msgstr "Romance activée (optionnel)"
+
+msgid "Enable opt-in romance mechanics and controls on the Bonds & Romance tab (Off by default; family members are always excluded)."
+msgstr "Activer la mécanique optionnelle de romance et ses commandes dans l'onglet Liens et romance (désactivé par défaut ; les proches sont toujours exclus)."
+
+msgid "Organic romance (autonomous courtship)"
+msgstr "Romance spontanée (approche autonome)"
+
+msgid "When Romance is enabled, allow deeply bonded compatible characters to start courting on their own without requiring a player nudge (Off by default)."
+msgstr "Quand la romance est activée, permettre aux personnages compatibles très liés de commencer à se courtiser d'eux-mêmes sans coup de pouce du joueur (désactivé par défaut)."
+
+msgid "Leader"
+msgstr "Chef suprême"
+
+msgid "Choose Personal Rank"
+msgstr "Choisir le rang personnel"
+
+msgid "Auto ({1})"
+msgstr "Auto ({1})"
+
+msgid "Inherit from Squad default, Faction default, or role"
+msgstr "Hériter du rang par défaut de l'escouade, de la faction ou du rôle"
+
+msgid "Sovereign leader: no subordinate commands, lectures, or chides them; co-leaders speak as equals"
+msgstr "Chef souverain : aucun subordonné ne lui donne d'ordres ni de leçons ; deux chefs se parlent d'égal à égal"
+
+msgid "Sovereign leader: no subordinate commands, lectures, or chides them; co-leaders speak as equals."
+msgstr "Chef souverain : aucun subordonné ne lui donne d'ordres ni de leçons ; deux chefs se parlent d'égal à égal."
+
+msgid "Senior field commander below sovereign Leader"
+msgstr "Commandant de terrain juste sous le chef souverain"
+
+msgid "Senior field commander."
+msgstr "Commandant de terrain supérieur."
+
+msgid "Squad officer or veteran sergeant"
+msgstr "Officier d'escouade ou sergent vétéran"
+
+msgid "Full standing member"
+msgstr "Membre de plein droit"
+
+msgid "Junior member or new hand"
+msgstr "Membre subalterne ou nouvelle recrue"
+
+msgid "Subordinate slave rank"
+msgstr "Statut subordonné d'esclave"
+
+msgid "Squad Default Rank"
+msgstr "Rang par défaut de l'escouade"
+
+msgid "Faction Default Rank"
+msgstr "Rang par défaut de la faction"
+
+msgid "Infer naturally (Leader is personal-only, never a mass default)"
+msgstr "Déduire naturellement (Chef suprême reste un choix personnel)"
+
+msgid "Senior commanders by default"
+msgstr "Commandants par défaut"
+
+msgid "Officers by default"
+msgstr "Officiers par défaut"
+
+msgid "Full members by default"
+msgstr "Membres à part entière par défaut"
+
+msgid "Junior recruits by default"
+msgstr "Recrues par défaut"
+
+msgid "Slaves by default"
+msgstr "Esclaves par défaut"
+
+msgid "Pick Character to Link"
+msgstr "Choisir le personnage à lier"
+
+msgid "Currently"
+msgstr "Actuellement"
+
+msgid "Your Squads"
+msgstr "Vos escouades"
+
+msgid "Townspeople"
+msgstr "Habitants de la ville"
+
+msgid "Other Named Characters"
+msgstr "Autres personnages nommés"
+
+msgid "Choose Family or Mentor Tie"
+msgstr "Choisir un lien familial ou de mentorat"
+
+msgid "Blood Family ({1})"
+msgstr "Famille de sang ({1})"
+
+msgid "Siblings (brother / sister)"
+msgstr "Frères et sœurs de sang"
+
+msgid "{1} and {2} share parents (creates unseen parents if needed)"
+msgstr "{1} et {2} partagent les mêmes parents (crée des parents hors champ si besoin)"
+
+msgid "{1} is parent of {2}"
+msgstr "{1} est le parent de {2}"
+
+msgid "Biological parent and child"
+msgstr "Parent et enfant biologiques"
+
+msgid "{1} is child of {2}"
+msgstr "{1} est l'enfant de {2}"
+
+msgid "Biological child and parent"
+msgstr "Enfant et parent biologiques"
+
+msgid "First cousins"
+msgstr "Cousins germains"
+
+msgid "Links their parent branches as siblings in the family tree"
+msgstr "Relie les branches de leurs parents comme frère et sœur dans l'arbre familial"
+
+msgid "{1} and {2} were born of the same hive clutch"
+msgstr "{1} et {2} sont nés de la même couvée de ruche"
+
+msgid "Clutch Kin"
+msgstr "Liens de couvée"
+
+msgid "Adoption & Marriage"
+msgstr "Adoption et mariage"
+
+msgid "{1} adopted {2} (parent)"
+msgstr "{1} a adopté {2} (parent)"
+
+msgid "Adoptive parent and child (works across all species, including robots)"
+msgstr "Parent et enfant adoptifs (fonctionne entre toutes les espèces, robots compris)"
+
+msgid "{1} was adopted by {2} (child)"
+msgstr "{1} a été adopté par {2} (enfant)"
+
+msgid "Adoptive child and parent"
+msgstr "Enfant et parent adoptifs"
+
+msgid "Adoptive siblings"
+msgstr "Frères et sœurs adoptifs"
+
+msgid "Raised together as siblings by adoption"
+msgstr "Élevés ensemble comme frères et sœurs par adoption"
+
+msgid "Married spouses"
+msgstr "Époux mariés"
+
+msgid "Marries {1} and {2} and links their relatives as in-laws"
+msgstr "Unit {1} et {2} par le mariage et relie leurs proches par alliance"
+
+msgid "Found Family & Mentorship"
+msgstr "Famille choisie et mentorat"
+
+msgid "Sworn siblings (oath-bound)"
+msgstr "Frères et sœurs de serment"
+
+msgid "Lifelong found-family sibling oath across any species"
+msgstr "Serment fraternel à vie entre membres de n'importe quelle espèce"
+
+msgid "{1} mentors {2}"
+msgstr "{1} est le mentor de {2}"
+
+msgid "{1} is mentor; {2} is apprentice"
+msgstr "{1} est le mentor ; {2} est l'apprenti"
+
+msgid "{1} is apprentice of {2}"
+msgstr "{1} est l'apprenti de {2}"
+
+msgid "{2} is mentor; {1} is apprentice"
+msgstr "{2} est le mentor ; {1} est l'apprenti"
+
+msgid "Romance Mechanics (Opt-In)"
+msgstr "Mécanique de romance (optionnel)"
+
+msgid "Off (default)"
+msgstr "Désactivé (par défaut)"
+
+msgid "No romance controls or courtship; bonds stay strictly platonic"
+msgstr "Aucune commande de romance ni cour ; les liens restent purement platoniques"
+
+msgid "Player-nudged only"
+msgstr "Sur coup de pouce uniquement"
+
+msgid "Characters never start dating or break up unless you nudge or configure them"
+msgstr "Les personnages ne se mettent jamais en couple ni ne rompent sans votre intervention"
+
+msgid "Organic & player-nudged"
+msgstr "Spontanée et sur coup de pouce"
+
+msgid "Organic & nudged"
+msgstr "Spontanée et guidée"
+
+msgid "Off"
+msgstr "Désactivé"
+
+msgid "Deeply bonded compatible pairs can spark courtship naturally, plus player nudges"
+msgstr "Les duos compatibles très liés peuvent entamer une cour naturellement, en plus de vos coups de pouce"
+
+msgid "Romance Availability"
+msgstr "Disponibilité romantique"
+
+msgid "Open (any)"
+msgstr "Ouvert (tous)"
+
+msgid "Eligible with men, women, or single-sex races"
+msgstr "Compatible avec les hommes, les femmes ou les espèces sans sexe distinct"
+
+msgid "Men"
+msgstr "Hommes"
+
+msgid "Interested in men only"
+msgstr "Intéressé par les hommes uniquement"
+
+msgid "Women"
+msgstr "Femmes"
+
+msgid "Interested in women only"
+msgstr "Intéressé par les femmes uniquement"
+
+msgid "Not interested"
+msgstr "Pas intéressé"
+
+msgid "Strictly platonic; never enters courtship"
+msgstr "Strictement platonique ; n'entame jamais de cour"
+
+msgid "Configure Romantic Status"
+msgstr "Configurer le statut amoureux"
+
+msgid "Nudge together (in-play)"
+msgstr "Pousser l'un vers l'autre (en jeu)"
+
+msgid "Encourage them to pair up and test the waters naturally"
+msgstr "Les encourager à se rapprocher naturellement au fil des échanges"
+
+msgid "Set as Courting"
+msgstr "Définir comme en cour"
+
+msgid "Configure active courtship with {1}"
+msgstr "Établir une cour active avec {1}"
+
+msgid "Set as Partners"
+msgstr "Définir comme partenaires"
+
+msgid "Configure committed partnership with {1}"
+msgstr "Établir une relation engagée avec {1}"
+
+msgid "Set as Married Spouses"
+msgstr "Définir comme époux mariés"
+
+msgid "Marry them and connect their family trees as in-laws"
+msgstr "Les marier et relier leurs arbres familiaux par alliance"
+
+msgid "Cool off (back to friends)"
+msgstr "Apaiser (redevenir amis)"
+
+msgid "Step back cleanly to platonic comrades"
+msgstr "Revenir sans heurt à une camaraderie platonique"
+
+msgid "Pick Character for Romance / Nudge"
+msgstr "Choisir un personnage pour romance ou coup de pouce"
+
+msgid "Search..."
+msgstr "Rechercher..."
+
+msgid "No matching choices."
+msgstr "Aucun choix correspondant."
+
+msgid "Drag to move window"
+msgstr "Glisser pour déplacer la fenêtre"
+
+msgid "Follow: On"
+msgstr "Suivi : Oui"
+
+msgid "Follow: Off"
+msgstr "Suivi : Non"
+
+msgid "Characters ({1})"
+msgstr "Personnages ({1})"
+
+msgid "Close window (Esc)"
+msgstr "Fermer la fenêtre (Échap)"
+
+msgid "When On, clicking a character in the game world automatically switches this window to them."
+msgstr "Quand activé, cliquer sur un personnage dans le monde bascule automatiquement cette fenêtre sur lui."
+
+msgid "Search characters..."
+msgstr "Rechercher un personnage..."
+
+msgid "Squad"
+msgstr "Escouade"
+
+msgid "Town"
+msgstr "Ville"
+
+msgid "Other"
+msgstr "Autres"
+
+msgid "All"
+msgstr "Tous"
+
+msgid "No characters in this filter."
+msgstr "Aucun personnage dans ce filtre."
+
+msgid "Profile"
+msgstr "Profil"
+
+msgid "Family & Kin ({1})"
+msgstr "Famille et proches ({1})"
+
+msgid "Bonds ({1})"
+msgstr "Liens ({1})"
+
+msgid "Bonds & Romance ({1})"
+msgstr "Liens et romance ({1})"
+
+msgid "Romance: {1} v"
+msgstr "Romance : {1} v"
+
+msgid "Opt-in romance setting (Off by default; synced with Mod Settings)."
+msgstr "Réglage optionnel de romance (désactivé par défaut ; synchronisé avec les options du mod)."
+
+msgid "Command & Hierarchy"
+msgstr "Commandement et hiérarchie"
+
+msgid "Rank: Auto ({1}) v"
+msgstr "Rang : auto ({1}) v"
+
+msgid "Rank: {1} v"
+msgstr "Rang : {1} v"
+
+msgid "Choose this character's personal hierarchy rank (including sovereign Leader)."
+msgstr "Choisir le rang hiérarchique personnel de ce personnage (y compris Chef suprême)."
+
+msgid "Faction: {1} v"
+msgstr "Faction : {1} v"
+
+msgid "Default rank for Auto-ranked members of this faction."
+msgstr "Rang par défaut des membres de cette faction réglés sur Auto."
+
+msgid "Squad: {1} v"
+msgstr "Escouade : {1} v"
+
+msgid "Default rank for Auto-ranked members of squad '{1}'."
+msgstr "Rang par défaut des membres de l'escouade « {1} » réglés sur Auto."
+
+msgid "Temperament & Individuality"
+msgstr "Tempérament et individualité"
+
+msgid "Temperament axes are uncovered as you hear this character speak."
+msgstr "Les axes de tempérament se découvrent en entendant parler ce personnage."
+
+msgid "Behavioral & Social Traits"
+msgstr "Traits comportementaux et sociaux"
+
+msgid "Some personality details are still uncovered."
+msgstr "Certains détails de personnalité restent à découvrir."
+
+msgid "No behavioral traits on this character."
+msgstr "Aucun trait comportemental chez ce personnage."
+
+msgid "Blood Vendettas ({1})"
+msgstr "Vendettas de sang ({1})"
+
+msgid "maimed"
+msgstr "mutilé"
+
+msgid "enslaved"
+msgstr "asservi"
+
+msgid "killed"
+msgstr "tué"
+
+msgid "Avenged"
+msgstr "Vengé"
+
+msgid "Sworn"
+msgstr "Jurée"
+
+msgid "Hide testing & sandbox tools ^"
+msgstr "Masquer les outils de test ^"
+
+msgid "Show testing & sandbox tools v"
+msgstr "Afficher les outils de test v"
+
+msgid "Reveal all hidden details"
+msgstr "Révéler tous les détails cachés"
+
+msgid "+ Add family or mentor tie..."
+msgstr "+ Ajouter un lien familial ou mentor..."
+
+msgid "Clutch-born species (clutchmates, adoption & mentors)"
+msgstr "Espèce née en couvée (frères de couvée, adoption et mentors)"
+
+msgid "Synthetic (adoptive, sworn & mentor ties)"
+msgstr "Synthétique (adoption, serment et mentorat)"
+
+msgid "Lineage species (full blood, adoptive & in-law tree)"
+msgstr "Espèce à lignée (arbre complet de sang, adoption et alliance)"
+
+msgid "No family, clutchmate, sworn-sibling, or mentor ties recorded for {1}."
+msgstr "Aucun lien familial, de couvée, de serment ou de mentor enregistré pour {1}."
+
+msgid "Use '+ Add family or mentor tie...' above to link parents, siblings, cousins, clutchmates, spouses, adoptive kin, sworn siblings, or mentors. Extended relationships (aunts, uncles, nieces, nephews, cousins, and in-laws) resolve automatically."
+msgstr "Utilisez « + Ajouter un lien familial ou mentor... » ci-dessus pour lier parents, fratrie, cousins, couvée, époux, proches adoptifs, frères de serment ou mentors. Les liens étendus (oncles, tantes, neveux, cousins et beaux-parents) sont calculés automatiquement."
+
+msgid "Immediate Family"
+msgstr "Famille proche"
+
+msgid "Extended Family & In-Laws"
+msgstr "Famille élargie et beaux-parents"
+
+msgid "Fallen & Remembered Kin"
+msgstr "Proches tombés et honorés"
+
+msgid "Remove tie"
+msgstr "Retirer le lien"
+
+msgid "Synthetic character: platonic, adoptive, sworn, and mentor bonds only."
+msgstr "Personnage synthétique : liens platoniques, adoptifs, jurés et de mentorat uniquement."
+
+msgid "Canonical character: romance locked."
+msgstr "Personnage canonique : romance verrouillée."
+
+msgid "Interested in: {1} v"
+msgstr "Attirance : {1} v"
+
+msgid "+ Nudge or configure couple..."
+msgstr "+ Rapprocher ou configurer un couple..."
+
+msgid "Fighting side by side, bandaging, carrying, trading, or traveling together builds directional Warmth, Trust, and Respect."
+msgstr "Combattre côte à côte, soigner, porter, commercer ou voyager ensemble développe la chaleur, la confiance et le respect."
+
+msgid "Nudged"
+msgstr "Encouragés"
+
+msgid "calls \"{1}\""
+msgstr "appelle « {1} »"
+
+msgid "Trust"
+msgstr "Confiance"
+
+msgid "Respect"
+msgstr "Respect"
+
+msgid "Break apart"
+msgstr "Séparer"
+
+msgid "Marry"
+msgstr "Marier"
+
+msgid "Break up"
+msgstr "Rompre"
+
+msgid "Cool off"
+msgstr "Apaiser"
+
+msgid "Nudge"
+msgstr "Pousser"
+
+msgid "Set... v"
+msgstr "Définir... v"
+
+msgid "All conversations ({1})"
+msgstr "Toutes les conversations ({1})"
+
+msgid "Involving {1}"
+msgstr "Impliquant {1}"
+
+msgid "Traces: Shown"
+msgstr "Traces : Affichées"
+
+msgid "Traces: Hover only"
+msgstr "Traces : Survol"
+
+msgid "No dynamic lines spoken yet."
+msgstr "Aucune réplique dynamique prononcée pour l'instant."
+
+msgid "{1} hidden trait (uncovered through behavior or conversation)."
+msgid_plural "{1} hidden traits (uncovered through behavior or conversation)."
+msgstr[0] "{1} trait caché (découvert par le comportement ou la conversation)."
+msgstr[1] "{1} traits cachés (découverts par le comportement ou la conversation)."
+
+msgid "Clutchmate"
+msgstr "Frère de couvée"
+
+msgid "Fallen Clutchmate"
+msgstr "Frère de couvée tombé"
+
+msgid "Husband"
+msgstr "Époux"
+
+msgid "Wife"
+msgstr "Épouse"
+
+msgid "Spouse"
+msgstr "Conjoint"
+
+msgid "Late Husband"
+msgstr "Défunt époux"
+
+msgid "Late Wife"
+msgstr "Défunte épouse"
+
+msgid "Late Spouse"
+msgstr "Défunt conjoint"
+
+msgid "Father"
+msgstr "Père"
+
+msgid "Mother"
+msgstr "Mère"
+
+msgid "Parent"
+msgstr "Parent"
+
+msgid "Adoptive Father"
+msgstr "Père adoptif"
+
+msgid "Adoptive Mother"
+msgstr "Mère adoptive"
+
+msgid "Adoptive Parent"
+msgstr "Parent adoptif"
+
+msgid "Son"
+msgstr "Fils"
+
+msgid "Daughter"
+msgstr "Fille"
+
+msgid "Child"
+msgstr "Enfant"
+
+msgid "Adoptive Son"
+msgstr "Fils adoptif"
+
+msgid "Adoptive Daughter"
+msgstr "Fille adoptive"
+
+msgid "Adoptive Child"
+msgstr "Enfant adoptif"
+
+msgid "Brother"
+msgstr "Frère"
+
+msgid "Sister"
+msgstr "Sœur"
+
+msgid "Sibling"
+msgstr "Frère ou sœur"
+
+msgid "Adoptive Brother"
+msgstr "Frère adoptif"
+
+msgid "Adoptive Sister"
+msgstr "Sœur adoptive"
+
+msgid "Adoptive Sibling"
+msgstr "Frère ou sœur adoptif"
+
+msgid "Half-Brother"
+msgstr "Demi-frère"
+
+msgid "Half-Sister"
+msgstr "Demi-sœur"
+
+msgid "Half-Sibling"
+msgstr "Demi-frère ou sœur"
+
+msgid "Grandfather"
+msgstr "Grand-père"
+
+msgid "Grandmother"
+msgstr "Grand-mère"
+
+msgid "Grandparent"
+msgstr "Grand-parent"
+
+msgid "Adoptive Grandfather"
+msgstr "Grand-père adoptif"
+
+msgid "Adoptive Grandmother"
+msgstr "Grand-mère adoptive"
+
+msgid "Adoptive Grandparent"
+msgstr "Grand-parent adoptif"
+
+msgid "Grandson"
+msgstr "Petit-fils"
+
+msgid "Granddaughter"
+msgstr "Petite-fille"
+
+msgid "Grandchild"
+msgstr "Petit-enfant"
+
+msgid "Uncle"
+msgstr "Oncle"
+
+msgid "Aunt"
+msgstr "Tante"
+
+msgid "Parent's Sibling"
+msgstr "Oncle ou tante"
+
+msgid "Nephew"
+msgstr "Neveu"
+
+msgid "Niece"
+msgstr "Nièce"
+
+msgid "Sibling's Child"
+msgstr "Neveu ou nièce"
+
+msgid "Cousin"
+msgstr "Cousin(e)"
+
+msgid "Stepfather"
+msgstr "Beau-père (conjoint)"
+
+msgid "Stepmother"
+msgstr "Belle-mère (conjointe)"
+
+msgid "Stepparent"
+msgstr "Beau-parent"
+
+msgid "Stepson"
+msgstr "Beau-fils"
+
+msgid "Stepdaughter"
+msgstr "Belle-fille"
+
+msgid "Stepchild"
+msgstr "Bel-enfant"
+
+msgid "Stepbrother"
+msgstr "Quasi-frère"
+
+msgid "Stepsister"
+msgstr "Quasi-sœur"
+
+msgid "Stepsibling"
+msgstr "Quasi-frère ou sœur"
+
+msgid "Father-in-law"
+msgstr "Beau-père"
+
+msgid "Mother-in-law"
+msgstr "Belle-mère"
+
+msgid "Parent-in-law"
+msgstr "Beau-parent (alliance)"
+
+msgid "Son-in-law"
+msgstr "Gendre"
+
+msgid "Daughter-in-law"
+msgstr "Bru"
+
+msgid "Child-in-law"
+msgstr "Gendre ou bru"
+
+msgid "Brother-in-law"
+msgstr "Beau-frère"
+
+msgid "Sister-in-law"
+msgstr "Belle-sœur"
+
+msgid "Sibling-in-law"
+msgstr "Beau-frère ou belle-sœur"
+
+msgid "Sworn Brother"
+msgstr "Frère de serment"
+
+msgid "Sworn Sister"
+msgstr "Sœur de serment"
+
+msgid "Sworn Sibling"
+msgstr "Frère ou sœur de serment"
+
+msgid "Mentor"
+msgstr "Mentor"
+
+msgid "Apprentice"
+msgstr "Apprenti"
+
+msgid "Extended Kin"
+msgstr "Parent éloigné"
+
+msgid "Courting"
+msgstr "En cour"
+
+msgid "Partners"
+msgstr "Partenaires"
+
+msgid "Spouses"
+msgstr "Époux"
+
+msgid "Ex-partner (amicable)"
+msgstr "Ex-partenaire (amical)"
+
+msgid "Ex-partner (bitter)"
+msgstr "Ex-partenaire (amer)"
+
+msgid "Friend"
+msgstr "Ami"
+
+msgid "Close Friend"
+msgstr "Ami proche"
+
+msgid "Trusted Comrade"
+msgstr "Camarade de confiance"
+
+msgid "Friendly Rival"
+msgstr "Rival amical"
+
+msgid "Bitter Rival"
+msgstr "Rival amer"
+
+msgid "Disliked"
+msgstr "Mal aimé"
+
+msgid "Bitter Enemy"
+msgstr "Ennemi juré"
+
+msgid "Configure Relationship"
+msgstr "Configurer la relation"
+
+msgid "Personal Standing"
+msgstr "Relation personnelle"
+
+msgid "Close Friends"
+msgstr "Amis proches"
+
+msgid "Deep warmth, trust, and old-road loyalty"
+msgstr "Chaleur profonde, confiance et loyauté de longue route"
+
+msgid "Friends"
+msgstr "Amis"
+
+msgid "Warm, trusting camaraderie"
+msgstr "Camaraderie chaleureuse et confiante"
+
+msgid "Trusted Comrades"
+msgstr "Camarades de confiance"
+
+msgid "High professional trust and respect without personal warmth"
+msgstr "Grande confiance et respect professionnels sans chaleur personnelle"
+
+msgid "Friendly Rivals"
+msgstr "Rivaux amicaux"
+
+msgid "Competitive score-keeping and strong mutual respect"
+msgstr "Compétition amicale et solide respect mutuel"
+
+msgid "Bitter Rivals"
+msgstr "Rivaux amers"
+
+msgid "Cold personal dislike paired with grudging respect for their skill"
+msgstr "Antipathie personnelle mêlée de respect forcé pour son talent"
+
+msgid "Bitter Enemies"
+msgstr "Ennemis jurés"
+
+msgid "Deep hostility, distrust, and sharp friction"
+msgstr "Hostilité profonde, méfiance et vives tensions"
+
+msgid "Neutral Acquaintances (reset)"
+msgstr "Simples connaissances (réinitialiser)"
+
+msgid "Reset scores and clear grudges back to a clean slate"
+msgstr "Remettre les scores à zéro et effacer les rancunes"
+
+msgid "Romance & History"
+msgstr "Romance et passé"
+
+msgid "Encourage them to pair up naturally as warmth grows"
+msgstr "Les encourager à se rapprocher naturellement avec l'affection"
+
+msgid "Active courtship with {1}"
+msgstr "Cour active avec {1}"
+
+msgid "Committed partnership with {1}"
+msgstr "Couple engagé avec {1}"
+
+msgid "Set as Amicable Exes"
+msgstr "Définir comme ex-partenaires (amical)"
+
+msgid "Former partners who parted on decent terms"
+msgstr "Anciens partenaires séparés en bons termes"
+
+msgid "Set as Bitter Exes"
+msgstr "Définir comme ex-partenaires (amer)"
+
+msgid "Former partners with unresolved breakup friction"
+msgstr "Anciens partenaires marqués par une rupture amère"
+
+msgid "Clear romantic status"
+msgstr "Effacer le statut romantique"
+
+msgid "Step back to a strictly non-romantic bond"
+msgstr "Revenir à une relation strictement non romantique"
+
+msgid "Pick Character for Relationship"
+msgstr "Choisir un personnage pour la relation"
+
+msgid "+ Set relationship or couple..."
+msgstr "+ Configurer relation ou couple..."
+
+msgid "+ Set relationship with character..."
+msgstr "+ Configurer la relation avec..."
+
+msgid "Bonds also unfold naturally in play"
+msgstr "Les liens évoluent aussi naturellement en jeu"
+
+msgid "Synthetic: platonic & rivalry bonds only"
+msgstr "Synthétique : amitié et rivalité uniquement"
+
+msgid "Canonical character: romance locked"
+msgstr "Personnage canonique : romance verrouillée"
+
+msgid "Fighting side by side, bandaging, carrying, trading, arguing, or traveling together naturally forms friendships, rivalries, and grudges over time, or use '+ Set relationship...' above to seed a starting backstory."
+msgstr "Combattre côte à côte, panser, porter, commercer, se disputer ou voyager ensemble forge naturellement amitiés, rivalités et rancunes au fil du temps ; utilisez « + Configurer la relation... » ci-dessus pour définir un passé commun."
+
+msgid "Configure friendship, rivalry, enmity, or romance standing."
+msgstr "Configurer l'amitié, la rivalité, l'inimitié ou le statut romantique."
+
+msgid "Mourned fallen kin"
+msgstr "A pleuré un proche tombé"
+
+msgid "Parted ways with an old comrade"
+msgstr "Séparés d'un ancien compagnon"
+
+msgid "Human"
+msgstr "Humain"
+
+msgid "Hiver"
+msgstr "Rucheux"
+
+msgid "Partner"
+msgstr "Partenaire"
+
+msgid "Courted partner"
+msgstr "Partenaire courtisé(e)"
+
+msgid "Late {1}"
+msgstr "Feu(e) {1}"
+
+msgid "Traits"
+msgstr "Traits"
+
+msgid "RESIDENT VOICES & TRAITS"
+msgstr "VOIX ET TRAITS DES HABITANTS"
+
+msgid "{1} resident"
+msgid_plural "{1} residents"
+msgstr[0] "{1} habitant"
+msgstr[1] "{1} habitants"
+
+msgid "No residents in this town yet."
+msgstr "Aucun habitant dans cette ville pour l'instant."
+
+msgid "Unposted"
+msgstr "Sans poste"
+
+msgid "Inspect"
+msgstr "Inspecter"
+
+msgid "Not profiled yet"
+msgstr "Pas encore profilé"
+
+msgid "{1} hidden"
+msgstr "{1} caché(s)"
+
+msgid "Linked {1} as {2} of {3}."
+msgstr "{1} est désormais lié(e) comme {2} de {3}."
+
+msgid "Reset {1} and {2} to neutral acquaintances."
+msgstr "{1} et {2} sont redevenus de simples connaissances."
+
+msgid "Set {1} and {3} as {2}."
+msgstr "{1} et {3} définis comme : {2}."
+
+msgid "Cleared family or mentor tie between {1} and {2}."
+msgstr "Lien familial ou de mentorat effacé entre {1} et {2}."
+
+msgid "Extended or in-law ties are derived automatically; remove the direct parent or marriage tie instead."
+msgstr "Les liens éloignés ou par alliance sont déduits automatiquement ; retirez plutôt le lien direct parent ou mariage."
+
+msgid "Romance mode set to {2}."
+msgstr "Mode romance défini sur : {2}."
+
+msgid "Updated romance preference for {1}."
+msgstr "Préférence romantique mise à jour pour {1}."
+
+msgid "{1} and {2} stepped back to platonic comrades."
+msgstr "{1} et {2} sont revenus à une camaraderie platonique."
+
+msgid "{1} and {2} broke apart bitterly."
+msgstr "{1} et {2} ont rompu amèrement."
+
+msgid "{1} and {2} parted ways amicably."
+msgstr "{1} et {2} se sont séparés à l'amiable."
+
+msgid "Turn Romance on in Mod Settings (or the Romance header menu) first."
+msgstr "Activez d'abord la romance dans les paramètres du mod (ou le menu Romance en haut)."
+
+msgid "Robotic characters cannot enter romance (use sworn kin, adoption, or mentorship)."
+msgstr "Les personnages robotiques ne peuvent pas vivre de romance (utilisez serment, adoption ou mentorat)."
+
+msgid "Romance is blocked between family members, clutchmates, sworn siblings, and mentors."
+msgstr "La romance est bloquée entre membres d'une famille, compagnons de couvée, frères de serment et mentors."
+
+msgid "{1} and {2} do not match each other's romance preferences."
+msgstr "{1} et {2} ne correspondent pas à leurs préférences romantiques mutuelles."
+
+msgid "{1} and {2} flatly rejected the nudge - build trust between them first."
+msgstr "{1} et {2} ont catégoriquement rejeté le coup de pouce - bâtissez d'abord la confiance entre eux."
+
+msgid "A spark caught between {1} and {2} (now courting)."
+msgstr "Une étincelle est née entre {1} et {2} (en cour)."
+
+msgid "{1} and {2} committed as partners."
+msgstr "{1} et {2} forment désormais un couple engagé."
+
+msgid "Nudged {1} and {2} closer - they will seek each other out as warmth grows."
+msgstr "Coup de pouce donné entre {1} et {2} - ils se rapprocheront à mesure que l'affection grandit."
+
+msgid "Set {1} and {2} as bitter exes."
+msgstr "{1} et {2} définis comme ex-partenaires amers."
+
+msgid "Set {1} and {2} as amicable exes."
+msgstr "{1} et {2} définis comme ex-partenaires amicaux."
+
+msgid "Set {1} and {3} to {2}."
+msgstr "{1} et {3} définis sur : {2}."
+
+msgid "Pick two distinct characters."
+msgstr "Choisissez deux personnages distincts."
+
+msgid "Non-speaking creatures cannot hold family ties."
+msgstr "Les créatures muettes ne peuvent pas avoir de liens familiaux."
+
+msgid "Break apart their romantic partnership before setting a family or mentor tie."
+msgstr "Rompez leur relation romantique avant de définir un lien familial ou de mentorat."
+
+msgid "Biological parent ties require two characters of the same lineage species (use adoption, clutchmates, or sworn kin instead)."
+msgstr "La parenté biologique exige deux personnages de même espèce (utilisez adoption, couvée ou serment)."
+
+msgid "Biological child ties require two characters of the same lineage species (use adoption, clutchmates, or sworn kin instead)."
+msgstr "La filiation biologique exige deux personnages de même espèce (utilisez adoption, couvée ou serment)."
+
+msgid "Adoption is not available for these characters."
+msgstr "L'adoption n'est pas disponible pour ces personnages."
+
+msgid "Biological siblings require the same lineage species (use clutchmates for Hive races, or adoptive/sworn siblings across species)."
+msgstr "Les frères et sœurs biologiques doivent être de même espèce (utilisez couvée pour la Ruche, ou adoption/serment)."
+
+msgid "Biological cousins require the same lineage species."
+msgstr "Les cousins biologiques doivent appartenir à la même espèce."
+
+msgid "Clutchmates require two characters of the same clutch-born species."
+msgstr "Les compagnons de couvée doivent appartenir à la même espèce née en couvée."
+
+msgid "Synthetic/robotic characters cannot marry (use sworn siblings, adoption, or mentorship instead)."
+msgstr "Les personnages synthétiques ne peuvent pas se marier (utilisez serment, adoption ou mentorat)."
+
+msgid "Family members, clutchmates, sworn siblings, and mentors cannot marry."
+msgstr "Les membres d'une famille, compagnons de couvée, frères de serment et mentors ne peuvent pas se marier."
+
+msgid "This character already has an active partner or spouse."
+msgstr "Ce personnage a déjà un partenaire ou un conjoint actif."
+
+msgid "The chosen character already has an active partner or spouse."
+msgstr "Le personnage choisi a déjà un partenaire ou un conjoint actif."
+
+msgid "These characters already share a family or mentor tie."
+msgstr "Ces personnages partagent déjà un lien familial ou de mentorat."
+
+msgid "That parent-child link already exists."
+msgstr "Ce lien parent-enfant existe déjà."
+
+msgid "Cannot create a family loop (a descendant cannot be their own ancestor)."
+msgstr "Impossible de créer une boucle familiale (un descendant ne peut être son propre ancêtre)."
+
+msgid "Already linked as parent."
+msgstr "Déjà lié(e) comme parent."
+
+msgid "This character already has two parents recorded."
+msgstr "Ce personnage a déjà deux parents enregistrés."
+
+msgid "This character already has two parent slots filled."
+msgstr "Les deux places de parents de ce personnage sont déjà prises."
+
+msgid "An ancestor and descendant cannot be siblings."
+msgstr "Un ancêtre et son descendant ne peuvent pas être frère et sœur."
+
+msgid "These characters are already siblings."
+msgstr "Ces personnages sont déjà frères ou sœurs."
+
+msgid "Both characters already have distinct full sets of parents."
+msgstr "Les deux personnages ont déjà chacun deux parents distincts."
+
+msgid "Close direct relatives cannot be set as first cousins."
+msgstr "De proches parents directs ne peuvent pas être définis comme cousins germains."
+
+msgid "These characters are already cousins."
+msgstr "Ces personnages sont déjà cousins."
+
+msgid "Could not link parent branches for cousin relationship."
+msgstr "Impossible de relier les branches parentales pour le lien de cousinage."
+
+msgid "Already linked as mentor and apprentice."
+msgstr "Déjà liés comme mentor et apprenti."
+
+msgid "An apprentice cannot also be their own mentor's mentor."
+msgstr "Un apprenti ne peut pas être aussi le mentor de son propre mentor."
+
+msgid "Family members, clutchmates, sworn siblings, and mentors cannot enter romance."
+msgstr "Les membres d'une famille, compagnons de couvée, frères de serment et mentors ne peuvent pas vivre de romance."
+
+msgid "Family members, clutchmates, sworn siblings, and mentors cannot be nudged into romance."
+msgstr "Les membres d'une famille, compagnons de couvée, frères de serment et mentors ne peuvent pas être poussés vers la romance."
+
+msgid "Invalid pair."
+msgstr "Paire invalide."
+
+msgid "Squadmates only"
+msgstr "Escouade seulement"
+
+msgid "List only bonds with this character's own faction."
+msgstr "N'afficher que les liens avec la faction de ce personnage."
+
+msgid "Hide the fallen"
+msgstr "Masquer les tombés"
+
+msgid "Leave out bonds with people who have died."
+msgstr "Ne pas afficher les liens avec les personnes mortes."
+
+msgid "Showing {1} of {2}"
+msgstr "{1} sur {2} affichés"
+
+msgid "No bonds match these filters."
+msgstr "Aucun lien ne correspond à ces filtres."

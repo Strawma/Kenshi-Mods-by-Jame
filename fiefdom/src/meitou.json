@@ -1,0 +1,10 @@
+{
+  "id": "fiefdom",
+  "apiVersion": 4,
+  "version": "1.0.9",
+  "assemblies": [
+    "Fiefdom.dll"
+  ],
+  "entry": "Fiefdom.FiefdomMod",
+  "gameVersion": ">=0.27.0"
+}

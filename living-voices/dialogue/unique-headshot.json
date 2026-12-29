@@ -1,0 +1,1370 @@
+{
+  "packId": "lv_unique_headshot",
+  "version": "0.9.0",
+  "properStarts": [
+    "Eyesocket",
+    "Headshot",
+    "I",
+    "Kral",
+    "Shek"
+  ],
+  "characterSets": [
+    {
+      "id": "headshot",
+      "recordIds": [
+        "53598-Dialogue.mod"
+      ],
+      "names": [
+        "Headshot"
+      ],
+      "exclusive": false
+    }
+  ],
+  "pools": {
+    "character.headshot.tavern.open": [
+      {
+        "id": "uniq_headshot_tav_o_01",
+        "text": "Too long since decent target practice, finger's twitchy...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_headshot_tav_o_02",
+        "text": "Pay cats, I shoot heads.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_headshot_tav_o_03",
+        "text": "Eyesocket reeked of cheap rum, turret shifts were fun though.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_headshot_tav_o_04",
+        "text": "Park me behind {town}'s gate harpoons and watch how fast the road clears.",
+        "stance": "Bragging",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_tav_o_05",
+        "text": "Shek preaching sword honor die full of bolts.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_headshot_tav_o_06",
+        "text": "Flat dirt, nowhere to run.",
+        "stance": "Bragging",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_tav_o_07",
+        "text": "Sure you might hate me, {listener}, can't deny I'm useful though, heh.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_tav_o_08",
+        "text": "I shoot heads, I don't brawl.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_tav_o_09",
+        "text": "Barkeep pours slow in this dump...",
+        "stance": "Grumbling",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_tav_o_10",
+        "text": "Bloody dust ruins long shots...",
+        "stance": "Grumbling",
+        "when": {
+          "weather": "Dust"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_tav_o_11",
+        "text": "Idiots always walk right across the skyline at night...",
+        "stance": "Bragging",
+        "when": {
+          "night": true,
+          "inSettlement": false
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_tav_o_12",
+        "text": "{town}'s gunners couldn't hit a hobbled gar.",
+        "stance": "Bragging",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_headshot_tav_o_13",
+        "text": "Buy decent heavy bolts next stop, crooked scrap ruins a clean shot.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_tav_o_14",
+        "text": "Long as my pay clears, point me at targets.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      }
+    ],
+    "character.headshot.tavern.reply": [
+      {
+        "id": "uniq_headshot_tav_r_01",
+        "text": "Heh, cold and practical, now you're talking sense.",
+        "stance": "Bragging",
+        "when": {
+          "prevStance": "Bragging,Neutral"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_tav_r_02",
+        "text": "Quit crying to me, I don't play nursemaid.",
+        "stance": "Grumbling",
+        "when": {
+          "prevStance": "Grumbling,Somber"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_tav_r_03",
+        "text": "Pour another round first.",
+        "stance": "Neutral",
+        "when": {
+          "indoors": true,
+          "prevStance": "Neutral,Reassuring"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_tav_r_04",
+        "text": "Loosen up, we're all friends here, remember? Heh.",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Accusing"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_tav_r_05",
+        "text": "Movement in the brush? Love kneecapping runners.",
+        "stance": "Bragging",
+        "when": {
+          "inSettlement": false,
+          "prevStance": "Wary"
+        },
+        "specificity": 2,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_headshot_tav_r_06",
+        "text": "Wrong girl for sympathy, heh.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_tav_r_07",
+        "text": "Sawed my own horns off 'cause they ruined hats, think your glare scares me?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_tav_r_08",
+        "text": "Don't wander in front of my crossbow, that's on you.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_tav_r_09",
+        "text": "Hey, we're standing and they aren't...",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Somber,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_headshot_tav_r_10",
+        "text": "Got that gap sighted in...",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_tav_r_11",
+        "text": "Big mouth on you, just hold 'em still while I shoot.",
+        "stance": "Bragging",
+        "when": {
+          "prevStance": "Bragging"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_tav_r_12",
+        "text": "Crossbow's loaded. Who's first?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      }
+    ],
+    "character.headshot.road.open": [
+      {
+        "id": "uniq_headshot_rd_o_01",
+        "text": "There's {town}, first stop better be bolts and rum.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_headshot_rd_o_02",
+        "text": "Look at the harpoon mounts on {town}'s gate... sweet hardware.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_rd_o_03",
+        "text": "Think any runaways in {town} remember me from Eyesocket? Heh.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_rd_o_04",
+        "text": "Don't walk right in front of my sights going into {town}, {listener}.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_rd_o_05",
+        "text": "All this walking and zero turret walls... when are we building a base?",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_rd_o_06",
+        "text": "Sweet angle off that rock.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_rd_o_07",
+        "text": "Runners drop quick on flat sand.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_rd_o_08",
+        "text": "Park the sword-swingers ten paces out front while we stop.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_rd_o_09",
+        "text": "Dark out here... shoot whatever dumb bastard pokes his head up.",
+        "stance": "Bragging",
+        "when": {
+          "night": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_rd_o_10",
+        "text": "Got enough bolts left?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_rd_o_11",
+        "text": "My feet ache... gunners belong on a wall.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_rd_o_12",
+        "text": "Clear ground, let 'em rush.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.headshot.road.reply": [
+      {
+        "id": "uniq_headshot_rd_r_01",
+        "text": "Taking that rock in the back.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_rd_r_02",
+        "text": "Crossbow's pointed straight down that trail...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_rd_r_03",
+        "text": "Carry your own heavy crap, I haul bolts.",
+        "stance": "Grumbling",
+        "when": {
+          "prevStance": "Grumbling,Accusing"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_rd_r_04",
+        "text": "Clean sightlines all round.",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Neutral,Reassuring,Bragging"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_rd_r_05",
+        "text": "Duck flat if trouble starts.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_rd_r_06",
+        "text": "Bolts stacked, string's dry.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.headshot.afterbattle.open": [
+      {
+        "id": "uniq_headshot_ab_o_01",
+        "text": "Hah, right between the eyes! Wanna guess how I got my name?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_ab_o_02",
+        "text": "{enemy} bolted across open dirt just like camp runaways, heheh.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_ab_o_03",
+        "text": "Count my bolts sticking out of {enemy} and tell me I'm overpaid.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_ab_o_04",
+        "text": "Keep {enemy} off my sandals next time! I'm a shooter, not a brawler!",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_ab_o_05",
+        "text": "Pull my straight bolts out of {enemy}.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_headshot_ab_o_06",
+        "text": "Held {enemy} nice and still for me, {listener}.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_ab_o_07",
+        "text": "Any twitchers left among {enemy}? One extra bolt settles 'em.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_ab_o_08",
+        "text": "Imagine what I'd have done to {enemy} with a twin-harpoon turret...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_ab_o_09",
+        "text": "Patch the front meatheads, I need blockers.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_ab_o_10",
+        "text": "{enemy} rushed a loaded crossbow across flat ground. Idiots.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_ab_o_11",
+        "text": "Loot {enemy} before beak things show up.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_headshot_ab_o_12",
+        "text": "Easy cats.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      }
+    ],
+    "character.headshot.afterbattle.reply": [
+      {
+        "id": "uniq_headshot_ab_r_01",
+        "text": "Dropping 'em at forty paces beats getting sweaty up front.",
+        "stance": "Bragging",
+        "when": {
+          "prevStance": "Bragging,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_ab_r_02",
+        "text": "Letting {enemy} reach your shooter is garbage work!",
+        "stance": "Accusing",
+        "when": {
+          "wounded": true,
+          "prevStance": "Wary,Grumbling,Accusing"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_ab_r_03",
+        "text": "Covering you while you loot {enemy}...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_ab_r_04",
+        "text": "Kept 'em tangled right in front of my sights.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_ab_r_05",
+        "text": "{enemy} dropped before they even spotted me.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_ab_r_06",
+        "text": "Loosen up, they're dead and we aren't.",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Accusing,Grumbling"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_ab_r_07",
+        "text": "Quit sulking and toss me any unbent bolts.",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Somber,Neutral"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_ab_r_08",
+        "text": "Reloaded and ready.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.headshot.patching.open": [
+      {
+        "id": "uniq_headshot_pat_o_01",
+        "text": "Ow, watch the trigger arm, idiot! My paycheck lives in that elbow!",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_headshot_pat_o_02",
+        "text": "See what happens when you let club-swingers reach the gunner?",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_pat_o_03",
+        "text": "Just wrap it and skip the lecture...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_pat_o_04",
+        "text": "Quit poking it, wrap it.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_pat_o_05",
+        "text": "Decent wrap, {listener}, least somebody here knows first aid.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_pat_o_06",
+        "text": "Next fight, park two heavy bruisers in front of me.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_pat_o_07",
+        "text": "Yeah it stings, hurry up and tie it off...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_pat_o_08",
+        "text": "Anyone watching the brush while I'm stuck sitting here?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_pat_o_09",
+        "text": "Trigger finger still bends.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_pat_o_10",
+        "text": "Done? Hand back my crossbow.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.headshot.patching.reply": [
+      {
+        "id": "uniq_headshot_pat_r_01",
+        "text": "Quit squirming, patching you so my front blocker stays standing.",
+        "stance": "Neutral",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_pat_r_02",
+        "text": "Clamping that busted plate shut, no harder than turret repairs...",
+        "stance": "Neutral",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_pat_r_03",
+        "text": "Stop thrashing! You bleed out, who blocks axes for me?!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_pat_r_04",
+        "text": "Wrenching that cracked joint straight, don't twitch.",
+        "stance": "Neutral",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_pat_r_05",
+        "text": "Tight bandage and zero sweet talk, keeps your blood in.",
+        "stance": "Neutral",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_pat_r_06",
+        "text": "Repair kit sealed it fine.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_pat_r_07",
+        "text": "Don't go dying when you still owe me cover.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_pat_r_08",
+        "text": "Bandaged up, get moving.",
+        "stance": "Neutral",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_pat_r_09",
+        "text": "Good enough to swing a weapon again?",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_pat_r_10",
+        "text": "Patched. Get back in front.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.headshot.grief.open": [
+      {
+        "id": "uniq_headshot_grf_o_01",
+        "text": "Tch... {dead} fought hard and didn't preach in my ear.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_grf_o_02",
+        "text": "Had my sights lined up and still couldn't drop the bastard before {dead} fell...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_grf_o_03",
+        "text": "I don't do weepy speeches, losing {dead} leaves us thin though.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_grf_o_04",
+        "text": "{dead} kept 'em off my back more than once...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_grf_o_05",
+        "text": "Whoever dropped {dead} gets a heavy bolt through the eye.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_headshot_grf_o_06",
+        "text": "Dirt takes everybody sooner or later... tough break, {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.headshot.grief.reply": [
+      {
+        "id": "uniq_headshot_grf_r_01",
+        "text": "Save the crying, let's shoot whoever killed {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_grf_r_02",
+        "text": "{dead} wasn't useless up front. Rare enough out here.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_grf_r_03",
+        "text": "Stay in my sights, losing people after {dead} gets ugly.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_grf_r_04",
+        "text": "Make the next pack pay double for {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_grf_r_05",
+        "text": "Pile rocks over {dead} so gutters don't dig 'em up.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_grf_r_06",
+        "text": "Loading a heavy bolt for {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.headshot.crime.open": [
+      {
+        "id": "uniq_headshot_crm_o_01",
+        "text": "Slaver work? Seen plenty at Eyesocket, long as nobody chains our paymaster.",
+        "stance": "Neutral",
+        "when": {
+          "crime": "Enslaving",
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_headshot_crm_o_02",
+        "text": "Back off with those shackles! Nobody chains my paymaster!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Enslaving",
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 2,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_headshot_crm_o_03",
+        "text": "Idiot, {town}'s wall harpoons will shred us over {crime}!",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_crm_o_04",
+        "text": "Freeze! Answer for {crime} or eat a bolt!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_crm_o_05",
+        "text": "Does {crime} even pay well enough to wake the guards?",
+        "stance": "Grumbling",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_headshot_crm_o_06",
+        "text": "Unlocking cages? Hope those runaways pay better than camp guards shoot...",
+        "stance": "Wary",
+        "when": {
+          "crime": "FreeingPrisoners"
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_headshot_crm_o_07",
+        "text": "Turret gunners in {town} just swung round over {crime}, move!",
+        "stance": "Wary",
+        "when": {
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_crm_o_08",
+        "text": "Guards are yelling about {crime}, don't leave me holding the bag.",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.headshot.crime.reply": [
+      {
+        "id": "uniq_headshot_crm_r_01",
+        "text": "Hug the wall blind spot, I worked turrets just like {town}'s before {crime}...",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_crm_r_02",
+        "text": "If guards chase me for {crime}, block 'em while I kneecap 'em.",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_crm_r_03",
+        "text": "Shut your trap about {crime} or catch a bolt between the eyes!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_crm_r_04",
+        "text": "Fines eat into drinking cats, duck down the alley.",
+        "stance": "Grumbling",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_headshot_crm_r_05",
+        "text": "Crossbow's loaded if they press me over {crime}...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_crm_r_06",
+        "text": "Cut wide past the gate towers and keep walking.",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.headshot.combat.taunt": [
+      {
+        "id": "uniq_headshot_taunt_01",
+        "text": "Right through the skull! Next!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_taunt_02",
+        "text": "Go on, run! Love kneecapping runners, heheh!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_taunt_03",
+        "text": "{enemy} dropped just like Eyesocket bolters!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_headshot_taunt_04",
+        "text": "Keep running straight, idiot!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_taunt_05",
+        "text": "Oi! Pry this bastard off your gunner!",
+        "stance": "Wary",
+        "when": {
+          "wounded": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_taunt_06",
+        "text": "Cheap helmets don't stop heavy bolts!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_taunt_07",
+        "text": "{enemy} charged a loaded crossbow?!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_taunt_08",
+        "text": "Lose sleep shooting you? Nah!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_taunt_09",
+        "text": "One bolt, one corpse!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_taunt_10",
+        "text": "{enemy} won't make ten paces!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_taunt_11",
+        "text": "Hold still!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_taunt_12",
+        "text": "Headshot collects again, heh!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.headshot.combat.ally_down": [
+      {
+        "id": "uniq_headshot_ad_01",
+        "text": "{subject} dropped! Cover {subject} before they reach me!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_ad_02",
+        "text": "Step near {subject} and eat a bolt!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_ad_03",
+        "text": "{subject} lost a limb, bandage 'em before my front collapses!",
+        "stance": "Wary",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": false
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_ad_04",
+        "text": "{subject} went down, pinning anyone near {subject}!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_ad_05",
+        "text": "Shooting anyone crowding {subject}, drag 'em back!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_ad_06",
+        "text": "Get meds on {subject}, I've got the gap!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_ad_07",
+        "text": "Touch {subject} and catch iron in the teeth!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_headshot_ad_08",
+        "text": "Pull {subject} behind cover while I reload!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_headshot_ad_09",
+        "text": "Keep {subject} breathing, I need blockers!",
+        "stance": "Wary",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_headshot_ad_10",
+        "text": "Clear my shot round {subject}!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.headshot.intro.give": [
+      {
+        "id": "uniq_headshot_int_g_01",
+        "text": "They call me Headshot. Wanna guess why, or are you squeamish?",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_int_g_02",
+        "text": "Name's Headshot, put me on a harpoon turret and count corpses.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_int_g_03",
+        "text": "I'm Headshot. Don't like dirty work? Your loss, heh.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_int_g_04",
+        "text": "Headshot, ex-Eyesocket tower sniper. Hired gun, emphasis on paid.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_int_g_05",
+        "text": "Call me Headshot. Take one guess where my bolts hit.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_int_g_06",
+        "text": "Headshot. Keep brawlers off me and targets drop.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.headshot.intro.reply": [
+      {
+        "id": "uniq_headshot_int_r_01",
+        "text": "Stay behind my sights and you'll live longer. Name's Headshot.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_int_r_02",
+        "text": "Heh, strap your helmet tight on flat ground.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_int_r_03",
+        "text": "Don't block my shots and we'll get along fine, {listener}.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_int_r_04",
+        "text": "Cats talk and bolts answer.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_int_r_05",
+        "text": "Build some turret walls soon.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_int_r_06",
+        "text": "Mind the high rocks out there.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.headshot.any": [
+      {
+        "id": "uniq_headshot_any_01",
+        "text": "Still waiting on a high wall and a harpoon mount...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_headshot_any_02",
+        "text": "Flat dirt, full bolt pack... almost relaxing, heh.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_any_03",
+        "text": "Shek honor doesn't stop an iron bolt at fifty paces.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_headshot_any_04",
+        "text": "Checking my bowstring latch...",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_any_05",
+        "text": "Eyesocket paid steady, road targets drop better loot though.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_headshot_any_06",
+        "text": "Horns ruined good hats anyway.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.headshot.mask_strain.compliance": [
+      {
+        "id": "uniq_headshot_msc_01",
+        "text": "Yeah, yeah, heard you, long as the cats keep coming...",
+        "stance": "Grumbling",
+        "when": {
+          "maskStrain": true
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_headshot_msc_02",
+        "text": "Watch your tone with the woman holding the crossbow.",
+        "stance": "Grumbling",
+        "when": {
+          "maskStrain": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.headshot.mask_strain.defiance": [
+      {
+        "id": "uniq_headshot_msd_01",
+        "text": "Shove it! You hired a sniper, not a camp slave!",
+        "stance": "Accusing",
+        "when": {
+          "defianceReady": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_msd_02",
+        "text": "Keep barking, wanna hear a crossbow click behind your ear?!",
+        "stance": "Accusing",
+        "when": {
+          "defianceReady": true
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      }
+    ],
+    "character.headshot.silence.reply": [
+      {
+        "id": "uniq_headshot_sil_01",
+        "text": "Heh...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_headshot_sil_02",
+        "text": "Tch.",
+        "stance": "Grumbling",
+        "when": {
+          "robot": false
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.headshot.memory.snapped_at_ally": [
+      {
+        "id": "uniq_headshot_snp_01",
+        "text": "Tch, bit your head off earlier. Loosen up and call it even?",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_headshot_snp_02",
+        "text": "Snapped back there, hate brawlers crowding my sandals.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.headshot.stress": [
+      {
+        "id": "uniq_headshot_str_01",
+        "text": "Whole mob of targets! Keep 'em off me and watch heads pop!",
+        "stance": "Bragging",
+        "when": {
+          "underStress": true,
+          "robot": false
+        },
+        "specificity": 2,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_headshot_str_02",
+        "text": "Quit whining about the odds and toss me more bolts!",
+        "stance": "Accusing",
+        "when": {
+          "underStress": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ]
+  }
+}

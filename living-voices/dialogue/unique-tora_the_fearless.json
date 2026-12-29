@@ -1,0 +1,1388 @@
+{
+  "packId": "lv_unique_tora_the_fearless",
+  "version": "0.9.0",
+  "properStarts": [
+    "Admag",
+    "Band",
+    "I",
+    "Kral",
+    "Shek",
+    "Squin",
+    "Stenn",
+    "Tora"
+  ],
+  "characterSets": [
+    {
+      "id": "tora_the_fearless",
+      "recordIds": [
+        "98164-Dialogue.mod"
+      ],
+      "names": [
+        "Tora The Fearless",
+        "Tora the Fearless",
+        "Tora"
+      ],
+      "exclusive": false
+    }
+  ],
+  "pools": {
+    "character.tora_the_fearless.tavern.open": [
+      {
+        "id": "uniq_tora_the_fearless_tav_o_01",
+        "text": "Getting bored sitting idle... point us at a fight.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_o_02",
+        "text": "Squin prints 'Tora the Gutless' because 'Unbroken' scares Hundred Guardians!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_o_03",
+        "text": "They told me to drop my sword and scrub halls; I took the desert.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_o_04",
+        "text": "Guards in {town} strut hard till outlaw iron opens their guts.",
+        "stance": "Accusing",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_o_05",
+        "text": "Rations ran thin at our exile camp, yet nobody knelt.",
+        "stance": "Bragging",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_o_06",
+        "text": "A true Shek warrior needs no horns!",
+        "stance": "Bragging",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_o_07",
+        "text": "Better a hungry outlaw than a hornless servant hauling water in Squin.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_o_08",
+        "text": "Tora the Fearless.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_o_09",
+        "text": "Who's squinting from that corner?",
+        "stance": "Wary",
+        "when": {
+          "indoors": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_o_10",
+        "text": "Mugging flatskins bores me; I want Hundred Guardians!",
+        "stance": "Bragging",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_o_11",
+        "text": "Merchants in {town} clutch purses when I want their guards...",
+        "stance": "Bragging",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_o_12",
+        "text": "Night wind in Stenn carries zero Admag laws...",
+        "stance": "Neutral",
+        "when": {
+          "night": true,
+          "inSettlement": false
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_o_13",
+        "text": "Good dust cover.",
+        "stance": "Bragging",
+        "when": {
+          "weather": "Dust"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_o_14",
+        "text": "You measure fighters by their swing, not horn length, {listener}.",
+        "stance": "Reassuring",
+        "when": {
+          "warmth": "NotLow"
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      }
+    ],
+    "character.tora_the_fearless.tavern.reply": [
+      {
+        "id": "uniq_tora_the_fearless_tav_r_01",
+        "text": "Hm hm hm. Damn right!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_r_02",
+        "text": "Stare at my horns again and lose an eye!",
+        "stance": "Accusing",
+        "when": {
+          "prevStance": "Accusing"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_r_03",
+        "text": "Keep the mugs full indoors and quit whining.",
+        "stance": "Grumbling",
+        "when": {
+          "indoors": true,
+          "prevStance": "Grumbling"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_r_04",
+        "text": "Never let any elder pry the sword from your hand.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_r_05",
+        "text": "Patrol in the scrub? Hit 'em first!",
+        "stance": "Bragging",
+        "when": {
+          "inSettlement": false,
+          "prevStance": "Wary"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_r_06",
+        "text": "Hungry exiles hit twice as mean as fat town guards!",
+        "stance": "Bragging",
+        "when": {
+          "prevStance": "Grumbling"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_r_07",
+        "text": "Talk's wind until somebody bleeds...",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Bragging"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_r_08",
+        "text": "Keep an eye on that door for bounty hunters.",
+        "stance": "Wary",
+        "when": {
+          "indoors": true,
+          "prevStance": "Wary"
+        },
+        "specificity": 2,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_r_09",
+        "text": "Band of Bones respects real spine.",
+        "stance": "Reassuring",
+        "when": {
+          "respect": "High"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_r_10",
+        "text": "Looking for anyone dumb enough to try us...",
+        "stance": "Wary",
+        "when": {
+          "inSettlement": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_r_11",
+        "text": "Losses bite deep, make the next bastard pay double.",
+        "stance": "Reassuring",
+        "when": {
+          "prevStance": "Somber"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_tav_r_12",
+        "text": "My fate isn't decided by horn size!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.tora_the_fearless.road.open": [
+      {
+        "id": "uniq_tora_the_fearless_rd_o_01",
+        "text": "{town} ahead! First gate guard sneering at my stumps eats dirt!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_rd_o_02",
+        "text": "Mind {town}'s sentries, {listener}, ten-thousand-cat posters travel.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_tora_the_fearless_rd_o_03",
+        "text": "Grab dried meat in {town} and clear out, smug townies annoy me...",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_rd_o_04",
+        "text": "Chin up entering {town}, Tora ducks at zero gates!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_rd_o_05",
+        "text": "Dry Stenn rock underfoot, feels like home.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_rd_o_06",
+        "text": "Kept my weapon in exile, keeping pace here.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_rd_o_07",
+        "text": "Ambush boulders ahead, check both gullies?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_rd_o_08",
+        "text": "I've got outer shift, nobody catches Tora napping.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_rd_o_09",
+        "text": "Dark camp. Outlaws learn night fighting when Hundred Guardians hunt you...",
+        "stance": "Wary",
+        "when": {
+          "night": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_rd_o_10",
+        "text": "Check the ration bags, empty bellies swing slow.",
+        "stance": "Grumbling",
+        "when": {
+          "hungry": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_rd_o_11",
+        "text": "Every free mile spits in Admag's eye.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_tora_the_fearless_rd_o_12",
+        "text": "Camp here?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.tora_the_fearless.road.reply": [
+      {
+        "id": "uniq_tora_the_fearless_rd_r_01",
+        "text": "Keeping stride beside you.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_rd_r_02",
+        "text": "Checking those rocks for bounty hounds...",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_tora_the_fearless_rd_r_03",
+        "text": "I haul weapons and rations, not servant jugs!",
+        "stance": "Grumbling",
+        "when": {
+          "prevStance": "Grumbling,Accusing"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_rd_r_04",
+        "text": "Dry rock suits outlaws fine.",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Neutral,Reassuring,Bragging"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_rd_r_05",
+        "text": "Stenn trails are rougher than this.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_rd_r_06",
+        "text": "Weapon's loose, moving?",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.tora_the_fearless.afterbattle.open": [
+      {
+        "id": "uniq_tora_the_fearless_ab_o_01",
+        "text": "Hah! Look at {enemy} in the dirt and call me 'Gutless' now!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ab_o_02",
+        "text": "{enemy} swaggered in loud and forgot to guard their ribs!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ab_o_03",
+        "text": "Band of Bones sends its regards to {enemy}!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ab_o_04",
+        "text": "Who needs full horns when {enemy} drops like that?!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ab_o_05",
+        "text": "Strip rations, cats, and med kits off {enemy}!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ab_o_06",
+        "text": "Fierce backing against {enemy}, {listener}.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ab_o_07",
+        "text": "Check cuts quick, nobody gets dragged to Squin's jail!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ab_o_08",
+        "text": "Eyes on the scrub while stripping {enemy}, bounty rats trail noise...",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ab_o_09",
+        "text": "{enemy} walked in proud and left face-down.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ab_o_10",
+        "text": "Keeping my sword paid off against {enemy}.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ab_o_11",
+        "text": "Kick weapons clear so none of {enemy} crawl up swinging.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ab_o_12",
+        "text": "Hm hm hm... still standing.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.tora_the_fearless.afterbattle.reply": [
+      {
+        "id": "uniq_tora_the_fearless_ab_r_01",
+        "text": "Showed 'em who owns this dirt!",
+        "stance": "Bragging",
+        "when": {
+          "prevStance": "Bragging,Reassuring"
+        },
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ab_r_02",
+        "text": "Bled worse than this leaving Squin, it's nothing...",
+        "stance": "Bragging",
+        "when": {
+          "wounded": true,
+          "prevStance": "Wary,Somber,Grumbling"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ab_r_03",
+        "text": "Covering the rocks while you loot {enemy}.",
+        "stance": "Wary",
+        "when": {
+          "prevStance": "Wary"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ab_r_04",
+        "text": "Mean cutting back there.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ab_r_05",
+        "text": "{enemy} learned exiles bite harder than guards.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ab_r_06",
+        "text": "Bite your temper back, we got their gear.",
+        "stance": "Grumbling",
+        "when": {
+          "prevStance": "Accusing,Grumbling"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ab_r_07",
+        "text": "Grab their food bags first, fighting makes me starving.",
+        "stance": "Neutral",
+        "when": {
+          "prevStance": "Neutral,Somber"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ab_r_08",
+        "text": "Weapons stay in our hands.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.tora_the_fearless.patching.open": [
+      {
+        "id": "uniq_tora_the_fearless_pat_o_01",
+        "text": "Wrap it quick and skip the pity!",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_pat_o_02",
+        "text": "Fall in Admag and they saw your horns off; here you actually bandage me...",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_pat_o_03",
+        "text": "Pull that bandage tight so my grip stays firm!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_pat_o_04",
+        "text": "Eyes on the cut, {listener}, not my head.",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_pat_o_05",
+        "text": "Post a lookout, I hate sitting open in the dirt.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_pat_o_06",
+        "text": "Solid wrap.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_pat_o_07",
+        "text": "Exiles heal stubborn...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_pat_o_08",
+        "text": "Save spare bandages.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_pat_o_09",
+        "text": "Pass my sword.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_tora_the_fearless_pat_o_10",
+        "text": "Thanks. Back up?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.tora_the_fearless.patching.reply": [
+      {
+        "id": "uniq_tora_the_fearless_pat_r_01",
+        "text": "Hold still, outcasts patch our own!",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_pat_r_02",
+        "text": "Clamping your split plating shut, hold steady.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_pat_r_03",
+        "text": "Pass out here and scavengers take your sword!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_pat_r_04",
+        "text": "Wrenching your bolts tight, tough tin man.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_pat_r_05",
+        "text": "Nobody cages you while Tora's bandaging your cuts.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_pat_r_06",
+        "text": "Plating pinned firm again.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_pat_r_07",
+        "text": "Stay awake and keep hold of your weapon!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_pat_r_08",
+        "text": "Rough Stenn bandage, holds tight.",
+        "stance": "Reassuring",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_pat_r_09",
+        "text": "Take two breaths and stand proud.",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Gain",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_tora_the_fearless_pat_r_10",
+        "text": "Ready to bleed 'em back?",
+        "stance": "Reassuring",
+        "specificity": 1,
+        "domain": "Honor",
+        "when": {
+          "listenerRobot": false
+        }
+      }
+    ],
+    "character.tora_the_fearless.grief.open": [
+      {
+        "id": "uniq_tora_the_fearless_grf_o_01",
+        "text": "{dead} never dropped their weapon, right to the end.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_grf_o_02",
+        "text": "Let Hundred Guardians sneer; {dead} died braver than all of Squin.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_grf_o_03",
+        "text": "Losing {dead} weakens the gang. Someone pays for that.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_grf_o_04",
+        "text": "{dead} never once looked down on shorn horns. Real kin.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_grf_o_05",
+        "text": "Leave {dead}'s sword in their hands so Kral sees a warrior!",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_grf_o_06",
+        "text": "{dead} went down fighting. Good Shek death.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.tora_the_fearless.grief.reply": [
+      {
+        "id": "uniq_tora_the_fearless_grf_r_01",
+        "text": "Zero shame touches {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_grf_r_02",
+        "text": "Make whoever dropped {dead} bleed twice over!",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_grf_r_03",
+        "text": "Stick close, not losing another after {dead}...",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_grf_r_04",
+        "text": "Outcasts remember {dead} longer than kings do.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_grf_r_05",
+        "text": "Strap {dead}'s weapon tight in their grip.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_grf_r_06",
+        "text": "Unbroken to the end, {dead}.",
+        "stance": "Somber",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.tora_the_fearless.crime.open": [
+      {
+        "id": "uniq_tora_the_fearless_crm_o_01",
+        "text": "Lifting rations off fat flatskins? Exiles eat however we must!",
+        "stance": "Bragging",
+        "when": {
+          "crime": "Stealing",
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_tora_the_fearless_crm_o_02",
+        "text": "Slaver shackles?! Cut those cowards down!",
+        "stance": "Accusing",
+        "when": {
+          "crime": "Enslaving"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_tora_the_fearless_crm_o_03",
+        "text": "Bust the cages open! Half of 'em refused to kneel like me!",
+        "stance": "Bragging",
+        "when": {
+          "crime": "FreeingPrisoners"
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_tora_the_fearless_crm_o_04",
+        "text": "{town}'s guards rushing in over {crime}? Bloody their noses!",
+        "stance": "Bragging",
+        "when": {
+          "inTown": true,
+          "factionRel": "allied"
+        },
+        "specificity": 2,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_crm_o_05",
+        "text": "Back off! Drag {crime} near Band of Bones and lose an arm!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_crm_o_06",
+        "text": "Fresh heat over {crime} pulls Hundred Guardians onto us...",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_tora_the_fearless_crm_o_07",
+        "text": "Alarms ringing over {crime}, carve out or run!",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_crm_o_08",
+        "text": "Letting guards disarm us over {crime}?",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      }
+    ],
+    "character.tora_the_fearless.crime.reply": [
+      {
+        "id": "uniq_tora_the_fearless_crm_r_01",
+        "text": "Break out {town}'s gate, caging over {crime} means losing our weapons!",
+        "stance": "Wary",
+        "when": {
+          "inTown": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_crm_r_02",
+        "text": "Been wanted for seasons, fresh ink for {crime} means nothing!",
+        "stance": "Bragging",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_crm_r_03",
+        "text": "Block Tora over {crime} and eat heavy iron, flatskin!",
+        "stance": "Accusing",
+        "when": {
+          "factionRel": "neutral,hostile"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_crm_r_04",
+        "text": "If guards corner us over {crime}, swing through 'em!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_crm_r_05",
+        "text": "Hit open Stenn dirt where town laws rot!",
+        "stance": "Wary",
+        "when": {
+          "factionRel": "allied"
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_crm_r_06",
+        "text": "Nobody takes my sword!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.tora_the_fearless.combat.taunt": [
+      {
+        "id": "uniq_tora_the_fearless_taunt_01",
+        "text": "Gawking at my horns?! Bleed for it!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_taunt_02",
+        "text": "Shorn horns swing twice as mean!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_taunt_03",
+        "text": "{enemy} thought Band of Bones forgot how to kill?!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_taunt_04",
+        "text": "Call me 'Gutless' while your ribs crack!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_taunt_05",
+        "text": "Hm hm hm... hungry for war!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_taunt_06",
+        "text": "{enemy} folded faster than Squin retainers!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_taunt_07",
+        "text": "Weak flatskin trash!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_taunt_08",
+        "text": "Band of Bones comes straight through you!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_taunt_09",
+        "text": "Horn length won't save your neck!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_taunt_10",
+        "text": "{enemy} wandered too far from safe walls!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_tora_the_fearless_taunt_11",
+        "text": "Your gear is ours! Drop!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_taunt_12",
+        "text": "Tora the Fearless!!",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.tora_the_fearless.combat.ally_down": [
+      {
+        "id": "uniq_tora_the_fearless_ad_01",
+        "text": "{subject} dropped! Nobody disarms {subject}!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ad_02",
+        "text": "Get off {subject} and fight Tora!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ad_03",
+        "text": "{subject} lost a limb! Bandage {subject} and grab their sword!",
+        "stance": "Wary",
+        "when": {
+          "subjectLostLimb": true,
+          "listenerRobot": false
+        },
+        "specificity": 2,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ad_04",
+        "text": "{subject} buckled! Wrenches on {subject}!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": true
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ad_05",
+        "text": "Outcasts guard our own! Cover {subject}!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ad_06",
+        "text": "Wrap {subject} up quick!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ad_07",
+        "text": "Touch {subject} and bleed in the dirt!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Loyalty",
+        "when": {
+          "listenerRobot": false
+        }
+      },
+      {
+        "id": "uniq_tora_the_fearless_ad_08",
+        "text": "Haul {subject} clear!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ad_09",
+        "text": "Tie {subject}'s cut tight!",
+        "stance": "Wary",
+        "when": {
+          "listenerRobot": false
+        },
+        "specificity": 1,
+        "domain": "Loyalty"
+      },
+      {
+        "id": "uniq_tora_the_fearless_ad_10",
+        "text": "Get back up, {subject}!",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.tora_the_fearless.intro.give": [
+      {
+        "id": "uniq_tora_the_fearless_int_g_01",
+        "text": "Tora the Fearless, Band of Bones! Keep your eyes off my horns!",
+        "stance": "Accusing",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_int_g_02",
+        "text": "Tora. Kept my sword when Admag ordered me to scrub floors.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_int_g_03",
+        "text": "Tora the Fearless. I'm no servant; I'm a Shek warrior!",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_int_g_04",
+        "text": "Tora. Cast out by Squin, unbroken by my own iron.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_tora_the_fearless_int_g_05",
+        "text": "Tora of Stenn's Band of Bones. Hm hm hm...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_int_g_06",
+        "text": "Tora. Keep your gaze level, outsider.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.tora_the_fearless.intro.reply": [
+      {
+        "id": "uniq_tora_the_fearless_int_r_01",
+        "text": "Kept your eyes straight. Smart.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_int_r_02",
+        "text": "Never let any elder take your weapon.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_int_r_03",
+        "text": "Decent spine for an outsider.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_tora_the_fearless_int_r_04",
+        "text": "Ignore Squin's lying bounty posters!",
+        "stance": "Grumbling",
+        "specificity": 0,
+        "domain": "Gain"
+      },
+      {
+        "id": "uniq_tora_the_fearless_int_r_05",
+        "text": "Keep your weapon strapped tight, {listener}.",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_int_r_06",
+        "text": "Walk fearless.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.tora_the_fearless.any": [
+      {
+        "id": "uniq_tora_the_fearless_any_01",
+        "text": "Admag's judges don't decide my fate; my sword does.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_any_02",
+        "text": "A true Shek warrior needs no horns...",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_any_03",
+        "text": "Watching the trail for fat caravans or arrogant Hundred Guardians.",
+        "stance": "Wary",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_any_04",
+        "text": "Hungry desert freedom beats scrubbing Squin barracks unarmed.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_tora_the_fearless_any_05",
+        "text": "Hm hm hm... smells like a raid.",
+        "stance": "Bragging",
+        "specificity": 0,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_any_06",
+        "text": "Nobody pries this sword loose while I'm warm.",
+        "stance": "Neutral",
+        "specificity": 0,
+        "domain": "Survival"
+      }
+    ],
+    "character.tora_the_fearless.mask_strain.compliance": [
+      {
+        "id": "uniq_tora_the_fearless_msc_01",
+        "text": "Quit barking at me like a Squin Hundred Guardian!",
+        "stance": "Grumbling",
+        "when": {
+          "maskStrain": true,
+          "robot": false
+        },
+        "specificity": 2,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_tora_the_fearless_msc_02",
+        "text": "Walked out on kingdom elders already, mind how you pull rank...",
+        "stance": "Wary",
+        "when": {
+          "maskStrain": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.tora_the_fearless.mask_strain.defiance": [
+      {
+        "id": "uniq_tora_the_fearless_msd_01",
+        "text": "Kept my sword against Admag, I won't take sneers from you!",
+        "stance": "Accusing",
+        "when": {
+          "defianceReady": true
+        },
+        "specificity": 1,
+        "domain": "Autonomy"
+      },
+      {
+        "id": "uniq_tora_the_fearless_msd_02",
+        "text": "Order servants around like that, not Tora!",
+        "stance": "Accusing",
+        "when": {
+          "defianceReady": true,
+          "robot": false
+        },
+        "specificity": 2,
+        "domain": "Honor"
+      }
+    ],
+    "character.tora_the_fearless.silence.reply": [
+      {
+        "id": "uniq_tora_the_fearless_sil_01",
+        "text": "Kch!",
+        "stance": "Accusing",
+        "specificity": 1,
+        "domain": "Honor"
+      },
+      {
+        "id": "uniq_tora_the_fearless_sil_02",
+        "text": "...",
+        "stance": "Grumbling",
+        "specificity": 1,
+        "domain": "Autonomy"
+      }
+    ],
+    "character.tora_the_fearless.memory.snapped_at_ally": [
+      {
+        "id": "uniq_tora_the_fearless_snp_01",
+        "text": "Snapped mean earlier... thought you were staring at my horns.",
+        "stance": "Neutral",
+        "when": {
+          "robot": false
+        },
+        "specificity": 1,
+        "domain": "Truth"
+      },
+      {
+        "id": "uniq_tora_the_fearless_snp_02",
+        "text": "Outlaw nerves ran hot back there. We square?",
+        "stance": "Reassuring",
+        "specificity": 0,
+        "domain": "Loyalty"
+      }
+    ],
+    "character.tora_the_fearless.stress": [
+      {
+        "id": "uniq_tora_the_fearless_str_01",
+        "text": "Exiles survive Stenn by biting meaner than Hundred Guardians!",
+        "stance": "Bragging",
+        "when": {
+          "underStress": true
+        },
+        "specificity": 1,
+        "domain": "Survival"
+      },
+      {
+        "id": "uniq_tora_the_fearless_str_02",
+        "text": "Nobody takes Band of Bones weapons without bleeding!",
+        "stance": "Accusing",
+        "when": {
+          "underStress": true,
+          "robot": false
+        },
+        "specificity": 2,
+        "domain": "Autonomy"
+      }
+    ]
+  }
+}
