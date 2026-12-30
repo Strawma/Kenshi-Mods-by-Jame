@@ -1940,11 +1940,22 @@ public sealed partial class FiefdomSystem
         double now = world.GameHours;
         if (!state.Open || _groups.Values.Any(g => g.Town == state.Key && !g.Visiting)) return;
 
-        var homes = Homes(world, town);
-        int free = homes.Count > 0 ? homes.Sum(h => h.Free) : 0;
         int residents = ResidentsOf(state.Key);
         int room = state.Cap - residents;
         if (room <= 0) return;
+
+        double rollStep = residents == 0 ? EmptyTownRollHours : SettlerRollHours;
+        if (double.IsNaN(state.NextArrival) || state.NextArrival > now + rollStep)
+        {
+            // Schedule the next periodic check (and clamp legacy multi-day timers from older saves down to one check interval).
+            state.NextArrival = now + rollStep;
+            return;
+        }
+        if (now < state.NextArrival) return;
+
+        // Only scan homes, candidates, and pull once a roll is actually due (timer scheduling above runs without them).
+        var homes = Homes(world, town);
+        int free = homes.Count > 0 ? homes.Sum(h => h.Free) : 0;
         if (Candidates(world, town, state, free, room).Count == 0)
         {
             state.NextArrival = double.NaN;
@@ -1961,15 +1972,6 @@ public sealed partial class FiefdomSystem
         }
 
         bool isCity = IsCityProperty(town);
-        double rollStep = residents == 0 ? EmptyTownRollHours : SettlerRollHours;
-        if (double.IsNaN(state.NextArrival) || state.NextArrival > now + rollStep)
-        {
-            // Schedule the next periodic check (and clamp legacy multi-day timers from older saves down to one check interval).
-            state.NextArrival = now + rollStep;
-            return;
-        }
-        if (now < state.NextArrival) return;
-
         bool hurry = _hurry.Contains(state.Key);
         if (!hurry)
         {

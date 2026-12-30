@@ -265,6 +265,8 @@ public sealed partial class FiefdomSystem
         _supplySkip.Clear();
         _mealSkip.Clear();
         _foodBoxSkip.Clear();
+        _outsideThreatCache.Clear();
+        _outsideThreatWorld = null;
         ClearButcherRuntime();
     }
 
@@ -325,29 +327,63 @@ public sealed partial class FiefdomSystem
     /// mustered, blocks outside the town during a recent fight cooldown, and always checks for awake hostiles within <see cref="OutsideThreatRange"/>
     /// of <paramref name="at"/> even inside the town radius.
     /// </summary>
+    readonly record struct OutsideThreat(Vector2 Pos, bool OutsideArea, CharacterCold Other, CharacterId Id);
+    readonly Dictionary<int, (long Tick, List<OutsideThreat> Threats)> _outsideThreatCache = [];
+    World? _outsideThreatWorld;
+
+    /// <summary>
+    /// Non-town, awake, free characters in the world for <paramref name="town"/>'s owner, with their position, whether they stand outside the
+    /// town area, character cold record, and <see cref="CharacterId"/>. Scanned once per (world, tick, town number) and shared by every
+    /// <see cref="OutsideSpotSafe"/> call on that tick; lists are reused in place so steady-state ticks allocate nothing.
+    /// </summary>
+    List<OutsideThreat> OutsideThreatsFor(World world, PlayerTown town)
+    {
+        if (!ReferenceEquals(_outsideThreatWorld, world))
+        {
+            _outsideThreatCache.Clear();
+            _outsideThreatWorld = world;
+        }
+
+        if (_outsideThreatCache.TryGetValue(town.Number, out var cached) && cached.Tick == world.Tick)
+            return cached.Threats;
+
+        var list = cached.Threats ?? [];
+        list.Clear();
+
+        var table = world.Characters;
+        for (int s = 0; s < table.HighWater; s++)
+        {
+            if (!table.Next[s].Alive || table.Cold(s) is not { IsImprisoned: false, Medical: { Dead: false, Incapacitated: false } } other || other.Faction == town.Owner)
+                continue;
+            var op = table.Next[s].Position;
+            list.Add(new OutsideThreat(new Vector2(op.X, op.Z), AskTownArea(world, op, town) == false, other, table.IdOf(s)));
+        }
+
+        _outsideThreatCache[town.Number] = (world.Tick, list);
+        return list;
+    }
+
     bool OutsideSpotSafe(World world, PlayerTown town, string key, Vector3 at)
     {
         if (_mustered.ContainsKey(key)) return false;
         if (!InTown(world, at, town) && _lastFight.TryGetValue(key, out long last) && world.Tick - last < FightOverTicks) return false;
         if (_aggro is null) return true;
 
+        var threats = OutsideThreatsFor(world, town);
         var rels = _aggro.Relations;
-        var table = world.Characters;
         var pos2 = new Vector2(at.X, at.Z);
         float r2 = OutsideThreatRange * OutsideThreatRange;
         bool spotInsideArea = AskTownArea(world, at, town) == true;
         var state = TownOf(key);
-        for (int s = 0; s < table.HighWater; s++)
+        for (int i = 0; i < threats.Count; i++)
         {
-            if (!table.Next[s].Alive || table.Cold(s) is not { IsImprisoned: false, Medical: { Dead: false, Incapacitated: false } } other || other.Faction == town.Owner)
-                continue;
-            var op = table.Next[s].Position;
-            if (Vector2.DistanceSquared(pos2, new(op.X, op.Z)) > r2) continue;
-            if (spotInsideArea && AskTownArea(world, op, town) == false) continue;
-            if (HasReleaseAmnesty(other, town.Owner)) continue;
-            if (Meitou.Simulation.Aggro.AggroSystem.IsEnemy(rels, town.Owner, other.Faction)
-                || MarkedOnSight(state, other)
-                || _foughtTown.ContainsKey(table.IdOf(s)))
+            var t = threats[i];
+            if (Vector2.DistanceSquared(pos2, t.Pos) > r2) continue;
+            if (spotInsideArea && t.OutsideArea) continue;
+            if (HasReleaseAmnesty(t.Other, town.Owner)) continue;
+            if (Meitou.Simulation.Aggro.AggroSystem.IsEnemy(rels, town.Owner, t.Other.Faction)
+                || MarkedOnSight(state, t.Other)
+                || _foughtTown.ContainsKey(t.Id))
                 return false;
         }
         return true;

@@ -247,10 +247,14 @@ public sealed partial class FiefdomSystem
     /// robotic animals, town guards in towns with robotic residents or robotic animals, and caravan or road-patrol crews that include any robot
     /// person or robotic caravan animal).
     /// </summary>
-    bool CarriesRobotKitOnDuty(World world, ulong id, string townKey)
+    /// <summary>
+    /// Whether resident <paramref name="id"/> should carry a robot repair kit on duty (dedicated Robotics medics, Beast handlers in towns with
+    /// robotic animals, town guards in towns with robotic residents or robotic animals, and caravan or road-patrol crews that include any robot
+    /// person or robotic caravan animal), with the town's robot presence supplied by the caller.
+    /// </summary>
+    bool CarriesRobotKitOnDuty(World world, ulong id, string townKey, bool hasAnyRobot, bool hasRobotAnimal)
     {
         if (HasCustomDuty(id, CustomDutyKind.Robotics)) return true;
-        bool hasAnyRobot = TownHasRobots(world, townKey, out bool hasRobotAnimal);
         if ((_handlers.ContainsKey(id) || HasCustomDuty(id, CustomDutyKind.BeastHandler)) && hasRobotAnimal) return true;
         if (!hasAnyRobot) return false;
         if (IsGuardOrCustomGuard(id)) return true;
@@ -265,11 +269,12 @@ public sealed partial class FiefdomSystem
     /// </summary>
     int RobotKitReserve(World world, string key)
     {
-        if (!TownHasRobots(world, key, out _)) return 0;
+        bool hasAnyRobot = TownHasRobots(world, key, out bool hasRobotAnimal);
+        if (!hasAnyRobot) return 0;
         int carriers = 0;
         foreach (var (id, r) in _residents)
         {
-            if (r.Town == key && CarriesRobotKitOnDuty(world, id, key))
+            if (r.Town == key && CarriesRobotKitOnDuty(world, id, key, hasAnyRobot, hasRobotAnimal))
                 carriers++;
         }
         return Math.Max(2, carriers);
@@ -319,6 +324,7 @@ public sealed partial class FiefdomSystem
     void StepKits(World world, Dictionary<string, PlayerTown> live)
     {
         var table = world.Characters;
+        var robotTowns = new Dictionary<string, (bool Any, bool Animal)>(StringComparer.Ordinal);
         foreach (var (id, resident) in _residents)
         {
             var c = world.LastingIds.Find(new LastingId(id));
@@ -326,7 +332,12 @@ public sealed partial class FiefdomSystem
                 || table.Cold(slot) is not { Medical.Dead: false } cold || !IsHumanMember(world, cold)) continue;
 
             bool needsAidKit = CarriesKitOnDuty(id);
-            bool needsRobotKit = CarriesRobotKitOnDuty(world, id, resident.Town);
+            if (!robotTowns.TryGetValue(resident.Town, out var rt))
+            {
+                rt = (TownHasRobots(world, resident.Town, out bool hasRobotAnimal), hasRobotAnimal);
+                robotTowns[resident.Town] = rt;
+            }
+            bool needsRobotKit = CarriesRobotKitOnDuty(world, id, resident.Town, rt.Any, rt.Animal);
             HashSet<string>? ammoRecs = null;
             bool needsBolts = cold.Inventory is { } bInv && NeedsCrossbowBoltsOnDuty(world, id, cold, bInv, out ammoRecs);
             if (!needsAidKit && !needsRobotKit && !needsBolts && !_kitTrips.ContainsKey(id))
