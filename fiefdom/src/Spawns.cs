@@ -27,12 +27,54 @@ static class Spawns
     /// </summary>
     static readonly OptionsPlatoonInvoker? OptionsInvoker = BuildOptionsInvoker();
 
+    delegate bool DespawnPlatoonInvoker(PopulationSystem population, World world, int platoon);
+
     /// <summary>
     /// Compiled invoker for the running game's widest legacy <see cref="PopulationSystem.SpawnPlatoon"/> overload (taking <c>long money</c>);
     /// null only if a future build removes all legacy overloads in favor of <c>SpawnOptions</c>.
     /// </summary>
     static readonly LegacyPlatoonInvoker? LegacyInvoker = BuildLegacyInvoker();
+
+    /// <summary>
+    /// Compiled invoker for <c>PopulationSystem.DespawnPlatoon(World, int)</c> when the running MeitouClient provides it; null on older builds.
+    /// </summary>
+    static readonly DespawnPlatoonInvoker? DespawnInvoker = BuildDespawnInvoker();
     static int s_missingSpawnLogged;
+
+    /// <summary>
+    /// True when the running MeitouClient supports <c>PopulationSystem.DespawnPlatoon(World, int)</c>.
+    /// </summary>
+    public static bool SupportsDespawn => DespawnInvoker is not null;
+
+    /// <summary>
+    /// Despawns platoon <paramref name="platoon"/> through <c>PopulationSystem.DespawnPlatoon(World, int)</c> when supported; false (leaving the
+    /// platoon unchanged) when the running build has no such method or the engine refuses the despawn (pinned, loaded activation, player faction, etc.).
+    /// </summary>
+    public static bool Despawn(PopulationSystem population, World world, int platoon) =>
+        DespawnInvoker is { } invoke && invoke(population, world, platoon);
+
+    static DespawnPlatoonInvoker? BuildDespawnInvoker()
+    {
+        try
+        {
+            var method = typeof(PopulationSystem).GetMethod(
+                "DespawnPlatoon",
+                BindingFlags.Public | BindingFlags.Instance,
+                [typeof(World), typeof(int)]);
+            if (method is null || method.ReturnType != typeof(bool)) return null;
+
+            var popParam = Expression.Parameter(typeof(PopulationSystem), "population");
+            var worldParam = Expression.Parameter(typeof(World), "world");
+            var idParam = Expression.Parameter(typeof(int), "platoon");
+            return Expression.Lambda<DespawnPlatoonInvoker>(
+                Expression.Call(popParam, method, worldParam, idParam),
+                popParam, worldParam, idParam).Compile();
+        }
+        catch
+        {
+            return null;
+        }
+    }
 
     /// <summary>
     /// True when the running MeitouClient supports <c>SpawnOptions.AllowedRaces</c> on <see cref="PopulationSystem.SpawnPlatoon"/>.

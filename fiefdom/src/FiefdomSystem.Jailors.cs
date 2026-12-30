@@ -2424,7 +2424,10 @@ public sealed partial class FiefdomSystem
         if (squad.Ai?.Current?.Id != TownSlavePackage) return;
         if (_data.Db.Find(VanillaSlavePackage) is null) return;
         if (squad.PlatoonId >= 0 && world.Platoons.Find(squad.PlatoonId) is { } platoon)
+        {
             platoon.Package = VanillaSlavePackage;
+            platoon.Persistent = false;
+        }
         _ai.Inputs(world, [new ChangeAi(squad.Id, VanillaSlavePackage) { Tick = world.Tick }]);
     }
 

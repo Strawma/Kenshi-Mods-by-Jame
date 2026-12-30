@@ -626,6 +626,7 @@ public sealed partial class FiefdomSystem : ITickSystem, IPausedCommandHandler, 
         if (_captiveJobs.Count > 0) CatchCaptivePickups(world);
         if (_corpseJobs.Count > 0) CatchCorpsePickups(world);
         if (_executions.Count > 0) StepExecutions(world);
+        if (world.Tick % 120 == 23) DespawnReleasedPlatoons(world);
         if (settle)
         {
             KeyOldTowns(world);

@@ -1874,14 +1874,56 @@ public sealed partial class FiefdomSystem
     }
 
     /// <summary>
-    /// Gives a platoon back to the population: no hold, no tag, no longer the mod's spawn (kept or despawned as any wandering group).
+    /// Marks a released mod-spawned platoon still waiting to unload so the periodic sweep can despawn it once off screen.
     /// </summary>
-    static void Let(World world, Platoon p)
+    const string ReleasedPlatoonTag = "fiefdom:released";
+    readonly List<int> _releasedPlatoonIds = [];
+
+    /// <summary>
+    /// Gives a platoon back to the population: no hold, no group tag, no longer the mod's spawn. Mod-spawned platoons are despawned immediately
+    /// when already off screen (or tagged and despawned once unloaded) because Meitou's <c>KeepRoamers</c> otherwise keeps released roamers forever.
+    /// </summary>
+    void Let(World world, Platoon p)
     {
+        bool modSpawned = p.ModSpawned;
         PopulationSystem.HoldPlatoon(world, p.Id, false);
         p.ModSpawned = false;
         p.ModTags.Remove(ModId);
         if (p.ModTag.StartsWith(ModId + ":group:", StringComparison.Ordinal)) p.ModTag = "";
+
+        if (!modSpawned || _population is null || !Spawns.SupportsDespawn) return;
+        if (p.State == PlatoonState.Unloaded && !p.Pinned && !p.Held
+            && !(p.Faction >= 0 && _population.Data.IsPlayerFaction(world, p.Faction))
+            && Spawns.Despawn(_population, world, p.Id))
+            return;
+        p.ModTags[ModId] = ReleasedPlatoonTag;
+    }
+
+    /// <summary>
+    /// Despawns released mod-spawned platoons once they are unloaded and unpinned. Keeps the tag when despawn fails so the next sweep retries.
+    /// </summary>
+    void DespawnReleasedPlatoons(World world)
+    {
+        if (_population is not { } population || !Spawns.SupportsDespawn) return;
+
+        _releasedPlatoonIds.Clear();
+        foreach (var p in world.Platoons.All)
+        {
+            if (p.ModTags.Count == 0
+                || !p.ModTags.TryGetValue(ModId, out string? tag)
+                || !string.Equals(tag, ReleasedPlatoonTag, StringComparison.Ordinal))
+                continue;
+            if (p.Faction >= 0 && population.Data.IsPlayerFaction(world, p.Faction))
+            {
+                p.ModTags.Remove(ModId);
+                continue;
+            }
+            if (p.State == PlatoonState.Unloaded && !p.Pinned && !p.Held)
+                _releasedPlatoonIds.Add(p.Id);
+        }
+
+        for (int i = 0; i < _releasedPlatoonIds.Count; i++)
+            Spawns.Despawn(population, world, _releasedPlatoonIds[i]);
     }
 
     #endregion
