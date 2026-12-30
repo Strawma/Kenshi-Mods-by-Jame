@@ -339,15 +339,18 @@ public sealed partial class FiefdomSystem
     static volatile Func<ulong, string, ShownPlace, string?>? s_extFormatAt;
     static volatile Func<long>? s_extRevision;
     static volatile Func<CharacterId, bool>? s_extOpenEditor;
-    static int s_extCheckedAsmCount = -1;
+    static int s_extHooked;
+    static int s_extScanNeeded = 1;
     static bool s_extFound;
     long _lastExternalTitleRevision = -1;
 
     static void ResolveExternalTitleBridge()
     {
         if (Volatile.Read(ref s_extFound)) return;
+        if (Interlocked.Exchange(ref s_extHooked, 1) == 0)
+            AppDomain.CurrentDomain.AssemblyLoad += (_, _) => Volatile.Write(ref s_extScanNeeded, 1);
+        if (Interlocked.Exchange(ref s_extScanNeeded, 0) == 0) return;
         var asms = AppDomain.CurrentDomain.GetAssemblies();
-        if (asms.Length == Volatile.Read(ref s_extCheckedAsmCount)) return;
         foreach (var asm in asms)
         {
             var t = asm.GetType("UnintrusiveCharacterTitles.TitlesMod");
@@ -360,7 +363,6 @@ public sealed partial class FiefdomSystem
             Volatile.Write(ref s_extFound, true);
             break;
         }
-        Volatile.Write(ref s_extCheckedAsmCount, asms.Length);
     }
 
     /// <summary>

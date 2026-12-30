@@ -462,6 +462,7 @@ public sealed partial class FiefdomSystem : ITickSystem, IPausedCommandHandler, 
             int townNum = TownOf(world, site);
             if (townNum != 0) PruneNeverSellBoxesOutsideTownStock(world, townNum);
         }
+        InvalidatePosts();
         _dirty = true;
     }
 
@@ -696,11 +697,13 @@ public sealed partial class FiefdomSystem : ITickSystem, IPausedCommandHandler, 
     /// </summary>
     void Forget(World world)
     {
-        foreach (string id in _rules.Keys.Where(id => FindSiteOrShell(world, id) is null && !IsInactiveCityBuildingKey(world, id)).ToList()) _rules.Remove(id);
+        bool postsDirty = false;
+        foreach (string id in _rules.Keys.Where(id => FindSiteOrShell(world, id) is null && !IsInactiveCityBuildingKey(world, id)).ToList()) { _rules.Remove(id); postsDirty = true; }
         foreach (string id in _marks.Keys.Where(id => world.Buildings.Find(id) is null).ToList()) _marks.Remove(id);
         foreach (string id in _shops.Keys.Where(id => world.Buildings.Find(id) is null).ToList()) _shops.Remove(id);
         foreach (string id in _sells.Keys.Where(id => world.Buildings.Find(id) is null).ToList()) _sells.Remove(id);
-        foreach (string id in _cosmeticPosts.Where(id => world.Buildings.Find(id) is null).ToList()) _cosmeticPosts.Remove(id);
+        foreach (string id in _cosmeticPosts.Where(id => world.Buildings.Find(id) is null).ToList()) { _cosmeticPosts.Remove(id); postsDirty = true; }
+        if (postsDirty) InvalidatePosts();
         PruneBeds(world);
         PruneDemolishedGateGuards(world);
         PruneCustomJobs(world);
@@ -753,6 +756,7 @@ public sealed partial class FiefdomSystem : ITickSystem, IPausedCommandHandler, 
     /// </summary>
     void ClearOtherRoles(World world, ulong id)
     {
+        _holdersRev++;
         var c = world.LastingIds.Find(new LastingId(id));
         int slot = -1;
         var cold = !c.IsNone && world.Characters.TryResolveNext(c, out slot) ? world.Characters.Cold(slot) : null;
@@ -1072,6 +1076,7 @@ public sealed partial class FiefdomSystem : ITickSystem, IPausedCommandHandler, 
     /// </summary>
     public void Read(Stream stream)
     {
+        _holdersRev++;
         using var r = new BinaryReader(stream, System.Text.Encoding.UTF8, leaveOpen: true);
         ClearTransientRuntimeState();
         ClearReleaseAmnesty();

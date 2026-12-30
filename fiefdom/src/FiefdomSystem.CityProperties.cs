@@ -254,7 +254,7 @@ public sealed partial class FiefdomSystem
             return _cityRuntime;
         }
 
-        var key = (world, world.Tick, world.Buildings.Revision, _cityPropertyRev);
+        var key = (world, CityBucket(world), world.Buildings.Revision, _cityPropertyRev);
         if (_cityRuntimeKey == key) return _cityRuntime;
 
         var rt = new CityPropertyRuntime();

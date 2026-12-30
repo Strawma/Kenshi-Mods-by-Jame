@@ -240,6 +240,7 @@ public sealed partial class FiefdomSystem
     /// </summary>
     void PayWages(World world)
     {
+        _holdersRev++;
         var table = world.Characters;
         _lastBill.Clear();
         foreach (var (id, holder) in _holders.ToList())
@@ -616,6 +617,7 @@ public sealed partial class FiefdomSystem
 
     int RemoveIneligibleHolders(World world, PlayerTown town, string key, string line, WorkSexRule rule)
     {
+        _holdersRev++;
         int removed = 0;
         if (line.StartsWith(PatrolGuardLine, StringComparison.Ordinal))
         {
@@ -735,6 +737,7 @@ public sealed partial class FiefdomSystem
 
     bool AddToLine(World world, PlayerTown town, string key, string line, ulong id, out bool refusedForWage, bool tell = true, bool automatic = false, bool skipWageCheck = false)
     {
+        _holdersRev++;
         refusedForWage = false;
         if (!EligibleForLine(world, key, line, id)) return false;
         if (ParseTownCustomKind(line, key) is { } kindId && FiefdomApi.FindJobKind(kindId) is { IsTownWide: true } kind)
@@ -921,6 +924,7 @@ public sealed partial class FiefdomSystem
     /// </summary>
     bool ApplyLine(World world, SettlerCommand command)
     {
+        _holdersRev++;
         if (TryLineCommandTown(command) is not { } number) return false;
         if (number == 0 || FindTownByNumber(world, number) is not { } town || !IsFiefdom(world, town) || KeyOf(town) is not { } key) return true;
 
@@ -1558,14 +1562,21 @@ public sealed partial class FiefdomSystem
     }
 
     /// <summary>
-    /// Each town's posts as last read (<see cref="PostsOf"/>), and the tick they were read on.
+    /// Each town's posts as last read (<see cref="PostsOf"/>), and the inputs they were read from.
     /// </summary>
     readonly Dictionary<int, List<WorkPost>> _posts = [];
 
     /// <summary>
-    /// The tick and building revision <see cref="_posts"/> was read at; read again when either moves.
+    /// The world index instance (replaced whenever buildings, machines, holders, or the city-property bucket refresh), job offer count, and
+    /// custom job kind count <see cref="_posts"/> was read from. Cosmetic post edits invalidate directly via <see cref="InvalidatePosts"/>.
     /// </summary>
-    (long Tick, long Revision) _postsAt = (-1, -1);
+    (TownWorldIndex? Index, int OffersCount, int CustomKindsCount) _postsAt = (null, -1, -1);
+
+    internal void InvalidatePosts()
+    {
+        _posts.Clear();
+        _postsAt = (null, -1, -1);
+    }
 
     /// <summary>
     /// Building records whose auto-queued haul/fill machine jobs turned into another mod's offered job (such as a check-in desk hijacking hauler
@@ -1675,12 +1686,13 @@ public sealed partial class FiefdomSystem
     }
 
     /// <summary>
-    /// The town's posts (<see cref="WorkPosts"/>), read once a tick (again if a building changes within it) and shared by every caller. The list
-    /// is not to be changed.
+    /// The town's posts (<see cref="WorkPosts"/>), read once per world-index/job-input change and shared by every caller. The list is not to
+    /// be changed.
     /// </summary>
     List<WorkPost> PostsOf(World world, int town)
     {
-        (long, long) at = (world.Tick, world.Buildings.Revision);
+        var widx = GetWorldIndex(world);
+        var at = (widx, JobOffers.All().Count, FiefdomApi.JobKindCount);
         if (_postsAt != at)
         {
             _posts.Clear();
@@ -1775,6 +1787,7 @@ public sealed partial class FiefdomSystem
     /// </summary>
     bool ApplyPost(World world, SettlerCommand command)
     {
+        _holdersRev++;
         switch (command)
         {
             case AssignPost assign:
@@ -1825,6 +1838,7 @@ public sealed partial class FiefdomSystem
     /// </summary>
     void ApplySetShift(World world, SetShift set)
     {
+        _holdersRev++;
         ulong id = ResidentLasting(world, set.Character);
         if (id == 0 || !_holders.TryGetValue(id, out var holder) || holder.Shift == set.Shift) return;
         if (FindTown(world, holder.Town) is not { } stown) return;
@@ -1898,6 +1912,7 @@ public sealed partial class FiefdomSystem
     /// </summary>
     void Assign(World world, AssignPost assign)
     {
+        _holdersRev++;
         if (FindTownByNumber(world, assign.Town) is not { } town || !IsFiefdom(world, town) || KeyOf(town) is not { } key) return;
         ulong id = ResidentLasting(world, assign.Character);
         if (id == 0 || _residents[id].Town != key || PostAt(world, town.Number, assign.Site, assign.Offer) is not { } post) return;
@@ -2052,6 +2067,7 @@ public sealed partial class FiefdomSystem
     /// </summary>
     void StepHolder(World world, ulong id, PostHolder holder, Dictionary<string, PlayerTown> live)
     {
+        _holdersRev++;
         var table = world.Characters;
         var c = world.LastingIds.Find(new LastingId(id));
         if (c.IsNone)
@@ -2148,6 +2164,7 @@ public sealed partial class FiefdomSystem
     /// </summary>
     void LosePost(World world, ulong id, PostHolder holder, Resident? resident, PlayerTown? town)
     {
+        _holdersRev++;
         HandInCurrentJobUniform(world, id);
         _holders.Remove(id);
         DropGiven(world, id);

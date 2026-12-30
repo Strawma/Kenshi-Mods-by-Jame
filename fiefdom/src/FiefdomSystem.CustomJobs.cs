@@ -754,6 +754,7 @@ public sealed partial class FiefdomSystem
 
     bool AssignToCustomJob(World world, PlayerTown town, CustomJobDef def, ulong id, bool automatic = false)
     {
+        _holdersRev++;
         if (!_residents.TryGetValue(id, out var res) || res.Town != def.Town) return false;
         if (!EligibleForLine(world, def.Town, CustomJobLine + def.Id, id)) return false;
         if (def.Capacity > 0 && CustomJobHolderCount(def.Id) >= def.Capacity) return false;

@@ -413,6 +413,7 @@ public sealed partial class FiefdomSystem
     /// </summary>
     internal int MigrateLegacyFarmPostHolders(World world)
     {
+        _holdersRev++;
         int moved = 0;
         foreach (var (id, holder) in _holders.ToList())
         {

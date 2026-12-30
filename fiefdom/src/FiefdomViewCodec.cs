@@ -32,8 +32,10 @@ public sealed class FiefdomViewCodec
     {
         FiefdomSystem.SyncLocalViewer(snapshot);
 
-        FiefdomView? replicated = snapshot.Extra<FiefdomView>();
         int seatId = FiefdomSystem.LocalViewer.SeatId;
+        if (seatId == 0 && !ReferenceEquals(FiefdomSystem.View, FiefdomView.Empty)) return;
+
+        FiefdomView? replicated = snapshot.Extra<FiefdomView>();
         if (replicated is null && seatId > 0 && MpBridge.FindModExtraPayload(snapshot, ExtraKey) is { } payload)
         {
             if (ReferenceEquals(payload, s_lastDecodedPayload) && s_lastDecodedView is not null)
