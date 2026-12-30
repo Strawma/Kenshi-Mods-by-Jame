@@ -284,8 +284,8 @@ def build_01():
         subtext="Every Fiefdom tab and setting lives inside Town window.",
     )
 
-    out_path = os.path.join(OUT, "step_1.png")
-    img.convert("RGB").save(out_path, optimize=True)
+    out_path = os.path.join(OUT, "step_1.jpg")
+    img.convert("RGB").save(out_path, "JPEG", quality=90, subsampling=0, optimize=True)
     print("Wrote", out_path)
 
 
@@ -415,8 +415,8 @@ def build_02():
         "Tell residents where to live and which boxes are shared.",
     )
 
-    out_path = os.path.join(OUT, "step_2.png")
-    canvas.convert("RGB").save(out_path, optimize=True)
+    out_path = os.path.join(OUT, "step_2.jpg")
+    canvas.convert("RGB").save(out_path, "JPEG", quality=90, subsampling=0, optimize=True)
     print("Wrote", out_path)
 
 
@@ -516,8 +516,8 @@ def build_03():
 
     draw_bottom_tip(img, "Groups walk in every few days. Click Accept when asked.", y=962)
 
-    out_path = os.path.join(OUT, "step_3.png")
-    img.convert("RGB").save(out_path, optimize=True)
+    out_path = os.path.join(OUT, "step_3.jpg")
+    img.convert("RGB").save(out_path, "JPEG", quality=90, subsampling=0, optimize=True)
     print("Wrote", out_path)
 
 
@@ -601,8 +601,8 @@ def build_04():
     )
     draw_arrow(img, (c3[0] - 2, (c3[1] + c3[3]) // 2), (inspector_box[2] + 8, (c3[1] + c3[3]) // 2))
 
-    out_path = os.path.join(OUT, "step_4.png")
-    img.convert("RGB").save(out_path, optimize=True)
+    out_path = os.path.join(OUT, "step_4.jpg")
+    img.convert("RGB").save(out_path, "JPEG", quality=90, subsampling=0, optimize=True)
     print("Wrote", out_path)
 
 
@@ -696,8 +696,8 @@ def build_05():
 
     draw_bottom_tip(img, "Right-click any resident in town to hire, manage gear, or evict.", y=956)
 
-    out_path = os.path.join(OUT, "step_5.png")
-    img.convert("RGB").save(out_path, optimize=True)
+    out_path = os.path.join(OUT, "step_5.jpg")
+    img.convert("RGB").save(out_path, "JPEG", quality=90, subsampling=0, optimize=True)
     print("Wrote", out_path)
 
 
@@ -805,8 +805,8 @@ def build_06():
 
     draw_bottom_tip(img, "Defaults keep town peaceful. Adjust policies whenever you want.", y=956)
 
-    out_path = os.path.join(OUT, "step_6.png")
-    img.convert("RGB").save(out_path, optimize=True)
+    out_path = os.path.join(OUT, "step_6.jpg")
+    img.convert("RGB").save(out_path, "JPEG", quality=90, subsampling=0, optimize=True)
     print("Wrote", out_path)
 
 

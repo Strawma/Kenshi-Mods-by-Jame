@@ -10,17 +10,17 @@ Bug reports and feedback are welcome on the [MeitouClient Discord](https://disco
 
 Six quick pictures covering the basics: making your outpost a town, marking houses and shared storage, getting settlers, assigning jobs, checking residents, and setting town rules. Everything else in the window is optional until you want it.
 
-![Step 1: Make your outpost a town](art/quickstart/step_1.png)
+![Step 1: Make your outpost a town](art/quickstart/step_1.jpg)
 
-![Step 2: Mark houses and storage](art/quickstart/step_2.png)
+![Step 2: Mark houses and storage](art/quickstart/step_2.jpg)
 
-![Step 3: Get settlers](art/quickstart/step_3.png)
+![Step 3: Get settlers](art/quickstart/step_3.jpg)
 
-![Step 4: Assign jobs](art/quickstart/step_4.png)
+![Step 4: Assign jobs](art/quickstart/step_4.jpg)
 
-![Step 5: Manage residents](art/quickstart/step_5.png)
+![Step 5: Manage residents](art/quickstart/step_5.jpg)
 
-![Step 6: Law and defense](art/quickstart/step_6.png)
+![Step 6: Law and defense](art/quickstart/step_6.jpg)
 
 ## What it does
 
