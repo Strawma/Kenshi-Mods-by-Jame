@@ -107,6 +107,7 @@ sealed partial class FiefdomUi : IUiExtension
             {
                 CloseDropdown();
             }
+            if (opening || value is null) ClearTargetedCharacter();
         }
     }
     internal static bool IsWindowOpen => s_openWindow is not null;
@@ -115,13 +116,23 @@ sealed partial class FiefdomUi : IUiExtension
     static CharacterId s_targetedCharId = CharacterId.None;
     static string s_targetedCharName = "";
 
+    static void ClearTargetedCharacter()
+    {
+        s_targetedCharId = CharacterId.None;
+        s_targetedCharName = "";
+    }
+
     /// <summary>
     /// Tracks the currently targeted humanoid character on screen (preferring an inspected uncontrolled character, else the first selected
     /// character) so uniform buttons can copy outfits from any NPC, resident, guard, slave, or player character.
     /// </summary>
     internal static void SyncTargetedCharacter(WorldSnapshot snapshot)
     {
-        if (!IsWindowOpen) return;
+        if (!IsWindowOpen)
+        {
+            ClearTargetedCharacter();
+            return;
+        }
         CharacterId picked = CharacterId.None;
         string pickedName = "";
         CharacterId firstSel = CharacterId.None;

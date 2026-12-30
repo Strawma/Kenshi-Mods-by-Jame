@@ -3,6 +3,7 @@ using Meitou.Data.Gameplay.Construction;
 using Meitou.Data.World;
 using Meitou.Simulation;
 using Meitou.Simulation.Construction;
+using Meitou.Simulation.Locks;
 using Meitou.Simulation.Population;
 
 namespace Fiefdom;
@@ -59,9 +60,36 @@ public sealed partial class FiefdomSystem
         public readonly List<(string HostKey, string InstanceId, Vector3 Pos, int OwnerFaction, int TownNumber)> OwnedHosts = [];
         public readonly Dictionary<int, List<BuildSite>> PublicMachinesByTown = [];
         public readonly List<(PlayerTown Town, CityPropertyEntry Entry)> ActiveList = [];
+
+        // Registration can change while paused, even for sites with no owned houses yet.
+        readonly List<(int Index, bool Registered)> hosts = [];
+        readonly List<(string Key, int? Owner, bool? Public, bool Accessible)> legacyFixtures = [];
+
+        public void Watch(FixtureRegistry fixtures, TownSite site, bool registered)
+        {
+            hosts.Add((site.Index, registered));
+            if (s_fixtureOwnersRev is not null && s_fixtureAccessRev is not null && s_fixtureIdsRev is not null) return;
+            // Older engines lack revision counters. Remember the actual inputs for just the relevant towns.
+            foreach (var b in site.Buildings)
+                legacyFixtures.Add((b.Key, fixtures.PropertyOwner(b.Key), fixtures.PublicOf(b.Key), fixtures.IsPublic(b.Key)));
+        }
+
+        public bool Matches(FixtureRegistry fixtures)
+        {
+            foreach (var host in hosts)
+                if (host.Registered != fixtures.IsRegistered(host.Index)) return false;
+            foreach (var b in legacyFixtures)
+                if (b.Owner != fixtures.PropertyOwner(b.Key) || b.Public != fixtures.PublicOf(b.Key)
+                    || b.Accessible != fixtures.IsPublic(b.Key)) return false;
+            return true;
+        }
     }
 
-    (World? World, long Tick, long BuildingRev, long PropRev) _cityRuntimeKey = (null, -1, -1, -1);
+    static readonly Func<FixtureRegistry, long>? s_fixtureOwnersRev = LongPropertyGetter<FixtureRegistry>("OwnersRevision");
+    static readonly Func<FixtureRegistry, long>? s_fixtureAccessRev = LongPropertyGetter<FixtureRegistry>("AccessRevision");
+    static readonly Func<FixtureRegistry, long>? s_fixtureIdsRev = LongPropertyGetter<FixtureRegistry>("IdsRevision");
+    (World? World, long Bucket, BuildingCacheStamp Buildings, long Machines, long Properties,
+        long Owners, long Access, long Ids, long Ruins, int Count) _cityRuntimeKey;
     CityPropertyRuntime _cityRuntime = new();
     readonly Dictionary<string, bool> _cityHostRegistered = new(StringComparer.Ordinal);
 
@@ -126,7 +154,7 @@ public sealed partial class FiefdomSystem
 
     void ClearCityPropertyRuntime()
     {
-        _cityRuntimeKey = (null, -1, -1, -1);
+        _cityRuntimeKey = default;
         _cityRuntime = new CityPropertyRuntime();
         _cityHostRegistered.Clear();
     }
@@ -254,8 +282,11 @@ public sealed partial class FiefdomSystem
             return _cityRuntime;
         }
 
-        var key = (world, CityBucket(world), world.Buildings.Revision, _cityPropertyRev);
-        if (_cityRuntimeKey == key) return _cityRuntime;
+        var fx = world.Fixtures;
+        var key = (world, CityBucket(world), BuildingStampOf(world), s_machineRevision(world.Machines), _cityPropertyRev,
+            s_fixtureOwnersRev?.Invoke(fx) ?? 0, s_fixtureAccessRev?.Invoke(fx) ?? 0, s_fixtureIdsRev?.Invoke(fx) ?? 0,
+            fx.RuinsRevision, fx.Count);
+        if (_cityRuntimeKey == key && _cityRuntime.Matches(fx)) return _cityRuntime;
 
         var rt = new CityPropertyRuntime();
         var usedNumbers = new HashSet<int>();
@@ -276,6 +307,7 @@ public sealed partial class FiefdomSystem
             // OwnsPropertyIn returns false even though the player still owns buildings there. Keep the City Property proxy
             // active until the host city is registered, so save reloads never turn back incoming applicants or hide the property.
             bool hostRegistered = world.Fixtures.IsRegistered(townSite.Index);
+            rt.Watch(fx, townSite, hostRegistered);
             if (hostRegistered && !world.Fixtures.OwnsPropertyIn(townSite.Index, entry.OwnerFaction)) continue;
 
             int num = ComputeCityPropertyNumber(townSite.Index, entry.OwnerFaction, usedNumbers);

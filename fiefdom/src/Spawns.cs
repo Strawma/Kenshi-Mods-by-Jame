@@ -29,6 +29,14 @@ static class Spawns
 
     delegate bool DespawnPlatoonInvoker(PopulationSystem population, World world, int platoon);
 
+    delegate bool IsPlayerFactionInvoker(PopulationData data, World world, int faction);
+
+    /// <summary>
+    /// Compiled invoker for <c>PopulationData.IsPlayerFaction(World, int)</c> on builds that expose it; null on Meitou 0.27.0 where it does not exist
+    /// (resolved by reflection so no direct IL MemberRef to the method is emitted into this assembly).
+    /// </summary>
+    static readonly IsPlayerFactionInvoker? PlayerFactionInvoker = BuildIsPlayerFactionInvoker();
+
     /// <summary>
     /// Compiled invoker for the running game's widest legacy <see cref="PopulationSystem.SpawnPlatoon"/> overload (taking <c>long money</c>);
     /// null only if a future build removes all legacy overloads in favor of <c>SpawnOptions</c>.
@@ -52,6 +60,38 @@ static class Spawns
     /// </summary>
     public static bool Despawn(PopulationSystem population, World world, int platoon) =>
         DespawnInvoker is { } invoke && invoke(population, world, platoon);
+
+    /// <summary>
+    /// Whether <paramref name="faction"/> is a player-controlled faction on the running build: uses <c>PopulationData.IsPlayerFaction</c> when
+    /// available, and on 0.27.0 falls back to the world/default player faction and <see cref="MpBridge.IsHumanFaction"/> (human clan roster).
+    /// </summary>
+    public static bool IsPlayerFaction(PopulationData data, World world, int faction) =>
+        faction >= 0 && (PlayerFactionInvoker is { } invoke
+            ? invoke(data, world, faction)
+            : faction == world.Player.Faction || faction == data.PlayerFaction || MpBridge.IsHumanFaction(world, faction));
+
+    static IsPlayerFactionInvoker? BuildIsPlayerFactionInvoker()
+    {
+        try
+        {
+            var method = typeof(PopulationData).GetMethod(
+                "IsPlayerFaction",
+                BindingFlags.Public | BindingFlags.Instance,
+                [typeof(World), typeof(int)]);
+            if (method is null || method.ReturnType != typeof(bool)) return null;
+
+            var dataParam = Expression.Parameter(typeof(PopulationData), "data");
+            var worldParam = Expression.Parameter(typeof(World), "world");
+            var factionParam = Expression.Parameter(typeof(int), "faction");
+            return Expression.Lambda<IsPlayerFactionInvoker>(
+                Expression.Call(dataParam, method, worldParam, factionParam),
+                dataParam, worldParam, factionParam).Compile();
+        }
+        catch
+        {
+            return null;
+        }
+    }
 
     static DespawnPlatoonInvoker? BuildDespawnInvoker()
     {

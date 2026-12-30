@@ -413,13 +413,12 @@ public sealed partial class FiefdomSystem
     /// </summary>
     internal int MigrateLegacyFarmPostHolders(World world)
     {
-        _holdersRev++;
         int moved = 0;
         foreach (var (id, holder) in _holders.ToList())
         {
             if (holder.Offer != 0 || holder.CustomKind is not null || holder.Site.Length == 0) continue;
             if (world.Machines.Find(holder.Site) is not { Data.Farm: not null }) continue;
-            _holders.Remove(id);
+            RemoveHolder(id);
             _farmers[id] = new FarmerAssignment(holder.Town, holder.Shift);
             moved++;
         }

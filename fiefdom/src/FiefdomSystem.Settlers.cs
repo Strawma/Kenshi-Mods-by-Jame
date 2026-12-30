@@ -1880,27 +1880,35 @@ public sealed partial class FiefdomSystem
     readonly List<int> _releasedPlatoonIds = [];
 
     /// <summary>
-    /// Gives a platoon back to the population: no hold, no group tag, no longer the mod's spawn. Mod-spawned platoons are despawned immediately
-    /// when already off screen (or tagged and despawned once unloaded) because Meitou's <c>KeepRoamers</c> otherwise keeps released roamers forever.
+    /// Gives a platoon back to the population: no hold, no group tag, no longer the mod's spawn. Platoons that were mod-spawned before release
+    /// (and only those) are despawned immediately when safely off screen or tagged and despawned once unloaded because Meitou's
+    /// <c>KeepRoamers</c> otherwise keeps released roamers forever. Captive, pinned, campaign, still-held, player-faction, and non-mod-spawned
+    /// platoons are never despawned or marked for release despawn.
     /// </summary>
     void Let(World world, Platoon p)
     {
-        bool modSpawned = p.ModSpawned;
+        bool modSpawned = p.ModSpawned; // capture BEFORE clearing flags
         PopulationSystem.HoldPlatoon(world, p.Id, false);
         p.ModSpawned = false;
         p.ModTags.Remove(ModId);
         if (p.ModTag.StartsWith(ModId + ":group:", StringComparison.Ordinal)) p.ModTag = "";
 
         if (!modSpawned || _population is null || !Spawns.SupportsDespawn) return;
-        if (p.State == PlatoonState.Unloaded && !p.Pinned && !p.Held
-            && !(p.Faction >= 0 && _population.Data.IsPlayerFaction(world, p.Faction))
-            && Spawns.Despawn(_population, world, p.Id))
+        if (p.Captive || p.Pinned || p.Campaign is not null || p.Held || p.HoldOwner is not null) return;
+        if (IsPlayerPlatoonFaction(world, p.Faction)) return;
+        if (p.State == PlatoonState.Unloaded && Spawns.Despawn(_population, world, p.Id))
             return;
         p.ModTags[ModId] = ReleasedPlatoonTag;
     }
 
+    bool IsPlayerPlatoonFaction(World world, int faction) =>
+        faction >= 0 && (Spawns.IsPlayerFaction(_population?.Data ?? _data, world, faction) || MpBridge.IsHumanFaction(world, faction));
+
     /// <summary>
-    /// Despawns released mod-spawned platoons once they are unloaded and unpinned. Keeps the tag when despawn fails so the next sweep retries.
+    /// Despawns released mod-spawned platoons once they are unloaded, unpinned, and unheld. Eligibility is tracked by
+    /// <see cref="ReleasedPlatoonTag"/> written by <see cref="Let"/> from a platoon's pre-release <c>ModSpawned</c> state (so clearing
+    /// <c>ModSpawned</c> in <see cref="Let"/> does not stop the deferred sweep). Stale tags on platoons that were since re-adopted, re-held,
+    /// or joined a campaign are removed without despawning; captive platoons keep their tag but are never despawned until no longer captive.
     /// </summary>
     void DespawnReleasedPlatoons(World world)
     {
@@ -1913,17 +1921,29 @@ public sealed partial class FiefdomSystem
                 || !p.ModTags.TryGetValue(ModId, out string? tag)
                 || !string.Equals(tag, ReleasedPlatoonTag, StringComparison.Ordinal))
                 continue;
-            if (p.Faction >= 0 && population.Data.IsPlayerFaction(world, p.Faction))
+
+            // Re-adopted or claimed by another mod/faction/campaign since Let: drop our stale release tag, never despawn it.
+            if (p.ModSpawned || p.Held || p.HoldOwner is not null || p.Campaign is not null || p.Pinned
+                || IsPlayerPlatoonFaction(world, p.Faction))
             {
                 p.ModTags.Remove(ModId);
                 continue;
             }
-            if (p.State == PlatoonState.Unloaded && !p.Pinned && !p.Held)
+            if (p.Captive) continue; // never despawn a captive/imprisoned platoon; keep tag to retry once released
+            if (p.State == PlatoonState.Unloaded)
                 _releasedPlatoonIds.Add(p.Id);
         }
 
         for (int i = 0; i < _releasedPlatoonIds.Count; i++)
-            Spawns.Despawn(population, world, _releasedPlatoonIds[i]);
+        {
+            int pid = _releasedPlatoonIds[i];
+            if (world.Platoons.Find(pid) is not { } p) continue;
+            if (!p.ModTags.TryGetValue(ModId, out string? tag) || tag != ReleasedPlatoonTag) continue;
+            if (p.ModSpawned || p.Captive || p.Held || p.HoldOwner is not null || p.Pinned || p.Campaign is not null
+                || p.State != PlatoonState.Unloaded || IsPlayerPlatoonFaction(world, p.Faction))
+                continue;
+            Spawns.Despawn(population, world, pid);
+        }
     }
 
     #endregion
@@ -1958,7 +1978,8 @@ public sealed partial class FiefdomSystem
         int free = homes.Count > 0 ? homes.Sum(h => h.Free) : 0;
         if (Candidates(world, town, state, free, room).Count == 0)
         {
-            state.NextArrival = double.NaN;
+            // A due check with no applicants still starts the next interval. Only a new schedule needs NaN.
+            state.NextArrival = now + rollStep;
             _settlerMisses.Remove(state.Key);
             return;
         }
@@ -1966,7 +1987,7 @@ public sealed partial class FiefdomSystem
         var (pull, _) = Pull(world, town, state);
         if (pull < NoArrivalsBelow)
         {
-            state.NextArrival = double.NaN;
+            state.NextArrival = now + rollStep;
             _settlerMisses.Remove(state.Key);
             return;
         }

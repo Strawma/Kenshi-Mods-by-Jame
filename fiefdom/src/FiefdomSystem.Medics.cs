@@ -245,11 +245,6 @@ public sealed partial class FiefdomSystem
     /// <summary>
     /// Whether resident <paramref name="id"/> should carry a robot repair kit on duty (dedicated Robotics medics, Beast handlers in towns with
     /// robotic animals, town guards in towns with robotic residents or robotic animals, and caravan or road-patrol crews that include any robot
-    /// person or robotic caravan animal).
-    /// </summary>
-    /// <summary>
-    /// Whether resident <paramref name="id"/> should carry a robot repair kit on duty (dedicated Robotics medics, Beast handlers in towns with
-    /// robotic animals, town guards in towns with robotic residents or robotic animals, and caravan or road-patrol crews that include any robot
     /// person or robotic caravan animal), with the town's robot presence supplied by the caller.
     /// </summary>
     bool CarriesRobotKitOnDuty(World world, ulong id, string townKey, bool hasAnyRobot, bool hasRobotAnimal)

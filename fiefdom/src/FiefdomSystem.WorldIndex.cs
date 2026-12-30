@@ -129,7 +129,7 @@ public sealed partial class FiefdomSystem
 
     long CityBucket(World world) => _cityProperties.Count > 0 ? world.Tick / SettlerEvery : 0;
 
-    (World? World, long CityBucket, BuildingCacheStamp Buildings, long MachineRev, long CityPropRev, long HoldersRev) _worldIndexKey = (null, -1, default, -1, -1, -1);
+    (World? World, CityPropertyRuntime? CityRt, BuildingCacheStamp Buildings, long MachineRev, long CityPropRev, long HoldersRev) _worldIndexKey = (null, null, default, -1, -1, -1);
     TownWorldIndex? _worldIndex;
     readonly Dictionary<int, (int Owner, Vector3 Pos, float Radius, long BuildRev)> _syncedTownRocks = [];
     readonly HashSet<int> _repairedTownRadii = [];
@@ -146,7 +146,7 @@ public sealed partial class FiefdomSystem
     internal void InvalidateWorldIndex()
     {
         _worldIndex = null;
-        _worldIndexKey = (null, -1, default, -1, -1, -1);
+        _worldIndexKey = (null, null, default, -1, -1, -1);
         _foliageScanStamp = null;
         _syncedTownRocks.Clear();
         InvalidatePosts();
@@ -449,7 +449,7 @@ public sealed partial class FiefdomSystem
         if (anyChanged)
         {
             _worldIndex = null;
-            _worldIndexKey = (null, -1, default, -1, -1, -1);
+            _worldIndexKey = (null, null, default, -1, -1, -1);
             InvalidatePosts();
             _dirty = true;
         }
@@ -457,7 +457,6 @@ public sealed partial class FiefdomSystem
 
     void MigrateCanonicalRockRefs(string rawId, string canonId)
     {
-        _holdersRev++;
         if (_holders.Count > 0)
         {
             List<ulong>? move = null;
@@ -466,7 +465,7 @@ public sealed partial class FiefdomSystem
                     (move ??= []).Add(hid);
             if (move is not null)
                 for (int i = 0; i < move.Count; i++)
-                    _holders[move[i]] = _holders[move[i]] with { Site = canonId };
+                    SetHolder(move[i], _holders[move[i]] with { Site = canonId });
         }
         foreach (var def in _customJobs.Values)
         {
@@ -480,17 +479,18 @@ public sealed partial class FiefdomSystem
     }
 
     /// <summary>
-    /// Returns the revision-keyed building and machine index for <paramref name="world"/> (plus a <see cref="SettlerEvery"/>-tick refresh when
-    /// City Properties exist), building it in one linear pass when needed.
+    /// Returns the revision-keyed building and machine index for <paramref name="world"/> (tracking the current city-property runtime instance,
+    /// combined building stamp, machine revision, city-property revision, and <c>_holdersRev</c>), building it in one linear pass when any of
+    /// those inputs change. <c>_holdersRev</c> is only bumped on actual <c>_holders</c> mutations, so read/step calls do not rebuild this index.
     /// </summary>
     internal TownWorldIndex GetWorldIndex(World world)
     {
-        var key = (world, CityBucket(world), BuildingStampOf(world), s_machineRevision(world.Machines), _cityPropertyRev, _holdersRev);
+        var cityRt = EnsureCityPropertyRuntime(world);
+        var key = (world, cityRt, BuildingStampOf(world), s_machineRevision(world.Machines), _cityPropertyRev, _holdersRev);
         if (_worldIndex is not null && _worldIndexKey == key)
             return _worldIndex;
 
         var idx = new TownWorldIndex();
-        var cityRt = EnsureCityPropertyRuntime(world);
         var townOwners = new Dictionary<int, int>();
         foreach (var pt in world.Buildings.Towns)
         {

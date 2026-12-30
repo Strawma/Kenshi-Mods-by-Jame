@@ -582,13 +582,19 @@ public sealed partial class FiefdomSystem : ITickSystem, IPausedCommandHandler, 
     /// </summary>
     void KeyOldTowns(World world)
     {
+        bool changed = false;
         foreach (var town in world.Buildings.Towns)
         {
             if (town.ModTags.TryGetValue(ModId, out string? tag) && tag == OldTag)
             {
                 town.ModTags[ModId] = OnPrefix + NewKey();
-                _dirty = true;
+                changed = true;
             }
+        }
+        if (changed)
+        {
+            InvalidateWorldIndex();
+            _dirty = true;
         }
     }
 
@@ -757,14 +763,13 @@ public sealed partial class FiefdomSystem : ITickSystem, IPausedCommandHandler, 
     /// </summary>
     void ClearOtherRoles(World world, ulong id)
     {
-        _holdersRev++;
         var c = world.LastingIds.Find(new LastingId(id));
         int slot = -1;
         var cold = !c.IsNone && world.Characters.TryResolveNext(c, out slot) ? world.Characters.Cold(slot) : null;
         if (_residents.TryGetValue(id, out var res) && JobUniformKeyOf(world, id) is { } oldKey && cold is not null)
             HandInJobUniform(world, cold, res.Town, oldKey);
         if (_unloadRounds.Remove(id) && cold is not null) DropRow(world, slot, cold, UnloadRow);
-        if (_holders.Remove(id)) DropGiven(world, id);
+        if (RemoveHolder(id)) DropGiven(world, id);
         StopRoles(world, id);
     }
 
@@ -1077,7 +1082,6 @@ public sealed partial class FiefdomSystem : ITickSystem, IPausedCommandHandler, 
     /// </summary>
     public void Read(Stream stream)
     {
-        _holdersRev++;
         using var r = new BinaryReader(stream, System.Text.Encoding.UTF8, leaveOpen: true);
         ClearTransientRuntimeState();
         ClearReleaseAmnesty();
@@ -1092,7 +1096,7 @@ public sealed partial class FiefdomSystem : ITickSystem, IPausedCommandHandler, 
         _residents.Clear();
         _starvingSince.Clear();
         _pendingDismiss.Clear();
-        _holders.Clear();
+        ClearHolders();
         _sells.Clear();
         _carrying.Clear();
         _lineHours.Clear();
@@ -1211,7 +1215,7 @@ public sealed partial class FiefdomSystem : ITickSystem, IPausedCommandHandler, 
                 var shift = (Shift)r.ReadByte();
                 int offer = version >= 10 ? r.ReadInt32() : 0;
                 string? custom = version >= 17 ? (r.ReadString() is { Length: > 0 } ck ? ck : null) : null;
-                _holders[id] = new PostHolder(town, site, shift, offer, custom);
+                SetHolder(id, new PostHolder(town, site, shift, offer, custom));
             }
         }
         if (version >= 6)

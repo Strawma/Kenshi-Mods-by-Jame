@@ -266,7 +266,9 @@ public sealed partial class FiefdomSystem
         _mealSkip.Clear();
         _foodBoxSkip.Clear();
         _outsideThreatCache.Clear();
+        _outsideThreatPool.Clear();
         _outsideThreatWorld = null;
+        _outsideThreatCacheTick = -1;
         ClearButcherRuntime();
     }
 
@@ -323,31 +325,53 @@ public sealed partial class FiefdomSystem
     }
 
     /// <summary>
-    /// Whether <paramref name="at"/> is safe for an unarmed townsperson (porter, butcher, or incinerator) to walk to: blocks while the town is
-    /// mustered, blocks outside the town during a recent fight cooldown, and always checks for awake hostiles within <see cref="OutsideThreatRange"/>
-    /// of <paramref name="at"/> even inside the town radius.
+    /// Value-only snapshot of a non-town threat candidate. Holds no <see cref="CharacterCold"/> reference (characters are re-resolved from
+    /// <see cref="World.Characters"/> by slot on demand) and caches <c>OutsideArea</c> lazily on first in-range query per tick.
     /// </summary>
-    readonly record struct OutsideThreat(Vector2 Pos, bool OutsideArea, CharacterCold Other, CharacterId Id);
-    readonly Dictionary<int, (long Tick, List<OutsideThreat> Threats)> _outsideThreatCache = [];
+    readonly record struct OutsideThreat(Vector3 Pos, CharacterId Id, int Slot, bool? OutsideArea);
+    readonly Dictionary<int, List<OutsideThreat>> _outsideThreatCache = [];
+    readonly List<List<OutsideThreat>> _outsideThreatPool = [];
     World? _outsideThreatWorld;
+    long _outsideThreatCacheTick = -1;
 
     /// <summary>
-    /// Non-town, awake, free characters in the world for <paramref name="town"/>'s owner, with their position, whether they stand outside the
-    /// town area, character cold record, and <see cref="CharacterId"/>. Scanned once per (world, tick, town number) and shared by every
-    /// <see cref="OutsideSpotSafe"/> call on that tick; lists are reused in place so steady-state ticks allocate nothing.
+    /// Non-town, awake, free characters in the world for <paramref name="town"/>'s owner (position, slot, <see cref="CharacterId"/>).
+    /// Scanned once per (world, tick, town number) and shared by every <see cref="OutsideSpotSafe"/> call on that tick; never calls
+    /// <c>AskTownArea</c> eagerly (evaluated lazily per in-range candidate in <see cref="OutsideSpotSafe"/>) and drops entries for towns
+    /// not queried on later ticks via <see cref="_outsideThreatPool"/> reuse so idle towns neither accumulate cache keys nor pin characters.
     /// </summary>
     List<OutsideThreat> OutsideThreatsFor(World world, PlayerTown town)
     {
         if (!ReferenceEquals(_outsideThreatWorld, world))
         {
             _outsideThreatCache.Clear();
+            _outsideThreatPool.Clear();
             _outsideThreatWorld = world;
+            _outsideThreatCacheTick = world.Tick;
+        }
+        else if (world.Tick != _outsideThreatCacheTick)
+        {
+            foreach (var kv in _outsideThreatCache)
+            {
+                kv.Value.Clear();
+                _outsideThreatPool.Add(kv.Value);
+            }
+            _outsideThreatCache.Clear();
+            _outsideThreatCacheTick = world.Tick;
         }
 
-        if (_outsideThreatCache.TryGetValue(town.Number, out var cached) && cached.Tick == world.Tick)
-            return cached.Threats;
+        if (_outsideThreatCache.TryGetValue(town.Number, out var current))
+            return current;
 
-        var list = cached.Threats ?? [];
+        List<OutsideThreat> list;
+        if (_outsideThreatPool.Count > 0)
+        {
+            int last = _outsideThreatPool.Count - 1;
+            list = _outsideThreatPool[last];
+            _outsideThreatPool.RemoveAt(last);
+        }
+        else list = [];
+
         list.Clear();
 
         var table = world.Characters;
@@ -356,13 +380,18 @@ public sealed partial class FiefdomSystem
             if (!table.Next[s].Alive || table.Cold(s) is not { IsImprisoned: false, Medical: { Dead: false, Incapacitated: false } } other || other.Faction == town.Owner)
                 continue;
             var op = table.Next[s].Position;
-            list.Add(new OutsideThreat(new Vector2(op.X, op.Z), AskTownArea(world, op, town) == false, other, table.IdOf(s)));
+            list.Add(new OutsideThreat(op, table.IdOf(s), s, null));
         }
 
-        _outsideThreatCache[town.Number] = (world.Tick, list);
+        _outsideThreatCache[town.Number] = list;
         return list;
     }
 
+    /// <summary>
+    /// Whether <paramref name="at"/> is safe for an unarmed townsperson (porter, butcher, or incinerator) to walk to: blocks while the town is
+    /// mustered, blocks outside the town during a recent fight cooldown, and always checks for awake hostiles within <see cref="OutsideThreatRange"/>
+    /// of <paramref name="at"/> even inside the town radius.
+    /// </summary>
     bool OutsideSpotSafe(World world, PlayerTown town, string key, Vector3 at)
     {
         if (_mustered.ContainsKey(key)) return false;
@@ -371,6 +400,7 @@ public sealed partial class FiefdomSystem
 
         var threats = OutsideThreatsFor(world, town);
         var rels = _aggro.Relations;
+        var table = world.Characters;
         var pos2 = new Vector2(at.X, at.Z);
         float r2 = OutsideThreatRange * OutsideThreatRange;
         bool spotInsideArea = AskTownArea(world, at, town) == true;
@@ -378,11 +408,25 @@ public sealed partial class FiefdomSystem
         for (int i = 0; i < threats.Count; i++)
         {
             var t = threats[i];
-            if (Vector2.DistanceSquared(pos2, t.Pos) > r2) continue;
-            if (spotInsideArea && t.OutsideArea) continue;
-            if (HasReleaseAmnesty(t.Other, town.Owner)) continue;
-            if (Meitou.Simulation.Aggro.AggroSystem.IsEnemy(rels, town.Owner, t.Other.Faction)
-                || MarkedOnSight(state, t.Other)
+            if (Vector2.DistanceSquared(pos2, new Vector2(t.Pos.X, t.Pos.Z)) > r2) continue;
+            if (spotInsideArea)
+            {
+                bool outsideArea = t.OutsideArea ?? (AskTownArea(world, t.Pos, town) == false);
+                if (t.OutsideArea is null)
+                {
+                    t = t with { OutsideArea = outsideArea };
+                    threats[i] = t;
+                }
+                if (outsideArea) continue;
+            }
+            // Re-resolve the character by slot/id without retaining CharacterCold references in the cache.
+            if (t.Slot < 0 || t.Slot >= table.HighWater || !table.Next[t.Slot].Alive || table.IdOf(t.Slot) != t.Id
+                || table.Cold(t.Slot) is not { IsImprisoned: false, Medical: { Dead: false, Incapacitated: false } } other
+                || other.Faction == town.Owner)
+                continue;
+            if (HasReleaseAmnesty(other, town.Owner)) continue;
+            if (Meitou.Simulation.Aggro.AggroSystem.IsEnemy(rels, town.Owner, other.Faction)
+                || MarkedOnSight(state, other)
                 || _foughtTown.ContainsKey(t.Id))
                 return false;
         }
