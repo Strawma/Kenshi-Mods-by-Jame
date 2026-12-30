@@ -16,3 +16,5 @@ art/*.jpg
 !art/fiefdom-icon-beta.png
 workshop/
 renders/
+
+art/quickstart/raw/
